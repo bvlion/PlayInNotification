@@ -1126,21 +1126,32 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_151",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "restarted",
+          "status": "completed",
           "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "previousInterruption": "usage_limit"
+          "previousInterruption": "usage_limit",
+          "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-1.json"
         }
-      ]
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/1",
+      "snapshotSha256": "d1db5080b839c0d251a029444b232102c60559b5b0f0283fe8e77c81f6b0df4b",
+      "currentAuditAssignments": [],
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "nextAction": "固定50問の独立3監査を開始。"
     }
   ]
 }
