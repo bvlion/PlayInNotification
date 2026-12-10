@@ -1,0 +1,275 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 3,
+  "snapshotSha256": "fdca19c20a183739929ec79793a295da55affa9b13555e847f8c6a6f37f77c83",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 118,
+    "distinctKotobankPages": 167,
+    "wrongCandidatesMatchingPrompt": 0
+  },
+  "inputVerification": "固定3ファイルの各SHAとsnapshot再計算一致。TSV・根拠全行対応。",
+  "summary": "JMdictで正答50・誤答118の読みと表記を確認。コトバンク167ページで辞書の別読みも確認。058入口・072霧雨・079寂しいの別読みや097元日が提示と衝突しないことを照合。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/入口-436395",
+    "https://kotobank.jp/word/霧雨-53601",
+    "https://kotobank.jp/word/寂しい-511690",
+    "https://kotobank.jp/word/元日-48851"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "051",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "052",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "053",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "054",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "055",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "056",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "057",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "058",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "059",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "060",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "061",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "062",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "063",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "064",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "065",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "066",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "067",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "068",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "069",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "070",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "071",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "072",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "073",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "074",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "075",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "076",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "077",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "078",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "079",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "080",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "081",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "082",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "083",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "084",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "085",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "086",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "087",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "088",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "089",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "090",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "091",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "092",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "093",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "094",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "095",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "096",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "097",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "098",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "099",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "100",
+      "status": "pass",
+      "candidatesReviewed": 2
+    }
+  ],
+  "receivedAt": "2026-12-10T19:47:48.556549+00:00"
+}

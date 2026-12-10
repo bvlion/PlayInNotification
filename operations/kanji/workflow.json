@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/6",
     "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
     "status": "revising",
-    "nextAction": "版6の全3再監査を保存し、001〜050の候補3問と根拠1件を版7で修正する。051〜100の版3再監査と151〜200作成を継続。",
+    "nextAction": "001〜050版7の修正を担当に依頼。051〜100版3の形式と品質を保存し、空いた担当枠から101〜150版2を再監査する。151〜200は作成中。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -404,16 +404,15 @@
     "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-6.json",
     "revisionAssignment": {
       "role": "kanji_creator",
-      "path": "/root/creator_001_r6",
+      "path": "/root/creator_001_r7",
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
-      "taskRevision": 6,
-      "status": "completed",
+      "taskRevision": 7,
+      "status": "started",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
-      "measuredEffort": null,
-      "resultPath": "operations/kanji/batches/lv1-reading-001-050/creator-result-6.json"
+      "measuredEffort": null
     },
     "previousAuditAssignments": [
       {
@@ -677,10 +676,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 3,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/3/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -696,12 +696,12 @@
       },
       {
         "role": "kanji_japanese_quality_auditor",
-        "path": null,
+        "path": "/root/quality_051_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 3,
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
@@ -824,7 +824,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "版6の全3再監査を保存し、001〜050の候補3問と根拠1件を版7で修正する。051〜100の版3再監査と151〜200作成を継続。",
+  "nextAction": "001〜050版7の修正を担当に依頼。051〜100版3の形式と品質を保存し、空いた担当枠から101〜150版2を再監査する。151〜200は作成中。",
   "remainingScope": [
     {
       "difficulty": 1,
