@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/5",
     "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
     "status": "auditing",
-    "nextAction": "001〜050の版5を固定。全3再監査を新規に起動する。051〜100は版2の修正を再開、101〜150は並行作成。",
+    "nextAction": "001〜050の版5の全3再監査を受領順に保存。051〜100の版2修正と101〜150の作成を並行して継続。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -506,7 +506,44 @@
         "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_correctness_auditor.json"
       }
     ],
-    "currentAuditAssignments": []
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_001_r5",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 5,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": "/root/format_001_r5",
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 5,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": "/root/quality_001_r5",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 5,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ]
   },
   "nextTarget": {
     "difficulty": 1,
@@ -807,7 +844,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050の版5を固定。全3再監査を新規に起動する。051〜100は版2の修正を再開、101〜150は並行作成。",
+  "nextAction": "001〜050の版5の全3再監査を受領順に保存。051〜100の版2修正と101〜150の作成を並行して継続。",
   "remainingScope": [
     {
       "difficulty": 1,
