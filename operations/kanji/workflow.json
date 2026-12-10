@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/3",
     "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
     "status": "auditing",
-    "nextAction": "版3の従来監査を保持し、全50問のLv1適合と読み→表記への適合を#143で独立再評価する。",
+    "nextAction": "001〜050の#143再評価と独立追加点検の受領結果を保存し、指摘を統合する。並行して051〜100の作成結果を受領し、版を固定して全3監査を開始する。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -288,13 +288,70 @@
     "difficultyReview": {
       "issue": 143,
       "revision": 3,
-      "status": "pending"
+      "status": "auditing",
+      "assignments": [
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "status": "started",
+          "measuredModel": null,
+          "measuredEffort": null,
+          "threadId": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_001",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "status": "started",
+          "measuredModel": null,
+          "measuredEffort": null,
+          "threadId": null
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "status": "started",
+          "measuredModel": null,
+          "measuredEffort": null,
+          "threadId": null
+        }
+      ]
     }
   },
   "nextTarget": {
     "difficulty": 1,
     "direction": "reading_to_written_form",
-    "maximumBatchSize": 50
+    "maximumBatchSize": 50,
+    "batchId": "lv1-reading-051-100",
+    "range": [
+      51,
+      100
+    ],
+    "status": "creating",
+    "sourceBranch": "feature/issue-130-difficult-kanji",
+    "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+    "workBranch": "codex/issue-140-lv1-reading-001-050",
+    "assignments": [
+      {
+        "role": "kanji_creator",
+        "path": "/root/creator_051",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "status": "started",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      }
+    ]
   },
   "integrationBranch": "feature/issue-130-difficult-kanji",
   "protectedApprovalRecords": [
@@ -310,7 +367,7 @@
   },
   "completedBatches": [],
   "unresolvedFindings": [],
-  "nextAction": "版3の従来監査を保持し、全50問のLv1適合と読み→表記への適合を#143で独立再評価する。",
+  "nextAction": "001〜050の#143再評価と独立追加点検の受領結果を保存し、指摘を統合する。並行して051〜100の作成結果を受領し、版を固定して全3監査を開始する。",
   "remainingScope": [
     {
       "difficulty": 1,
