@@ -806,7 +806,7 @@
       ]
     }
   ],
-  "nextAction": "001〜050は版7の監査を完了し、本人判断の箇所を保存して次へ進む。051〜100版4・151〜200版1の監査を進め、101〜150版2の品質指摘を統合する。",
+  "nextAction": "001〜050は本人の後日精査に回した。051〜100版4と151〜200版1の監査を継続し、101〜150版3を作成。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -967,7 +967,7 @@
       101,
       150
     ],
-    "status": "auditing",
+    "status": "revising",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -993,36 +993,34 @@
       "revision": 2,
       "record": null
     },
-    "nextAction": "版2の全50問・全111組を正誤、形式、日本語品質の独立3担当で再監査。",
+    "nextAction": "115の設問と127の誤答を見直し、版3全範囲を独立再監査。",
     "unresolvedFindings": [
       {
-        "id": "JQ1-109-OPTIONS",
-        "questionId": "109",
-        "choice": "受け身・受け口",
-        "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
+        "id": "JQ2-115-LV",
+        "questionId": "115",
+        "choice": "折角",
+        "reason": "会話で知っているせっかくを日常で漢字の折角と結び付けにくい。近音の候補は成立する。",
         "sourceUrls": [
-          "https://kotobank.jp/word/受け身-897996",
-          "https://kotobank.jp/word/受け口-819485"
+          "https://kotobank.jp/word/折角-547918"
         ],
-        "status": "revised_pending_reaudit",
+        "status": "open",
         "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
       },
       {
-        "id": "JQ1-120-OPTIONS",
-        "questionId": "120",
-        "choice": "後付け・釘付け",
-        "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
+        "id": "JQ2-127-OPTION",
+        "questionId": "127",
+        "choice": "生物",
+        "reason": "文脈なしではせいぶつ・いきものが先に浮かびやすく、なまものを前提とする競合が弱い。",
         "sourceUrls": [
-          "https://kotobank.jp/word/後付-425911",
-          "https://kotobank.jp/word/釘付け-482826"
+          "https://kotobank.jp/word/生物-546254"
         ],
-        "status": "revised_pending_reaudit",
+        "status": "open",
         "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
       }
     ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-1.json",
+    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-2.json",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_101_r2",
@@ -1111,10 +1109,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
       }
     ]
   },
