@@ -307,10 +307,11 @@
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "status": "started",
+          "status": "completed",
           "measuredModel": null,
           "measuredEffort": null,
-          "threadId": null
+          "threadId": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_correctness_auditor",

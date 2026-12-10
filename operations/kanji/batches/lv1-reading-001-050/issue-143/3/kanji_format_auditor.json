@@ -1,0 +1,268 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 3,
+  "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "wrongChoicePairs": 108,
+    "allChoicePairs": 237
+  },
+  "inputVerification": "指定4ファイル全文読取。TSVと根拠のSHA-256をmanifestと照合。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "002",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "003",
+      "status": "pass",
+      "choiceFormat": "漢字1字"
+    },
+    {
+      "questionId": "004",
+      "status": "pass",
+      "choiceFormat": "漢字1字"
+    },
+    {
+      "questionId": "005",
+      "status": "pass",
+      "choiceFormat": "漢字1字"
+    },
+    {
+      "questionId": "006",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "007",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "008",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "009",
+      "status": "pass",
+      "choiceFormat": "漢字＋える"
+    },
+    {
+      "questionId": "010",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "011",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "012",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "013",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "014",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "015",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "016",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "017",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "018",
+      "status": "pass",
+      "choiceFormat": "漢字＋り"
+    },
+    {
+      "questionId": "019",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "020",
+      "status": "pass",
+      "choiceFormat": "漢字＋む"
+    },
+    {
+      "questionId": "021",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "022",
+      "status": "pass",
+      "choiceFormat": "漢字＋れる"
+    },
+    {
+      "questionId": "023",
+      "status": "pass",
+      "choiceFormat": "漢字＋かな"
+    },
+    {
+      "questionId": "024",
+      "status": "pass",
+      "choiceFormat": "漢字＋てる"
+    },
+    {
+      "questionId": "025",
+      "status": "pass",
+      "choiceFormat": "漢字＋り"
+    },
+    {
+      "questionId": "026",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "027",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "028",
+      "status": "pass",
+      "choiceFormat": "漢字＋れる"
+    },
+    {
+      "questionId": "029",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "030",
+      "status": "pass",
+      "choiceFormat": "漢字＋い"
+    },
+    {
+      "questionId": "031",
+      "status": "pass",
+      "choiceFormat": "漢字1字"
+    },
+    {
+      "questionId": "032",
+      "status": "pass",
+      "choiceFormat": "漢字＋む"
+    },
+    {
+      "questionId": "033",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "034",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "035",
+      "status": "pass",
+      "choiceFormat": "漢字＋れ"
+    },
+    {
+      "questionId": "036",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "037",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "038",
+      "status": "pass",
+      "choiceFormat": "漢字＋れる"
+    },
+    {
+      "questionId": "039",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "040",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "041",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "042",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "043",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "044",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "045",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "046",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "047",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "048",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "049",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    },
+    {
+      "questionId": "050",
+      "status": "pass",
+      "choiceFormat": "漢字2字"
+    }
+  ],
+  "summary": "全問が読み→表記の5列TSV。明らかな字数・文字種・送り仮名・語形の手掛かりのみで正答を一意に選べる問はなかった。",
+  "receivedAt": "2026-12-10T09:31:33.130356+00:00"
+}
