@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/4",
     "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
     "status": "auditing",
-    "nextAction": "001〜050は版4の独立3再監査を受領順に保存する。051〜100は版1の独立3監査を実行し、結果を統合する。",
+    "nextAction": "001〜050の版4の正誤を受領し9候補の指摘と統合、必要な修正・再監査を継続。051〜100は全3監査起動済み、結果を受領順に保存する。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -446,11 +446,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 4,
-        "status": "coverage_confirmation_requested",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
         "threadId": null,
-        "nextAction": "誤答129件と誤答2件の組108セットを区別し、全組を列挙した形式監査を受領する。"
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
@@ -459,10 +459,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 4,
-        "status": "started",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
       {
         "role": "kanji_correctness_auditor",
@@ -518,24 +519,24 @@
       },
       {
         "role": "kanji_format_auditor",
-        "path": null,
+        "path": "/root/format_051_r1",
         "requestedModel": "gpt-6-luna",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "pending",
+        "status": "started",
         "measuredModel": null,
         "measuredEffort": null,
         "threadId": null
       },
       {
         "role": "kanji_japanese_quality_auditor",
-        "path": null,
+        "path": "/root/quality_051_r1",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "pending",
+        "status": "started",
         "measuredModel": null,
         "measuredEffort": null,
         "threadId": null
@@ -661,7 +662,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_correctness_auditor.json"
     }
   ],
-  "nextAction": "001〜050は版4の独立3再監査を受領順に保存する。051〜100は版1の独立3監査を実行し、結果を統合する。",
+  "nextAction": "001〜050の版4の正誤を受領し9候補の指摘と統合、必要な修正・再監査を継続。051〜100は全3監査起動済み、結果を受領順に保存する。",
   "remainingScope": [
     {
       "difficulty": 1,

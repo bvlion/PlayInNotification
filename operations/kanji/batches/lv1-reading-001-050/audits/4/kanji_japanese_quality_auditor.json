@@ -1,0 +1,407 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 4,
+  "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "coverage": "固定3ファイルについて全問のLv及び出題方向への適合・全候補の自然さを確認。"
+  },
+  "inputVerification": "3固定入力の全文とハッシュを確認。TSV・根拠のSHAがmanifest記載値に一致。",
+  "results": [
+    {
+      "questionId": "001",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "ともに自然。身近な足の名詞で第三拍差。"
+    },
+    {
+      "questionId": "002",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "愛称・相性は清濁差で自然。愛想は「あいそう」なら一拍差で境界。"
+    },
+    {
+      "questionId": "003",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "的・孫・角は自然な一字名詞。清濁か子音一つの差。"
+    },
+    {
+      "questionId": "004",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "工事・装置は生活に接点があり、語頭か語末が異なる。"
+    },
+    {
+      "questionId": "005",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "先は自然。操は単字名詞として接点が乏しく要再検討。"
+    },
+    {
+      "questionId": "006",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "都会は自然。統計は固いが計と長音差で境界。"
+    },
+    {
+      "questionId": "007",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "漁師は自然。良否は固めの一拍差で境界。量子は要再検討。"
+    },
+    {
+      "questionId": "008",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "感謝は自然。代謝は理科・健康で接点のある一拍差の境界。"
+    },
+    {
+      "questionId": "009",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "終える・増えるは自然。据えるは頻度低めだが形式と末尾が共通。"
+    },
+    {
+      "questionId": "010",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "瓦屋は「や」を加えた形で推測可能。川面のかわづらは日常性が低いが川と語義が競合。"
+    },
+    {
+      "questionId": "011",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "合間は字も共通、愛護は動物愛護で接点。双方自然。"
+    },
+    {
+      "questionId": "012",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "相づちを打つに接点。合図は自然。合口は要再検討。"
+    },
+    {
+      "questionId": "013",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "作動・茶道は生活と接点があり清濁差で比較。"
+    },
+    {
+      "questionId": "014",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "日常語だが表記の難しさがある。改札・偵察は自然。開札は要再検討。"
+    },
+    {
+      "questionId": "015",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "余計は自然。女帝は物語、予鈴は学校と予の字で接点がある境界。"
+    },
+    {
+      "questionId": "016",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "足跡・足元は足を共有する身近な第三拍差。"
+    },
+    {
+      "questionId": "017",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "形式は自然。見識は固いが撥音一拍差で境界。"
+    },
+    {
+      "questionId": "018",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "実り・怒りは身近な一字＋りの名詞、一拍差。"
+    },
+    {
+      "questionId": "019",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "生徒は身近。系統・経度は固いが長音差・清濁差で競合。"
+    },
+    {
+      "questionId": "020",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "済む・住む・涼むは自然な日常動詞。すの数・清濁を比較。"
+    },
+    {
+      "questionId": "021",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "金魚・緊張は自然。近著は出版寄りだが近を共有。一拍差。歴史用例は提示読みと違う。"
+    },
+    {
+      "questionId": "022",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "慣れる・晴れる・腫れるは自然な一拍短い日常動詞。"
+    },
+    {
+      "questionId": "023",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "狙い・苦い・長いは一拍差。品詞が違っても読み提示で競合する。"
+    },
+    {
+      "questionId": "024",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "開ける・立てる・捨てるは身近で表記形式が揃う。同音の別表記は候補外。"
+    },
+    {
+      "questionId": "025",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "花の盛りで接点。怒りは自然、飾りは母音列と末尾を共有する境界。"
+    },
+    {
+      "questionId": "026",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "店長と清濁差、戦場・洗浄は語頭一拍差で自然。"
+    },
+    {
+      "questionId": "027",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "火災は自然。多彩・多才は接点が限られる同音の一拍差で境界。"
+    },
+    {
+      "questionId": "028",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "破れる・敗れるは別用法が身近。母音・唇音・末尾のれるで競合。"
+    },
+    {
+      "questionId": "029",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "生姜焼きで表記に接点。消化・消火は自然。商家は要再検討。"
+    },
+    {
+      "questionId": "030",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "眠い・煙いは同形の感覚を表す形容詞で語頭一拍差。"
+    },
+    {
+      "questionId": "031",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "網・姉・亀は身近な一字名詞で一拍差。同音の雨は候補外。"
+    },
+    {
+      "questionId": "032",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "病む・止むは日常用法がある一拍短い候補。"
+    },
+    {
+      "questionId": "033",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "漁港・利口は自然。履行は要再検討。"
+    },
+    {
+      "questionId": "034",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "案外・館内は自然。一字共有して一拍差。"
+    },
+    {
+      "questionId": "035",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "物語で接点。荒れ・割れは身近な一拍短い候補。"
+    },
+    {
+      "questionId": "036",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "高原・光源は自然。抗原は要再検討。"
+    },
+    {
+      "questionId": "037",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "生け垣から接点。石垣・竹垣は自然。板垣は低頻度だが字義とがきで推測可能。"
+    },
+    {
+      "questionId": "038",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "濡れる・売れる・暮れるは自然。れるの前の読みが異なる。"
+    },
+    {
+      "questionId": "039",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "花見・鼻血は身近で「はな」を共有。花見は字も共通。"
+    },
+    {
+      "questionId": "040",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "煮物は物の読みと字の競合。二月は一拍差の月名。"
+    },
+    {
+      "questionId": "041",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "失敗・先輩・乾杯は自然。撥音・促音や冒頭一拍が異なる。"
+    },
+    {
+      "questionId": "042",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一旦は自然。一端・一念は固い語で境界。別読みいったんは提示読みと違う。"
+    },
+    {
+      "questionId": "043",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一般は自然。一環・一貫は学校活動等に接点があるが同じ読みの境界。"
+    },
+    {
+      "questionId": "044",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一年は自然。一念は抽象的だが一拍差で境界。一見は要再検討。"
+    },
+    {
+      "questionId": "045",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "中身は自然。仲居は低頻度だが仲を共有する一拍差の境界。"
+    },
+    {
+      "questionId": "046",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "一心不乱に接点。一生は自然、一睡は一睡もできないで接点。一任は要再検討。"
+    },
+    {
+      "questionId": "047",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidateRationale": "層の表記が難しめ。一緒・一生は自然。一升は一升瓶の接点で境界。"
+    },
+    {
+      "questionId": "048",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一旦は自然。一代・一端は複数差または固い語の境界。"
+    },
+    {
+      "questionId": "049",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一発は自然。一倍は人一倍で接点。一派は末尾一拍を取る境界。"
+    },
+    {
+      "questionId": "050",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidateRationale": "一味・一字・一時は日常用法に接点。一を共有する末尾一拍差。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ4-005-CHOICE",
+      "questionId": "005",
+      "choice": "操",
+      "reason": "一字名詞「みさお」は日常との接点が少なく、人名の知識等に依存。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/操-27614"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-007-CHOICE",
+      "questionId": "007",
+      "choice": "量子",
+      "reason": "「漁師」と同音で、専門語を加える児童向けの理由が弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/量子-149972"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-012-CHOICE",
+      "questionId": "012",
+      "choice": "合口",
+      "reason": "相性や脇差しに限られる用法で、相槌から選び得る手掛かりが弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/合口-421214"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-014-CHOICE",
+      "questionId": "014",
+      "choice": "開札",
+      "reason": "入札手続で使われる語。身近な改札と同音のため競合が増えにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/開札-457393"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-029-CHOICE",
+      "questionId": "029",
+      "choice": "商家",
+      "reason": "歴史的な語彙で、日常との接点がある消化・消火と同音。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/商家-530720"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-033-CHOICE",
+      "questionId": "033",
+      "choice": "履行",
+      "reason": "義務などを実行する固い語で、身近な利口と同音。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/履行-148609"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-036-CHOICE",
+      "questionId": "036",
+      "choice": "抗原",
+      "reason": "免疫の専門語で、身近な高原・光源に次ぐ同音候補。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/抗原-61966"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-044-CHOICE",
+      "questionId": "044",
+      "choice": "一見",
+      "reason": "一拍差とする説明は一見さんの「いちげん」に依存。日常の「いっけん」では差が増える。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一見-433281"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ4-046-CHOICE",
+      "questionId": "046",
+      "choice": "一任",
+      "reason": "委任等で使う固い語で、「いちにん」と提示の「いっしん」は二拍違う。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一任-433515"
+      ],
+      "status": "open"
+    }
+  ],
+  "receivedAt": "2026-12-10T09:46:36.236386+00:00"
+}
