@@ -296,10 +296,11 @@
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "status": "started",
+          "status": "completed",
           "measuredModel": null,
           "measuredEffort": null,
-          "threadId": null
+          "threadId": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -324,6 +325,14 @@
           "measuredEffort": null,
           "threadId": null
         }
+      ],
+      "preliminaryFindingIds": [
+        "JQ143-004-LV",
+        "JQ143-025-OPTIONS",
+        "JQ143-034-OPTIONS",
+        "JQ143-041-LV",
+        "JQ143-031-OPTION",
+        "JQ143-024-DIRECTION"
       ]
     }
   },
