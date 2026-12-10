@@ -476,10 +476,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 7,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/7/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
@@ -488,10 +489,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 7,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/7/kanji_japanese_quality_auditor.json"
       }
     ],
     "auditAssignmentHistory": [
