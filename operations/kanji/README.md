@@ -82,7 +82,7 @@ Mac miniのCLI 0.162.1で、`workspace-write`・ネットワーク許可・`appr
 2. ローカルの未commit変更や、リモートの後続commitを確認する。ローカルの未commit差分、履歴の分岐、正本状態の不整合があれば上書きせず差分と候補を報告する。別worktreeの内容を変更しない。保存ブランチが他worktreeにある場合はそのworktreeを使い、新しいcheckoutが必要なら既存スクリプトで専用worktreeを作成して保存済みcommitを取り込む。
 3. スナップショットSHA-256、版、担当、未解決指摘、authorizedApproverと承認レコードを照合し、投稿者・本文・対象をAPIで再確認する。ローカルの古いセッションIDだけに依存しない。
    - 版3の従来監査は `activeBatch.assignments`、#143追加監査は `activeBatch.difficultyReview.assignments` を確認する。旧監査の完了を追加監査の完了に転用しない。
-   - 並行で着手した次範囲は `nextTarget.assignments` も確認する。旧担当が稼働中か確認できない場合は、GitHubに受領結果がある担当だけを完了として再利用し、同じ入力で不足担当を再起動する。
+   - 並行で着手した範囲は `nextTarget.assignments` と `queuedCreation.assignments` も確認する。新版の不足監査は `activeBatch.currentAuditAssignments` を確認し、旧版の完了と区別する。旧担当が稼働中か確認できない場合は、GitHubに受領結果がある担当だけを完了として再利用し、同じ入力で不足担当を再起動する。
 4. `creating` は保存済み作成結果を確認して不足分を作成担当へ渡す。`auditing` は同じ版に対する完了済み独立監査を再利用し、不足担当だけを新規起動する。`revising` は統合指摘から修正を再開する。修正完了後は全監査担当を再実行する。`awaiting_user_approval` と `needs_user_decision` はレビュー待ち記録を確認し、連続進行承認が有効なら次の範囲を進める。`setup_only` は実際の問題作成開始の指示を待つ。
 5. CLIの `codex resume <session-id>` / `codex exec resume <session-id>` は同じ端末に履歴がある場合の補助とする。GitHub記録からの新規セッション復帰を正とする。
 

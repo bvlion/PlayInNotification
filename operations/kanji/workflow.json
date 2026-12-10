@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/4",
     "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
     "status": "revising",
-    "nextAction": "001〜050の版4全3監査完了。9候補の指摘を修正し、版5の全範囲を独立再監査。並行の051〜100は監査結果を保存する。",
+    "nextAction": "001〜050の版5修正と051〜100の版1日本語品質監査を受領して保存する。101〜150は並行作成中。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -539,10 +539,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "started",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -703,7 +704,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050の版4全3監査完了。9候補の指摘を修正し、版5の全範囲を独立再監査。並行の051〜100は監査結果を保存する。",
+  "nextAction": "001〜050の版5修正と051〜100の版1日本語品質監査を受領して保存する。101〜150は並行作成中。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -834,5 +835,31 @@
     "cloudParentMeasuredEffort": null,
     "localCliProbe": "起動時にCloudの読み取り専用領域でアプリサーバー初期化が失敗。信頼・個人設定の変更は未実施。現在のCloudセッションのモデル実測は未取得。",
     "checkedAt": "2026-12-10T09:34:22.400854+00:00"
+  },
+  "queuedCreation": {
+    "batchId": "lv1-reading-101-150",
+    "difficulty": 1,
+    "direction": "reading_to_written_form",
+    "range": [
+      101,
+      150
+    ],
+    "status": "creating",
+    "sourceBranch": "feature/issue-130-difficult-kanji",
+    "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+    "workBranch": "codex/issue-140-lv1-reading-001-050",
+    "assignments": [
+      {
+        "role": "kanji_creator",
+        "path": "/root/creator_101",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ]
   }
 }
