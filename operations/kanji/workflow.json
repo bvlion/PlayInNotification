@@ -3,7 +3,8 @@
   "repository": "bvlion/PlayInNotification",
   "issues": [
     130,
-    140
+    140,
+    143
   ],
   "mode": "production",
   "isProductionStarted": true,
@@ -41,7 +42,7 @@
     "githubApprovalComment": null
   },
   "automationApproval": null,
-  "status": "awaiting_user_approval",
+  "status": "auditing",
   "activeBatch": {
     "batchId": "lv1-reading-001-050",
     "difficulty": 1,
@@ -56,8 +57,8 @@
     "revision": 3,
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/3",
     "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
-    "status": "awaiting_user_approval",
-    "nextAction": "版3の全50問・正答・129誤答候補と独立3監査結果を提示済み。ユーザーレビューを待つ。問題確定・次範囲・完全自動化・アプリ反映は未承認のため進めない。",
+    "status": "auditing",
+    "nextAction": "版3の従来監査を保持し、全50問のLv1適合と読み→表記への適合を#143で独立再評価する。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -283,7 +284,12 @@
       "revision": 3,
       "record": null
     },
-    "recoveryRecord": "operations/kanji/batches/lv1-reading-001-050/recovery-2026-10-17-format.json"
+    "recoveryRecord": "operations/kanji/batches/lv1-reading-001-050/recovery-2026-10-17-format.json",
+    "difficultyReview": {
+      "issue": 143,
+      "revision": 3,
+      "status": "pending"
+    }
   },
   "nextTarget": {
     "difficulty": 1,
@@ -304,5 +310,122 @@
   },
   "completedBatches": [],
   "unresolvedFindings": [],
-  "nextAction": "版3の全50問・正答・129誤答候補と独立3監査結果を提示済み。ユーザーレビューを待つ。問題確定・次範囲・完全自動化・アプリ反映は未承認のため進めない。"
+  "nextAction": "版3の従来監査を保持し、全50問のLv1適合と読み→表記への適合を#143で独立再評価する。",
+  "remainingScope": [
+    {
+      "difficulty": 1,
+      "direction": "reading_to_written_form",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 2,
+      "direction": "written_form_to_reading",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 2,
+      "direction": "reading_to_written_form",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 3,
+      "direction": "written_form_to_reading",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 3,
+      "direction": "reading_to_written_form",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 4,
+      "direction": "written_form_to_reading",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 4,
+      "direction": "reading_to_written_form",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 5,
+      "direction": "written_form_to_reading",
+      "targetQuestionCount": 300
+    },
+    {
+      "difficulty": 5,
+      "direction": "reading_to_written_form",
+      "targetQuestionCount": 300
+    }
+  ],
+  "continuousWorkApproval": {
+    "source": "current_user_conversation_and_github_issue_comment",
+    "kind": "continuous_creation_audit_revision_and_reaudit",
+    "scope": [
+      {
+        "difficulty": 1,
+        "direction": "reading_to_written_form",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 2,
+        "direction": "written_form_to_reading",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 2,
+        "direction": "reading_to_written_form",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 3,
+        "direction": "written_form_to_reading",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 3,
+        "direction": "reading_to_written_form",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 4,
+        "direction": "written_form_to_reading",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 4,
+        "direction": "reading_to_written_form",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 5,
+        "direction": "written_form_to_reading",
+        "targetQuestionCount": 300
+      },
+      {
+        "difficulty": 5,
+        "direction": "reading_to_written_form",
+        "targetQuestionCount": 300
+      }
+    ],
+    "permitsAdvancingBeforeUserReview": true,
+    "githubComment": {
+      "id": 7580220438,
+      "html_url": "https://github.com/bvlion/PlayInNotification/issues/140#issuecomment-7580220438",
+      "issue_url": "https://api.github.com/repos/bvlion/PlayInNotification/issues/140",
+      "author_association": "OWNER",
+      "performed_via_github_app": null,
+      "created_at": "2026-12-10T08:38:17Z",
+      "updated_at": "2026-12-10T08:38:17Z",
+      "body": "残り全問の問題作成・独立監査・修正・再監査を連続して実行することを承認します。\n\n50問ごとの私のレビューを待たず、次の範囲へ進んでください。本人レビューと問題の確定は後日行います。確定済み168問は変更しないでください。",
+      "user": {
+        "id": 24517539,
+        "login": "bvlion",
+        "type": "User"
+      },
+      "bodySha256": "a9d3d4dc79da1875497c852e18c90d012bc59ca31d1dc4052ed90bb8f184c6f9",
+      "verifiedAt": "2026-12-10T09:28:39.445663+00:00"
+    }
+  },
+  "reviewQueue": []
 }
