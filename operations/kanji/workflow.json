@@ -42,7 +42,7 @@
     "githubApprovalComment": null
   },
   "automationApproval": null,
-  "status": "revising",
+  "status": "auditing",
   "activeBatch": {
     "batchId": "lv1-reading-001-050",
     "difficulty": 1,
@@ -54,11 +54,11 @@
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
-    "revision": 3,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/3",
-    "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
-    "status": "revising",
-    "nextAction": "版4修正を受領し、全50問の固定版と根拠を作成して新規3担当の再監査へ進む。並行の051〜100は作成結果を受領し、版1を固定する。",
+    "revision": 4,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/4",
+    "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
+    "status": "auditing",
+    "nextAction": "版4の全50問について、新規コンテキストで独立3再監査を実行・保存する。051〜100は作成結果待ち。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -289,7 +289,7 @@
           "https://kotobank.jp/word/袂-563105",
           "https://kotobank.jp/word/本-631932"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -303,7 +303,7 @@
           "https://kotobank.jp/word/係-459437",
           "https://kotobank.jp/word/計り-599882"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -317,7 +317,7 @@
           "https://kotobank.jp/word/安泰-429439",
           "https://kotobank.jp/word/安寧-429657"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -331,7 +331,7 @@
           "https://kotobank.jp/word/一致-434371",
           "https://kotobank.jp/word/一助-433408"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -345,7 +345,7 @@
           "https://kotobank.jp/word/網-427243",
           "https://kotobank.jp/word/虻-426439"
         ],
-        "status": "borderline",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -357,7 +357,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/当てる・宛てる-425784"
         ],
-        "status": "borderline",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
       },
@@ -370,14 +370,14 @@
           "https://kotobank.jp/word/近所-481265",
           "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_correctness_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_correctness_auditor.json"
       }
     ],
     "userApproval": {
       "status": "pending",
-      "revision": 3,
+      "revision": 4,
       "record": null
     },
     "recoveryRecord": "operations/kanji/batches/lv1-reading-001-050/recovery-2026-10-17-format.json",
@@ -427,16 +427,18 @@
         "role": "kanji_creator",
         "path": "/root/creator_001_r4",
         "taskRevision": 4,
-        "status": "started",
+        "status": "completed",
         "forkTurns": "none",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-001-050/creator-result-4.json"
       },
       "findingsPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/findings.json"
-    }
+    },
+    "currentAuditAssignments": []
   },
   "nextTarget": {
     "difficulty": 1,
@@ -575,7 +577,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_correctness_auditor.json"
     }
   ],
-  "nextAction": "版4修正を受領し、全50問の固定版と根拠を作成して新規3担当の再監査へ進む。並行の051〜100は作成結果を受領し、版1を固定する。",
+  "nextAction": "版4の全50問について、新規コンテキストで独立3再監査を実行・保存する。051〜100は作成結果待ち。",
   "remainingScope": [
     {
       "difficulty": 1,

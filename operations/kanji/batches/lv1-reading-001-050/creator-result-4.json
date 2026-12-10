@@ -1,0 +1,43 @@
+{
+  "role": "kanji_creator",
+  "revision": 4,
+  "status": "completed",
+  "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
+  "responses": {
+    "004": "麓を掃除へ差し替えた。障子は古い「そうじ」が辞書で成立するため除外。",
+    "021": "精選版日本国語大辞典の『源平盛衰記』四五（14世紀前半）に「近所(キンショ)」を初出実例として確認。現代の見出しと歴史用例のルビを分けて記録。設問は同じ。",
+    "024": "文脈がない場合も身近な当てるに変更。当てる・充てる・宛てるの併記等を確認し、提示された読みに当たる別表記を除外。",
+    "025": "盛りを維持。係り・計り・測りを、異なる読みの怒り・飾りに変更。",
+    "031": "飴・網を維持し、古名に依存する虻を姉・亀へ変更。同じ読みの雨は候補外。",
+    "034": "案内を維持。安泰・安寧を案外・館内に変更し、身近な一拍差の語で比較。",
+    "041": "一途を心配に差し替え、冒頭か第二拍が一拍異なる失敗・先輩・乾杯へ変更。"
+  },
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "wrongChoicePairs": 108
+  },
+  "oldRevision": 3,
+  "task": {
+    "role": "kanji_creator",
+    "path": "/root/creator_001_r4",
+    "taskRevision": 4,
+    "status": "started",
+    "forkTurns": "none",
+    "requestedModel": "gpt-6.2-sol",
+    "requestedEffort": "high",
+    "measuredModel": null,
+    "measuredEffort": null,
+    "threadId": null
+  },
+  "fixedInputsChanged": [
+    "004",
+    "024",
+    "025",
+    "031",
+    "034",
+    "041",
+    "021の根拠のみ"
+  ],
+  "receivedAt": "2026-12-10T09:40:24.178103+00:00"
+}
