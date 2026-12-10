@@ -42,7 +42,7 @@
     "githubApprovalComment": null
   },
   "automationApproval": null,
-  "status": "revising",
+  "status": "auditing",
   "activeBatch": {
     "batchId": "lv1-reading-001-050",
     "difficulty": 1,
@@ -54,11 +54,11 @@
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
-    "revision": 5,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/5",
-    "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
-    "status": "revising",
-    "nextAction": "001〜050版6、051〜100版3、101〜150版2の修正と再監査へ。151〜200は並行作成中。",
+    "revision": 6,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/6",
+    "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
+    "status": "auditing",
+    "nextAction": "固定した版6で全50問の独立3再監査を実行する。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -283,7 +283,7 @@
         "id": "JQ5-028-CHOICE",
         "questionId": "028",
         "choice": "破れる・敗れる",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "reason": "候補が二つで、どちらもやぶれる。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
         "sourceUrls": [
           "https://kotobank.jp/word/破れる-649020",
@@ -296,7 +296,7 @@
         "id": "JQ5-032-CHOICE",
         "questionId": "032",
         "choice": "病む・止む",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "reason": "候補が二つで、どちらもやむ。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
         "sourceUrls": [
           "https://kotobank.jp/word/病む-649745",
@@ -314,7 +314,7 @@
           "https://kotobank.jp/word/崎-471997",
           "https://kotobank.jp/word/先-509271"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_correctness_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
       },
@@ -328,7 +328,7 @@
           "https://kotobank.jp/word/一反-434364",
           "https://kotobank.jp/word/一端-433588"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_correctness_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
       },
@@ -340,7 +340,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/荒む-541607"
         ],
-        "status": "evidence_note",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_correctness_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
       },
@@ -352,14 +352,14 @@
         "sourceUrls": [
           "https://kotobank.jp/word/中間-97157"
         ],
-        "status": "evidence_note",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_correctness_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
       }
     ],
     "userApproval": {
       "status": "pending",
-      "revision": 5,
+      "revision": 6,
       "record": null
     },
     "recoveryRecord": "operations/kanji/batches/lv1-reading-001-050/recovery-2026-10-17-format.json",
@@ -427,11 +427,12 @@
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
       "taskRevision": 6,
-      "status": "started",
+      "status": "completed",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
-      "measuredEffort": null
+      "measuredEffort": null,
+      "resultPath": "operations/kanji/batches/lv1-reading-001-050/creator-result-6.json"
     },
     "previousAuditAssignments": [
       {
@@ -474,7 +475,8 @@
         "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_correctness_auditor.json"
       }
     ],
-    "currentAuditAssignments": [
+    "currentAuditAssignments": [],
+    "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
         "path": "/root/correct_001_r5",
@@ -525,7 +527,7 @@
       51,
       100
     ],
-    "status": "revising",
+    "status": "auditing",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -582,12 +584,12 @@
         "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
       }
     ],
-    "revision": 2,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-051-100/revisions/2",
-    "snapshotSha256": "0666185431e93185cd8962f57acd63fb4d77c7c3b1e9395202a9bf8e9b87915f",
+    "revision": 3,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-051-100/revisions/3",
+    "snapshotSha256": "fdca19c20a183739929ec79793a295da55affa9b13555e847f8c6a6f37f77c83",
     "userApproval": {
       "status": "pending",
-      "revision": 2,
+      "revision": 3,
       "record": null
     },
     "unresolvedFindings": [
@@ -596,7 +598,7 @@
         "questionId": "059",
         "choice": "上絵",
         "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/上絵-442351"
         ],
@@ -608,7 +610,7 @@
         "questionId": "062",
         "choice": "似顔",
         "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/似顔-591088"
         ],
@@ -620,7 +622,7 @@
         "questionId": "080",
         "choice": "僅か・微か",
         "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/僅か-602241",
           "https://kotobank.jp/word/幽か-462540"
@@ -630,20 +632,22 @@
       }
     ],
     "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-2.json",
-    "nextAction": "059・062・080の候補品質を修正して版3を固定し、全範囲を独立再監査する。",
+    "nextAction": "固定した版3で全50問の独立3再監査を実行する。",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_051_r3",
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
       "taskRevision": 3,
-      "status": "started",
+      "status": "completed",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
-      "measuredEffort": null
+      "measuredEffort": null,
+      "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-3.json"
     },
-    "currentAuditAssignments": [
+    "currentAuditAssignments": [],
+    "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
         "path": "/root/correct_051_r2",
@@ -705,7 +709,7 @@
       "id": "JQ5-028-CHOICE",
       "questionId": "028",
       "choice": "破れる・敗れる",
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "reason": "候補が二つで、どちらもやぶれる。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
       "sourceUrls": [
         "https://kotobank.jp/word/破れる-649020",
@@ -718,7 +722,7 @@
       "id": "JQ5-032-CHOICE",
       "questionId": "032",
       "choice": "病む・止む",
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "reason": "候補が二つで、どちらもやむ。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
       "sourceUrls": [
         "https://kotobank.jp/word/病む-649745",
@@ -736,7 +740,7 @@
         "https://kotobank.jp/word/崎-471997",
         "https://kotobank.jp/word/先-509271"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_correctness_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     },
@@ -750,7 +754,7 @@
         "https://kotobank.jp/word/一反-434364",
         "https://kotobank.jp/word/一端-433588"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_correctness_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     },
@@ -762,7 +766,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/荒む-541607"
       ],
-      "status": "evidence_note",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_correctness_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     },
@@ -774,12 +778,12 @@
       "sourceUrls": [
         "https://kotobank.jp/word/中間-97157"
       ],
-      "status": "evidence_note",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_correctness_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     }
   ],
-  "nextAction": "001〜050版6、051〜100版3、101〜150版2の修正と再監査へ。151〜200は並行作成中。",
+  "nextAction": "001〜050版6と051〜100版3を独立再監査。101〜150版2の修正と151〜200の作成を並行。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1015,7 +1019,19 @@
         "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
       }
     ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-1.json"
+    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-1.json",
+    "revisionAssignment": {
+      "role": "kanji_creator",
+      "path": "/root/creator_101_r2",
+      "requestedModel": "gpt-6.2-sol",
+      "requestedEffort": "high",
+      "taskRevision": 2,
+      "status": "started",
+      "forkTurns": "none",
+      "threadId": null,
+      "measuredModel": null,
+      "measuredEffort": null
+    }
   },
   "additionalBatches": [
     {

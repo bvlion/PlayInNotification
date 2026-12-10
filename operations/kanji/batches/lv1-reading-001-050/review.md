@@ -1,8 +1,8 @@
-# Lv1 読み→表記 001〜050 レビュー表（版3の履歴・版5は再監査待ち）
+# Lv1 読み→表記 001〜050 レビュー表（版3の履歴・版6は再監査待ち）
 
 版3は50問・129候補・108組合せです。同一版・SHAに対する正誤・形式・日本語品質の独立3監査が全範囲完了し、各0指摘、未解決0件です。版2の2指摘は版3で解消し、初回35件の版2解消履歴も保持しています。2026年12月10日の方針で #143 の難易度と出題方向を全50問に適用しています。下表は従来の監査結果です。本人による採否は後日行い、問題確定はpending／record=nullです。
 
-現行案は[版5 TSV](revisions/5/questions.tsv)・[根拠](revisions/5/evidence.json)・[変更履歴](creator-result-5.json)。以下は従来の版3の記録です。
+現行案は[版6 TSV](revisions/6/questions.tsv)・[根拠](revisions/6/evidence.json)・[変更履歴](creator-result-6.json)。以下は従来の版3の記録です。
 
 [版3 TSV](revisions/3/questions.tsv) / [全辞書根拠](revisions/3/evidence.json) / [SHA-256](revisions/3/manifest.json) / [版3修正](creator-result-3.json) / [版3統合・旧2件解消履歴](findings-3.json) / [版2統合・初回35件対応履歴](findings-2.json)
 
