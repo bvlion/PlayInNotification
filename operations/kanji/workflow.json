@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/5",
     "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
     "status": "auditing",
-    "nextAction": "001〜050の版5の全3再監査を受領順に保存。051〜100の版2修正と101〜150の作成を並行して継続。",
+    "nextAction": "001〜050版5の受領済み形式を保持し正誤・日本語品質を保存。051〜100版2を固定、独立3再監査へ。101〜150は作成を継続。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -555,7 +555,7 @@
       51,
       100
     ],
-    "status": "revising",
+    "status": "auditing",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -612,12 +612,12 @@
         "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
       }
     ],
-    "revision": 1,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-051-100/revisions/1",
-    "snapshotSha256": "0069e1113eb9bc64ee5b200ee67c6ffb32fc2b74dee551bed3f08f400f60d338",
+    "revision": 2,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-051-100/revisions/2",
+    "snapshotSha256": "0666185431e93185cd8962f57acd63fb4d77c7c3b1e9395202a9bf8e9b87915f",
     "userApproval": {
       "status": "pending",
-      "revision": 1,
+      "revision": 2,
       "record": null
     },
     "unresolvedFindings": [
@@ -629,7 +629,7 @@
           "荒れる"
         ],
         "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_format_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
       },
@@ -641,7 +641,7 @@
           "手前"
         ],
         "reason": "腕前だけ4拍で、出前・手前は3拍。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_format_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
       },
@@ -653,7 +653,7 @@
           "氷雨"
         ],
         "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_format_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
       },
@@ -662,7 +662,7 @@
         "questionId": "080",
         "choice": "豊か",
         "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/豊か-651934"
         ],
@@ -674,7 +674,7 @@
         "questionId": "082",
         "choice": "固め",
         "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/固め-463729"
         ],
@@ -686,7 +686,7 @@
         "questionId": "075",
         "choice": "静脈",
         "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
-        "status": "needs_source_comparison",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/静脈-79876"
         ],
@@ -698,7 +698,7 @@
         "questionId": "075",
         "choice": "動脈・静脈",
         "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceUrls": [
           "https://kotobank.jp/word/動脈-104214",
           "https://kotobank.jp/word/静脈-79876"
@@ -708,19 +708,21 @@
       }
     ],
     "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-1.json",
-    "nextAction": "版2を作成し、固定スナップショットで全3再監査を行う。",
+    "nextAction": "同じ版2を使い、全50問を独立3担当で再監査する。",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_051_r2",
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
       "taskRevision": 2,
-      "status": "restarted",
+      "status": "completed",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
-      "measuredEffort": null
-    }
+      "measuredEffort": null,
+      "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-2.json"
+    },
+    "currentAuditAssignments": []
   },
   "integrationBranch": "feature/issue-130-difficult-kanji",
   "protectedApprovalRecords": [
@@ -845,7 +847,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050の版5の全3再監査を受領順に保存。051〜100の版2修正と101〜150の作成を並行して継続。",
+  "nextAction": "001〜050版5の受領済み形式を保持し正誤・日本語品質を保存。051〜100版2を固定、独立3再監査へ。101〜150は作成を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
