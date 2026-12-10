@@ -722,7 +722,44 @@
       "measuredEffort": null,
       "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-2.json"
     },
-    "currentAuditAssignments": []
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_051_r2",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 2,
+        "status": "started",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 2,
+        "status": "pending",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 2,
+        "status": "pending",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      }
+    ]
   },
   "integrationBranch": "feature/issue-130-difficult-kanji",
   "protectedApprovalRecords": [
