@@ -42,7 +42,7 @@
     "githubApprovalComment": null
   },
   "automationApproval": null,
-  "status": "auditing",
+  "status": "revising",
   "activeBatch": {
     "batchId": "lv1-reading-001-050",
     "difficulty": 1,
@@ -57,8 +57,8 @@
     "revision": 6,
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/6",
     "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
-    "status": "auditing",
-    "nextAction": "001〜050版6の3再監査、151〜200作成を継続。監査担当枠が空き次第、051〜100版3と101〜150版2の不足担当を指定モデルで新規起動。",
+    "status": "revising",
+    "nextAction": "版6の全3再監査を保存し、001〜050の候補3問と根拠1件を版7で修正する。051〜100の版3再監査と151〜200作成を継続。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -280,81 +280,62 @@
     ],
     "unresolvedFindings": [
       {
-        "id": "JQ5-028-CHOICE",
-        "questionId": "028",
-        "choice": "破れる・敗れる",
-        "status": "revised_pending_reaudit",
-        "reason": "候補が二つで、どちらもやぶれる。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/破れる-649020",
-          "https://kotobank.jp/word/破れる-649020"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ5-032-CHOICE",
-        "questionId": "032",
-        "choice": "病む・止む",
-        "status": "revised_pending_reaudit",
-        "reason": "候補が二つで、どちらもやむ。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/病む-649745",
-          "https://kotobank.jp/word/止む-584241"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "C5-005-ALTERNATIVE",
+        "id": "JQ6-005-EVIDENCE",
         "questionId": "005",
-        "choice": "岬・先",
-        "reason": "岬の別読みさきは先の通常読みと一致する。提示みさきでは一意。別読み欄に根拠未記載。",
+        "choice": "幹",
+        "reason": "幹のcandidateBasisに候補から除いた先の説明が残る。",
         "sourceUrls": [
-          "https://kotobank.jp/word/崎-471997",
-          "https://kotobank.jp/word/先-509271"
+          "https://kotobank.jp/word/幹-467141"
         ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_correctness_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+        "status": "open",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json",
+        "relatedReports": [
+          {
+            "id": "C6-005-EVIDENCE",
+            "role": "kanji_correctness_auditor",
+            "path": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_correctness_auditor.json"
+          }
+        ]
       },
       {
-        "id": "C5-042-ALTERNATIVE",
+        "id": "JQ6-042-OPTION",
         "questionId": "042",
-        "choice": "一段・一端",
-        "reason": "布帛の単位「いったん」は一段と一端が異表記として成立する。提示いちだんでは一意。別語義の異表記の根拠未記載。",
+        "choice": "一枚・一念",
+        "reason": "一枚は冒頭二拍以外の近さが弱い。一念と組むと低親密度の候補が重なる。",
         "sourceUrls": [
-          "https://kotobank.jp/word/一段-433472",
-          "https://kotobank.jp/word/一反-434364",
-          "https://kotobank.jp/word/一端-433588"
+          "https://kotobank.jp/word/一枚-433682",
+          "https://kotobank.jp/word/一念-15369"
         ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_correctness_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+        "status": "open",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
       },
       {
-        "id": "C5-020-ALTERNATIVE",
-        "questionId": "020",
-        "choice": "進む",
-        "reason": "別語義のすさむの表記に進むもある。提示読みと誤答には影響しない。",
+        "id": "JQ6-043-OPTIONS",
+        "questionId": "043",
+        "choice": "一環・一貫",
+        "reason": "両候補ともいっかんで正答と二拍差、意味が抽象的。",
         "sourceUrls": [
-          "https://kotobank.jp/word/荒む-541607"
+          "https://kotobank.jp/word/一環-433971",
+          "https://kotobank.jp/word/一貫-433967"
         ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_correctness_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+        "status": "open",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
       },
       {
-        "id": "C5-045-ALTERNATIVE",
-        "questionId": "045",
-        "choice": "仲間",
-        "reason": "奉公人を指すちゅうげんも仲間と書く。提示読みと誤答には影響しない。",
+        "id": "JQ6-047-OPTION",
+        "questionId": "047",
+        "choice": "一升・一生",
+        "reason": "一升は日常で接する機会が少なく、一生と音と字の競合が重なる。",
         "sourceUrls": [
-          "https://kotobank.jp/word/中間-97157"
+          "https://kotobank.jp/word/一升-434224",
+          "https://kotobank.jp/word/一生-434226"
         ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_correctness_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+        "status": "open",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
       }
     ],
     "userApproval": {
@@ -420,7 +401,7 @@
       },
       "findingsPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/findings.json"
     },
-    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-5.json",
+    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-6.json",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_001_r6",
@@ -483,11 +464,12 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 6,
-        "status": "restarted",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null,
-        "previousInterruption": "usage_limit"
+        "previousInterruption": "usage_limit",
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -496,10 +478,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 6,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
@@ -701,12 +684,12 @@
       },
       {
         "role": "kanji_format_auditor",
-        "path": null,
+        "path": "/root/format_051_r3",
         "requestedModel": "gpt-6-luna",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 3,
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
@@ -783,84 +766,65 @@
   "completedBatches": [],
   "unresolvedFindings": [
     {
-      "id": "JQ5-028-CHOICE",
-      "questionId": "028",
-      "choice": "破れる・敗れる",
-      "status": "revised_pending_reaudit",
-      "reason": "候補が二つで、どちらもやぶれる。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
-      "sourceUrls": [
-        "https://kotobank.jp/word/破れる-649020",
-        "https://kotobank.jp/word/破れる-649020"
-      ],
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
-    },
-    {
-      "id": "JQ5-032-CHOICE",
-      "questionId": "032",
-      "choice": "病む・止む",
-      "status": "revised_pending_reaudit",
-      "reason": "候補が二つで、どちらもやむ。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
-      "sourceUrls": [
-        "https://kotobank.jp/word/病む-649745",
-        "https://kotobank.jp/word/止む-584241"
-      ],
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
-    },
-    {
-      "id": "C5-005-ALTERNATIVE",
+      "id": "JQ6-005-EVIDENCE",
       "questionId": "005",
-      "choice": "岬・先",
-      "reason": "岬の別読みさきは先の通常読みと一致する。提示みさきでは一意。別読み欄に根拠未記載。",
+      "choice": "幹",
+      "reason": "幹のcandidateBasisに候補から除いた先の説明が残る。",
       "sourceUrls": [
-        "https://kotobank.jp/word/崎-471997",
-        "https://kotobank.jp/word/先-509271"
+        "https://kotobank.jp/word/幹-467141"
       ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_correctness_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json",
+      "relatedReports": [
+        {
+          "id": "C6-005-EVIDENCE",
+          "role": "kanji_correctness_auditor",
+          "path": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_correctness_auditor.json"
+        }
+      ]
     },
     {
-      "id": "C5-042-ALTERNATIVE",
+      "id": "JQ6-042-OPTION",
       "questionId": "042",
-      "choice": "一段・一端",
-      "reason": "布帛の単位「いったん」は一段と一端が異表記として成立する。提示いちだんでは一意。別語義の異表記の根拠未記載。",
+      "choice": "一枚・一念",
+      "reason": "一枚は冒頭二拍以外の近さが弱い。一念と組むと低親密度の候補が重なる。",
       "sourceUrls": [
-        "https://kotobank.jp/word/一段-433472",
-        "https://kotobank.jp/word/一反-434364",
-        "https://kotobank.jp/word/一端-433588"
+        "https://kotobank.jp/word/一枚-433682",
+        "https://kotobank.jp/word/一念-15369"
       ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_correctness_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
     },
     {
-      "id": "C5-020-ALTERNATIVE",
-      "questionId": "020",
-      "choice": "進む",
-      "reason": "別語義のすさむの表記に進むもある。提示読みと誤答には影響しない。",
+      "id": "JQ6-043-OPTIONS",
+      "questionId": "043",
+      "choice": "一環・一貫",
+      "reason": "両候補ともいっかんで正答と二拍差、意味が抽象的。",
       "sourceUrls": [
-        "https://kotobank.jp/word/荒む-541607"
+        "https://kotobank.jp/word/一環-433971",
+        "https://kotobank.jp/word/一貫-433967"
       ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_correctness_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
     },
     {
-      "id": "C5-045-ALTERNATIVE",
-      "questionId": "045",
-      "choice": "仲間",
-      "reason": "奉公人を指すちゅうげんも仲間と書く。提示読みと誤答には影響しない。",
+      "id": "JQ6-047-OPTION",
+      "questionId": "047",
+      "choice": "一升・一生",
+      "reason": "一升は日常で接する機会が少なく、一生と音と字の競合が重なる。",
       "sourceUrls": [
-        "https://kotobank.jp/word/中間-97157"
+        "https://kotobank.jp/word/一升-434224",
+        "https://kotobank.jp/word/一生-434226"
       ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_correctness_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050版6の3再監査、151〜200作成を継続。監査担当枠が空き次第、051〜100版3と101〜150版2の不足担当を指定モデルで新規起動。",
+  "nextAction": "版6の全3再監査を保存し、001〜050の候補3問と根拠1件を版7で修正する。051〜100の版3再監査と151〜200作成を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
