@@ -57,8 +57,8 @@
     "revision": 7,
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/7",
     "snapshotSha256": "2eb4e98399ac6aba67dcd61fb0c0c63be90f2b4081aaffccaf1c6927a421f837",
-    "status": "auditing",
-    "nextAction": "001〜050版7の3再監査を保存。051〜100版4の3再監査を順に起動。101〜150版2と151〜200版1は進行中の監査を保存する。",
+    "status": "needs_user_decision",
+    "nextAction": "後日の本人精査。運用は次範囲を継続する。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -280,62 +280,26 @@
     ],
     "unresolvedFindings": [
       {
-        "id": "JQ6-005-EVIDENCE",
-        "questionId": "005",
-        "choice": "幹",
-        "reason": "幹のcandidateBasisに候補から除いた先の説明が残る。",
+        "id": "JQ7-027-OPTIONS",
+        "questionId": "027",
+        "choice": "多彩・多才",
+        "status": "needs_user_decision",
+        "reason": "両方たさい・先頭字が多・意味領域も近い。版6では彩と菜の字形に競合があり境界。版7は多才の差し替えを優先して検討と判定。採否の判断を後日に回す。",
         "sourceUrls": [
-          "https://kotobank.jp/word/幹-467141"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json",
-        "relatedReports": [
-          {
-            "id": "C6-005-EVIDENCE",
-            "role": "kanji_correctness_auditor",
-            "path": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_correctness_auditor.json"
-          }
+          "https://kotobank.jp/word/多彩-560291",
+          "https://kotobank.jp/word/多才-560290"
         ]
       },
       {
-        "id": "JQ6-042-OPTION",
-        "questionId": "042",
-        "choice": "一枚・一念",
-        "reason": "一枚は冒頭二拍以外の近さが弱い。一念と組むと低親密度の候補が重なる。",
+        "id": "JQ7-048-OPTIONS",
+        "questionId": "048",
+        "choice": "一旦・一端",
+        "status": "needs_user_decision",
+        "reason": "両方いったんだが時間の区切りと一部分の語義は異なる。一端の親しみに対し同音比較を重ねる利点が小さいという所見を後日の比較材料とする。",
         "sourceUrls": [
-          "https://kotobank.jp/word/一枚-433682",
-          "https://kotobank.jp/word/一念-15369"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ6-043-OPTIONS",
-        "questionId": "043",
-        "choice": "一環・一貫",
-        "reason": "両候補ともいっかんで正答と二拍差、意味が抽象的。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/一環-433971",
-          "https://kotobank.jp/word/一貫-433967"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ6-047-OPTION",
-        "questionId": "047",
-        "choice": "一升・一生",
-        "reason": "一升は日常で接する機会が少なく、一生と音と字の競合が重なる。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/一升-434224",
-          "https://kotobank.jp/word/一生-434226"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
+          "https://kotobank.jp/word/一旦-434365",
+          "https://kotobank.jp/word/一端-433588"
+        ]
       }
     ],
     "userApproval": {
@@ -401,7 +365,7 @@
       },
       "findingsPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/findings.json"
     },
-    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-6.json",
+    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-7.json",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_001_r7",
@@ -464,10 +428,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 7,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/7/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -683,7 +648,44 @@
       "measuredEffort": null,
       "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-4.json"
     },
-    "currentAuditAssignments": [],
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_051_r4",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 4,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 4,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 4,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ],
     "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
@@ -782,65 +784,29 @@
   "completedBatches": [],
   "unresolvedFindings": [
     {
-      "id": "JQ6-005-EVIDENCE",
-      "questionId": "005",
-      "choice": "幹",
-      "reason": "幹のcandidateBasisに候補から除いた先の説明が残る。",
+      "id": "JQ7-027-OPTIONS",
+      "questionId": "027",
+      "choice": "多彩・多才",
+      "status": "needs_user_decision",
+      "reason": "両方たさい・先頭字が多・意味領域も近い。版6では彩と菜の字形に競合があり境界。版7は多才の差し替えを優先して検討と判定。採否の判断を後日に回す。",
       "sourceUrls": [
-        "https://kotobank.jp/word/幹-467141"
-      ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json",
-      "relatedReports": [
-        {
-          "id": "C6-005-EVIDENCE",
-          "role": "kanji_correctness_auditor",
-          "path": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_correctness_auditor.json"
-        }
+        "https://kotobank.jp/word/多彩-560291",
+        "https://kotobank.jp/word/多才-560290"
       ]
     },
     {
-      "id": "JQ6-042-OPTION",
-      "questionId": "042",
-      "choice": "一枚・一念",
-      "reason": "一枚は冒頭二拍以外の近さが弱い。一念と組むと低親密度の候補が重なる。",
+      "id": "JQ7-048-OPTIONS",
+      "questionId": "048",
+      "choice": "一旦・一端",
+      "status": "needs_user_decision",
+      "reason": "両方いったんだが時間の区切りと一部分の語義は異なる。一端の親しみに対し同音比較を重ねる利点が小さいという所見を後日の比較材料とする。",
       "sourceUrls": [
-        "https://kotobank.jp/word/一枚-433682",
-        "https://kotobank.jp/word/一念-15369"
-      ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
-    },
-    {
-      "id": "JQ6-043-OPTIONS",
-      "questionId": "043",
-      "choice": "一環・一貫",
-      "reason": "両候補ともいっかんで正答と二拍差、意味が抽象的。",
-      "sourceUrls": [
-        "https://kotobank.jp/word/一環-433971",
-        "https://kotobank.jp/word/一貫-433967"
-      ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
-    },
-    {
-      "id": "JQ6-047-OPTION",
-      "questionId": "047",
-      "choice": "一升・一生",
-      "reason": "一升は日常で接する機会が少なく、一生と音と字の競合が重なる。",
-      "sourceUrls": [
-        "https://kotobank.jp/word/一升-434224",
-        "https://kotobank.jp/word/一生-434226"
-      ],
-      "status": "revised_pending_reaudit",
-      "sourceRole": "kanji_japanese_quality_auditor",
-      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
+        "https://kotobank.jp/word/一旦-434365",
+        "https://kotobank.jp/word/一端-433588"
+      ]
     }
   ],
-  "nextAction": "001〜050版7の3再監査を保存。051〜100版4の3再監査を順に起動。101〜150版2と151〜200版1は進行中の監査を保存する。",
+  "nextAction": "001〜050は版7の監査を完了し、本人判断の箇所を保存して次へ進む。051〜100版4・151〜200版1の監査を進め、101〜150版2の品質指摘を統合する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -957,7 +923,28 @@
       "verifiedAt": "2026-12-10T09:28:39.445663+00:00"
     }
   },
-  "reviewQueue": [],
+  "reviewQueue": [
+    {
+      "batchId": "lv1-reading-001-050",
+      "difficulty": 1,
+      "direction": "reading_to_written_form",
+      "range": [
+        1,
+        50
+      ],
+      "revision": 7,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/7",
+      "snapshotSha256": "2eb4e98399ac6aba67dcd61fb0c0c63be90f2b4081aaffccaf1c6927a421f837",
+      "status": "needs_user_decision",
+      "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-7.json",
+      "reviewPath": "operations/kanji/batches/lv1-reading-001-050/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 7,
+        "record": null
+      }
+    }
+  ],
   "managerExecutionCheck": {
     "requestedModel": "gpt-6.2-sol",
     "requestedEffort": "medium",
@@ -1177,12 +1164,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_151_r1",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
