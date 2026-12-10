@@ -22,7 +22,7 @@ Issue専用worktree内で `./scripts/run-kanji-workflow.sh` を実行する。Py
 4. 本番開始、連続進行、完全自動化、特定バッチの確定のどれを承認したコメントかを確認する。バッチ確定ではbatchId・revision・snapshotSha256が提示した対象と一致しなければ受理しない。単なる「承認」や別の版への承認を拡張解釈しない。完全自動化は本番開始やバッチ確定と別の明示承認を必要とする。
 5. コメントID・URL・投稿者login/ID・author_association・performed_via_github_app・created_at/updated_at・本文SHA-256・確認日時・承認種別・対象バッチ/版/スナップショットを承認レコードへ保存する。状態を進める直前にAPIを再確認し、削除・編集・撤回・対象変更や取得失敗があれば未承認のまま停止する。
 
-productionStartApproval、continuousWorkApproval、automationApprovalにはURL単独ではなく上記の承認レコードを保存する。バッチのuserApprovalはstatusと対象版に加えて同じレコードを持つ。未承認はnull / pendingを維持する。既にユーザーが確定した168問のprotectedApprovalRecordsは既存の確定記録として維持し、この追加手順を理由に再選定・変更しない。
+productionStartApproval、continuousWorkApproval、automationApprovalにはURL単独ではなく上記の承認レコードを保存する。バッチのuserApprovalはstatusと対象版に加えて同じレコードを持つ。未承認はnull / pendingを維持する。旧試運用の会話由来の開始承認は当時の出所を保持し、GitHub本人確認済みとして扱わない。既にユーザーが確定した168問のprotectedApprovalRecordsは既存の確定記録として維持し、この追加手順を理由に再選定・変更しない。
 
 ## 管理役の進行手順
 
@@ -80,7 +80,9 @@ Mac miniのCLI 0.162.1で、`workspace-write`・ネットワーク許可・`appr
    - GitHub APIでそのリポジトリのブランチ先端と記録commitを取得し、compareで記録commitが先端と同じか、その祖先であることを確認する。存在しないcommit・別リポジトリ・別ブランチ・分岐した履歴は採用しない。古いcommitが正当な履歴に含まれていても、その古い状態へ戻らずブランチ先端の正本状態を読む。先端の版・ハッシュ・承認状態・履歴が整合しなければ停止して報告する。
    - 読み取りに使った先端commitとsnapshotを復元記録に保存し、作業再開前に先端が変わっていないことを再確認する。以後はその先端のworkflow.jsonまたは対象の検証状態を使い、初期状態より新しい本番記録があればそちらを採用する。検証記録を本番の進捗とみなさない。
 2. ローカルの未commit変更や、リモートの後続commitを確認する。ローカルの未commit差分、履歴の分岐、正本状態の不整合があれば上書きせず差分と候補を報告する。別worktreeの内容を変更しない。保存ブランチが他worktreeにある場合はそのworktreeを使い、新しいcheckoutが必要なら既存スクリプトで専用worktreeを作成して保存済みcommitを取り込む。
-3. スナップショットSHA-256、版、担当、未解決指摘、authorizedApproverと承認レコードを照合し、投稿者・本文・対象をAPIで再確認する。ローカルの古いセッションIDだけに依存しない。新しい管理セッションから不足担当だけを再起動できる。
+3. スナップショットSHA-256、版、担当、未解決指摘、authorizedApproverと承認レコードを照合し、投稿者・本文・対象をAPIで再確認する。ローカルの古いセッションIDだけに依存しない。
+   - 版3の従来監査は `activeBatch.assignments`、#143追加監査は `activeBatch.difficultyReview.assignments` を確認する。旧監査の完了を追加監査の完了に転用しない。
+   - 並行で着手した次範囲は `nextTarget.assignments` も確認する。旧担当が稼働中か確認できない場合は、GitHubに受領結果がある担当だけを完了として再利用し、同じ入力で不足担当を再起動する。
 4. `creating` は保存済み作成結果を確認して不足分を作成担当へ渡す。`auditing` は同じ版に対する完了済み独立監査を再利用し、不足担当だけを新規起動する。`revising` は統合指摘から修正を再開する。修正完了後は全監査担当を再実行する。`awaiting_user_approval` と `needs_user_decision` はレビュー待ち記録を確認し、連続進行承認が有効なら次の範囲を進める。`setup_only` は実際の問題作成開始の指示を待つ。
 5. CLIの `codex resume <session-id>` / `codex exec resume <session-id>` は同じ端末に履歴がある場合の補助とする。GitHub記録からの新規セッション復帰を正とする。
 

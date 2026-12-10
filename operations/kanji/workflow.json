@@ -494,5 +494,19 @@
       "verifiedAt": "2026-12-10T09:28:39.445663+00:00"
     }
   },
-  "reviewQueue": []
+  "reviewQueue": [],
+  "managerExecutionCheck": {
+    "requestedModel": "gpt-6.2-sol",
+    "requestedEffort": "medium",
+    "dedicatedLauncherConfiguration": "verified",
+    "cloudManagerRoleProbe": {
+      "path": "/root/manager_check",
+      "status": "completed",
+      "forkTurns": "none"
+    },
+    "cloudParentMeasuredModel": null,
+    "cloudParentMeasuredEffort": null,
+    "localCliProbe": "起動時にCloudの読み取り専用領域でアプリサーバー初期化が失敗。信頼・個人設定の変更は未実施。現在のCloudセッションのモデル実測は未取得。",
+    "checkedAt": "2026-12-10T09:34:22.400854+00:00"
+  }
 }
