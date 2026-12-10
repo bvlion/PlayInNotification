@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/5",
     "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
     "status": "revising",
-    "nextAction": "001〜050版6修正、051〜100版2の日本語品質、101〜150版1の初回監査を継続する。",
+    "nextAction": "001〜050は版6修正担当の結果待ち。051〜100は版2全3再監査を保存し候補品質3指摘の版3修正へ。101〜150は全3初回監査を進める。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -525,7 +525,7 @@
       51,
       100
     ],
-    "status": "auditing",
+    "status": "revising",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -592,93 +592,45 @@
     },
     "unresolvedFindings": [
       {
-        "id": "F1-056-MORA",
-        "questionId": "056",
-        "pair": [
-          "当てる",
-          "荒れる"
+        "id": "JQ2-059-OPTIONS",
+        "questionId": "059",
+        "choice": "上絵",
+        "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
+        "status": "open",
+        "sourceUrls": [
+          "https://kotobank.jp/word/上絵-442351"
         ],
-        "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_format_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
       },
       {
-        "id": "F1-060-MORA",
-        "questionId": "060",
-        "pair": [
-          "出前",
-          "手前"
+        "id": "JQ2-062-OPTIONS",
+        "questionId": "062",
+        "choice": "似顔",
+        "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
+        "status": "open",
+        "sourceUrls": [
+          "https://kotobank.jp/word/似顔-591088"
         ],
-        "reason": "腕前だけ4拍で、出前・手前は3拍。",
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_format_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
       },
       {
-        "id": "F1-072-MORA",
-        "questionId": "072",
-        "pair": [
-          "小雨",
-          "氷雨"
-        ],
-        "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_format_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
-      },
-      {
-        "id": "JQ1-080-OPTIONS",
+        "id": "JQ2-080-OPTIONS",
         "questionId": "080",
-        "choice": "豊か",
-        "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
-        "status": "revised_pending_reaudit",
+        "choice": "僅か・微か",
+        "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
+        "status": "open",
         "sourceUrls": [
-          "https://kotobank.jp/word/豊か-651934"
+          "https://kotobank.jp/word/僅か-602241",
+          "https://kotobank.jp/word/幽か-462540"
         ],
         "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ1-082-OPTION",
-        "questionId": "082",
-        "choice": "固め",
-        "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
-        "status": "revised_pending_reaudit",
-        "sourceUrls": [
-          "https://kotobank.jp/word/固め-463729"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ1-075-EVIDENCE",
-        "questionId": "075",
-        "choice": "静脈",
-        "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
-        "status": "revised_pending_reaudit",
-        "sourceUrls": [
-          "https://kotobank.jp/word/静脈-79876"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ1-075-OPTIONS",
-        "questionId": "075",
-        "choice": "動脈・静脈",
-        "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
-        "status": "revised_pending_reaudit",
-        "sourceUrls": [
-          "https://kotobank.jp/word/動脈-104214",
-          "https://kotobank.jp/word/静脈-79876"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
       }
     ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-1.json",
-    "nextAction": "同じ版2を使い、全50問を独立3担当で再監査する。",
+    "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-2.json",
+    "nextAction": "059・062・080の候補品質を修正して版3を固定し、全範囲を独立再監査する。",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_051_r2",
@@ -728,10 +680,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "started",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
       }
     ]
   },
@@ -827,7 +780,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     }
   ],
-  "nextAction": "001〜050版6修正、051〜100版2の日本語品質、101〜150版1の初回監査を継続する。",
+  "nextAction": "001〜050は版6修正担当の結果待ち。051〜100は版2全3再監査を保存し候補品質3指摘の版3修正へ。101〜150は全3初回監査を進める。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1003,24 +956,24 @@
       },
       {
         "role": "kanji_format_auditor",
-        "path": null,
+        "path": "/root/format_101_r1",
         "requestedModel": "gpt-6-luna",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
       },
       {
         "role": "kanji_japanese_quality_auditor",
-        "path": null,
+        "path": "/root/quality_101_r1",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
