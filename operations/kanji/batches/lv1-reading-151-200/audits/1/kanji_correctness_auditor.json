@@ -1,0 +1,285 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "d1db5080b839c0d251a029444b232102c60559b5b0f0283fe8e77c81f6b0df4b",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 103,
+    "wrongChoicePairs": 56
+  },
+  "findings": [],
+  "results": [
+    {
+      "questionId": "151",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "152",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "153",
+      "status": "pass",
+      "wrongChoices": 3
+    },
+    {
+      "questionId": "154",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "155",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "156",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "157",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "158",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "159",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "160",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "161",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "162",
+      "status": "pass",
+      "wrongChoices": 3
+    },
+    {
+      "questionId": "163",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "164",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "165",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "166",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "167",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "168",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "169",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "170",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "171",
+      "status": "pass",
+      "wrongChoices": 3
+    },
+    {
+      "questionId": "172",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "173",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "174",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "175",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "176",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "177",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "178",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "179",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "180",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "181",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "182",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "183",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "184",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "185",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "186",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "187",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "188",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "189",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "190",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "191",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "192",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "193",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "194",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "195",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "196",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "197",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "198",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "199",
+      "status": "pass",
+      "wrongChoices": 2
+    },
+    {
+      "questionId": "200",
+      "status": "pass",
+      "wrongChoices": 2
+    }
+  ],
+  "inputVerification": "固定3ファイル全文、2ファイルのSHAとsnapshot再計算一致。",
+  "summary": "JMdictの表記ごとの読み制限と、コトバンク153選択肢のアンカー付き見出しを照合。提示読みで成立する誤答と未確認表記は0。",
+  "observations": [
+    {
+      "questionId": "175",
+      "note": "粉雪にこゆきの別読みがあるが、小雪が提示のこなゆきで成立する見出しはない。",
+      "url": "https://kotobank.jp/word/粉雪-503411#w-505032"
+    },
+    {
+      "questionId": "176",
+      "note": "木の実にこのみ、木の芽にこのめの別読みもある。『木の音を読み分ける』説明は限定が必要。一意性は維持。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/木の実-475289#w-503628",
+        "https://kotobank.jp/word/木の芽-475294#w-503634"
+      ]
+    }
+  ],
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+  ],
+  "receivedAt": "2026-12-10T20:01:10.529802+00:00"
+}
