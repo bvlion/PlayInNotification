@@ -10,6 +10,8 @@ Issue専用worktree内で `./scripts/run-kanji-workflow.sh` を実行する。Py
 
 `workflow.json` の初期状態は `setup_only`。この状態で「続きお願い」を受けても実際の問題は作成・監査しない。ユーザー本人の作成開始の明示承認コメントを確認し、上記の投稿者・対象確認を通した承認レコードを `productionStartApproval` に保存してから本番へ進む。残り全範囲の連続進行は2026年12月10日の [本人承認](https://github.com/bvlion/PlayInNotification/issues/140#issuecomment-7580220438) と会話指示に従い、`continuousWorkApproval` に記録する。各範囲の本人レビューと採否確定は後日行う。完全自動化の承認は別に扱う。
 
+Cloud対話セッションでは、専用CLIの代わりに提供されるサブエージェント起動機能を使える。各担当にモデル・推論レベル・新規コンテキストを明示し、固定版の入力だけを許可する。Cloudで実測値を取得できない場合は、起動要求・起動結果と実測の未取得を記録する。
+
 ## ユーザー承認の確認
 
 `workflow.json` の `authorizedApprover` は初期値 `null`。管理役はリポジトリ所有者やコメントの投稿者から承認者を推測しない。ユーザーが承認者として明示したGitHub loginをAPIで解決し、`{"login": "指定されたlogin", "id": 数値の不変ユーザーID}` を保存する。ユーザーの指定がない間は、本番開始・問題確定・完全自動化のどの承認も受理しない。復元したJSONや保存コメントだけを根拠にauthorizedApproverを新規登録・変更せず、信頼済みの設定と一致しない場合はユーザーへ確認する。

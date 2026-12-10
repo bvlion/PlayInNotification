@@ -668,7 +668,19 @@
       }
     ],
     "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-1.json",
-    "nextAction": "版2を作成し、固定スナップショットで全3再監査を行う。"
+    "nextAction": "版2を作成し、固定スナップショットで全3再監査を行う。",
+    "revisionAssignment": {
+      "role": "kanji_creator",
+      "path": "/root/creator_051_r2",
+      "requestedModel": "gpt-6.2-sol",
+      "requestedEffort": "high",
+      "taskRevision": 2,
+      "status": "started",
+      "forkTurns": "none",
+      "threadId": null,
+      "measuredModel": null,
+      "measuredEffort": null
+    }
   },
   "integrationBranch": "feature/issue-130-difficult-kanji",
   "protectedApprovalRecords": [
