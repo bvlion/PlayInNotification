@@ -42,7 +42,7 @@
     "githubApprovalComment": null
   },
   "automationApproval": null,
-  "status": "revising",
+  "status": "auditing",
   "activeBatch": {
     "batchId": "lv1-reading-001-050",
     "difficulty": 1,
@@ -54,11 +54,11 @@
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
-    "revision": 4,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/4",
-    "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
-    "status": "revising",
-    "nextAction": "001〜050版5の修正を受領し再監査へ。051〜100版1の全監査を統合し、版2の修正へ。101〜150は並行作成中。",
+    "revision": 5,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/5",
+    "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
+    "status": "auditing",
+    "nextAction": "001〜050の版5を固定。全3再監査を新規に起動する。051〜100は版2の修正を再開、101〜150は並行作成。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -287,7 +287,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/操-27614"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -299,7 +299,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/量子-149972"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -311,7 +311,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/合口-421214"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -323,7 +323,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/開札-457393"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -335,7 +335,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/商家-530720"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -347,7 +347,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/履行-148609"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -359,7 +359,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/抗原-61966"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -371,7 +371,7 @@
         "sourceUrls": [
           "https://kotobank.jp/word/一見-433281"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       },
@@ -383,14 +383,14 @@
         "sourceUrls": [
           "https://kotobank.jp/word/一任-433515"
         ],
-        "status": "open",
+        "status": "revised_pending_reaudit",
         "sourceRole": "kanji_japanese_quality_auditor",
         "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
       }
     ],
     "userApproval": {
       "status": "pending",
-      "revision": 4,
+      "revision": 5,
       "record": null
     },
     "recoveryRecord": "operations/kanji/batches/lv1-reading-001-050/recovery-2026-10-17-format.json",
@@ -451,7 +451,21 @@
       },
       "findingsPath": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/findings.json"
     },
-    "currentAuditAssignments": [
+    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-4.json",
+    "revisionAssignment": {
+      "role": "kanji_creator",
+      "path": "/root/creator_001_r5",
+      "requestedModel": "gpt-6.2-sol",
+      "requestedEffort": "high",
+      "taskRevision": 5,
+      "status": "completed",
+      "forkTurns": "none",
+      "threadId": null,
+      "measuredModel": null,
+      "measuredEffort": null,
+      "resultPath": "operations/kanji/batches/lv1-reading-001-050/creator-result-5.json"
+    },
+    "previousAuditAssignments": [
       {
         "role": "kanji_format_auditor",
         "path": "/root/format_001_r4",
@@ -492,19 +506,7 @@
         "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_correctness_auditor.json"
       }
     ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-001-050/findings-4.json",
-    "revisionAssignment": {
-      "role": "kanji_creator",
-      "path": "/root/creator_001_r5",
-      "requestedModel": "gpt-6.2-sol",
-      "requestedEffort": "high",
-      "taskRevision": 5,
-      "status": "started",
-      "forkTurns": "none",
-      "threadId": null,
-      "measuredModel": null,
-      "measuredEffort": null
-    }
+    "currentAuditAssignments": []
   },
   "nextTarget": {
     "difficulty": 1,
@@ -675,7 +677,7 @@
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
       "taskRevision": 2,
-      "status": "started",
+      "status": "restarted",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
@@ -704,7 +706,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/操-27614"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -716,7 +718,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/量子-149972"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -728,7 +730,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/合口-421214"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -740,7 +742,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/開札-457393"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -752,7 +754,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/商家-530720"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -764,7 +766,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/履行-148609"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -776,7 +778,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/抗原-61966"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -788,7 +790,7 @@
       "sourceUrls": [
         "https://kotobank.jp/word/一見-433281"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     },
@@ -800,12 +802,12 @@
       "sourceUrls": [
         "https://kotobank.jp/word/一任-433515"
       ],
-      "status": "open",
+      "status": "revised_pending_reaudit",
       "sourceRole": "kanji_japanese_quality_auditor",
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050版5の修正を受領し再監査へ。051〜100版1の全監査を統合し、版2の修正へ。101〜150は並行作成中。",
+  "nextAction": "001〜050の版5を固定。全3再監査を新規に起動する。051〜100は版2の修正を再開、101〜150は並行作成。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -956,7 +958,7 @@
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
-        "status": "started",
+        "status": "restarted",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
