@@ -446,10 +446,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 4,
-        "status": "started",
+        "status": "coverage_confirmation_requested",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "nextAction": "誤答129件と誤答2件の組108セットを区別し、全組を列挙した形式監査を受領する。"
       },
       {
         "role": "kanji_japanese_quality_auditor",
@@ -502,6 +503,42 @@
         "measuredEffort": null,
         "threadId": null,
         "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-1.json"
+      },
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_051_r1",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 1,
+        "status": "started",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 1,
+        "status": "pending",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 1,
+        "status": "pending",
+        "measuredModel": null,
+        "measuredEffort": null,
+        "threadId": null
       }
     ],
     "revision": 1,
