@@ -526,10 +526,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 5,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
