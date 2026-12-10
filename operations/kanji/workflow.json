@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/6",
     "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
     "status": "auditing",
-    "nextAction": "固定した版6で全50問の独立3再監査を実行する。",
+    "nextAction": "001〜050版6の3再監査、151〜200作成を継続。監査担当枠が空き次第、051〜100版3と101〜150版2の不足担当を指定モデルで新規起動。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -483,19 +483,20 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 6,
-        "status": "started",
+        "status": "restarted",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "previousInterruption": "usage_limit"
       },
       {
         "role": "kanji_format_auditor",
-        "path": null,
+        "path": "/root/format_001_r6",
         "requestedModel": "gpt-6-luna",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 6,
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
@@ -507,10 +508,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 6,
-        "status": "started",
+        "status": "restarted",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "previousInterruption": "usage_limit"
       }
     ],
     "auditAssignmentHistory": [
@@ -857,7 +859,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
     }
   ],
-  "nextAction": "001〜050版6と051〜100版3を独立再監査。101〜150版2の修正と151〜200の作成を並行。",
+  "nextAction": "001〜050版6の3再監査、151〜200作成を継続。監査担当枠が空き次第、051〜100版3と101〜150版2の不足担当を指定モデルで新規起動。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -997,7 +999,7 @@
       101,
       150
     ],
-    "status": "revising",
+    "status": "auditing",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -1015,10 +1017,58 @@
         "resultPath": "operations/kanji/batches/lv1-reading-101-150/creator-result-1.json"
       }
     ],
-    "revision": 1,
-    "snapshotPath": "operations/kanji/batches/lv1-reading-101-150/revisions/1",
-    "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
-    "currentAuditAssignments": [
+    "revision": 2,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-101-150/revisions/2",
+    "snapshotSha256": "eecb0ed3354abd9d0101e6896a02126fa96d0c6dc2627f7b90554e0cd91b4627",
+    "userApproval": {
+      "status": "pending",
+      "revision": 2,
+      "record": null
+    },
+    "nextAction": "版2の全50問・全111組を正誤、形式、日本語品質の独立3担当で再監査。",
+    "unresolvedFindings": [
+      {
+        "id": "JQ1-109-OPTIONS",
+        "questionId": "109",
+        "choice": "受け身・受け口",
+        "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
+        "sourceUrls": [
+          "https://kotobank.jp/word/受け身-897996",
+          "https://kotobank.jp/word/受け口-819485"
+        ],
+        "status": "revised_pending_reaudit",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+      },
+      {
+        "id": "JQ1-120-OPTIONS",
+        "questionId": "120",
+        "choice": "後付け・釘付け",
+        "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
+        "sourceUrls": [
+          "https://kotobank.jp/word/後付-425911",
+          "https://kotobank.jp/word/釘付け-482826"
+        ],
+        "status": "revised_pending_reaudit",
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+      }
+    ],
+    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-1.json",
+    "revisionAssignment": {
+      "role": "kanji_creator",
+      "path": "/root/creator_101_r2",
+      "requestedModel": "gpt-6.2-sol",
+      "requestedEffort": "high",
+      "taskRevision": 2,
+      "status": "completed_result_received_via_message",
+      "forkTurns": "none",
+      "threadId": null,
+      "measuredModel": null,
+      "measuredEffort": null,
+      "resultPath": "operations/kanji/batches/lv1-reading-101-150/creator-result-2.json"
+    },
+    "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
         "path": "/root/correct_101_r1",
@@ -1059,53 +1109,7 @@
         "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
       }
     ],
-    "userApproval": {
-      "status": "pending",
-      "revision": 1,
-      "record": null
-    },
-    "nextAction": "109・120の2問を修正し、版2を固定して全3再監査。",
-    "unresolvedFindings": [
-      {
-        "id": "JQ1-109-OPTIONS",
-        "questionId": "109",
-        "choice": "受け身・受け口",
-        "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/受け身-897996",
-          "https://kotobank.jp/word/受け口-819485"
-        ],
-        "status": "open",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ1-120-OPTIONS",
-        "questionId": "120",
-        "choice": "後付け・釘付け",
-        "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/後付-425911",
-          "https://kotobank.jp/word/釘付け-482826"
-        ],
-        "status": "open",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
-      }
-    ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-1.json",
-    "revisionAssignment": {
-      "role": "kanji_creator",
-      "path": "/root/creator_101_r2",
-      "requestedModel": "gpt-6.2-sol",
-      "requestedEffort": "high",
-      "taskRevision": 2,
-      "status": "started",
-      "forkTurns": "none",
-      "threadId": null,
-      "measuredModel": null,
-      "measuredEffort": null
-    }
+    "currentAuditAssignments": []
   },
   "additionalBatches": [
     {
@@ -1126,11 +1130,12 @@
           "path": "/root/creator_151",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "restarted",
           "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "previousInterruption": "usage_limit"
         }
       ]
     }
