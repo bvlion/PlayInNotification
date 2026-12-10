@@ -475,7 +475,44 @@
         "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_correctness_auditor.json"
       }
     ],
-    "currentAuditAssignments": [],
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_001_r6",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 6,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 6,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": "/root/quality_001_r6",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 6,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ],
     "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
@@ -646,7 +683,44 @@
       "measuredEffort": null,
       "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-3.json"
     },
-    "currentAuditAssignments": [],
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 3,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 3,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 3,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ],
     "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
