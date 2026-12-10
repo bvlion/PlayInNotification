@@ -731,10 +731,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "started",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -743,19 +744,19 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "started",
+        "status": "coverage_confirmation_requested",
         "measuredModel": null,
         "measuredEffort": null,
         "threadId": null
       },
       {
         "role": "kanji_japanese_quality_auditor",
-        "path": null,
+        "path": "/root/quality_051_r2",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "pending",
+        "status": "started",
         "measuredModel": null,
         "measuredEffort": null,
         "threadId": null
