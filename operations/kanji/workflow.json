@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/7",
     "snapshotSha256": "2eb4e98399ac6aba67dcd61fb0c0c63be90f2b4081aaffccaf1c6927a421f837",
     "status": "auditing",
-    "nextAction": "版7の50問全範囲を新規3担当で再監査する。",
+    "nextAction": "001〜050版7の再監査と051〜100版4の修正を継続。101〜150版2の品質結果を受領。151〜200版1の初回監査を順に起動。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -456,7 +456,44 @@
         "auditPath": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_correctness_auditor.json"
       }
     ],
-    "currentAuditAssignments": [],
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_001_r7",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 7,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": "/root/format_001_r7",
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 7,
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "forkTurns": "none",
+        "taskRevision": 7,
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ],
     "auditAssignmentHistory": [
       {
         "role": "kanji_correctness_auditor",
@@ -549,7 +586,7 @@
       51,
       100
     ],
-    "status": "auditing",
+    "status": "revising",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -616,57 +653,32 @@
     },
     "unresolvedFindings": [
       {
-        "id": "JQ2-059-OPTIONS",
-        "questionId": "059",
-        "choice": "上絵",
-        "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
-        "status": "revised_pending_reaudit",
+        "id": "JQ3-078-LV",
+        "questionId": "078",
+        "choice": "錆びる",
+        "status": "open",
+        "reason": "現象は身近だが児童が錆の書き方に接する機会が限られる。帯びるを含む二組で字面が難しい選択肢が重なり、Lv1入口の負担が高くなる。",
         "sourceUrls": [
-          "https://kotobank.jp/word/上絵-442351"
+          "https://kotobank.jp/word/錆びる-511721",
+          "https://kotobank.jp/word/帯びる-454091"
         ],
         "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ2-062-OPTIONS",
-        "questionId": "062",
-        "choice": "似顔",
-        "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
-        "status": "revised_pending_reaudit",
-        "sourceUrls": [
-          "https://kotobank.jp/word/似顔-591088"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ2-080-OPTIONS",
-        "questionId": "080",
-        "choice": "僅か・微か",
-        "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
-        "status": "revised_pending_reaudit",
-        "sourceUrls": [
-          "https://kotobank.jp/word/僅か-602241",
-          "https://kotobank.jp/word/幽か-462540"
-        ],
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/3/kanji_japanese_quality_auditor.json"
       }
     ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-2.json",
-    "nextAction": "固定した版3で全50問の独立3再監査を実行する。",
+    "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-3.json",
+    "nextAction": "078のLv1配置の指摘へ設問差し替え。版4は全50問を独立再監査。",
     "revisionAssignment": {
       "role": "kanji_creator",
-      "path": "/root/creator_051_r3",
+      "path": "/root/creator_051_r4",
       "requestedModel": "gpt-6.2-sol",
       "requestedEffort": "high",
-      "taskRevision": 3,
-      "status": "completed",
+      "taskRevision": 4,
+      "status": "started",
       "forkTurns": "none",
       "threadId": null,
       "measuredModel": null,
-      "measuredEffort": null,
-      "resultPath": "operations/kanji/batches/lv1-reading-051-100/creator-result-3.json"
+      "measuredEffort": null
     },
     "currentAuditAssignments": [
       {
@@ -702,10 +714,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 3,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/3/kanji_japanese_quality_auditor.json"
       }
     ],
     "auditAssignmentHistory": [
@@ -825,7 +838,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/6/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050版7を固定して全3再監査へ。051〜100版3の全監査を統合。101〜150版2の正誤を保存し、他2監査を継続。151〜200版1の初回監査を起動する。",
+  "nextAction": "001〜050版7の再監査と051〜100版4の修正を継続。101〜150版2の品質結果を受領。151〜200版1の初回監査を順に起動。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1096,10 +1109,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 2,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
