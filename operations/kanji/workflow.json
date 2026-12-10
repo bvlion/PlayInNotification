@@ -58,7 +58,7 @@
     "snapshotPath": "operations/kanji/batches/lv1-reading-001-050/revisions/4",
     "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
     "status": "revising",
-    "nextAction": "001〜050の版5修正と051〜100の版1日本語品質監査を受領して保存する。101〜150は並行作成中。",
+    "nextAction": "001〜050版5の修正を受領し再監査へ。051〜100版1の全監査を統合し、版2の修正へ。101〜150は並行作成中。",
     "assignments": [
       {
         "role": "kanji_creator",
@@ -515,7 +515,7 @@
       51,
       100
     ],
-    "status": "auditing",
+    "status": "revising",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -565,10 +565,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 1,
-        "status": "started",
+        "status": "completed",
         "measuredModel": null,
         "measuredEffort": null,
-        "threadId": null
+        "threadId": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
       }
     ],
     "revision": 1,
@@ -579,7 +580,95 @@
       "revision": 1,
       "record": null
     },
-    "unresolvedFindings": []
+    "unresolvedFindings": [
+      {
+        "id": "F1-056-MORA",
+        "questionId": "056",
+        "pair": [
+          "当てる",
+          "荒れる"
+        ],
+        "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
+        "status": "open",
+        "sourceRole": "kanji_format_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+      },
+      {
+        "id": "F1-060-MORA",
+        "questionId": "060",
+        "pair": [
+          "出前",
+          "手前"
+        ],
+        "reason": "腕前だけ4拍で、出前・手前は3拍。",
+        "status": "open",
+        "sourceRole": "kanji_format_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+      },
+      {
+        "id": "F1-072-MORA",
+        "questionId": "072",
+        "pair": [
+          "小雨",
+          "氷雨"
+        ],
+        "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
+        "status": "open",
+        "sourceRole": "kanji_format_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+      },
+      {
+        "id": "JQ1-080-OPTIONS",
+        "questionId": "080",
+        "choice": "豊か",
+        "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
+        "status": "open",
+        "sourceUrls": [
+          "https://kotobank.jp/word/豊か-651934"
+        ],
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+      },
+      {
+        "id": "JQ1-082-OPTION",
+        "questionId": "082",
+        "choice": "固め",
+        "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
+        "status": "open",
+        "sourceUrls": [
+          "https://kotobank.jp/word/固め-463729"
+        ],
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+      },
+      {
+        "id": "JQ1-075-EVIDENCE",
+        "questionId": "075",
+        "choice": "静脈",
+        "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
+        "status": "needs_source_comparison",
+        "sourceUrls": [
+          "https://kotobank.jp/word/静脈-79876"
+        ],
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+      },
+      {
+        "id": "JQ1-075-OPTIONS",
+        "questionId": "075",
+        "choice": "動脈・静脈",
+        "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
+        "status": "open",
+        "sourceUrls": [
+          "https://kotobank.jp/word/動脈-104214",
+          "https://kotobank.jp/word/静脈-79876"
+        ],
+        "sourceRole": "kanji_japanese_quality_auditor",
+        "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+      }
+    ],
+    "findingsPath": "operations/kanji/batches/lv1-reading-051-100/findings-1.json",
+    "nextAction": "版2を作成し、固定スナップショットで全3再監査を行う。"
   },
   "integrationBranch": "feature/issue-130-difficult-kanji",
   "protectedApprovalRecords": [
@@ -704,7 +793,7 @@
       "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
     }
   ],
-  "nextAction": "001〜050の版5修正と051〜100の版1日本語品質監査を受領して保存する。101〜150は並行作成中。",
+  "nextAction": "001〜050版5の修正を受領し再監査へ。051〜100版1の全監査を統合し、版2の修正へ。101〜150は並行作成中。",
   "remainingScope": [
     {
       "difficulty": 1,
