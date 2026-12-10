@@ -1026,7 +1026,7 @@
       101,
       150
     ],
-    "status": "creating",
+    "status": "auditing",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -1037,11 +1037,22 @@
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "forkTurns": "none",
-        "status": "restarted",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-101-150/creator-result-1.json"
       }
-    ]
+    ],
+    "revision": 1,
+    "snapshotPath": "operations/kanji/batches/lv1-reading-101-150/revisions/1",
+    "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
+    "currentAuditAssignments": [],
+    "userApproval": {
+      "status": "pending",
+      "revision": 1,
+      "record": null
+    },
+    "nextAction": "版1の全50問を独立3担当で初回監査する。"
   }
 }
