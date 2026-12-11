@@ -1,0 +1,478 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 2,
+  "snapshotSha256": "ee3e7e7ba205944736a82451331a2bdf920abc83a73f35792556b3c7c7010ed5",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 108,
+    "wrongChoicePairs": 66
+  },
+  "summary": "全66組で、表示かな・送り仮名・字種・文字数・表記構造だけで正答を特定できる組は0。",
+  "inputVerification": "固定2データの個別SHAとスナップショットの再計算が一致。",
+  "patternObservation": "正答の字・語の部分を誤答の近い字から推測しやすい35組。一方の誤答に正答全体が含まれる例も数えた。形式だけの一意解とは区別。",
+  "singleEliminationExamples": {
+    "205": "仲違い",
+    "206": "押し花",
+    "210": "取り皿",
+    "228": "日照り"
+  },
+  "findings": [],
+  "results": [
+    {
+      "questionId": "201",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "202",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "203",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "日照り",
+          "水差し"
+        ]
+      ]
+    },
+    {
+      "questionId": "204",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "205",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "206",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "生け垣",
+          "押し花"
+        ]
+      ]
+    },
+    {
+      "questionId": "207",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "208",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "209",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "210",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "取り皿",
+          "受け口"
+        ]
+      ]
+    },
+    {
+      "questionId": "211",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "後ろ髪",
+          "寝姿"
+        ]
+      ]
+    },
+    {
+      "questionId": "212",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "213",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "座布団",
+          "布巾"
+        ]
+      ]
+    },
+    {
+      "questionId": "214",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "215",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "216",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "217",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "218",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "219",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "雨降り",
+          "湯上がり"
+        ],
+        [
+          "湯上がり",
+          "雨宿り"
+        ]
+      ]
+    },
+    {
+      "questionId": "220",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "薄曇り",
+          "雲"
+        ]
+      ]
+    },
+    {
+      "questionId": "221",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "正午",
+          "新月"
+        ]
+      ]
+    },
+    {
+      "questionId": "222",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "仕業",
+          "下草"
+        ]
+      ]
+    },
+    {
+      "questionId": "223",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "224",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "所々",
+          "四隅"
+        ]
+      ]
+    },
+    {
+      "questionId": "225",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "森林",
+          "竹藪"
+        ],
+        [
+          "竹藪",
+          "山林"
+        ]
+      ]
+    },
+    {
+      "questionId": "226",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "飛び火",
+          "踏み石"
+        ]
+      ]
+    },
+    {
+      "questionId": "227",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "228",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "夕暮れ",
+          "日照り"
+        ]
+      ]
+    },
+    {
+      "questionId": "229",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "朝焼け",
+          "夕映え"
+        ]
+      ]
+    },
+    {
+      "questionId": "230",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "元旦",
+          "祝日"
+        ]
+      ]
+    },
+    {
+      "questionId": "231",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "春風",
+          "小雨"
+        ]
+      ]
+    },
+    {
+      "questionId": "232",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "夜空",
+          "夕日"
+        ]
+      ]
+    },
+    {
+      "questionId": "233",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "雨雲",
+          "雪空"
+        ]
+      ]
+    },
+    {
+      "questionId": "234",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "新芽",
+          "緑色"
+        ]
+      ]
+    },
+    {
+      "questionId": "235",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "真夏",
+          "冬場"
+        ]
+      ]
+    },
+    {
+      "questionId": "236",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "山坂",
+          "近道"
+        ]
+      ]
+    },
+    {
+      "questionId": "237",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "谷間",
+          "小川"
+        ]
+      ]
+    },
+    {
+      "questionId": "238",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "川上",
+          "風下"
+        ],
+        [
+          "風下",
+          "川辺"
+        ]
+      ]
+    },
+    {
+      "questionId": "239",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "湿地",
+          "泥沼"
+        ]
+      ]
+    },
+    {
+      "questionId": "240",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "水面",
+          "海岸"
+        ]
+      ]
+    },
+    {
+      "questionId": "241",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "砂場",
+          "浜辺"
+        ]
+      ]
+    },
+    {
+      "questionId": "242",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "岩場",
+          "山肌"
+        ]
+      ]
+    },
+    {
+      "questionId": "243",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "荒野",
+          "平屋"
+        ]
+      ]
+    },
+    {
+      "questionId": "244",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "稲作",
+          "麦穂"
+        ]
+      ]
+    },
+    {
+      "questionId": "245",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "布団",
+          "羽毛"
+        ]
+      ]
+    },
+    {
+      "questionId": "246",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "247",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "胡麻",
+          "山椒"
+        ]
+      ]
+    },
+    {
+      "questionId": "248",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "249",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "250",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "patternObservations": [
+        [
+          "丸呑み",
+          "湯浴み"
+        ]
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-11T11:23:15.040084+00:00"
+}
