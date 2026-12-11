@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200の版5を作成。201〜250版2の独立再監査、251〜300の作成、Lv2の形式・品質監査を継続。",
+  "nextAction": "151〜200版5を再監査。201〜250版2の日本語品質、251〜300の作成、Lv2表記→読みの形式監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1172,7 +1172,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1188,15 +1188,15 @@
           "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-1.json"
         }
       ],
-      "revision": 4,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/4",
-      "snapshotSha256": "9e14a6d0bdab37845d96170f6a9b5ec9b0ccb69f15f117ebee2013abd9d7bc50",
+      "revision": 5,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/5",
+      "snapshotSha256": "fb65fde1a41c3dd2a21affc450a69e6471882c37a6431034483c1de0d06d62d5",
       "userApproval": {
         "status": "pending",
-        "revision": 4,
+        "revision": 5,
         "record": null
       },
-      "nextAction": "品質指摘4問に対処し、版5の全問を独立3担当で再監査する。159は本人精査事項として記録。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-4.json",
       "unresolvedFindings": [
         {
@@ -1204,7 +1204,7 @@
           "questionId": "158",
           "choice": "偽り",
           "reason": "Lv1は答え合わせの誤りとして理解しやすい。訛りは言偏とまりが競合する。偽りは語尾りと拍数しか音形の接点がなく、虚偽と間違いの意味の接点を根拠にするだけでは競合が弱い。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1218,7 +1218,7 @@
           "questionId": "167",
           "choice": "表向きの出題根拠",
           "reason": "Lv1はカードの使い方なら具体的。提示辞書は「うわべ・表ざた」等を載せ、札を表にする意味の根拠を示さない。外向き・内向きは物理的な向きを表し向き／むきを共有するため、正答にも同じ意味での用例を補う必要がある。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1232,7 +1232,7 @@
           "questionId": "168",
           "choice": "手掛ける",
           "reason": "Lv1は慣れた作業を想起できる。見慣れるは慣れる／なれるが共通して競合するが、手掛けるは語頭てと作業の意味が近くても、表示末尾けるを見れば漢字を読まずに消せる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1246,7 +1246,7 @@
           "questionId": "189",
           "choice": "夕焼け",
           "reason": "Lv1は帰宅時などの夕暮れを想起しやすい。日暮れは自然な類義で暮れ／ぐれを共有する。夕焼けは夕／ゆうを共有するが、末尾けが提示のれと合わず漢字を読まずに消せる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1263,10 +1263,12 @@
         "requestedEffort": "high",
         "taskRevision": 5,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-5.json",
+        "notes": "159と177の音の競合、197の草地の別読みは作成担当の対象外所見。新版の独立日本語品質監査で全問を再点検する。"
       },
       "auditAssignmentHistory": [
         {
@@ -1424,9 +1426,7 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "利用上限。最終監査未受領。"
-        }
-      ],
-      "currentAuditAssignments": [
+        },
         {
           "role": "kanji_correctness_auditor",
           "path": "/root/correct_151_r4_retry",
@@ -1465,6 +1465,44 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_151_r5",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ],
       "revisionAssignmentHistory": [
@@ -1560,10 +1598,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -1580,18 +1619,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_201_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版2の日本語品質監査を受領し、正誤・形式と統合する。",
       "supplementalFormatAudit": {
         "path": "/root/format_201_r1",
         "requestedModel": "gpt-6-luna",
@@ -1822,12 +1861,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv2_written_001_r1",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -1839,13 +1878,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "独立形式・日本語品質を監査し、初回指摘を統合する。",
+      "nextAction": "形式監査を受領後、正誤・日本語品質の指摘と統合して版2の修正を開始する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
