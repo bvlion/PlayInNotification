@@ -1427,10 +1427,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -1532,12 +1533,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_201_r2",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
