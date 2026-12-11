@@ -1,0 +1,322 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 3,
+  "snapshotSha256": "8d3e6f29b35b3a9994a535c559dcffdc93873a4ff41ba36269c510ae1466b873",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイル全文と個別SHA、manifestのsnapshotを確認。",
+  "summary": "JMdict・JMnedict・コトバンク掲載国語辞典を独立照合。正答50件、誤答130件で提示読みの衝突0。浅場と小鳩は精選版日国等で確認。",
+  "sources": [
+    "https://pypi.org/project/jamdict-data/1.5/",
+    "https://kotobank.jp/word/浅場-424173",
+    "https://kotobank.jp/word/小鳩-2039863"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "101",
+      "reading": "あさせ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "102",
+      "reading": "あみもの",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "103",
+      "reading": "あらわれ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "104",
+      "reading": "あぶらあげ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "105",
+      "reading": "ひといき",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "106",
+      "reading": "いなずま",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "107",
+      "reading": "いまさら",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "108",
+      "reading": "いわば",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "109",
+      "reading": "おおざら",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "110",
+      "reading": "うきわ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "111",
+      "reading": "うらぐち",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "112",
+      "reading": "うわまわる",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "113",
+      "reading": "おおどおり",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "114",
+      "reading": "おりがみ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "115",
+      "reading": "ねぼう",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "116",
+      "reading": "おんよみ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "117",
+      "reading": "かいもの",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "118",
+      "reading": "かえりみち",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "119",
+      "reading": "かおつき",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "120",
+      "reading": "すいとう",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "121",
+      "reading": "かわべ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "122",
+      "reading": "こかげ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "123",
+      "reading": "きまり",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "124",
+      "reading": "くちもと",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "125",
+      "reading": "くもゆき",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "126",
+      "reading": "ことり",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "127",
+      "reading": "しなもの",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "128",
+      "reading": "しめきり",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "129",
+      "reading": "しゅいろ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "130",
+      "reading": "だいこん",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "131",
+      "reading": "たからもの",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "132",
+      "reading": "なえぎ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "133",
+      "reading": "てじな",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "134",
+      "reading": "てまえ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "135",
+      "reading": "でかける",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "136",
+      "reading": "てぶくろ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "137",
+      "reading": "とちゅう",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "138",
+      "reading": "あさやけ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "139",
+      "reading": "ふゆぞら",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "140",
+      "reading": "あまぐも",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "141",
+      "reading": "いしだん",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "142",
+      "reading": "えだまめ",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "143",
+      "reading": "わかば",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "144",
+      "reading": "とだな",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "145",
+      "reading": "ちゃわん",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "146",
+      "reading": "ほうちょう",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "147",
+      "reading": "なっとう",
+      "candidatesReviewed": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "148",
+      "reading": "かいさつ",
+      "candidatesReviewed": 4,
+      "status": "pass"
+    },
+    {
+      "questionId": "149",
+      "reading": "きしゃ",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "150",
+      "reading": "しもばしら",
+      "candidatesReviewed": 3,
+      "status": "pass"
+    }
+  ],
+  "receivedAt": "2026-12-11T00:56:30.191900+00:00"
+}

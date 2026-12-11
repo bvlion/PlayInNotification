@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "001〜100は独立監査済みで後日の本人精査へ。101〜150版3を再監査し、151〜200の21問および辞書根拠1件を修正。201〜250は作成中。",
+  "nextAction": "001〜100は独立監査完了・本人採否は後日。101〜150版3の日本語品質、151〜200版2修正、201〜250作成を継続する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1131,10 +1131,11 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/3/kanji_correctness_auditor.json"
       },
       {
         "role": "kanji_format_auditor",
@@ -1143,19 +1144,20 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/3/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
-        "path": null,
+        "path": "/root/quality_101_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
@@ -1519,7 +1521,19 @@
           "sourceRole": "kanji_correctness_auditor",
           "status": "open"
         }
-      ]
+      ],
+      "revisionAssignment": {
+        "role": "kanji_creator",
+        "path": "/root/creator_151_r2",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "taskRevision": 2,
+        "forkTurns": "none",
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
     },
     {
       "batchId": "lv1-reading-201-250",
