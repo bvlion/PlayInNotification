@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "201〜250版3を固定して全50問を再監査する。151〜200版6の残監査、251〜300の品質、Lv2の作成と監査、Lv3読み→表記の作成を順次進める。",
+  "nextAction": "本人精査対象と未完了範囲の状態を確認し、残りの作成・独立監査・修正・再監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -970,6 +970,26 @@
       "userApproval": {
         "status": "pending",
         "revision": 3,
+        "record": null
+      }
+    },
+    {
+      "batchId": "lv1-reading-151-200",
+      "difficulty": 1,
+      "direction": "reading_to_written_form",
+      "range": [
+        151,
+        200
+      ],
+      "revision": 6,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/6",
+      "snapshotSha256": "c82501198fca3aa9edbfa4988a949577483a161d8f6ade03c89c79d839b16be5",
+      "status": "needs_user_decision",
+      "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-6.json",
+      "reviewPath": "operations/kanji/batches/lv1-reading-151-200/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 6,
         "record": null
       }
     }
@@ -1172,7 +1192,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "needs_user_decision",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1196,24 +1216,9 @@
         "revision": 6,
         "record": null
       },
-      "nextAction": "形式と日本語品質を記録。正誤の独立結果を受領後に全50問の本人精査事項を整理する。",
-      "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-5.json",
-      "unresolvedFindings": [
-        {
-          "id": "JQ5-159",
-          "questionId": "159",
-          "choice": "一段・一層",
-          "reason": "一際は物語の「ひときわ目立つ」で読みに入口があるが、一段・一層は程度の類義と字面の一だけで、両候補は語頭がいち・いっで、きわに当たる部分もなく、提示読みからは選びにくい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/5/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/一際-611347#w-611347",
-            "https://kotobank.jp/word/一段-433472#w-433472",
-            "https://kotobank.jp/word/一層-434342#w-434342"
-          ]
-        }
-      ],
+      "nextAction": "本人の精査対象として保存。連続作業承認に基づいて残範囲へ進む。",
+      "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-6.json",
+      "unresolvedFindings": [],
       "revisionAssignment": {
         "role": "kanji_creator",
         "path": "/root/creator_151_r6_quota_check",
@@ -1484,10 +1489,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -1591,7 +1597,8 @@
           "189の夕焼けは表示かなだけで除外できるがもう一方の日暮れは残る。",
           "167の物理的な向きを根拠にするには、固定出典の語義と使用例を照合する余地がある。"
         ]
-      }
+      },
+      "reviewPath": "operations/kanji/batches/lv1-reading-151-200/review.md"
     },
     {
       "batchId": "lv1-reading-201-250",
@@ -2381,18 +2388,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_251_r1",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "正誤3件、形式0件を保存。日本語品質の全50問監査を追加起動する。",
+      "nextAction": "正誤3件と形式0件を記録済み。日本語品質を受領後、初回指摘を統合する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
