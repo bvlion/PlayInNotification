@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版3の独立再監査、201〜250版1の形式追補、Lv2表記→読みの固定、読み→表記の独立初回監査を進める。",
+  "nextAction": "151〜200版3の独立再監査と201〜250版1の形式追補を継続。Lv2両方向の001〜050の固定版を独立初回監査する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1410,12 +1410,12 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_151_r3",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -1534,20 +1534,68 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv2_written_001",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "completed",
           "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-written-001-050/creator-result-1.json"
+        }
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv2-written-001-050/revisions/1",
+      "snapshotSha256": "4e74ab44ff0513c7941c3d3ee4f6f23cfc063b6312bcc48ca27d70acfdaa84e2",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
-      ]
+      ],
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
     },
     {
       "batchId": "lv2-reading-001-050",
