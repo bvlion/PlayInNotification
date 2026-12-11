@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版6を固定、全50問を再監査。201〜250版3を作成、251〜300を独立監査。Lv3読み→表記001〜050を作成。",
+  "nextAction": "201〜250版3を固定して全50問を再監査する。151〜200版6の残監査、251〜300の品質、Lv2の作成と監査、Lv3読み→表記の作成を順次進める。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1603,7 +1603,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1619,56 +1619,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-1.json"
         }
       ],
-      "revision": 2,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-201-250/revisions/2",
-      "snapshotSha256": "ee3e7e7ba205944736a82451331a2bdf920abc83a73f35792556b3c7c7010ed5",
+      "revision": 3,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-201-250/revisions/3",
+      "snapshotSha256": "43b3cdba307d097174e1400f7fa12f7453209ec2f275c7fb32f4992bdb3a8cc1",
       "userApproval": {
         "status": "pending",
-        "revision": 2,
+        "revision": 3,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_201_r2",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_201_r2",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_201_r2",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "7問の候補に対処し、形式の偏りを点検。版3の全問を独立3担当で再監査。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "supplementalFormatAudit": {
         "path": "/root/format_201_r1",
         "requestedModel": "gpt-6-luna",
@@ -1685,7 +1682,7 @@
           "questionId": "203",
           "choice": "日照り",
           "reason": "Lvは外遊びの日差しで身近。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「し」で外れる。水差しは共通の「差し」と「さし／ざし」が競合する。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1697,7 +1694,7 @@
           "questionId": "205",
           "choice": "仲違い",
           "reason": "Lvは友達との仲直りで身近。仲間入りは仲・なかと末尾の「り」が競合する。仲違いは意味が対照的でも表示末尾「い」で外れる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1709,7 +1706,7 @@
           "questionId": "206",
           "choice": "押し花",
           "reason": "Lvは花を飾る場面で具体的。生け垣は「生け・いけ」が競合する。押し花は花・ばなが一致しても、表示の「し」が提示読み「いけばな」と食い違う。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1721,7 +1718,7 @@
           "questionId": "210",
           "choice": "取り皿",
           "reason": "Lvは鉢の下で使う皿として具体的。受け口は「受け・うけ」が競合する。取り皿は皿・ざらが共通でも、表示の「り」が提示読み「うけざら」と食い違う。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1733,7 +1730,7 @@
           "questionId": "226",
           "choice": "踏み石",
           "reason": "Lvは庭で踏む飛び石を想像できる。飛び火は「飛び・とび」が競合する。踏み石は用途と石・いしが近くても表示「み」が提示読み「とびいし」と食い違う。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1745,7 +1742,7 @@
           "questionId": "228",
           "choice": "日照り",
           "reason": "Lvは帰り道に日が暮れる場面で具体的。夕暮れは「暮れ・ぐれ」が強く競合する。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「れ」で外れる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1757,7 +1754,7 @@
           "questionId": "229",
           "choice": "夕映え",
           "reason": "Lvは赤い空で具体的。朝焼けは「焼け・やけ」が競合する。夕映えは夕方の光と夕・ゆうを共有しても表示末尾「え」で外れる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1772,10 +1769,12 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-3.json",
+        "notes": "表示かなに起因する7問の修正。時雨は222・228で別設問の誤答として再登場。候補構成の反復は新版の形式・品質監査で評価。"
       },
       "auditAssignmentHistory": [
         {
@@ -1816,6 +1815,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_201_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_201_r2",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_201_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
       "patternNotes": "隣接問の構成を分散する追加案（218米粉、229日焼け、232青空）は新版に未収録。まず版2の候補の自然さと実際に予測に使える規則性を独立再監査する。",
