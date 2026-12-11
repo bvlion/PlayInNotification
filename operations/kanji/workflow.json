@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "指定モデルの再開を確認。151〜200版6・201〜250版3を作成、251〜300正誤を監査、Lv3読み→表記の最初の50問を作成。",
+  "nextAction": "151〜200版6を固定、全50問を再監査。201〜250版3を作成、251〜300を独立監査。Lv3読み→表記001〜050を作成。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1172,7 +1172,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1188,15 +1188,15 @@
           "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-1.json"
         }
       ],
-      "revision": 5,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/5",
-      "snapshotSha256": "fb65fde1a41c3dd2a21affc450a69e6471882c37a6431034483c1de0d06d62d5",
+      "revision": 6,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/6",
+      "snapshotSha256": "c82501198fca3aa9edbfa4988a949577483a161d8f6ade03c89c79d839b16be5",
       "userApproval": {
         "status": "pending",
-        "revision": 5,
+        "revision": 6,
         "record": null
       },
-      "nextAction": "159の候補を修正した版6を全50問で独立3再監査。167は本人精査事項として維持。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-5.json",
       "unresolvedFindings": [
         {
@@ -1204,7 +1204,7 @@
           "questionId": "159",
           "choice": "一段・一層",
           "reason": "一際は物語の「ひときわ目立つ」で読みに入口があるが、一段・一層は程度の類義と字面の一だけで、両候補は語頭がいち・いっで、きわに当たる部分もなく、提示読みからは選びにくい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1221,10 +1221,11 @@
         "requestedEffort": "high",
         "taskRevision": 6,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-6.json"
       },
       "auditAssignmentHistory": [
         {
@@ -1434,9 +1435,7 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "gpt-6.2-solの利用上限。速報を受領したが独立監査の最終結果は未受領。"
-        }
-      ],
-      "currentAuditAssignments": [
+        },
         {
           "role": "kanji_correctness_auditor",
           "path": "/root/correct_151_r5_retry",
@@ -1475,6 +1474,44 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/5/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_151_r6",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ],
       "revisionAssignmentHistory": [
