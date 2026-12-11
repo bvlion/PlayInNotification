@@ -1,0 +1,97 @@
+{
+  "revision": 1,
+  "snapshotSha256": "4e7f0eea439b55848a805324b498529fab4ac18c592039fc2262c3e6ea631ed6",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ1-003",
+      "questionId": "003",
+      "choice": "鵜飼",
+      "reason": "烏賊のLv2と烏貝の字形競合は妥当。鵜飼は「いか」の両拍の順が逆で、鵜と烏も鳥を含むだけでは語全体の競合を説明しにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/烏賊-430852",
+        "https://kotobank.jp/word/烏貝-467422",
+        "https://kotobank.jp/word/鵜飼-439025"
+      ]
+    },
+    {
+      "id": "JQ1-013",
+      "questionId": "013",
+      "choice": "誤答3件の字種構成",
+      "reason": "蜻蛉の語全体はLv2。頓知・田圃・屯所は音が近いが、正答だけ虫偏が二字続き、読みで昆虫と分かると字面から特定しやすい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/蜻蛉-586828",
+        "https://kotobank.jp/word/頓知-586744",
+        "https://kotobank.jp/word/田圃-564722",
+        "https://kotobank.jp/word/屯所-563032"
+      ]
+    },
+    {
+      "id": "JQ1-014",
+      "questionId": "014",
+      "choice": "土蔵",
+      "reason": "土竜はLv2。神楽・小倉は「ぐら」まで一致する。土蔵の実読「どぞう」は遠く、蔵の別訓「くら」を当てた根拠に依存する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/土竜-645422",
+        "https://kotobank.jp/word/土蔵-583694",
+        "https://kotobank.jp/word/神楽-1912953",
+        "https://kotobank.jp/word/小倉-451859"
+      ]
+    },
+    {
+      "id": "JQ1-021",
+      "questionId": "021",
+      "choice": "砂岩",
+      "reason": "流石はLv2。流砂は流と石を含む字面、砂州は「さす」で競う。砂岩は二音の順序と石だけで語全体の競合が薄く、全候補に砂を使う反復もある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/流石-510701",
+        "https://kotobank.jp/word/流砂-658708",
+        "https://kotobank.jp/word/砂岩-509264",
+        "https://kotobank.jp/word/砂州-69034"
+      ]
+    },
+    {
+      "id": "JQ1-028",
+      "questionId": "028",
+      "choice": "道草",
+      "reason": "道程はLv2で読みの対応を問える。道順・道筋は道案内の意味でも近いが、道草は寄り道の行為で後半の音も遠い。三候補の「道／みち」依存と010の道筋重複がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/道程-638533",
+        "https://kotobank.jp/word/道順-638497",
+        "https://kotobank.jp/word/道筋-638501",
+        "https://kotobank.jp/word/道草-638491"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "018",
+      "reason": "五月雨は学習し得る季節語。五月晴・五月闇は接頭の二字と季節性が有効。五月闇の中学生段階での認知と、五月晴の送り仮名なし表記は本文確認の余地がある。"
+    },
+    {
+      "questionId": "034",
+      "reason": "枇杷の難度は表記に由来。美化は母音列が一致するが、微雨は冒頭一拍に依存し語の認知も低そうで、中学生間の実際の競合は判断しにくい。"
+    },
+    {
+      "questionId": "041",
+      "reason": "草鞋は昔話等で触れ得る。草履は形と履物の類で有効。藁苞・藁屋は冒頭と素材に依存し、後半の音が遠い。特に藁苞の認知が不明。"
+    }
+  ],
+  "auditResolution": "正誤・形式の一意性指摘は0。品質は具体的競合の不足と正答だけに見える部首の手掛かりを指摘。",
+  "crossQuestionNotes": "004の誤答と015の正答に河馬、010・028の誤答に道筋が再登場。候補の品質を保って改善できる場合に検討。"
+}
