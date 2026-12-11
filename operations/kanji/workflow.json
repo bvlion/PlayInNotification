@@ -1292,16 +1292,15 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_151_r2",
+        "path": "/root/creator_151_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 2,
+        "taskRevision": 3,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-2.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -1383,6 +1382,21 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "revisionAssignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_151_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 2,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-2.json"
         }
       ]
     },
