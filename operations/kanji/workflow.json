@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "101〜150版3の品質、151〜200版2修正、Lv1読み→表記201〜250作成を進める。互いに重複の依存がないLv2表記→読み001〜050も並行作成。",
+  "nextAction": "Lv1読み→表記001〜150は独立監査済みで後日精査へ。151〜200の版2修正、201〜250およびLv2の2方向の001〜050作成を継続する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -952,6 +952,26 @@
         "revision": 4,
         "record": null
       }
+    },
+    {
+      "batchId": "lv1-reading-101-150",
+      "difficulty": 1,
+      "direction": "reading_to_written_form",
+      "range": [
+        101,
+        150
+      ],
+      "revision": 3,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-101-150/revisions/3",
+      "snapshotSha256": "8d3e6f29b35b3a9994a535c559dcffdc93873a4ff41ba36269c510ae1466b873",
+      "status": "awaiting_user_approval",
+      "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-3.json",
+      "reviewPath": "operations/kanji/batches/lv1-reading-101-150/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 3,
+        "record": null
+      }
     }
   ],
   "managerExecutionCheck": {
@@ -976,7 +996,7 @@
       101,
       150
     ],
-    "status": "auditing",
+    "status": "awaiting_user_approval",
     "sourceBranch": "feature/issue-130-difficult-kanji",
     "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
     "workBranch": "codex/issue-140-lv1-reading-001-050",
@@ -1002,34 +1022,9 @@
       "revision": 3,
       "record": null
     },
-    "nextAction": "全50問・111組を独立3担当で再監査する。",
-    "unresolvedFindings": [
-      {
-        "id": "JQ2-115-LV",
-        "questionId": "115",
-        "choice": "折角",
-        "reason": "会話で知っているせっかくを日常で漢字の折角と結び付けにくい。近音の候補は成立する。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/折角-547918"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
-      },
-      {
-        "id": "JQ2-127-OPTION",
-        "questionId": "127",
-        "choice": "生物",
-        "reason": "文脈なしではせいぶつ・いきものが先に浮かびやすく、なまものを前提とする競合が弱い。",
-        "sourceUrls": [
-          "https://kotobank.jp/word/生物-546254"
-        ],
-        "status": "revised_pending_reaudit",
-        "sourceRole": "kanji_japanese_quality_auditor",
-        "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
-      }
-    ],
-    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-2.json",
+    "nextAction": "後日の本人精査。連続進行は次範囲へ。",
+    "unresolvedFindings": [],
+    "findingsPath": "operations/kanji/batches/lv1-reading-101-150/findings-3.json",
     "revisionAssignment": {
       "role": "kanji_creator",
       "path": "/root/creator_101_r3",
@@ -1157,10 +1152,11 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/3/kanji_japanese_quality_auditor.json"
       }
     ]
   },
@@ -1577,6 +1573,32 @@
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv2_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
+    },
+    {
+      "batchId": "lv2-reading-001-050",
+      "difficulty": 2,
+      "direction": "reading_to_written_form",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_001",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "status": "started",
