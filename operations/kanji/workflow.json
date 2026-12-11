@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "201〜250版3の修正、151〜200版5の監査、Lv2表記→読み版2の修正。251〜300とLv2読み→表記の不足監査も順に起動。",
+  "nextAction": "151〜200版5の正誤、201〜250版3とLv2表記→読み版2の作成を指定モデルで再開。Lv2読み→表記の独立形式を開始。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1465,12 +1465,25 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_151_r5",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "gpt-6.2-solの利用上限。速報を受領したが独立監査の最終結果は未受領。"
         }
       ],
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_151_r5",
+          "path": "/root/correct_151_r5_retry",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -1732,7 +1745,7 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_201_r3",
+        "path": "/root/creator_201_r3_retry",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 3,
@@ -1798,6 +1811,19 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-2.json",
           "deliveryNotes": "利用上限で担当ターンが終了する前に、修正12行の提案ファイルとSHAを受領し、管理役が検証して固定。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_201_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "gpt-6.2-solの利用上限。完成ファイルは未受領。"
         }
       ]
     },
@@ -2069,7 +2095,7 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv2_written_001_r2",
+        "path": "/root/creator_lv2_written_001_r2_retry",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 2,
@@ -2078,7 +2104,22 @@
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
-      }
+      },
+      "revisionAssignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_written_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 2,
+          "forkTurns": "none",
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "gpt-6.2-solの利用上限。完成ファイルは未受領。"
+        }
+      ]
     },
     {
       "batchId": "lv2-reading-001-050",
@@ -2130,20 +2171,8 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv2_reading_001_r1",
           "requestedModel": "gpt-6-luna",
-          "requestedEffort": "high",
-          "forkTurns": "none",
-          "taskRevision": 1,
-          "status": "pending",
-          "threadId": null,
-          "measuredModel": null,
-          "measuredEffort": null
-        },
-        {
-          "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv2_reading_001_r1",
-          "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
@@ -2151,15 +2180,42 @@
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ],
-      "nextAction": "日本語品質の独立監査を継続し、形式監査を追加起動する。",
+      "nextAction": "形式を独立監査中。日本語品質の全50問を指定モデルで再起動する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50,
         "notes": "固定版の「新規作成案」は監査対象の出題案を指す。正答の表記・読みの全50件は同じLv・同じ出題方向の既存素材に照合できた。候補は監査対象。"
-      }
+      },
+      "auditAssignmentHistory": [
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv2_reading_001_r1",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "gpt-6.2-solの利用上限。速報のみ、50問の結果ファイルは未受領。"
+        }
+      ]
     },
     {
       "batchId": "lv1-reading-251-300",
