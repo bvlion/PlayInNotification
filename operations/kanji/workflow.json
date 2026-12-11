@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版2を固定し全3再監査へ。201〜250は重複10件とLv1候補の差し替え依頼中。Lv2各方向の作成を継続。",
+  "nextAction": "lv1-reading-201-250の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1544,7 +1544,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1552,13 +1552,24 @@
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "status": "revision_requested",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "reason": "先行4範囲との正答重複10問とLv1の作りの再検討箇所を差し戻し。"
+          "reason": "先行4範囲との正答重複10問とLv1の作りの再検討箇所を差し戻し。",
+          "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-1.json"
         }
-      ]
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-201-250/revisions/1",
+      "snapshotSha256": "35afc6af2499e70318f75de2737582eb322f8a716fe671cb5fb804ed919356bf",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [],
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
     },
     {
       "batchId": "lv2-written-001-050",
