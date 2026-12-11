@@ -1,0 +1,154 @@
+{
+  "revision": 3,
+  "snapshotSha256": "af6ae670ff09ffe0a17602d4ed3816cd289078fdaac04b8cea2955672bc75b40",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ3-152",
+      "questionId": "152",
+      "choice": "初霜・初氷の定義",
+      "reason": "Lv1・方向適合。初霜・初氷は初＝はつと季節初めの現象が共通。「冬の朝」にまとめると秋に観測する初霜を含められず、初氷にも時間帯を要件として読ませる。候補ごとに定義を分けたい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-184",
+      "questionId": "184",
+      "choice": "りみちの拍数",
+      "reason": "Lv1・方向適合。帰り道・回り道は移動経路の自然な語で形も同じ。「五拍のりみち」は「りみち」を五拍と読める。全語が五拍で、共通の「りみち」は三拍。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-196",
+      "questionId": "196",
+      "choice": "冬至の定義",
+      "reason": "Lv1・方向適合。夏至は至＝し／じと暦の対、冬季は冬＝とうと三拍が共通。「昼が短くなる日」は冬至の区別が曖昧で、日本で昼の時間が一年で最も短い日とするのが正確。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-198",
+      "questionId": "198",
+      "choice": "暗雲の定義",
+      "reason": "Lv1・方向適合。暗雲・積雲は雲＝うんと二字四拍を共有する。暗雲を「雷雨前の暗い空」と説明すると、暗い雲という語義を外れ、雷雨の前に範囲を狭める。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ2-156",
+      "questionId": "156",
+      "choice": "粗筋",
+      "reason": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-158",
+      "questionId": "158",
+      "choice": "根拠の「偽りは言偏」",
+      "reason": "根拠中の「偽りは言偏」は誤り。偽は人偏。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-161",
+      "questionId": "161",
+      "choice": "心覚え",
+      "reason": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-175",
+      "questionId": "175",
+      "choice": "細雪",
+      "reason": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-190",
+      "questionId": "190",
+      "choice": "湯葉",
+      "reason": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-193",
+      "questionId": "193",
+      "choice": "曇天",
+      "reason": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-160",
+      "questionId": "160",
+      "choice": "息継ぎ・息切れ",
+      "reason": "「いきぬき」に表示かな「ぎ」「れ」が対応せず両誤答を消去できる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-164",
+      "questionId": "164",
+      "choice": "大騒ぎ・大急ぎ",
+      "reason": "「おおあわて」に末尾「ぎ」が対応せず両誤答を消去できる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-178",
+      "questionId": "178",
+      "choice": "叫ぶ・喚く",
+      "reason": "「さわぐ」に末尾「ぶ」「く」が対応せず両誤答を消去できる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-185",
+      "questionId": "185",
+      "choice": "年越し・年の瀬",
+      "reason": "としあけの「け」に対し「し」「の」が対応せず両誤答を消去できる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "boundaryNotes": [
+    {
+      "questionId": "158",
+      "reason": "「誤りを直す」は身近で方向も適合。訛りは言偏と「まり」を共有。偽りは四拍・一字＋「り」だが、いつわ／あやまに重なりがなく、虚偽と間違いは異なるため競合は弱め。"
+    },
+    {
+      "questionId": "171",
+      "reason": "小雨は身近。霧雨は雨＝さめ、長雨は雨の字と雨の分類が共通。豪雨も雨の字・雨量の対照・三拍は競合するが、ごううとこさめに一致する拍がない。"
+    },
+    {
+      "questionId": "177",
+      "reason": "花見で桜の読みと意味は身近。桃・梅は木偏一字で春の花の木という接点があり、字形・意味の競合はあるが、さくら／もも／うめに音の対応がなく方向の根拠は弱め。"
+    },
+    {
+      "questionId": "183",
+      "reason": "ゴムや服の変化で意味をつかめる。緩むは糸偏・「む」・三拍が一致して有力。凹むは変形を表す三拍の自然な語だが末尾の「む」以外の音が異なり、凹の字形の差で外しやすい。"
+    }
+  ],
+  "auditResolution": "正誤・形式再監査は指摘0件。品質再監査で前版の10件は解消し、説明の訂正4件を新版で確認する。"
+}

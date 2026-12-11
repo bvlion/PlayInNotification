@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200は版3の日本語品質待ち。201〜250を版2に修正。Lv2両方向の独立初回監査を継続。",
+  "nextAction": "151〜200版4の根拠訂正、201〜250版2の修正、Lv2両方向の独立監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1172,7 +1172,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1196,112 +1196,57 @@
         "revision": 3,
         "record": null
       },
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
-      "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-2.json",
+      "nextAction": "出題データを維持したまま説明4件を版4で訂正し、固定版50問全体を独立再監査する。",
+      "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "JQ2-156",
-          "questionId": "156",
-          "choice": "粗筋",
-          "reason": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-152",
+          "questionId": "152",
+          "choice": "初霜・初氷の定義",
+          "reason": "Lv1・方向適合。初霜・初氷は初＝はつと季節初めの現象が共通。「冬の朝」にまとめると秋に観測する初霜を含められず、初氷にも時間帯を要件として読ませる。候補ごとに定義を分けたい。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
         {
-          "id": "JQ2-158",
-          "questionId": "158",
-          "choice": "根拠の「偽りは言偏」",
-          "reason": "根拠中の「偽りは言偏」は誤り。偽は人偏。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-184",
+          "questionId": "184",
+          "choice": "りみちの拍数",
+          "reason": "Lv1・方向適合。帰り道・回り道は移動経路の自然な語で形も同じ。「五拍のりみち」は「りみち」を五拍と読める。全語が五拍で、共通の「りみち」は三拍。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
         {
-          "id": "JQ2-161",
-          "questionId": "161",
-          "choice": "心覚え",
-          "reason": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-196",
+          "questionId": "196",
+          "choice": "冬至の定義",
+          "reason": "Lv1・方向適合。夏至は至＝し／じと暦の対、冬季は冬＝とうと三拍が共通。「昼が短くなる日」は冬至の区別が曖昧で、日本で昼の時間が一年で最も短い日とするのが正確。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
         {
-          "id": "JQ2-175",
-          "questionId": "175",
-          "choice": "細雪",
-          "reason": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-198",
+          "questionId": "198",
+          "choice": "暗雲の定義",
+          "reason": "Lv1・方向適合。暗雲・積雲は雲＝うんと二字四拍を共有する。暗雲を「雷雨前の暗い空」と説明すると、暗い雲という語義を外れ、雷雨の前に範囲を狭める。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "JQ2-190",
-          "questionId": "190",
-          "choice": "湯葉",
-          "reason": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "JQ2-193",
-          "questionId": "193",
-          "choice": "曇天",
-          "reason": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "FORMAT2-160",
-          "questionId": "160",
-          "choice": "息継ぎ・息切れ",
-          "reason": "「いきぬき」に表示かな「ぎ」「れ」が対応せず両誤答を消去できる。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "manager",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "FORMAT2-164",
-          "questionId": "164",
-          "choice": "大騒ぎ・大急ぎ",
-          "reason": "「おおあわて」に末尾「ぎ」が対応せず両誤答を消去できる。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "manager",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "FORMAT2-178",
-          "questionId": "178",
-          "choice": "叫ぶ・喚く",
-          "reason": "「さわぐ」に末尾「ぶ」「く」が対応せず両誤答を消去できる。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "manager",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        },
-        {
-          "id": "FORMAT2-185",
-          "questionId": "185",
-          "choice": "年越し・年の瀬",
-          "reason": "としあけの「け」に対し「し」「の」が対応せず両誤答を消去できる。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "manager",
-          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+          "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_151_r3",
+        "path": "/root/creator_151_r4",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-3.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -1417,10 +1362,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
@@ -1436,6 +1382,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-2.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_151_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-3.json"
         }
       ]
     },
@@ -1724,7 +1683,13 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。",
+      "referenceMaterialVerification": {
+        "path": "app/src/main/assets/difficult_kanji_questions.tsv",
+        "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
+        "matchedLevelDirectionAndCorrectTerm": 50,
+        "notes": "固定版の「新規作成案」は監査対象の出題案を指す。正答の表記・読みの全50件は同じLv・同じ出題方向の既存素材に照合できた。候補は監査対象。"
+      }
     },
     {
       "batchId": "lv2-reading-001-050",
@@ -1798,7 +1763,13 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。",
+      "referenceMaterialVerification": {
+        "path": "app/src/main/assets/difficult_kanji_questions.tsv",
+        "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
+        "matchedLevelDirectionAndCorrectTerm": 50,
+        "notes": "固定版の「新規作成案」は監査対象の出題案を指す。正答の表記・読みの全50件は同じLv・同じ出題方向の既存素材に照合できた。候補は監査対象。"
+      }
     }
   ]
 }
