@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版5を再監査。201〜250版2の日本語品質、251〜300の作成、Lv2表記→読みの形式監査を継続。",
+  "nextAction": "Lv2表記→読みの版2修正、Lv1読み→表記151〜250の再監査と251〜300の作成を並行。Lv2読み→表記の不足監査も順に起動。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1822,7 +1822,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1866,10 +1866,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -1885,12 +1886,208 @@
           "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "形式監査を受領後、正誤・日本語品質の指摘と統合して版2の修正を開始する。",
+      "nextAction": "要修正14問を版2で修正し、同じ固定版の全50問を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50,
         "notes": "固定版の「新規作成案」は監査対象の出題案を指す。正答の表記・読みの全50件は同じLv・同じ出題方向の既存素材に照合できた。候補は監査対象。"
+      },
+      "findingsPath": "operations/kanji/batches/lv2-written-001-050/findings-1.json",
+      "unresolvedFindings": [
+        {
+          "id": "COR-LV2-W001-023-01",
+          "questionId": "023",
+          "choice": "なでこ",
+          "pair": [
+            "ぶし",
+            "なでこ"
+          ],
+          "status": "open",
+          "reason": "一般語はなでしこ。人物名「千石撫子」の名の読みとしてなでこが実在。",
+          "sourceUrls": [
+            "https://kotobank.jp/word/撫子-589083",
+            "https://github.com/neologd/mecab-ipadic-neologd/blob/master/seed/mecab-user-dict-seed.20200910.csv.xz"
+          ],
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_correctness_auditor.json"
+        },
+        {
+          "id": "COR-LV2-W001-039-01",
+          "questionId": "039",
+          "choice": "にょげつ",
+          "pair": [
+            "にょがつ",
+            "にょげつ"
+          ],
+          "status": "open",
+          "reason": "月名はきさらぎ・じょげつ。JMnedictの項目184343に人名の別読みとしてにょげつが実在。",
+          "sourceUrls": [
+            "https://kotobank.jp/word/如月-473407",
+            "https://github.com/yomidevs/jmdict-yomitan/releases/tag/2026-12-09"
+          ],
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_correctness_auditor.json"
+        },
+        {
+          "id": "JQ1-005",
+          "questionId": "005",
+          "choice": "こうちょく",
+          "reason": "Lv2適合（試合・報道の膠着を難字と結びつける）、方向適合。こうじゃく＝執着のしゅうじゃくという読みに引かれる余地はあるが、その読みへの中学生の接触は要確認、こうちょく＝硬直は意味が近いが字形全体は離れ、着と直を目の部分だけで混同する説明は弱い。後者が文字から生じる誤読として浮きやすい。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E8%86%A0%E7%9D%80-496548"
+          ]
+        },
+        {
+          "id": "JQ1-007",
+          "questionId": "007",
+          "choice": "やまちゃか",
+          "reason": "Lv2適合（季節の花と語全体の熟字訓）、方向適合。さんちゃげ＝沈丁花を知る読み手が花のゲで植物名らしく読む、やまちゃか＝山の茶と解した後に開花のカを付すだけで、語のまとまりを作る経路が弱い、やまちゃばな＝茶花を一語と見る区切りは筋が通るが茶花の知識を要する。やまちゃかは独立した誤読根拠を要する。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%B1%B1%E8%8C%B6%E8%8A%B1-510279"
+          ]
+        },
+        {
+          "id": "JQ1-010",
+          "questionId": "010",
+          "choice": "両候補",
+          "reason": "Lv2適合寄り（建具名を文章で知る前提）、方向適合。おうきょ＝鴨緑江の稀なオウと住居のキョを重ねるだけでは具体的な誤読経路が弱い、かもおり＝鴨が居るという字面からは想像できるが、文の連用形をそのまま建具名のように取る根拠が弱い。正答のみ既知の名詞に見えやすい組。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%B4%A8%E5%B1%85-466903"
+          ]
+        },
+        {
+          "id": "JQ1-011",
+          "questionId": "011",
+          "choice": "ちゃぜん",
+          "reason": "Lv2適合寄り（茶道具の語を知っている前提で筅の字形を読む）、方向適合。ちゃぜん＝茶膳は茶に関わっていても膳と筅は形が離れ、文脈提示なしで膳に引かれる説明は弱い、ちゃさき＝竹冠の下の先を直接訓で読む視覚的な推測は成立するが、竹の先で点てる説明は読み手がその用途を知る前提。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E8%8C%B6%E7%AD%85-566780"
+          ]
+        },
+        {
+          "id": "JQ1-013",
+          "questionId": "013",
+          "choice": "こたち",
+          "reason": "Lv2適合（よく知る暖房器具を難字二字から認識）、方向適合。きょたつ＝炬の巨をキョとする字形類推は成立し、炬火を知る必要はない、こたち＝達に見えるという経路はあるが友達はダチで、そこから清音のタチに戻す説明は飛躍。「私達」の達（たち）などと分けて根拠を整理する余地。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E7%82%AC%E7%87%B5-502145"
+          ]
+        },
+        {
+          "id": "JQ1-016",
+          "questionId": "016",
+          "choice": "萩の根拠",
+          "reason": "Lv2適合（聞き覚えのある菓子と御・萩の表記）、方向適合。ごはぎ＝御飯のゴによる自然な接頭辞の取り違え、おしゅう＝萩に含まれる秋をシュウと読む字形推測は成立するが、秋は萩の右側全体でなく草冠の下に置かれる。字形の根拠を修正する必要がある。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%BE%A1%E8%90%A9-453882"
+          ]
+        },
+        {
+          "id": "JQ1-020",
+          "questionId": "020",
+          "choice": "ぎょうぎゃ",
+          "reason": "Lv2適合（巡歴の文章語と二字の慣用の読み）、方向適合。ぎょうきゃく＝修行・行列のギョウを当てる初見音読み、こうきゃく＝行進等のコウを当てる別の初見音読み、ぎょうぎゃ＝修行はギョウの根拠になるが、脚のギャは正解語の読みを部分的に知るという未提示条件に依存する。3件目は他の二つより独立した誤読経路が弱い。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E8%A1%8C%E8%84%9A-29064"
+          ]
+        },
+        {
+          "id": "JQ1-030",
+          "questionId": "030",
+          "choice": "きゅうず",
+          "reason": "Lv2適合（急須全体は身近でも須の読みが特定しにくい）、方向適合。きゅうしゅ＝須弥山のシュという実在の読みを当てる経路はあるが典拠語は難しい、きゅうず＝音を曖昧に記憶していれば選び得るものの、和語の雨戸の連濁例だけでは「急須」の須を濁らせる誘因として弱い。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%80%A5%E9%A0%88-52096"
+          ]
+        },
+        {
+          "id": "JQ1-040",
+          "questionId": "040",
+          "choice": "弥生の根拠",
+          "reason": "Lv2下限寄り（弥生時代で語全体が既知で、生をよいと単字で読む問題ではない）、方向適合（いやおいは候補外）。やせい＝初字をヤと覚えて生をセイとする初見推測はあり得るが、根拠の弥栄は一般的ないやさかと区別してやさかの用法を示す必要がある、みせい＝弥勒のミと生のセイを採る推測は可能でも既知の語全体に対して機械的に見えやすい。難度根拠の分節と用例を修正したい。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%BC%A5%E7%94%9F-144393"
+          ],
+          "relatedAuditPaths": [
+            "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_correctness_auditor.json"
+          ]
+        },
+        {
+          "id": "JQ1-043",
+          "questionId": "043",
+          "choice": "てばず",
+          "reason": "Lv2適合（段取りの語と筈の難字）、方向適合。しゅはず＝類義の手段からシュに引かれる経路があるが混合した語形は弱め、てばず＝手放しにならう説明は、筈のハズにすでに濁音のズがあり連濁を抑える点を捉えない。過剰な連濁として実際に選び得る根拠か別途確認が必要。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%89%8B%E7%AD%88-576623"
+          ]
+        },
+        {
+          "id": "JQ1-045",
+          "questionId": "045",
+          "choice": "こんきも",
+          "reason": "Lv2適合（思惑を述べる文章語で胆が難所）、方向適合。こんだん＝胆の旦が旦那と共通する具体的な字形誤読、こんきも＝胆のキモ自体は成立するが、魂のコンと内心のキモを混ぜるだけでは実際の初見読みとして弱く、提示表記からキモを選ぶ誘因が足りない。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%AD%82%E8%83%86-506333"
+          ]
+        },
+        {
+          "id": "JQ1-050",
+          "questionId": "050",
+          "choice": "ししょう・いちせい",
+          "reason": "Lv2上限寄り（市井全体は文章語で接触に差がある）、方向適合。しい＝市のシと井戸のイをそのまま読む初見誤読、ししょう＝井の呉音ショウ自体は根拠になるが中学生がその音を取り出す実際の手がかりが示されていない、いちせい＝市を市場のイチと見る解釈は分かるが、さらに井を油井のセイにする必然性が薄い。後二者が字音の組替えに寄る。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%B8%82%E4%BA%95-519822"
+          ]
+        }
+      ],
+      "revisionAssignment": {
+        "role": "kanji_creator",
+        "path": "/root/creator_lv2_written_001_r2",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "taskRevision": 2,
+        "forkTurns": "none",
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
       }
     },
     {
