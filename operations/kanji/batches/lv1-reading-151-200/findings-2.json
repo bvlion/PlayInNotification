@@ -1,0 +1,395 @@
+{
+  "revision": 2,
+  "snapshotSha256": "81c7203552d2b85f36c56d001162b654805827731d8da20f128dfec4fc018262",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ2-156",
+      "questionId": "156",
+      "choice": "粗筋",
+      "reason": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-158",
+      "questionId": "158",
+      "choice": "根拠の「偽りは言偏」",
+      "reason": "根拠中の「偽りは言偏」は誤り。偽は人偏。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-161",
+      "questionId": "161",
+      "choice": "心覚え",
+      "reason": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-175",
+      "questionId": "175",
+      "choice": "細雪",
+      "reason": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-190",
+      "questionId": "190",
+      "choice": "湯葉",
+      "reason": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-193",
+      "questionId": "193",
+      "choice": "曇天",
+      "reason": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-160",
+      "questionId": "160",
+      "choice": "息継ぎ・息切れ",
+      "reason": "「いきぬき」に表示かな「ぎ」「れ」が対応せず両誤答を消去できる。",
+      "status": "open",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-164",
+      "questionId": "164",
+      "choice": "大騒ぎ・大急ぎ",
+      "reason": "「おおあわて」に末尾「ぎ」が対応せず両誤答を消去できる。",
+      "status": "open",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-178",
+      "questionId": "178",
+      "choice": "叫ぶ・喚く",
+      "reason": "「さわぐ」に末尾「ぶ」「く」が対応せず両誤答を消去できる。",
+      "status": "open",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FORMAT2-185",
+      "questionId": "185",
+      "choice": "年越し・年の瀬",
+      "reason": "としあけの「け」に対し「し」「の」が対応せず両誤答を消去できる。",
+      "status": "open",
+      "sourceRole": "manager",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "auditResolution": "形式担当の版2結果は字種配置での手掛かりを対象とした。日本語品質と管理役による表示かなの照合で4問の要修正を追加。",
+  "previousFindings": [
+    {
+      "id": "JQ1-151-QUALITY",
+      "questionId": "151",
+      "choice": "蒲公英・金木犀",
+      "reason": "花名は身近でも三字熟字訓は負荷が高く、候補との共通点が三字の植物にとどまる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/向日葵-612435#w-612435",
+        "https://kotobank.jp/word/蒲公英-564750#w-564750",
+        "https://kotobank.jp/word/金木犀-481842#w-481842"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-152-QUALITY",
+      "questionId": "152",
+      "choice": "福寿草",
+      "reason": "読み全体と三字が対応しづらい。彼岸花とは花が共通するが福寿草は同類の花にとどまる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/紫陽花-424488#w-424488",
+        "https://kotobank.jp/word/福寿草-617313#w-617313"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-153-QUALITY",
+      "questionId": "153",
+      "choice": "谷・麓",
+      "reason": "峠の字の意味は推測でき、峰とは山偏。谷と麓は地形の分類だけが近い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/谷-93905#w-561917",
+        "https://kotobank.jp/word/麓-125786#w-620418"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-154-QUALITY",
+      "questionId": "154",
+      "choice": "磯",
+      "reason": "渚と訓の結び付きが弱い。浜は三水を共有し、磯は海辺という接点だけ。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/渚-530230#w-588307",
+        "https://kotobank.jp/word/磯-432684#w-432684"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-155-QUALITY",
+      "questionId": "155",
+      "choice": "湾口・河口",
+      "reason": "入り江ならいりが見え、両候補にはいり・えに対応する部分がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/入江-436375#w-1881929",
+        "https://kotobank.jp/word/湾口-666013#w-666013",
+        "https://kotobank.jp/word/河口-461383#w-461383"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-156-QUALITY",
+      "questionId": "156",
+      "choice": "柔道・空手",
+      "reason": "武道の二字語というだけで、提示すもうから両候補を選ぶ手掛かりに乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/柔道-77257#w-527349",
+        "https://kotobank.jp/word/空手-47195#w-467539"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-158-QUALITY",
+      "questionId": "158",
+      "choice": "違い",
+      "reason": "偽りとは言偏・四拍・末尾が共通。違いは送り仮名と読みの長さが違う。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/違い-559087#w-565219"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-161-QUALITY",
+      "questionId": "161",
+      "choice": "不親切・無愛想",
+      "reason": "どちらの候補にもいじ・わるを割り当てる字がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/不親切-618431#w-618431",
+        "https://kotobank.jp/word/無愛想-615023#w-615023"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-162-QUALITY",
+      "questionId": "162",
+      "choice": "茶室",
+      "reason": "広間・客間は間・まが競合。茶室は部屋の分類だけが共通。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/茶室-96699#w-566774"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-163-QUALITY",
+      "questionId": "163",
+      "choice": "窓辺・軒下",
+      "reason": "正答の縁の読みは定着に差。候補にえん・がわの字やまとまった音がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/窓辺-635278#w-635278",
+        "https://kotobank.jp/word/軒下-596715#w-596715"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-165-QUALITY",
+      "questionId": "165",
+      "choice": "無造作",
+      "reason": "大袈裟とは大が共通するが表記に負荷。無造作に音の手掛かりが乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/無造作-641846#w-641846"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-166-QUALITY",
+      "questionId": "166",
+      "choice": "群衆",
+      "reason": "多数は多い・おおいの語が手掛かり。群衆は人が集まる意味だけが近い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/群衆-58355#w-487724"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-170-QUALITY",
+      "questionId": "170",
+      "choice": "天気図",
+      "reason": "雨模様とはもようが一致する。天気図は天気の主題だけが共通。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/天気図-102180#w-577705"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-173-QUALITY",
+      "questionId": "173",
+      "choice": "台詞・文句",
+      "reason": "関連語だがことばの音や文字に対応する具体的な手掛かりが乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/台詞-87790#w-549023",
+        "https://kotobank.jp/word/文句-647145#w-647145"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-174-QUALITY",
+      "questionId": "174",
+      "choice": "雑木",
+      "reason": "立木は二字が逆順で近音。雑木の木は正答の語頭にしか対応しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雑木-511212#w-551993"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-189-QUALITY",
+      "questionId": "189",
+      "choice": "朝焼け",
+      "reason": "夕焼けは夕とゆうを共有。朝焼けは同字・まとまった共通音なし。正答の接点も少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/朝焼け-25121#w-424267"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-191-QUALITY",
+      "questionId": "191",
+      "choice": "料金・旅費",
+      "reason": "運賃は交通表示で聞くが両候補にうん・ちんの具体的な手掛かりがない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/料金-659173#w-659173",
+        "https://kotobank.jp/word/旅費-659772#w-659772"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-196-QUALITY",
+      "questionId": "196",
+      "choice": "大寒",
+      "reason": "夏至は至とし・じが近い。大寒は季節の分類のみ。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/大寒-90926#w-556627"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-198-QUALITY",
+      "questionId": "198",
+      "choice": "汗",
+      "reason": "雫の字を想起しにくく、汗とは水分の意味しか共通しない。露は雨冠を共有。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雫-1744884#w-1988867",
+        "https://kotobank.jp/word/汗-25641#w-424972"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-199-QUALITY",
+      "questionId": "199",
+      "choice": "落葉",
+      "reason": "落葉はらくようでも成立する。入口では落ち葉の送り仮名が手掛かり。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/落葉-147049#w-1901911"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-200-QUALITY",
+      "questionId": "200",
+      "choice": "日の出",
+      "reason": "朝焼けはけと朝の情景が共通。日の出に当てられる字や音のまとまりがない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日の出-120581#w-612067"
+      ],
+      "status": "resolved_in_revision_2",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "C1-176-EVIDENCE",
+      "questionId": "176",
+      "choice": "木の実・木の芽",
+      "reason": "このみ・このめの読みもある。『木の音を読み分ける』を限定し、全体の読みを照合する理由に修正。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/木の実-475289#w-503628",
+        "https://kotobank.jp/word/木の芽-475294#w-503634"
+      ],
+      "sourceRole": "kanji_correctness_auditor",
+      "status": "resolved_in_revision_2"
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "159",
+      "reason": "描写で触れやすいが一際の漢字表記と際／きわの負荷がある。"
+    },
+    {
+      "questionId": "167",
+      "reason": "向き／むきが共通。入口の根拠が物の面の意味に偏り公表上の意味と違う。"
+    },
+    {
+      "questionId": "173",
+      "reason": "出来／できは三択で一致するが出来高・出来物は入口として距離がある。"
+    },
+    {
+      "questionId": "188",
+      "reason": "水面・海面との競合は強い。湖の水面の景色と湖面／こめんの語全体への接触は別に見る余地。"
+    }
+  ]
+}
