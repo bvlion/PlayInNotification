@@ -1,0 +1,357 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "b49af00cf5f05afd891e84cf1a7a02436bc660cd46abe848cc0f440f7787ac81",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 142,
+    "wrongChoicePairs": 134
+  },
+  "summary": "適合30、許容境界12、本人精査2、要修正6。正答だけにかなが見える2件と説明の精度4件。",
+  "notes": "251の誤答／261の正答に紫陽花が再登場。用例・出典本文の独立辞書照合は正誤担当の範囲。",
+  "inputVerification": "固定データの照合とスナップショットの再計算が一致。全50行を受領してSHAを照合。",
+  "findings": [
+    {
+      "id": "JQ1-256",
+      "questionId": "256",
+      "choice": "正答だけが示す末尾え",
+      "reason": "夕景・夕闇・夕影は夕と意味が競うが、語末「え」が見えるのは夕映えだけで、読みの末尾を照合すると選べる。夕闇は暮れ方の薄暗がりをいう。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%A4%95%E6%98%A0%E3%81%88-651087",
+        "https://kotobank.jp/word/%E5%A4%95%E6%99%AF-547098",
+        "https://kotobank.jp/word/%E5%A4%95%E9%97%87-651247",
+        "https://kotobank.jp/word/%E5%A4%95%E5%BD%B1-650406"
+      ]
+    },
+    {
+      "id": "JQ1-269",
+      "questionId": "269",
+      "choice": "縁側の音訓根拠",
+      "reason": "家の部位として廊下・戸口・窓辺は二字の意味で競う。難度の入口はあるが、根拠の「訓で選ぶ」は不正確。縁の「えん」は音、側の「がわ」は訓の連濁形。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B8%81%E5%81%B4-447425",
+        "https://kotobank.jp/word/%E5%BB%8A%E4%B8%8B-152373",
+        "https://kotobank.jp/word/%E6%88%B8%E5%8F%A3-500292",
+        "https://kotobank.jp/word/%E7%AA%93%E8%BE%BA-635278"
+      ]
+    },
+    {
+      "id": "JQ1-280",
+      "questionId": "280",
+      "choice": "滅びるの語義",
+      "reason": "錆びるは自転車などで想像でき、黴びる・滅びるも見える「びる」を共有する。滅びるは国や生物の種などが存続しなくなることで、「衰える」だけでは語義を満たさない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%8C%86%E3%81%B3%E3%82%8B-511721",
+        "https://kotobank.jp/word/%E9%BB%B4%E3%81%B3%E3%82%8B-465689",
+        "https://kotobank.jp/word/%E6%BB%85%E3%81%B3%E3%82%8B-631851"
+      ]
+    },
+    {
+      "id": "JQ1-282",
+      "questionId": "282",
+      "choice": "泡の語義",
+      "reason": "水のしずくは身近。露・汗は水滴や液滴として競い、泡も液体に関係する一字。泡は液体などに包まれた気体で、「小さな丸い粒」だけでは雫との語義差が伝わらない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%9B%AB-1744884",
+        "https://kotobank.jp/word/%E9%9C%B2-99520",
+        "https://kotobank.jp/word/%E6%B1%97-25641",
+        "https://kotobank.jp/word/%E6%B3%A1-426463"
+      ]
+    },
+    {
+      "id": "JQ1-299",
+      "questionId": "299",
+      "choice": "合羽の連濁",
+      "reason": "雨の日の道具で入りやすい。雨具・雨傘は雨と「あま」、合羽は末尾二字を共有する。読みの末尾は「あまがっぱ」の「がっぱ」で、根拠の「かっぱ」をそのまま共有する説明には連濁の訂正が必要。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%9B%A8%E5%90%88%E7%BE%BD-1264045",
+        "https://kotobank.jp/word/%E9%9B%A8%E5%85%B7-426931",
+        "https://kotobank.jp/word/%E5%90%88%E7%BE%BD-45344",
+        "https://kotobank.jp/word/%E9%9B%A8%E5%82%98-426898"
+      ]
+    },
+    {
+      "id": "JQ1-300",
+      "questionId": "300",
+      "choice": "正答だけが示すかい",
+      "reason": "学校で使う語で、細い・細長いは細と末尾「い」を共有する。ただし細かいだけに「かい」が露出し、「こま」の表記を知らなくても仮名の部分一致で選びやすい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B4%B0%E3%81%8B%E3%81%84-504328",
+        "https://kotobank.jp/word/%E7%B4%B0%E3%81%84-504306",
+        "https://kotobank.jp/word/%E7%B4%B0%E9%95%B7%E3%81%84-630285"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "251",
+      "judgment": "許容境界",
+      "rationale": "花名は易しい入口。蒲公英は黄色い花の三字熟字訓として強く、鳳仙花・紫陽花も三字花名で競う。紫陽花は261の正答でもあり、出題順や正答表示によって再認の手掛かりになる。"
+    },
+    {
+      "questionId": "252",
+      "judgment": "適合",
+      "rationale": "「峠を越える」が入口。峰・崖・岬は地形の一字で山を含み、字形や訓が競う。上下を含む峠の字形は語義に沿う手掛かり。"
+    },
+    {
+      "questionId": "253",
+      "judgment": "適合",
+      "rationale": "身近な「いじわる」に悪意は意・悪、悪口・悪知恵は悪と「わる」を共有。悪の位置と残りの読みで選べる。"
+    },
+    {
+      "questionId": "254",
+      "judgment": "許容境界",
+      "rationale": "野外活動の入口は平易。沢登り・岩登りは同じ「登り」で自然に競うが、山の一字と「やま」の対応だけで選びやすい。"
+    },
+    {
+      "questionId": "255",
+      "judgment": "適合",
+      "rationale": "競技名「すもう」は身近で、相撲の二字全体を想起する。柔道は組み合う競技、剣道・拳闘は武道・格闘競技の二字語として競う。"
+    },
+    {
+      "questionId": "256",
+      "judgment": "要修正",
+      "rationale": "夕景・夕闇・夕影は夕と意味が競うが、語末「え」が見えるのは夕映えだけで、読みの末尾を照合すると選べる。夕闇は暮れ方の薄暗がりをいう。"
+    },
+    {
+      "questionId": "257",
+      "judgment": "適合",
+      "rationale": "読書の「あらすじ」が入口。大筋は末尾の「すじ」と要旨、筋道は筋と展開、筋書は筋と物語の大枠で競う。"
+    },
+    {
+      "questionId": "258",
+      "judgment": "適合",
+      "rationale": "表情の語として入りやすい。微笑みは「えみ」を内包し、睨みも顔の表情で、見える末尾「み」は全選択肢で一致する。"
+    },
+    {
+      "questionId": "259",
+      "judgment": "許容境界",
+      "rationale": "入江は地図で想像できる。河口・湾口・海峡は二字の水域語として競うが、音は離れ湾口は専門寄り。河口は海や湖などへの流出口、海峡は陸地に挟まれた幅の狭い海域。"
+    },
+    {
+      "questionId": "260",
+      "judgment": "適合",
+      "rationale": "会話の「だいじょうぶ」が入口。大事は冒頭の音と大、無事は安全や安否、丈夫は末尾二字と読みを共有して競う。"
+    },
+    {
+      "questionId": "261",
+      "judgment": "許容境界",
+      "rationale": "梅雨の花名として身近で、花菖蒲・金木犀・彼岸花はいずれも自然な三字花名。251で紫陽花を誤答として見るため、出題順や正答表示によって再認の手掛かりになる。"
+    },
+    {
+      "questionId": "262",
+      "judgment": "適合",
+      "rationale": "身近な明暗の語。薄黒いは「うすぐ」、仄暗いは「ぐらい」が一致し、全選択肢に「い」が見える。語の前後を合わせて選ぶ必要がある。"
+    },
+    {
+      "questionId": "263",
+      "judgment": "許容境界",
+      "rationale": "毎日は「にち」、終日は一日じゅうという語義、二日は漢数字＋日で競う。「いち」に当たる一が明瞭で、先頭だけで選びやすい。"
+    },
+    {
+      "questionId": "264",
+      "judgment": "適合",
+      "rationale": "雷は身近な気象の一字語。嵐は荒天の一字、雹・霰は同じ雨冠を持ち、輪郭と意味が競う。"
+    },
+    {
+      "questionId": "265",
+      "judgment": "許容境界",
+      "rationale": "学校・家庭の「いる場所」が入口。居所・居間は居と「い」、寝床は場所の意味で競うが、三字の構成は居場所だけで寝床との音の競合は弱い。"
+    },
+    {
+      "questionId": "266",
+      "judgment": "適合",
+      "rationale": "家や教室の生活語。後片付けは表記と音の全体を含んで見える「け」も共有し、後始末は後処理の場面で競う。"
+    },
+    {
+      "questionId": "267",
+      "judgment": "適合",
+      "rationale": "雪の天気は身近。大雨は「おお」と大、豪雪は大量の雪と雪、吹雪は降雪の現象と雪を共有する。"
+    },
+    {
+      "questionId": "268",
+      "judgment": "適合",
+      "rationale": "人の様子を表す生活語。優しい・寂しいとも見える末尾「しい」が一致し、大人しいの「おとな」を対応させる必要がある。"
+    },
+    {
+      "questionId": "269",
+      "judgment": "要修正",
+      "rationale": "家の部位として廊下・戸口・窓辺は二字の意味で競う。難度の入口はあるが、根拠の「訓で選ぶ」は不正確。縁の「えん」は音、側の「がわ」は訓の連濁形。"
+    },
+    {
+      "questionId": "270",
+      "judgment": "許容境界",
+      "rationale": "食卓の「かつおぶし」が入口。鯖節・生節は節と「ぶし」、煮干しはだしの用途と末尾の「し」が競う。生節の説明には軽い焙乾など鰹節との差が欲しい。"
+    },
+    {
+      "questionId": "271",
+      "judgment": "許容境界",
+      "rationale": "かかしは身近だが案山子は三字全体の記憶を要する。鳴子は鳥獣を追う働きと子、風見鶏は屋外の作り物と三字、張子は人や動物の模型と子で競う。"
+    },
+    {
+      "questionId": "272",
+      "judgment": "適合",
+      "rationale": "短い副詞として児童にも通じる。既に・特に・先には同じ一字＋「に」で、仮名からは選べず前部の読みが必要。"
+    },
+    {
+      "questionId": "273",
+      "judgment": "許容境界",
+      "rationale": "気持ちを表す身近な構成。男心・親心・下心は同じ心と「ごころ」で競うが、女と「おんな」の一字対応が強い。"
+    },
+    {
+      "questionId": "274",
+      "judgment": "適合",
+      "rationale": "郵便の場面で語義が伝わる。小箱・小袋は小と「こ」と包装の用途、荷物は運ぶ物という上位概念で競う。"
+    },
+    {
+      "questionId": "275",
+      "judgment": "適合",
+      "rationale": "波打ち際の語から入れる。磯・浜・岸はどれも一字の水辺で語義だけでは絞り切れず、渚の表記と訓の対応が残る。"
+    },
+    {
+      "questionId": "276",
+      "judgment": "適合",
+      "rationale": "学校生活でも使う語。心持ちは末尾の持ち・「もち」を、気分・気心は語頭の気・「き」を共有し、前後に競合がある。"
+    },
+    {
+      "questionId": "277",
+      "judgment": "適合",
+      "rationale": "地図や理科の語。竹林・山林は同じ「りん」が語末にきて、林間は語頭に移る。林の位置と残りの音で選べる。"
+    },
+    {
+      "questionId": "278",
+      "judgment": "適合",
+      "rationale": "手で回す場面が入口。根回し・早回しは回しと「まわし」、手配は手と「て」および事前準備の意味を共有する。"
+    },
+    {
+      "questionId": "279",
+      "judgment": "適合",
+      "rationale": "身近な「ことば」。言語は意味と言の字が近く、言伝・言霊は言と語頭の「こと」まで共有し、後半を対応させて選ぶ。"
+    },
+    {
+      "questionId": "280",
+      "judgment": "要修正",
+      "rationale": "錆びるは自転車などで想像でき、黴びる・滅びるも見える「びる」を共有する。滅びるは国や生物の種などが存続しなくなることで、「衰える」だけでは語義を満たさない。"
+    },
+    {
+      "questionId": "281",
+      "judgment": "適合",
+      "rationale": "年末の生活語。晦日は末尾二字と「みそか」、元日は近接する暦日、大掃除は三字の構成と語頭「おお」および年末の文脈が競う。"
+    },
+    {
+      "questionId": "282",
+      "judgment": "要修正",
+      "rationale": "水のしずくは身近。露・汗は水滴や液滴として競い、泡も液体に関係する一字。泡は液体などに包まれた気体で、「小さな丸い粒」だけでは雫との語義差が伝わらない。"
+    },
+    {
+      "questionId": "283",
+      "judgment": "許容境界",
+      "rationale": "力のある人は児童にも分かり、金持ち・物持ちは「持ち」が共通する。力と「ちから」の対応が明瞭。物持ちには所有物を大切にして長く使う用法もある。"
+    },
+    {
+      "questionId": "284",
+      "judgment": "許容境界",
+      "rationale": "晴天・雨天・荒天は二字の天気語で、天と「てん」を共有し良く競う。「曇り」の概念の易しさに比べ、出題する「どんてん」の音は児童にとって上限寄り。"
+    },
+    {
+      "questionId": "285",
+      "judgment": "適合",
+      "rationale": "布団をしまう所として入りやすい。物入れは「入れ」と見える「れ」を共有し、納戸・戸棚も収納用の場所・家具で競う。"
+    },
+    {
+      "questionId": "286",
+      "judgment": "適合",
+      "rationale": "会話の「せっかく」が入口。直角は「っかく」と角、折半は「せっ」と折、錯覚は先頭一拍違い。漢字表記は上限寄りだが競合は具体的。"
+    },
+    {
+      "questionId": "287",
+      "judgment": "適合",
+      "rationale": "季節と風は児童にも意味が通る。春風・潮風は「かぜ」と風、秋空は「あき」と秋を共有し、前後を合わせて選ぶ。"
+    },
+    {
+      "questionId": "288",
+      "judgment": "許容境界",
+      "rationale": "食卓の香辛料が入口。辛子は末尾二字を共有し、胡椒・山椒は語義の競合が中心。「とう」の付加と共に「からし」が「がらし」に連濁する点が根拠に必要。"
+    },
+    {
+      "questionId": "289",
+      "judgment": "適合",
+      "rationale": "隣の席で語義が通じる。傍は対象のすぐ近く、横は側方、脇は物の横やそばを表し、同じ一字の位置語として競う。"
+    },
+    {
+      "questionId": "290",
+      "judgment": "本人精査",
+      "rationale": "正月前後の語として入りやすい。年始・年末は年、夜明けは「明け」と見える「け」を共有する。「ねんあけ」を同じ語義の別読として扱えるか、年季明けの用法と区別して根拠を確認したい。"
+    },
+    {
+      "questionId": "291",
+      "judgment": "適合",
+      "rationale": "拭く道具が入口。布巾は用途、手洗いは手と「い」、手縫いはさらに「てぬ」と一致する。見える「い」だけでは決まらない。"
+    },
+    {
+      "questionId": "292",
+      "judgment": "適合",
+      "rationale": "地形の砂の盛り上がりで理解できる。砂浜・砂地は砂と語義領域、砂州はさらに「さ」が一致し、丘の音を含めた対応が必要。"
+    },
+    {
+      "questionId": "293",
+      "judgment": "適合",
+      "rationale": "給食や食卓の語。豚汁・粕汁は汁を共有し、味噌煮は語頭の味噌と「みそ」を共有する。材料名と調理形態の両方で選ぶ。"
+    },
+    {
+      "questionId": "294",
+      "judgment": "適合",
+      "rationale": "夜の時刻は生活語。夜中は末尾の二字と読み、真昼は先頭の真と「ま」、夜半は意味と夜でそれぞれ競う。"
+    },
+    {
+      "questionId": "295",
+      "judgment": "適合",
+      "rationale": "公園や物語の木々が入口。並木は木と群れ、樹林はまとまった木々、木陰は木と「こ」で競うため、木立の後半まで照合する。"
+    },
+    {
+      "questionId": "296",
+      "judgment": "適合",
+      "rationale": "学校生活の「ともだち」。友人・親友は友をそれぞれ異なる位置に持ち、仲間は友人関係の語として競う。友と後半の読みの両方が要る。"
+    },
+    {
+      "questionId": "297",
+      "judgment": "本人精査",
+      "rationale": "天ぷらは身近で、天丼は「天／てん」と料理の関係、串揚・揚物は調理法で競う。「串揚」は料理名として見かけるが、送り仮名のない表記を出典がどう扱うか確認したい。"
+    },
+    {
+      "questionId": "298",
+      "judgment": "適合",
+      "rationale": "秋の落ち葉が入口。枯葉は葉と見た目、落花は落と落下、紅葉は葉と季節で競い、二字を合わせて判断する必要がある。"
+    },
+    {
+      "questionId": "299",
+      "judgment": "要修正",
+      "rationale": "雨の日の道具で入りやすい。雨具・雨傘は雨と「あま」、合羽は末尾二字を共有する。読みの末尾は「あまがっぱ」の「がっぱ」で、根拠の「かっぱ」をそのまま共有する説明には連濁の訂正が必要。"
+    },
+    {
+      "questionId": "300",
+      "judgment": "要修正",
+      "rationale": "学校で使う語で、細い・細長いは細と末尾「い」を共有する。ただし細かいだけに「かい」が露出し、「こま」の表記を知らなくても仮名の部分一致で選びやすい。"
+    }
+  ],
+  "receivedAt": "2026-12-11T22:46:28.592399+00:00"
+}
