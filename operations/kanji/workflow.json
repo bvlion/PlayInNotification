@@ -669,10 +669,11 @@
         "requestedEffort": "high",
         "forkTurns": "none",
         "taskRevision": 4,
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "auditPath": "operations/kanji/batches/lv1-reading-051-100/audits/4/kanji_format_auditor.json"
       },
       {
         "role": "kanji_japanese_quality_auditor",
@@ -1115,7 +1116,44 @@
         "auditPath": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
       }
     ],
-    "currentAuditAssignments": []
+    "currentAuditAssignments": [
+      {
+        "role": "kanji_correctness_auditor",
+        "path": "/root/correct_101_r3",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "taskRevision": 3,
+        "forkTurns": "none",
+        "status": "started",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_format_auditor",
+        "path": null,
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "taskRevision": 3,
+        "forkTurns": "none",
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      },
+      {
+        "role": "kanji_japanese_quality_auditor",
+        "path": null,
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "taskRevision": 3,
+        "forkTurns": "none",
+        "status": "pending",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null
+      }
+    ]
   },
   "additionalBatches": [
     {
