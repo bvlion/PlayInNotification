@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "001〜100は独立監査完了・本人採否は後日。101〜150版3の日本語品質、151〜200版2修正、201〜250作成を継続する。",
+  "nextAction": "101〜150版3の品質、151〜200版2修正、Lv1読み→表記201〜250作成を進める。互いに重複の依存がないLv2表記→読み001〜050も並行作成。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1555,6 +1555,32 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "status": "restarted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
+    },
+    {
+      "batchId": "lv2-written-001-050",
+      "difficulty": 2,
+      "direction": "written_form_to_reading",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
