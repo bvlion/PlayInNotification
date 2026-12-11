@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版4の根拠訂正、201〜250版2の修正、Lv2両方向の独立監査を継続。",
+  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1172,7 +1172,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1188,15 +1188,15 @@
           "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-1.json"
         }
       ],
-      "revision": 3,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/3",
-      "snapshotSha256": "af6ae670ff09ffe0a17602d4ed3816cd289078fdaac04b8cea2955672bc75b40",
+      "revision": 4,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/4",
+      "snapshotSha256": "9e14a6d0bdab37845d96170f6a9b5ec9b0ccb69f15f117ebee2013abd9d7bc50",
       "userApproval": {
         "status": "pending",
-        "revision": 3,
+        "revision": 4,
         "record": null
       },
-      "nextAction": "出題データを維持したまま説明4件を版4で訂正し、固定版50問全体を独立再監査する。",
+      "nextAction": "版4は説明4件のみ訂正。独立3担当で全50問を再監査する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-3.json",
       "unresolvedFindings": [
         {
@@ -1204,7 +1204,7 @@
           "questionId": "152",
           "choice": "初霜・初氷の定義",
           "reason": "Lv1・方向適合。初霜・初氷は初＝はつと季節初めの現象が共通。「冬の朝」にまとめると秋に観測する初霜を含められず、初氷にも時間帯を要件として読ませる。候補ごとに定義を分けたい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
@@ -1213,7 +1213,7 @@
           "questionId": "184",
           "choice": "りみちの拍数",
           "reason": "Lv1・方向適合。帰り道・回り道は移動経路の自然な語で形も同じ。「五拍のりみち」は「りみち」を五拍と読める。全語が五拍で、共通の「りみち」は三拍。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
@@ -1222,7 +1222,7 @@
           "questionId": "196",
           "choice": "冬至の定義",
           "reason": "Lv1・方向適合。夏至は至＝し／じと暦の対、冬季は冬＝とうと三拍が共通。「昼が短くなる日」は冬至の区別が曖昧で、日本で昼の時間が一年で最も短い日とするのが正確。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         },
@@ -1231,7 +1231,7 @@
           "questionId": "198",
           "choice": "暗雲の定義",
           "reason": "Lv1・方向適合。暗雲・積雲は雲＝うんと二字四拍を共有する。暗雲を「雷雨前の暗い空」と説明すると、暗い雲という語義を外れ、雷雨の前に範囲を狭める。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
         }
@@ -1243,10 +1243,11 @@
         "requestedEffort": "high",
         "taskRevision": 4,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-4.json"
       },
       "auditAssignmentHistory": [
         {
@@ -1326,9 +1327,7 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
-        }
-      ],
-      "currentAuditAssignments": [
+        },
         {
           "role": "kanji_correctness_auditor",
           "path": "/root/correct_151_r3",
@@ -1367,6 +1366,44 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_151_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ],
       "revisionAssignmentHistory": [
