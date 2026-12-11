@@ -1196,7 +1196,7 @@
         "revision": 6,
         "record": null
       },
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版6の日本語品質は要修正0。正誤・形式を独立監査して本人精査事項を整理する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-5.json",
       "unresolvedFindings": [
         {
@@ -1491,12 +1491,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_151_r6",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -1508,10 +1508,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
