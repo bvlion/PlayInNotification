@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "151〜200版3の修正、201〜250版1の品質監査、Lv2両方向の作成案保存を並行する。",
+  "nextAction": "151〜200版3の独立再監査、201〜250版1の形式追補、Lv2表記→読みの固定、読み→表記の独立初回監査を進める。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1172,7 +1172,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1188,15 +1188,15 @@
           "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-1.json"
         }
       ],
-      "revision": 2,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/2",
-      "snapshotSha256": "81c7203552d2b85f36c56d001162b654805827731d8da20f128dfec4fc018262",
+      "revision": 3,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-151-200/revisions/3",
+      "snapshotSha256": "af6ae670ff09ffe0a17602d4ed3816cd289078fdaac04b8cea2955672bc75b40",
       "userApproval": {
         "status": "pending",
-        "revision": 2,
+        "revision": 3,
         "record": null
       },
-      "nextAction": "要修正10問を直して版3を固定し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-2.json",
       "unresolvedFindings": [
         {
@@ -1204,7 +1204,7 @@
           "questionId": "156",
           "choice": "粗筋",
           "reason": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1213,7 +1213,7 @@
           "questionId": "158",
           "choice": "根拠の「偽りは言偏」",
           "reason": "根拠中の「偽りは言偏」は誤り。偽は人偏。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1222,7 +1222,7 @@
           "questionId": "161",
           "choice": "心覚え",
           "reason": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1231,7 +1231,7 @@
           "questionId": "175",
           "choice": "細雪",
           "reason": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1240,7 +1240,7 @@
           "questionId": "190",
           "choice": "湯葉",
           "reason": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1249,7 +1249,7 @@
           "questionId": "193",
           "choice": "曇天",
           "reason": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1258,7 +1258,7 @@
           "questionId": "160",
           "choice": "息継ぎ・息切れ",
           "reason": "「いきぬき」に表示かな「ぎ」「れ」が対応せず両誤答を消去できる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "manager",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1267,7 +1267,7 @@
           "questionId": "164",
           "choice": "大騒ぎ・大急ぎ",
           "reason": "「おおあわて」に末尾「ぎ」が対応せず両誤答を消去できる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "manager",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1276,7 +1276,7 @@
           "questionId": "178",
           "choice": "叫ぶ・喚く",
           "reason": "「さわぐ」に末尾「ぶ」「く」が対応せず両誤答を消去できる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "manager",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         },
@@ -1285,7 +1285,7 @@
           "questionId": "185",
           "choice": "年越し・年の瀬",
           "reason": "としあけの「け」に対し「し」「の」が対応せず両誤答を消去できる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "manager",
           "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
         }
@@ -1297,10 +1297,11 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-151-200/creator-result-3.json"
       },
       "auditAssignmentHistory": [
         {
@@ -1341,9 +1342,7 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/1/kanji_japanese_quality_auditor.json"
-        }
-      ],
-      "currentAuditAssignments": [
+        },
         {
           "role": "kanji_correctness_auditor",
           "path": "/root/correct_151_r2",
@@ -1382,6 +1381,44 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_151_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_151_r3",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ],
       "revisionAssignmentHistory": [
@@ -1469,13 +1506,22 @@
           "requestedEffort": "high",
           "taskRevision": 1,
           "forkTurns": "none",
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "日本語品質監査を継続。211は表示かなだけで解けるため版2で修正する。"
+      "nextAction": "形式追補を受領し、指摘を統合して版2に修正する。",
+      "supplementalFormatAudit": {
+        "path": "/root/format_201_r1",
+        "requestedModel": "gpt-6-luna",
+        "requestedEffort": "high",
+        "taskRevision": 1,
+        "status": "started",
+        "scope": "表記パターンの見た目だけで解ける組と、他問との規則性から推測しやすい組を区別。"
+      }
     },
     {
       "batchId": "lv2-written-001-050",
@@ -1514,20 +1560,68 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv2_reading_001",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "completed",
           "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-reading-001-050/creator-result-1.json"
+        }
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv2-reading-001-050/revisions/1",
+      "snapshotSha256": "4e7f0eea439b55848a805324b498529fab4ac18c592039fc2262c3e6ea631ed6",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
-      ]
+      ],
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
     }
   ]
 }

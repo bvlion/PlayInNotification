@@ -1,0 +1,359 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "35afc6af2499e70318f75de2737582eb322f8a716fe671cb5fb804ed919356bf",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "summary": "適合26、許容境界11、本人精査3、要修正10。",
+  "inputVerification": "TSVと根拠の内容・SHA-256、スナップショットの再計算が一致。辞書掲載内容の検証は独立正誤担当の範囲。",
+  "patternObservation": "正答だけが両誤答と異なる字を共有する26組のうち、配置まで先頭と末尾に一致するものが19組。250は誤答同士の飲みと正答の呑みが対照。形式担当の追補で判定する。",
+  "findings": [
+    {
+      "id": "JQ1-205",
+      "questionId": "205",
+      "choice": "友人・親友",
+      "reason": "友人はともだちと音が重ならず親友は友の位置も異なる。両候補とも意味の近さに頼る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-208",
+      "questionId": "208",
+      "choice": "寝返り・寝起き",
+      "reason": "とくに寝起きは位置の異なるねのみ。寝が誤答の先頭に集中する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-213",
+      "questionId": "213",
+      "choice": "布地",
+      "reason": "布地はぬのじで共通する音がなく布団との関係も素材にとどまる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-219",
+      "questionId": "219",
+      "choice": "水溜まり",
+      "reason": "水溜まりは雨後の情景が重なるが共有は末尾のりのみ。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-220",
+      "questionId": "220",
+      "choice": "陰り・濁り",
+      "reason": "陰り・濁りとも共有する拍が末尾のりだけで実際の読みから選びにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-222",
+      "questionId": "222",
+      "choice": "動作",
+      "reason": "動作は意味が広く共有する拍は末尾のさのみ。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-224",
+      "questionId": "224",
+      "choice": "家々",
+      "reason": "家々は々以外の対応が乏しい。語自体は家が点在することを含意しない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-238",
+      "questionId": "238",
+      "choice": "風下の根拠",
+      "reason": "風下の「物が流れる側」は広すぎる。風が吹いていく側。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-243",
+      "questionId": "243",
+      "choice": "野原",
+      "reason": "野原は野の位置と読みが異なり、意味の近さに頼る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-245",
+      "questionId": "245",
+      "choice": "毛糸",
+      "reason": "毛糸は共通する拍がなく、毛の字と素材の連想が主なつながり。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "201",
+      "judgment": "適合",
+      "rationale": "足音とあし、足場とあしばが一致する。"
+    },
+    {
+      "questionId": "202",
+      "judgment": "許容境界",
+      "rationale": "遠道の使用は限られるが横道とともに道筋を表しみちが一致。"
+    },
+    {
+      "questionId": "203",
+      "judgment": "適合",
+      "rationale": "日照りとはひ、水差しとはざし／さしが対応。"
+    },
+    {
+      "questionId": "204",
+      "judgment": "適合",
+      "rationale": "固まり・始まりとまりを共有する学校生活の語。"
+    },
+    {
+      "questionId": "205",
+      "judgment": "要修正",
+      "rationale": "友人はともだちと音が重ならず親友は友の位置も異なる。両候補とも意味の近さに頼る。"
+    },
+    {
+      "questionId": "206",
+      "judgment": "適合",
+      "rationale": "生け垣といけ、押し花とばなを共有する具体語。"
+    },
+    {
+      "questionId": "207",
+      "judgment": "許容境界",
+      "rationale": "一人称はいちにんを共有するが一人旅は一人の表記のみ。"
+    },
+    {
+      "questionId": "208",
+      "judgment": "要修正",
+      "rationale": "とくに寝起きは位置の異なるねのみ。寝が誤答の先頭に集中する。"
+    },
+    {
+      "questionId": "209",
+      "judgment": "適合",
+      "rationale": "色違い・色使いといろ、末尾いを共有する。"
+    },
+    {
+      "questionId": "210",
+      "judgment": "適合",
+      "rationale": "取り皿とざら、受け口とうけを共有する具体語。"
+    },
+    {
+      "questionId": "211",
+      "judgment": "適合",
+      "rationale": "姿を想像しやすく立ち姿・晴れ姿ともすがたを共有する。"
+    },
+    {
+      "questionId": "212",
+      "judgment": "許容境界",
+      "rationale": "大座敷のなじみは薄いが大部屋とともに大きな室内とおおを共有する。"
+    },
+    {
+      "questionId": "213",
+      "judgment": "要修正",
+      "rationale": "布地はぬのじで共通する音がなく布団との関係も素材にとどまる。"
+    },
+    {
+      "questionId": "214",
+      "judgment": "本人精査",
+      "rationale": "うなは一般的な海の読みから導きにくいが、草原・野原とははら／ばらで比較できる。"
+    },
+    {
+      "questionId": "215",
+      "judgment": "許容境界",
+      "rationale": "河岸の接触は少なめ。河川とともに河・かを共有。"
+    },
+    {
+      "questionId": "216",
+      "judgment": "適合",
+      "rationale": "欲張る・威張ると張る・ばるを共有する。"
+    },
+    {
+      "questionId": "217",
+      "judgment": "許容境界",
+      "rationale": "経済の意味がやや抽象的。元気・天気と気・きを共有し三拍が共通。"
+    },
+    {
+      "questionId": "218",
+      "judgment": "適合",
+      "rationale": "豆粒・飯粒と粒・つぶを共有し豆粒とはめつぶまで一致。"
+    },
+    {
+      "questionId": "219",
+      "judgment": "要修正",
+      "rationale": "水溜まりは雨後の情景が重なるが共有は末尾のりのみ。"
+    },
+    {
+      "questionId": "220",
+      "judgment": "要修正",
+      "rationale": "陰り・濁りとも共有する拍が末尾のりだけで実際の読みから選びにくい。"
+    },
+    {
+      "questionId": "221",
+      "judgment": "適合",
+      "rationale": "正午としょう、新月と月・がつ／げつを比較できる。"
+    },
+    {
+      "questionId": "222",
+      "judgment": "要修正",
+      "rationale": "動作は意味が広く共有する拍は末尾のさのみ。"
+    },
+    {
+      "questionId": "223",
+      "judgment": "適合",
+      "rationale": "芝居・芝地と芝・しばを同位置に共有し三拍が共通。"
+    },
+    {
+      "questionId": "224",
+      "judgment": "要修正",
+      "rationale": "家々は々以外の対応が乏しい。語自体は家が点在することを含意しない。"
+    },
+    {
+      "questionId": "225",
+      "judgment": "許容境界",
+      "rationale": "森林・山林とはりんが一致。竹藪は中身が具体的に近いが読みは異なり藪の字が難しい。"
+    },
+    {
+      "questionId": "226",
+      "judgment": "適合",
+      "rationale": "飛び火ととび、踏み石といしを共有する具体語。"
+    },
+    {
+      "questionId": "227",
+      "judgment": "適合",
+      "rationale": "雷雨と雨・う、大雨と雨と激しい降雨の語義が対応。"
+    },
+    {
+      "questionId": "228",
+      "judgment": "適合",
+      "rationale": "夕暮れとぐれ、日照りと日・ひを共有する。"
+    },
+    {
+      "questionId": "229",
+      "judgment": "適合",
+      "rationale": "朝焼けとやけ、夕映えとゆうと夕方の光の場面を共有。"
+    },
+    {
+      "questionId": "230",
+      "judgment": "適合",
+      "rationale": "元旦とがん、祝日とじつを共有する。"
+    },
+    {
+      "questionId": "231",
+      "judgment": "適合",
+      "rationale": "春風とはる、小雨とさめを共有する。"
+    },
+    {
+      "questionId": "232",
+      "judgment": "許容境界",
+      "rationale": "使用場面は夜空や夕日に比べ限られる。ぞらとゆうをそれぞれ共有。"
+    },
+    {
+      "questionId": "233",
+      "judgment": "適合",
+      "rationale": "雨雲とぐも、雪空とゆきを共有する具体語。"
+    },
+    {
+      "questionId": "234",
+      "judgment": "許容境界",
+      "rationale": "情景は身近。新芽としん、緑色と緑・りょくが対応。"
+    },
+    {
+      "questionId": "235",
+      "judgment": "適合",
+      "rationale": "真夏とま、冬場と位置の異なるふゆを共有する。"
+    },
+    {
+      "questionId": "236",
+      "judgment": "適合",
+      "rationale": "山坂とやま、近道とみちを共有する。"
+    },
+    {
+      "questionId": "237",
+      "judgment": "適合",
+      "rationale": "谷間とたに、小川とがわを共有する具体語。"
+    },
+    {
+      "questionId": "238",
+      "judgment": "要修正",
+      "rationale": "風下の「物が流れる側」は広すぎる。風が吹いていく側。"
+    },
+    {
+      "questionId": "239",
+      "judgment": "適合",
+      "rationale": "湿地と地・ち、泥沼と位置の異なる沼・ぬまを共有。"
+    },
+    {
+      "questionId": "240",
+      "judgment": "適合",
+      "rationale": "水面とめん、海岸とかいを共有する。"
+    },
+    {
+      "questionId": "241",
+      "judgment": "適合",
+      "rationale": "砂場とすな、浜辺と位置の異なるはまを共有する。"
+    },
+    {
+      "questionId": "242",
+      "judgment": "適合",
+      "rationale": "岩場といわ、山肌と位置の異なるやまを共有。山肌は山の表面全般。"
+    },
+    {
+      "questionId": "243",
+      "judgment": "要修正",
+      "rationale": "野原は野の位置と読みが異なり、意味の近さに頼る。"
+    },
+    {
+      "questionId": "244",
+      "judgment": "許容境界",
+      "rationale": "稲作といな、麦穂とほを共有。麦穂は麦の穂に比べ接点が限られる。"
+    },
+    {
+      "questionId": "245",
+      "judgment": "要修正",
+      "rationale": "毛糸は共通する拍がなく、毛の字と素材の連想が主なつながり。"
+    },
+    {
+      "questionId": "246",
+      "judgment": "本人精査",
+      "rationale": "ごはんは日常語だが御を読みに結び付ける負荷がある。誤答3件とも飯・はんを共有。"
+    },
+    {
+      "questionId": "247",
+      "judgment": "本人精査",
+      "rationale": "こしょうは身近だが胡椒の漢字表記の接点が限られる。胡麻と胡・こ／ご、山椒と椒・しょうを共有。"
+    },
+    {
+      "questionId": "248",
+      "judgment": "適合",
+      "rationale": "路上とろじまで共通。小路は細道とじが共通。"
+    },
+    {
+      "questionId": "249",
+      "judgment": "許容境界",
+      "rationale": "夕闇・宵闇は物語寄り。暗闇・宵闇と闇・やみを共有する。"
+    },
+    {
+      "questionId": "250",
+      "judgment": "許容境界",
+      "rationale": "水飲み・茶飲みとのみを共有するが、正答だけ呑みで表記に手掛かりができる。"
+    }
+  ],
+  "receivedAt": "2026-12-11T06:19:28.131987+00:00"
+}
