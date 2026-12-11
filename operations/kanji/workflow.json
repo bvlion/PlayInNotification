@@ -1196,7 +1196,7 @@
         "revision": 6,
         "record": null
       },
-      "nextAction": "版6の日本語品質は要修正0。正誤・形式を独立監査して本人精査事項を整理する。",
+      "nextAction": "形式と日本語品質を記録。正誤の独立結果を受領後に全50問の本人精査事項を整理する。",
       "findingsPath": "operations/kanji/batches/lv1-reading-151-200/findings-5.json",
       "unresolvedFindings": [
         {
@@ -1496,10 +1496,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -1975,7 +1976,7 @@
           "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "要修正14問の版2作成を指定モデルで再起動する。",
+      "nextAction": "要修正14問の版2作成を指定モデルで再開。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2168,12 +2169,12 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": null,
+        "path": "/root/creator_lv2_written_001_r2_resume",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 2,
         "forkTurns": "none",
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null
@@ -2270,18 +2271,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_lv2_reading_001_r1_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "正誤・形式の結果を引き継ぎ、全50問の日本語品質を独立再起動する。",
+      "nextAction": "全50問の日本語品質の独立監査を指定モデルで再開。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
