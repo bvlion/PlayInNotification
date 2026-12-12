@@ -1,0 +1,1445 @@
+{
+  "revision": 2,
+  "batchId": "lv3-reading-001-050",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "固定素材を参照してLv3の方向と語を再選定。候補の表記・読みを辞書で照合し、Lv1・Lv2の素材との正答表記・読みの重複を除いた。独立監査未実施。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "杜撰",
+        "reading": "ずさん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9D%9C%E6%92%B0-541610"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "珠算",
+          "reading": "しゅざん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8F%A0%E7%AE%97-528476"
+        },
+        {
+          "writtenForm": "試算",
+          "reading": "しさん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A9%A6%E7%AE%97-518916"
+        },
+        {
+          "writtenForm": "図鑑",
+          "reading": "ずかん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9B%B3%E9%91%91-540922"
+        }
+      ],
+      "difficultyFit": "調べ方や仕事がいい加減だと評する文章で聞く語で、「ずさん」から普段見慣れない「杜撰」の二字を選ぶには、熟語としての字面を知っている必要がある。",
+      "directionAndCandidateRationale": "珠算は冒頭のしゅ／ずと末尾のざん／さんが近く、試算はさんが一致して冒頭だけが異なる。図鑑はずとんが一致し、いずれも漢字二字で母音の並びが近い。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "咎める",
+        "reading": "とがめる",
+        "sourceUrl": "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "諫める",
+          "reading": "いさめる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844"
+        },
+        {
+          "writtenForm": "窘める",
+          "reading": "たしなめる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403"
+        },
+        {
+          "writtenForm": "戒める",
+          "reading": "いましめる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841"
+        }
+      ],
+      "difficultyFit": "小説や随筆の会話・人物描写で聞く動詞で、「とがめる」の漢字を、同じく人の行為を注意する意味の漢字から区別する。",
+      "directionAndCandidateRationale": "諫める・窘める・戒めるはそれぞれ悪い行いへの忠告、たしなめ、抑制を表し、同じ「める」で終わる。意味と見える送り仮名がともに近いため、前半の訓を見分ける必要がある。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "斟酌",
+        "reading": "しんしゃく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "伸縮",
+          "reading": "しんしゅく",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754"
+        },
+        {
+          "writtenForm": "浸食",
+          "reading": "しんしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882"
+        },
+        {
+          "writtenForm": "進捗",
+          "reading": "しんちょく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441"
+        }
+      ],
+      "difficultyFit": "評論や小説で出会う、事情をくみ取って判断する語。「しんしゃく」を「斟酌」の字面に結び付けるには、とくに日常で見かけにくい「斟」の表記知識が要るため、高校生程度。",
+      "directionAndCandidateRationale": "提示「しんしゃく」に対し、伸縮は「しゃ／しゅ」、浸食は「しゃ／しょ」、進捗は「しゃ／ちょ」が異なる。いずれも冒頭「しん」と末尾「く」が共通し、表示されたかなの拗音一拍を各熟語の読みに照合して選ぶ。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "柊",
+        "reading": "ひいらぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9F%8A-608337"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "檜",
+          "reading": "ひのき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AA%9C-607552"
+        },
+        {
+          "writtenForm": "欅",
+          "reading": "けやき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AC%85-491082"
+        },
+        {
+          "writtenForm": "榊",
+          "reading": "さかき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%8A-508938"
+        }
+      ],
+      "difficultyFit": "季節の習俗などで知る樹木で、「ひいらぎ」を木偏を共有する別の樹名から見分けて一字に結び付ける。",
+      "directionAndCandidateRationale": "檜はひで始まり、末尾もぎ／きと清濁が近い。欅・榊も樹木を表す一字で、末尾のき／ぎが近く木偏を共有する。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "憔悴",
+        "reading": "しょうすい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%86%94%E6%82%B4-532185"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "昏睡",
+          "reading": "こんすい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%8F%E7%9D%A1-67282"
+        },
+        {
+          "writtenForm": "浄水",
+          "reading": "じょうすい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%84%E6%B0%B4-532188"
+        },
+        {
+          "writtenForm": "精粋",
+          "reading": "せいすい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B2%BE%E7%B2%8B-545561"
+        }
+      ],
+      "difficultyFit": "心身がすっかり弱った状態を表す文章語で、「しょうすい」を日常の説明語から推測してこの二字に結び付けにくい。",
+      "directionAndCandidateRationale": "昏睡はすいが一致する心身の状態語。浄水はしょう／じょうの清濁、精粋は冒頭が異なり、どちらもすいが一致する実在語。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "拗れる",
+        "reading": "こじれる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8B%97%E3%82%8C%E3%82%8B-501573"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "縺れる",
+          "reading": "もつれる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B8%BA%E3%82%8C%E3%82%8B-645923"
+        },
+        {
+          "writtenForm": "捩れる",
+          "reading": "ねじれる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-594964"
+        }
+      ],
+      "difficultyFit": "人間関係や話が悪い方に進むときに使う身近な動詞で、「こじれる」を手偏の「拗」と結び付け、関連動詞を読み分ける。",
+      "directionAndCandidateRationale": "縺れるは「話が縺れる」のように意味が重なる。捩れるはねじれるでこ／ね一音だけが異なり、手偏と「れる」を共有する。捩れるにはよじれるの読みもある。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "慚愧",
+        "reading": "ざんき",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%99%E6%84%A7-513113"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "懺悔",
+          "reading": "ざんげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%87%BA%E6%82%94-70615"
+        },
+        {
+          "writtenForm": "残滓",
+          "reading": "ざんし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AE%8B%E6%BB%93-513447"
+        },
+        {
+          "writtenForm": "残響",
+          "reading": "ざんきょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AE%8B%E9%9F%BF-70515"
+        }
+      ],
+      "difficultyFit": "自分の行為を恥じる文章語で、字面には同系統の感情を表す難しい漢字が並ぶ。「ざんき」から文字まで思い出す難しさはこのLvの上寄り。",
+      "directionAndCandidateRationale": "懺悔はざんが一致する悔いの表現。残滓は辞書にあるざんしで一音違い。残響は前半のざんと後半のき／きょが近い。正答の字形は辞書の「慙愧」項の併記で確認した。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "漸進",
+        "reading": "ぜんしん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BC%B8%E9%80%B2-550289"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "斬新",
+          "reading": "ざんしん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%96%AC%E6%96%B0-513874"
+        },
+        {
+          "writtenForm": "先進",
+          "reading": "せんしん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%88%E9%80%B2-550268"
+        },
+        {
+          "writtenForm": "先陣",
+          "reading": "せんじん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%88%E9%99%A3-550276"
+        }
+      ],
+      "difficultyFit": "少しずつ進展することを扱う説明文の語で、同じ「進」を使う近音語があるため、「ぜんしん」から先頭の文字まで覚えている必要がある。",
+      "directionAndCandidateRationale": "斬新はぜん／ざんで一音が異なり、斬は漸の一部と同じ形。先進は前半の清濁だけが異なり進を共有する。先陣は対応する二音の清濁が異なる。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "異口同音",
+        "reading": "いくどうおん",
+        "sourceUrl": "https://kotobank.jp/word/%E7%95%B0%E5%8F%A3%E5%90%8C%E9%9F%B3-431493"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "異曲同工",
+          "reading": "いきょくどうこう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%95%B0%E6%9B%B2%E5%90%8C%E5%B7%A5-431364"
+        },
+        {
+          "writtenForm": "一口同音",
+          "reading": "いっくどうおん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%80%E5%8F%A3%E5%90%8C%E9%9F%B3-434052"
+        }
+      ],
+      "difficultyFit": "複数人が同様の意見を述べる場面に出る成句で、「異」「口」と「同」「音」の対比を押さえて四字の表記を選ぶ高校生程度の問題。",
+      "directionAndCandidateRationale": "一口同音は同義の別語で、辞書のいっくどうおんは促音一つが異なり、後ろの三字も同じ。異曲同工は「異○同○」を共有し、いきょくどうこうのくとどうが音でも重なる。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "罵る",
+        "reading": "ののしる",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BD%B5%E3%82%8B-597154"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "詰る",
+          "reading": "なじる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A9%B0%E3%82%8B-572465"
+        },
+        {
+          "writtenForm": "誹る",
+          "reading": "そしる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+        }
+      ],
+      "difficultyFit": "小説の対立場面で聞く「ののしる」を、非難や悪口を表す訓読みの漢字から選ぶ。",
+      "directionAndCandidateRationale": "詰るはなじるで、相手の非を言葉で責める。誹るはそしるで、悪く言う意味と末尾のしるを共有する。二語とも候補に見える送り仮名は「る」。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "趨勢",
+        "reading": "すうせい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B6%A8%E5%8B%A2-540460"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "終生",
+          "reading": "しゅうせい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E7%94%9F-527039"
+        },
+        {
+          "writtenForm": "衰勢",
+          "reading": "すいせい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A1%B0%E5%8B%A2-539874"
+        },
+        {
+          "writtenForm": "時勢",
+          "reading": "じせい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%99%82%E5%8B%A2-519853"
+        }
+      ],
+      "difficultyFit": "世の中の動きを述べる論説語で、「すうせい」から「趨」のある表記に結び付けるには熟語の知識が要る。このLvでは上寄り。",
+      "directionAndCandidateRationale": "終生はすう／しゅうの拗音の違いで、後半せいが一致。衰勢はすう／すいで、後半の勢まで一致する。時勢は同じ勢を使う近い分野の語で、後半せいを共有する。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "形骸",
+        "reading": "けいがい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BD%A2%E9%AA%B8-488211"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "圏外",
+          "reading": "けんがい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%8F%E5%A4%96-491498"
+        },
+        {
+          "writtenForm": "軽快",
+          "reading": "けいかい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BB%BD%E5%BF%AB-488210"
+        },
+        {
+          "writtenForm": "形態",
+          "reading": "けいたい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BD%A2%E6%85%8B-488987"
+        },
+        {
+          "writtenForm": "慶賀",
+          "reading": "けいが",
+          "sourceUrl": "https://kotobank.jp/word/%E6%85%B6%E8%B3%80-488202"
+        }
+      ],
+      "difficultyFit": "形式だけが残ったという社会的な議論で出会う語で、「けいがい」から同じ音や「形」を持つ別語を区別し、表記全体を思い出す必要がある。",
+      "directionAndCandidateRationale": "圏外はけい／けん、軽快はがい／かいの一音が異なる。形態は「形」とけいを共有し、後半も末尾のいが同じ。慶賀はけいがに末尾の「い」を加えた音が一致する。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "瞼",
+        "reading": "まぶた",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9E%BC-635406"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "睫",
+          "reading": "まつげ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9D%AB-634823"
+        },
+        {
+          "writtenForm": "眸",
+          "reading": "ひとみ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9C%B8-626979"
+        }
+      ],
+      "difficultyFit": "身体の身近な語を、目偏の似た一字から選び出す。普段は仮名で見かける読みと漢字を結び付ける点が高校生程度の負荷になる。",
+      "directionAndCandidateRationale": "睫・眸はそれぞれまつげとひとみを表し、いずれも目の部分を表す目偏一字。睫はまの音も合う。眸の読みは辞書の訓欄と和名抄の引用で確認した。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "傀儡",
+        "reading": "かいらい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%82%80%E5%84%A1-458644"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "外来",
+          "reading": "がいらい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%96%E6%9D%A5-458645"
+        },
+        {
+          "writtenForm": "家来",
+          "reading": "けらい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AE%B6%E6%9D%A5-60005"
+        },
+        {
+          "writtenForm": "快楽",
+          "reading": "かいらく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%AB%E6%A5%BD-458656"
+        }
+      ],
+      "difficultyFit": "歴史の「傀儡政権」や比喩で出会う語で、「かいらい」を音の近い実在語から見分けて、頻度の低い二字の表記に結び付ける問題。",
+      "directionAndCandidateRationale": "外来はかい／がいだけが異なる。家来はらいが一致し、他者に従う人物という意味でも近い。快楽はかいらまで音を共有する熟語。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "労う",
+        "reading": "ねぎらう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "弔う",
+          "reading": "とむらう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914"
+        },
+        {
+          "writtenForm": "倣う",
+          "reading": "ならう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961"
+        },
+        {
+          "writtenForm": "敬う",
+          "reading": "うやまう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686"
+        }
+      ],
+      "difficultyFit": "人の働きや苦労をいたわる際に聞く「ねぎらう」を、「労」の訓と結び付けられるかを問う。",
+      "directionAndCandidateRationale": "弔うと倣うはらうが共通し、敬うは相手に向けた気持ちの表現として近い。三つとも見える「う」が一致し、一字の訓を区別する必要がある。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "流暢",
+        "reading": "りゅうちょう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%81%E6%9A%A2-658844"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "悠長",
+          "reading": "ゆうちょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%A0%E9%95%B7-650985"
+        },
+        {
+          "writtenForm": "流通",
+          "reading": "りゅうつう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%81%E9%80%9A-179061"
+        }
+      ],
+      "difficultyFit": "話し方や語学力を述べる時に「りゅうちょう」は聞き慣れていても、表記を選ぶには後半の「暢」を覚えている必要がある。",
+      "directionAndCandidateRationale": "悠長はりゅう／ゆうが異なり、ちょうが一致する。流通は流の字とりゅうを共有し、後半も長いウの響きが近い。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "饒舌",
+        "reading": "じょうぜつ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A5%92%E8%88%8C-532299"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "常設",
+          "reading": "じょうせつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B8%B8%E8%A8%AD-532298"
+        },
+        {
+          "writtenForm": "弁舌",
+          "reading": "べんぜつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BC%81%E8%88%8C-626384"
+        },
+        {
+          "writtenForm": "口舌",
+          "reading": "こうぜつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%A3%E8%88%8C-483696"
+        }
+      ],
+      "difficultyFit": "人物の話し方を評する小説や評論に出る語で、「じょうぜつ」の前半を「饒」の字に結び付け、舌を共有する発話の語から選ぶ必要がある。",
+      "directionAndCandidateRationale": "常設はぜつ／せつの清濁だけが異なる。弁舌と口舌は話すことに関係し、末尾のぜつと「舌」が共通する。口舌には他の読みもあるが、候補では辞書のこうぜつを示す。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "躊躇う",
+        "reading": "ためらう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "戸惑う",
+          "reading": "とまどう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783"
+        },
+        {
+          "writtenForm": "揺蕩う",
+          "reading": "たゆたう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149"
+        },
+        {
+          "writtenForm": "彷徨う",
+          "reading": "さまよう",
+          "sourceUrl": "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
+        }
+      ],
+      "difficultyFit": "行動に踏み切れないことを表す身近な動詞。「ためらう」から、二字で「ためら」と読む「躊躇」と送り仮名「う」を組み合わせた表記を選ぶため、高校生程度。",
+      "directionAndCandidateRationale": "戸惑うはどうしてよいか分からず迷うこと、彷徨うは比喩でも心が定まらず迷うことを表し、どちらも「ためらう」の語義に近い。揺蕩うは心が揺れ動く用法があり、読みの冒頭「た」と末尾「う」も共通する。全候補が漢字二字と送り仮名「う」で、表示された「う」はどの表記にも当てはまる。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "稟議",
+        "reading": "りんぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A8%9F%E8%AD%B0-614557"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "臨機",
+          "reading": "りんき",
+          "sourceUrl": "https://kotobank.jp/word/%E8%87%A8%E6%A9%9F-659933"
+        },
+        {
+          "writtenForm": "論議",
+          "reading": "ろんぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AB%96%E8%AD%B0-664017"
+        },
+        {
+          "writtenForm": "審議",
+          "reading": "しんぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AF%A9%E8%AD%B0-81452"
+        },
+        {
+          "writtenForm": "倫理",
+          "reading": "りんり",
+          "sourceUrl": "https://kotobank.jp/word/%E5%80%AB%E7%90%86-660231"
+        }
+      ],
+      "difficultyFit": "仕事上の手続きを表す語で、「りんぎ」を聞いて社内での回議を指す表記を選ぶには、漢字の字面と語義の両方を知っている必要がある。",
+      "directionAndCandidateRationale": "臨機と倫理はりんが一致し後半一音が異なる。論議・審議は「議」とぎを共有し、前半一音の違いに加えて、話し合いや判断という語義の近さがある。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "反芻",
+        "reading": "はんすう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E8%8A%BB-606667"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "搬送",
+          "reading": "はんそう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%90%AC%E9%80%81-606753"
+        },
+        {
+          "writtenForm": "半周",
+          "reading": "はんしゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8D%8A%E5%91%A8-606527"
+        },
+        {
+          "writtenForm": "反訴",
+          "reading": "はんそ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E8%A8%B4-118214"
+        },
+        {
+          "writtenForm": "範疇",
+          "reading": "はんちゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AF%84%E7%96%87-118340"
+        }
+      ],
+      "difficultyFit": "動物の学習で知る機会があり、文章では繰り返し思い返す比喩にも使う語。「はんすう」を「芻」の表記まで結び付けるのは高校生程度。",
+      "directionAndCandidateRationale": "搬送ははんと末尾のうを共有し、半周はすう／しゅうの拗音が異なる。反訴は「反」とはんを共有し、後半の子音も同じ。範疇ははんと末尾のうが共通する語形の近い熟語。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "拵える",
+        "reading": "こしらえる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "誂える",
+          "reading": "あつらえる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677"
+        },
+        {
+          "writtenForm": "設える",
+          "reading": "しつらえる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788"
+        },
+        {
+          "writtenForm": "準える",
+          "reading": "なぞらえる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781"
+        }
+      ],
+      "difficultyFit": "日用品や食事を作るときの語で、文章では仮名でも見かける。「こしらえる」を一字と送り仮名で表す形式を知っているかを問う。",
+      "directionAndCandidateRationale": "誂えるは注文して作らせる語、設えるは用意して整える語、準えるは別の物の形などにならわせる語。いずれも読みの末尾がらえるで、見える送り仮名は「える」。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "漆黒",
+        "reading": "しっこく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BC%86%E9%BB%92-192802"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "失効",
+          "reading": "しっこう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%B1%E5%8A%B9-521286"
+        },
+        {
+          "writtenForm": "失格",
+          "reading": "しっかく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%B1%E6%A0%BC-521119"
+        },
+        {
+          "writtenForm": "失脚",
+          "reading": "しっきゃく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%B1%E8%84%9A-521161"
+        }
+      ],
+      "difficultyFit": "小説で闇や色を描写するときに出る「しっこく」を、普段は「うるし」と読む「漆」の字に結び付ける問題。",
+      "directionAndCandidateRationale": "失効はしっこまで一致する。失格はしっ、末尾のくと子音kを共有し、失脚は後半頭のこ／きゃが異なる。三語とも失から始まる二字熟語で、文字を読んで見分ける必要がある。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "左遷",
+        "reading": "させん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B7%A6%E9%81%B7-510771"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "座禅",
+          "reading": "ざぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BA%A7%E7%A6%85-510775"
+        },
+        {
+          "writtenForm": "斜線",
+          "reading": "しゃせん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%96%9C%E7%B7%9A-525322"
+        },
+        {
+          "writtenForm": "査定",
+          "reading": "さてい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9F%BB%E5%AE%9A-511278"
+        },
+        {
+          "writtenForm": "打線",
+          "reading": "だせん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%93%E7%B7%9A-560615"
+        }
+      ],
+      "difficultyFit": "人物の処遇を説明する歴史やニュースの語で、「させん」から人事異動を表す「左遷」を選ぶには、音から想起しにくい「遷」の知識が要る。",
+      "directionAndCandidateRationale": "座禅は二音の清濁が異なる。斜線はさ／しゃ、打線はさ／だが異なり、せんが一致する。査定はさが一致し、せ／てが近く、人事の文脈でも見かける。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "齟齬",
+        "reading": "そご",
+        "sourceUrl": "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "錯誤",
+          "reading": "さくご",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8C%AF%E8%AA%A4-68690"
+        },
+        {
+          "writtenForm": "素行",
+          "reading": "そこう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%A0%E8%A1%8C-554217"
+        },
+        {
+          "writtenForm": "祖国",
+          "reading": "そこく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A5%96%E5%9B%BD-554239"
+        }
+      ],
+      "difficultyFit": "発言や情報が食い違うニュース・論説の語で、「そご」の短い読みから珍しい二字の組合せを見分ける。このLvでは上寄り。",
+      "directionAndCandidateRationale": "錯誤は末尾のごが一致し、食い違い・誤りを述べる語。素行はそが一致し、後半のご／こうの清濁と長さが異なる。祖国もそが一致し、後半冒頭のこ／ごの清濁が異なる。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "拭う",
+        "reading": "ぬぐう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "掬う",
+          "reading": "すくう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236"
+        },
+        {
+          "writtenForm": "繕う",
+          "reading": "つくろう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480"
+        },
+        {
+          "writtenForm": "償う",
+          "reading": "つぐなう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343"
+        }
+      ],
+      "difficultyFit": "汚れや涙を取り去る身近な動作。「ぬぐう」を手偏の漢字「拭」と送り仮名「う」の組合せに結び付け、字形や読みの近い動詞から選ぶため、高校生程度。",
+      "directionAndCandidateRationale": "掬うは「すくう」で、「ぬぐう」と母音の並びが同じで字形の手偏も共通する。繕うは「つくろう」で、提示読みの「ぐ」に近い「く」と末尾「う」を含む。償うは損害を埋め合わせたり罪のつぐないをしたりする語で、「つぐなう」の「ぐ」と末尾「う」が提示読みと一致する。全候補が漢字一字と送り仮名「う」で、表示された「う」はどの表記にも当てはまる。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "語彙",
+        "reading": "ごい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%AA%9E%E5%BD%99-61254"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "御意",
+          "reading": "ぎょい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E6%84%8F-477555"
+        },
+        {
+          "writtenForm": "合意",
+          "reading": "ごうい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%88%E6%84%8F-493975"
+        },
+        {
+          "writtenForm": "語義",
+          "reading": "ごぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AA%9E%E7%BE%A9-498845"
+        },
+        {
+          "writtenForm": "語尾",
+          "reading": "ごび",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AA%9E%E5%B0%BE-65833"
+        }
+      ],
+      "difficultyFit": "国語や外国語の学習で語そのものに接する機会が多く、「ごい」を「彙」の字に結び付ける表記の負荷を測る。",
+      "directionAndCandidateRationale": "御意はご／ぎょの拗音、合意はう一拍の有無が異なる。語義と語尾は同じ「語」で始まる言葉の学習用語で、後半の一音を変えると提示読みに近い。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "畏敬",
+        "reading": "いけい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%95%8F%E6%95%AC-431547"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "異見",
+          "reading": "いけん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%95%B0%E8%A6%8B-431663"
+        },
+        {
+          "writtenForm": "威厳",
+          "reading": "いげん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A8%81%E5%8E%B3-431668"
+        },
+        {
+          "writtenForm": "畏怖",
+          "reading": "いふ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%95%8F%E6%80%96-435587"
+        }
+      ],
+      "difficultyFit": "歴史や評論で対象に対して抱く気持ちを述べる語で、「いけい」から敬意と畏れの二字を取り出せるかを問う。",
+      "directionAndCandidateRationale": "異見はいけまで一致して末尾だけが異なる。威厳は冒頭のいが一致し、け／げの清濁が近く、畏敬を抱く対象の性質を表す。畏怖は「畏」といが同じで、意味も畏れに関わる。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "鰆",
+        "reading": "さわら",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B0%86-512727"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鯖",
+          "reading": "さば",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AF%96-188412"
+        },
+        {
+          "writtenForm": "鰍",
+          "reading": "かじか",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B0%8D-461979"
+        },
+        {
+          "writtenForm": "鱈",
+          "reading": "たら",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B1%88-563171"
+        }
+      ],
+      "difficultyFit": "家庭科や食卓で聞く魚名で、「さわら」から魚偏と季節を表す旁との組合せを選ぶ。魚名の知識に左右されるため、このLvでは上寄り。",
+      "directionAndCandidateRationale": "鯖はさが一致し、鱈は末尾らが一致して母音の響きも似る。鰍は提示読みと音の一致が薄いが、魚偏に春／秋を組み合わせた字形が非常に近く、両方とも魚名として成り立つ。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "散逸",
+        "reading": "さんいつ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%95%A3%E9%80%B8-512830"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "散失",
+          "reading": "さんしつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%95%A3%E5%A4%B1-513587"
+        },
+        {
+          "writtenForm": "算出",
+          "reading": "さんしゅつ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AE%97%E5%87%BA-513724"
+        },
+        {
+          "writtenForm": "三密",
+          "reading": "さんみつ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%89%E5%AF%86-71523"
+        }
+      ],
+      "difficultyFit": "資料や記録が散って失われたことを表す語で、「さんいつ」を「散」と「逸」の組合せとして覚えているかを問う。",
+      "directionAndCandidateRationale": "散失は「散」とさんを共有し、後半一音が異なる類義語。算出と三密もさんと末尾のつが一致し、間に入る一音が異なる。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "眩む",
+        "reading": "くらむ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "霞む",
+          "reading": "かすむ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%9E%E3%82%80-462768"
+        },
+        {
+          "writtenForm": "歪む",
+          "reading": "ゆがむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AD%AA%E3%82%80-431003"
+        }
+      ],
+      "difficultyFit": "強い光やめまいを描写する文章に出る「くらむ」を、視界の変化を表す訓読みの漢字から選ぶ。字形は辞書の「暗む」項にも載る。",
+      "directionAndCandidateRationale": "霞むは視界が悪くなる語でか／くが近い。歪むはゆがむで見え方や形が変わる語で、母音の並びが同じ。どちらも見える「む」だけで区別できない。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "剽窃",
+        "reading": "ひょうせつ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%89%BD%E7%AA%83-161931"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "評決",
+          "reading": "ひょうけつ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A9%95%E6%B1%BA-613199"
+        },
+        {
+          "writtenForm": "小説",
+          "reading": "しょうせつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%8F%E8%AA%AC-79434"
+        },
+        {
+          "writtenForm": "盗窃",
+          "reading": "とうせつ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9B%97%E7%AA%83-580760"
+        }
+      ],
+      "difficultyFit": "他人の文章などを自分のものとして使うことを表し、レポートでの引用や出典の扱いと結び付けて理解できる語。「ひょうせつ」を「剽窃」と書き分けるには、使用頻度の低い「剽」の表記と「窃」の音読みの知識が要る。語義を高校の調べ学習に結び付けられる一方で表記の負荷が高いため、Lv3の上限寄り。",
+      "directionAndCandidateRationale": "評決は「ひょうけつ」で、提示「ひょうせつ」と比べて「せ／け」の一拍だけが異なる。小説は「しょうせつ」で、「ひょ／しょ」の一拍だけが異なり、どちらも文章に関わる語。盗窃は「とうせつ」で、後半の「せつ」と「窃」が共通し、他人のものを盗むという意味の接点もある。全候補が漢字二字で、各熟語の読みを提示かなに照合して選ぶ。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "推敲",
+        "reading": "すいこう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8E%A8%E6%95%B2-539689"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "施工",
+          "reading": "せこう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%96%BD%E5%B7%A5-518525"
+        },
+        {
+          "writtenForm": "推挙",
+          "reading": "すいきょ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8E%A8%E6%8C%99-539619"
+        },
+        {
+          "writtenForm": "推奨",
+          "reading": "すいしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8E%A8%E5%A5%A8-539802"
+        }
+      ],
+      "difficultyFit": "作文で練り直す作業を表す語で、「すいこう」から音の近い「推」の熟語や別の「こう」の語と区別し、「敲」を選ぶことが課題になる。",
+      "directionAndCandidateRationale": "推挙と推奨は「推」とすいが一致し、後半もこう／きょ／しょうと拗音や長音が近い。施工はこうが一致し、前半のせ／すいの音が近い。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "意気消沈",
+        "reading": "いきしょうちん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E6%B6%88%E6%B2%88-431221"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "意気衝天",
+          "reading": "いきしょうてん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%A1%9D%E5%A4%A9-431222"
+        },
+        {
+          "writtenForm": "意気軒昂",
+          "reading": "いきけんこう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%BB%92%E6%98%82-431202"
+        }
+      ],
+      "difficultyFit": "気力を失う場面を表す成句で、「いきしょうちん」から似た四字の成句を読み分け、結果を表す末尾二字まで特定する必要がある。",
+      "directionAndCandidateRationale": "意気衝天はいきしょうまで一致し、後半のち／て一音だけが異なる。意気軒昂も「意気」を共有し、気力のありさまを表す。いずれも気力が盛んな方の成句。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "捏造",
+        "reading": "ねつぞう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8D%8F%E9%80%A0-576232"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "熱情",
+          "reading": "ねつじょう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%86%B1%E6%83%85-595223"
+        },
+        {
+          "writtenForm": "熱量",
+          "reading": "ねつりょう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%86%B1%E9%87%8F-111455"
+        },
+        {
+          "writtenForm": "偽造",
+          "reading": "ぎぞう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%81%BD%E9%80%A0-474157"
+        }
+      ],
+      "difficultyFit": "報道や歴史資料の信頼性を論じる語で、「ねつぞう」から、言葉では聞いていても字面がなじみにくい「捏」を選ぶ問題。",
+      "directionAndCandidateRationale": "熱情と熱量はねつを共有し、後半のぞう／じょう／りょうが近い。偽造は造とぞうを共有し、人を欺くために作るという意味でも競合する。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "綻ぶ",
+        "reading": "ほころぶ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B6%BB%E3%81%B6-617655"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "転ぶ",
+          "reading": "ころぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BB%A2%E3%81%B6-505622"
+        },
+        {
+          "writtenForm": "滅ぶ",
+          "reading": "ほろぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BB%85%E3%81%B6-631852"
+        },
+        {
+          "writtenForm": "喜ぶ",
+          "reading": "よろこぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%96%9C%E3%81%B6-655266"
+        }
+      ],
+      "difficultyFit": "縫い目や表情を表す身近な動詞で、「ほころぶ」を見慣れない「綻」の字に結び付ける。",
+      "directionAndCandidateRationale": "転ぶは冒頭のほを、滅ぶは途中のこを欠くだけの読み。喜ぶはろ・この並びを入れ替えた近い音の語で、表情が綻ぶ場面にも近い。すべて「ぶ」を共有する。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "蝸牛",
+        "reading": "かたつむり",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9D%B8%E7%89%9B-43491"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蛞蝓",
+          "reading": "なめくじ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9B%9E%E8%9D%93-589878"
+        },
+        {
+          "writtenForm": "蟷螂",
+          "reading": "かまきり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9F%B7%E8%9E%82-436087"
+        }
+      ],
+      "difficultyFit": "身近な生き物の名称を、字ごとの音訓からは導きにくい熟字訓の表記に結び付ける。このLvでは上寄りだが、名称自体は親しみやすい。",
+      "directionAndCandidateRationale": "蛞蝓は殻の有無で対比される生き物の熟字訓で、語頭に虫偏の文字が来る。蟷螂も小動物の熟字訓で、表記は虫偏を共有し読みは冒頭のかと末尾のりが一致する。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "生憎",
+        "reading": "あいにく",
+        "sourceUrl": "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "愛憎",
+          "reading": "あいぞう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464"
+        },
+        {
+          "writtenForm": "皮肉",
+          "reading": "ひにく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936"
+        },
+        {
+          "writtenForm": "愛嬌",
+          "reading": "あいきょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190"
+        }
+      ],
+      "difficultyFit": "日常語「あいにく」を、各字のよく使う読みからは導きにくい「生憎」の表記に結び付ける。身近な語の、見かける機会の少ない表記を選ぶため、高校生程度。",
+      "directionAndCandidateRationale": "愛憎は「あいぞう」で、提示「あいにく」の冒頭「あい」と漢字「憎」が共通する。皮肉は「ひにく」で、提示の末尾「にく」と一致する。愛嬌は「あいきょう」で、表示された「あいにく」と照合すると冒頭二拍「あい」が一致する。全候補が漢字二字で、熟語の読み全体を思い出して選ぶ。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "怯む",
+        "reading": "ひるむ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "竦む",
+          "reading": "すくむ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309"
+        },
+        {
+          "writtenForm": "緩む",
+          "reading": "ゆるむ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481"
+        }
+      ],
+      "difficultyFit": "相手の勢いなどに気おくれする場面で用いる語で、普通は熟語で見る「怯」を「ひるむ」の訓に結び付ける。",
+      "directionAndCandidateRationale": "竦むは恐れで動けなくなる語で、怯むと似た反応。緩むはひ／ゆだけが異なる語で、気持ちや力が弱まる状態を表す用法がある。どちらも見える「む」で区別できない。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "凋落",
+        "reading": "ちょうらく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%87%8B%E8%90%BD-569158"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "墜落",
+          "reading": "ついらく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A2%9C%E8%90%BD-570374"
+        },
+        {
+          "writtenForm": "集落",
+          "reading": "しゅうらく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%86%E8%90%BD-77470"
+        },
+        {
+          "writtenForm": "没落",
+          "reading": "ぼつらく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%A1%E8%90%BD-630862"
+        }
+      ],
+      "difficultyFit": "組織や人物の衰えを述べる論説語で、「ちょうらく」から末尾を「落」と推定できても、前半を「凋」に結び付けるには語の知識が必要になる。",
+      "directionAndCandidateRationale": "墜落と没落は「落」とらくを共有し、落ちる・衰えるという意味が近い。集落も落・らくを共有し、前半のちょう／しゅうの拗音と長いウの響きが近い。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "終焉",
+        "reading": "しゅうえん",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E7%84%89-526307"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "修練",
+          "reading": "しゅうれん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BF%AE%E7%B7%B4-527891"
+        },
+        {
+          "writtenForm": "終戦",
+          "reading": "しゅうせん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E6%88%A6-527081"
+        },
+        {
+          "writtenForm": "終点",
+          "reading": "しゅうてん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E7%82%B9-77236"
+        }
+      ],
+      "difficultyFit": "作品の結末や時代の終わりを表す文章語で、前半の「終」から後半の珍しい「焉」まで想起できるかを問う。",
+      "directionAndCandidateRationale": "修練はしゅうと末尾のんの間に一子音を足した読み。終戦と終点も同じ音の関係にあり、さらに「終」を共有し、物事の終わりを示す。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "煩わしい",
+        "reading": "わずらわしい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%85%A9%E3%82%8F%E3%81%97%E3%81%84-665125"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "紛らわしい",
+          "reading": "まぎらわしい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%9B%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-633603"
+        },
+        {
+          "writtenForm": "汚らわしい",
+          "reading": "けがらわしい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B1%9A%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-489618"
+        },
+        {
+          "writtenForm": "疑わしい",
+          "reading": "うたがわしい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%91%E3%82%8F%E3%81%97%E3%81%84-440129"
+        }
+      ],
+      "difficultyFit": "手間や人間関係を評する日常的な形容詞で、「わずらわしい」と聞いて表記の「煩」を選ぶには、音が近い形容詞との区別が必要になる。",
+      "directionAndCandidateRationale": "紛らわしい・汚らわしいは〜らわしいが一致し、疑わしいも〜わしいが一致する。見える「らわしい」「わしい」はいずれも提示読みの末尾に含まれる。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "隠匿",
+        "reading": "いんとく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9A%A0%E5%8C%BF-437820"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "陰刻",
+          "reading": "いんこく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%99%B0%E5%88%BB-32857"
+        },
+        {
+          "writtenForm": "隠遁",
+          "reading": "いんとん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9A%A0%E9%81%81-33172"
+        },
+        {
+          "writtenForm": "委託",
+          "reading": "いたく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A7%94%E8%A8%97-432908"
+        }
+      ],
+      "difficultyFit": "資料や物品を隠すことを表すニュース・社会の語で、音では似た語を区別しながら「匿」の字を含む表記を選ぶ。",
+      "directionAndCandidateRationale": "陰刻はこ／とだけが異なり、最初の陰は隠と左側の字形を共有する。隠遁は隠といんとを共有し末尾一音が異なる。委託はいで始まりくで終わり、途中のた／とが近い。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "享受",
+        "reading": "きょうじゅ",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BA%AB%E5%8F%97-478286"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "教示",
+          "reading": "きょうじ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%95%99%E7%A4%BA-52679"
+        },
+        {
+          "writtenForm": "供与",
+          "reading": "きょうよ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BE%9B%E4%B8%8E-479094"
+        },
+        {
+          "writtenForm": "饗応",
+          "reading": "きょうおう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A5%97%E5%BF%9C-477784"
+        }
+      ],
+      "difficultyFit": "権利や恩恵を受けるという評論・社会科の表現で、「きょうじゅ」をよく似た音の一般語と区別し、享と受の組合せを選ぶ問題。",
+      "directionAndCandidateRationale": "教示はきょうじで拗音化するかどうかが異なる。供与はきょうが一致し、相手に与える語で意味の関係がある。饗応はきょうと後半のウの響きが近く、もてなしを与える側の語。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "仰々しい",
+        "reading": "ぎょうぎょうしい",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BB%B0%E4%BB%B0%E3%81%97%E3%81%84-477999"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "禍々しい",
+          "reading": "まがまがしい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405"
+        },
+        {
+          "writtenForm": "刺々しい",
+          "reading": "とげとげしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%88%BA%E5%88%BA%E3%81%97%E3%81%84-583081"
+        },
+        {
+          "writtenForm": "騒々しい",
+          "reading": "そうぞうしい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A8%92%E9%A8%92%E3%81%97%E3%81%84-552771"
+        },
+        {
+          "writtenForm": "図々しい",
+          "reading": "ずうずうしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9B%B3%E5%9B%B3%E3%81%97%E3%81%84-540456"
+        }
+      ],
+      "difficultyFit": "大げさな態度を評する表現で、「ぎょう」を重ねる読みから、反復形の似た形容詞を区別して「仰」を選ぶ。",
+      "directionAndCandidateRationale": "禍々しい・刺々しいは有声子音を含む二音の反復。騒々しい・図々しいは長母音を含んで二音相当を繰り返す。全候補で「々しい」が一致し、辞書の見出しの同字反復を踊り字で表した。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "懐柔",
+        "reading": "かいじゅう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "解除",
+          "reading": "かいじょ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494"
+        },
+        {
+          "writtenForm": "改修",
+          "reading": "かいしゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524"
+        },
+        {
+          "writtenForm": "懐旧",
+          "reading": "かいきゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019"
+        }
+      ],
+      "difficultyFit": "人や集団をうまく手なずけるという歴史・政治に出てくる語。「かいじゅう」から、読みの近い熟語の中で「懐柔」の二字を選び分けるため、高校生程度。",
+      "directionAndCandidateRationale": "解除は「かいじょ」で、提示「かいじゅう」と冒頭「かい」が同じで、後半は「じょ／じゅう」の拗音と長さが異なる。改修は「かいしゅう」で、後半の「しゅ／じゅ」の清濁が異なる。懐旧は「かいきゅう」で、漢字「懐」と冒頭「かい」が共通し、後半の「きゅ／じゅ」の子音が異なる。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "含蓄",
+        "reading": "がんちく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%90%AB%E8%93%84-470793"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蘊蓄",
+          "reading": "うんちく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%8A%E8%93%84-442642"
+        },
+        {
+          "writtenForm": "建築",
+          "reading": "けんちく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BB%BA%E7%AF%89-60867"
+        },
+        {
+          "writtenForm": "貯蓄",
+          "reading": "ちょちく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B2%AF%E8%93%84-98394"
+        }
+      ],
+      "difficultyFit": "発言や文章に深い内容を含むという国語で触れ得る熟語で、聞き慣れた「がんちく」に対し「含」と「蓄」を組み合わせる知識が要る。",
+      "directionAndCandidateRationale": "蘊蓄は「蓄」とんちくが一致し、内に知識や深い意味を持つ点が近い。建築は冒頭一音の母音と子音が異なる。貯蓄も「蓄」とちくを共有し、内に蓄える語義が重なる。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "雪辱",
+        "reading": "せつじょく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%AA%E8%BE%B1-548195"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "屈辱",
+          "reading": "くつじょく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%88%E8%BE%B1-484313"
+        },
+        {
+          "writtenForm": "切除",
+          "reading": "せつじょ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%88%87%E9%99%A4-548166"
+        },
+        {
+          "writtenForm": "摂食",
+          "reading": "せっしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%91%82%E9%A3%9F-157590"
+        }
+      ],
+      "difficultyFit": "前回の敗北や恥をすすぐというスポーツ記事の語で、「雪」をこの意味で使う熟語の表記を覚えているかを問う。",
+      "directionAndCandidateRationale": "屈辱は「辱」とじょくを共有し、雪辱につながる恥を指す。切除は最後のくを除いた音で、摂食はつ／っとじょ／しょが異なる、短く音の近い熟語。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "謙遜",
+        "reading": "けんそん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%AC%99%E9%81%9C-492607"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "欠損",
+          "reading": "けっそん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AC%A0%E6%90%8D-490649"
+        },
+        {
+          "writtenForm": "減損",
+          "reading": "げんそん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B8%9B%E6%90%8D-492610"
+        },
+        {
+          "writtenForm": "謙譲",
+          "reading": "けんじょう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AC%99%E8%AD%B2-492278"
+        }
+      ],
+      "difficultyFit": "自己を控えめにする振る舞いを表す語で、「謙」は意味から連想できても、「遜」まで選ぶには語全体の表記を知っている必要がある。",
+      "directionAndCandidateRationale": "欠損はん／っ、減損はけ／げが異なりそんは同じ。謙譲は「謙」とけんを共有し、へりくだるという意味の近さがある。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "携える",
+        "reading": "たずさえる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%90%BA%E3%81%88%E3%82%8B-560561"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蓄える",
+          "reading": "たくわえる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%93%84%E3%81%88%E3%82%8B-559969"
+        },
+        {
+          "writtenForm": "支える",
+          "reading": "ささえる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%94%AF%E3%81%88%E3%82%8B-510111"
+        },
+        {
+          "writtenForm": "湛える",
+          "reading": "たたえる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B9%9B%E3%81%88%E3%82%8B-560678"
+        }
+      ],
+      "difficultyFit": "物を持って出るという文章語で、「たずさえる」から「携帯」と同じ字の訓を思い出し、近い音の動詞と区別する問題。",
+      "directionAndCandidateRationale": "蓄えるはたとえるを共有し、持っておく意味が近い。支えるはさえるの音を共有し、手で保持する場面にも出る。湛えるはたとえるが一致し、器に液体を保つ語義がある。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "贔屓",
+        "reading": "ひいき",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B4%94%E5%B1%93-607919"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "筆記",
+          "reading": "ひっき",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AD%86%E8%A8%98-610704"
+        },
+        {
+          "writtenForm": "兵器",
+          "reading": "へいき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%B5%E5%99%A8-128826"
+        },
+        {
+          "writtenForm": "意気",
+          "reading": "いき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%8F%E6%B0%97-431127"
+        }
+      ],
+      "difficultyFit": "応援する人や物を特にかわいがるという身近な語で、「ひいき」から二字とも見慣れない表記を選ぶ必要があるため、このLvでは上寄り。",
+      "directionAndCandidateRationale": "筆記はひときを共有し中央の音だけが異なる。兵器は一音目の母音だけが異なる。意気は冒頭のひを除いたいきで、二字熟語として同じ語尾を持つ。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "3": 35,
+    "2": 9,
+    "4": 6
+  },
+  "wrongChoicePairs": 150,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "revisionResponse": {
+    "003": {
+      "before": "斟酌",
+      "after": "斟酌",
+      "oldOptions": [
+        "伸縮",
+        "浸食",
+        "進捗"
+      ],
+      "newOptions": [
+        "伸縮",
+        "浸食",
+        "進捗"
+      ],
+      "reason": "提示「しんしゃく」に対し、伸縮は「しゃ／しゅ」、浸食は「しゃ／しょ」、進捗は「しゃ／ちょ」が異なる。いずれも冒頭「しん」と末尾「く」が共通し、表示されたかなの拗音一拍を各熟語の読みに照合して選ぶ。"
+    },
+    "018": {
+      "before": "躊躇う",
+      "after": "躊躇う",
+      "oldOptions": [
+        "戸惑う",
+        "揺蕩う",
+        "彷徨う"
+      ],
+      "newOptions": [
+        "戸惑う",
+        "揺蕩う",
+        "彷徨う"
+      ],
+      "reason": "戸惑うはどうしてよいか分からず迷うこと、彷徨うは比喩でも心が定まらず迷うことを表し、どちらも「ためらう」の語義に近い。揺蕩うは心が揺れ動く用法があり、読みの冒頭「た」と末尾「う」も共通する。全候補が漢字二字と送り仮名「う」で、表示された「う」はどの表記にも当てはまる。"
+    },
+    "025": {
+      "before": "拭う",
+      "after": "拭う",
+      "oldOptions": [
+        "掬う",
+        "繕う",
+        "償う"
+      ],
+      "newOptions": [
+        "掬う",
+        "繕う",
+        "償う"
+      ],
+      "reason": "掬うは「すくう」で、「ぬぐう」と母音の並びが同じで字形の手偏も共通する。繕うは「つくろう」で、提示読みの「ぐ」に近い「く」と末尾「う」を含む。償うは損害を埋め合わせたり罪のつぐないをしたりする語で、「つぐなう」の「ぐ」と末尾「う」が提示読みと一致する。全候補が漢字一字と送り仮名「う」で、表示された「う」はどの表記にも当てはまる。"
+    },
+    "031": {
+      "before": "剽窃",
+      "after": "剽窃",
+      "oldOptions": [
+        "表決",
+        "評決",
+        "小説",
+        "盗窃"
+      ],
+      "newOptions": [
+        "評決",
+        "小説",
+        "盗窃"
+      ],
+      "reason": "評決は「ひょうけつ」で、提示「ひょうせつ」と比べて「せ／け」の一拍だけが異なる。小説は「しょうせつ」で、「ひょ／しょ」の一拍だけが異なり、どちらも文章に関わる語。盗窃は「とうせつ」で、後半の「せつ」と「窃」が共通し、他人のものを盗むという意味の接点もある。全候補が漢字二字で、各熟語の読みを提示かなに照合して選ぶ。"
+    },
+    "037": {
+      "before": "生憎",
+      "after": "生憎",
+      "oldOptions": [
+        "愛憎",
+        "皮肉",
+        "愛嬌"
+      ],
+      "newOptions": [
+        "愛憎",
+        "皮肉",
+        "愛嬌"
+      ],
+      "reason": "愛憎は「あいぞう」で、提示「あいにく」の冒頭「あい」と漢字「憎」が共通する。皮肉は「ひにく」で、提示の末尾「にく」と一致する。愛嬌は「あいきょう」で、表示された「あいにく」と照合すると冒頭二拍「あい」が一致する。全候補が漢字二字で、熟語の読み全体を思い出して選ぶ。"
+    },
+    "045": {
+      "before": "懐柔",
+      "after": "懐柔",
+      "oldOptions": [
+        "解除",
+        "改修",
+        "懐旧"
+      ],
+      "newOptions": [
+        "解除",
+        "改修",
+        "懐旧"
+      ],
+      "reason": "解除は「かいじょ」で、提示「かいじゅう」と冒頭「かい」が同じで、後半は「じょ／じゅう」の拗音と長さが異なる。改修は「かいしゅう」で、後半の「しゅ／じゅ」の清濁が異なる。懐旧は「かいきゅう」で、漢字「懐」と冒頭「かい」が共通し、後半の「きゅ／じゅ」の子音が異なる。"
+    }
+  }
+}
