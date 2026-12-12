@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv4表記→読み版2を固定し形式再監査。Lv1版7の修正、Lv2読み→表記版4の日本語品質、Lv3表記→読みの作成を続行。",
+  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1010,6 +1010,26 @@
       "userApproval": {
         "status": "pending",
         "revision": 5,
+        "record": null
+      }
+    },
+    {
+      "batchId": "lv2-reading-001-050",
+      "difficulty": 2,
+      "direction": "reading_to_written_form",
+      "range": [
+        1,
+        50
+      ],
+      "revision": 4,
+      "snapshotPath": "operations/kanji/batches/lv2-reading-001-050/revisions/4",
+      "snapshotSha256": "cc386d35aecb3e4e3592034b090f3e483e5499227250d67d833174185037873f",
+      "status": "needs_user_decision",
+      "findingsPath": "operations/kanji/batches/lv2-reading-001-050/findings-4.json",
+      "reviewPath": "operations/kanji/batches/lv2-reading-001-050/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 4,
         "record": null
       }
     }
@@ -2243,7 +2263,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "needs_user_decision",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2300,13 +2320,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版4の正誤・形式は指摘0。独立日本語品質を受領して統合する。",
+      "nextAction": "本人の精査対象として保存。連続作業承認に基づいて残範囲へ進む。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2467,65 +2488,8 @@
           "interruptionReason": "最終結果の受領前に利用上限。"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv2-reading-001-050/findings-3.json",
-      "unresolvedFindings": [
-        {
-          "id": "COR3-004",
-          "questionId": "004",
-          "choice": "海豚",
-          "reason": "辞書見出しはいるか。文学1例で海豚にふぐのルビがある。作者の用字か誤植か未確認。読みに関する曖昧さを避けるため差し替える。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/3/kanji_correctness_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/海豚-436539",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000037/files/42808_ruby_17060/42808_ruby_17060.txt"
-          ]
-        },
-        {
-          "id": "COR3-028",
-          "questionId": "028",
-          "choice": "行程",
-          "reason": "精選版日本国語大辞典「道程（みちのり）」が銭湯新話の行程にミチノリと振った用例を掲載。他にも複数の文芸例があり、提示読みで正答を一意にできない。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/3/kanji_correctness_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/道程-103924",
-            "https://www.aozora.gr.jp/cards/001529/card50685.html",
-            "https://www.aozora.gr.jp/cards/001930/card58400.html"
-          ]
-        },
-        {
-          "id": "JQ3-020",
-          "questionId": "020",
-          "choice": "火影の説明",
-          "reason": "身近な現象の熟字訓。影絵は冒頭の「かげ」、火影は語末の「かげ」と「火／炎」、下郎は冒頭一拍の有無で競合。「光の字」は火影の字面と語義が混ざるため、区別して記す。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/3/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/陽炎-461293",
-            "https://kotobank.jp/word/影絵-461042",
-            "https://kotobank.jp/word/火影-629273",
-            "https://kotobank.jp/word/下郎-491223"
-          ]
-        },
-        {
-          "id": "JQ3-037",
-          "questionId": "037",
-          "choice": "沢庵の由来",
-          "reason": "漬物名の表記としてLv2。沢山は「沢／たく」と末尾「ん」、拓本は「たく…ん」と中の一拍違いが競合。人名由来は説があるため、由来を断定する説明は修正したい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/3/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/沢庵-559775",
-            "https://kotobank.jp/word/沢山-559798",
-            "https://kotobank.jp/word/拓本-559905"
-          ]
-        }
-      ],
+      "findingsPath": "operations/kanji/batches/lv2-reading-001-050/findings-4.json",
+      "unresolvedFindings": [],
       "revisionAssignment": {
         "role": "kanji_creator",
         "path": "/root/creator_lv2_reading_001_r4",
@@ -2566,7 +2530,8 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv2-reading-001-050/creator-result-3.json"
         }
-      ]
+      ],
+      "reviewPath": "operations/kanji/batches/lv2-reading-001-050/review.md"
     },
     {
       "batchId": "lv1-reading-251-300",
@@ -2579,7 +2544,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2594,56 +2559,16 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 6,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/6",
-      "snapshotSha256": "747941abd6412c23aecd996d6948ced3aeea3de66c78c325509e97510be5052c",
+      "revision": 7,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/7",
+      "snapshotSha256": "c6535278c1b951a69f7b1766942d359ae1256e58f2f1cc2b6028ef013f73a4be",
       "userApproval": {
         "status": "pending",
-        "revision": 6,
+        "revision": 7,
         "record": null
       },
-      "currentAuditAssignments": [
-        {
-          "role": "kanji_correctness_auditor",
-          "path": "/root/correct_251_r6_resume",
-          "requestedModel": "gpt-6.2-sol",
-          "requestedEffort": "high",
-          "forkTurns": "none",
-          "taskRevision": 6,
-          "status": "completed",
-          "threadId": null,
-          "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json"
-        },
-        {
-          "role": "kanji_format_auditor",
-          "path": "/root/format_251_r6",
-          "requestedModel": "gpt-6-luna",
-          "requestedEffort": "high",
-          "forkTurns": "none",
-          "taskRevision": 6,
-          "status": "completed",
-          "threadId": null,
-          "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_format_auditor.json"
-        },
-        {
-          "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_251_r6_resume",
-          "requestedModel": "gpt-6.2-sol",
-          "requestedEffort": "high",
-          "forkTurns": "none",
-          "taskRevision": 6,
-          "status": "completed",
-          "threadId": null,
-          "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json"
-        }
-      ],
-      "nextAction": "255・263・271・279・294・296の版7を作成し、全問を独立再監査。",
+      "currentAuditAssignments": [],
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2656,7 +2581,7 @@
           "questionId": "263",
           "choice": "終日",
           "reason": "複数著者が一日じゅうを表す文脈で、終日に提示と同じいちにちのルビを付けている。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -2670,7 +2595,7 @@
           "questionId": "279",
           "choice": "言語",
           "reason": "複数著者が言葉を表す文脈で、言語に提示と同じことばのルビを付けている。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -2684,7 +2609,7 @@
           "questionId": "294",
           "choice": "夜中・夜半",
           "reason": "誤答同士のよなかを本文で確認。夜半は複数著者・翻訳者で夜の半ばを同じように表す。提示まよなかの正答の一意性は保たれる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -2698,7 +2623,7 @@
           "questionId": "296",
           "choice": "友人・親友",
           "reason": "複数著者が友人、親友を友達の意味でともだちと振る。提示読みと衝突し、誤答同士でも重なる。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -2714,7 +2639,7 @@
           "questionId": "255",
           "choice": "柔道・剣道・拳闘",
           "reason": "易しい競技名だが、柔道・剣道・拳闘は二字の競技名という共通性にとどまる。とくに柔道×剣道は共通の「道／どう」で二つを一度に外せ、「すもう」に対応する表記の競合が乏しい。表示かななし。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2729,7 +2654,7 @@
           "questionId": "271",
           "choice": "鳴子・張子",
           "reason": "かかしは身近だが、張子は形を作るという接点にとどまり「かかし」への読み・字形の対応が薄い。鳴子×張子では双方が「子／こ」で同時に外れやすく、風見鶏だけが三字の競合になる。表示かななし。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2747,10 +2672,11 @@
         "requestedEffort": "high",
         "taskRevision": 7,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-7.json"
       },
       "auditAssignmentHistory": [
         {
@@ -3012,6 +2938,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "利用上限。全50問の完了報告は未受領。"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_251_r6_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_251_r6",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r6_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 6,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
@@ -3353,7 +3318,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3408,10 +3373,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4093,6 +4059,32 @@
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv3_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
+    },
+    {
+      "batchId": "lv4-reading-001-050",
+      "difficulty": 4,
+      "direction": "reading_to_written_form",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_reading_001",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "status": "started",
