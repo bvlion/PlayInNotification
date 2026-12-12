@@ -1,0 +1,195 @@
+{
+  "revision": 1,
+  "snapshotSha256": "eec5ce2bbc59fee5ee44b544ed726dc16331180c750335034668115fedf3e359",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "COR1-003",
+      "questionId": "003",
+      "choice": "鵤の出典",
+      "reason": "固定の見出しはいかるが。登録いかるは斑鳩・鵤の別項目で確認し差し替える。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/斑鳩-431053"
+      ]
+    },
+    {
+      "id": "COR1-005",
+      "questionId": "005",
+      "choice": "鵤の出典",
+      "reason": "固定の見出しはいかるが。登録いかるは斑鳩・鵤の別項目で確認し差し替える。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/斑鳩-431053"
+      ]
+    },
+    {
+      "id": "COR1-031",
+      "questionId": "031",
+      "choice": "慳吝・吝嗇",
+      "reason": "吉川英治と泉鏡花の文献で誤答同士の付訓がけちで重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001562/files/52418_ruby_50895/52418_ruby_50895.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000050/files/521_ruby_20582/521_ruby_20582.txt"
+      ]
+    },
+    {
+      "id": "COR1-040",
+      "questionId": "040",
+      "choice": "攫取の根拠",
+      "reason": "かくしゅは辞書の読み。根拠の「提示と同じ」は、実際の提示かくしゃくとは異なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/攫取-460316"
+      ]
+    },
+    {
+      "id": "COR1-042",
+      "questionId": "042",
+      "choice": "襖の根拠",
+      "reason": "ふすまは建具以外に衣服のあおと同語義の例が日国にある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/襖-24073"
+      ]
+    },
+    {
+      "id": "COR1-043",
+      "questionId": "043",
+      "choice": "髷",
+      "reason": "藤九郎の島の髷に、提示と同じもとどりのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001224/files/46102_ruby_39197/46102_ruby_39197.txt"
+      ]
+    },
+    {
+      "id": "COR1-044",
+      "questionId": "044",
+      "choice": "簪",
+      "reason": "日本精神史研究の簪に、提示と同じこうがいのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001395/files/49905_ruby_63224/49905_ruby_63224.txt"
+      ]
+    },
+    {
+      "id": "COR1-045",
+      "questionId": "045",
+      "choice": "鐺・鎬",
+      "reason": "南方熊楠の付訓と字通の字訓で、誤答同士のなべが重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000093/files/1916_ruby_22740/1916_ruby_22740.txt",
+        "https://kotobank.jp/word/鎬-522591"
+      ]
+    },
+    {
+      "id": "COR1-046",
+      "questionId": "046",
+      "choice": "鑿",
+      "reason": "黒死館殺人事件と山浦清麿の鑿に、提示と同じたがねのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000125/files/1317_ruby_22263/1317_ruby_22263.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001562/files/56053_ruby_52983/56053_ruby_52983.txt"
+      ]
+    },
+    {
+      "id": "COR1-049",
+      "questionId": "049",
+      "choice": "欷歔・欷泣",
+      "reason": "小公女と蒼茫夢で、すすりなきながらの本文ルビと送り仮名が重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001045/files/4881_ruby_18562/4881_ruby_18562.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001095/files/45830_ruby_38245/45830_ruby_38245.txt"
+      ]
+    },
+    {
+      "id": "JQ1-014",
+      "questionId": "014",
+      "choice": "ちしゃの拍数",
+      "reason": "萵苣のちしゃは「ち・しゃ」の二拍、蒴藋のそくずは三拍で根拠の拍数が誤り。草冠二字の蘿蔔・蘿藦・蒴藋は形で競合するが、前二者は011〜013への出現が集中する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%90%B5%E8%8B%A3-565744",
+        "https://kotobank.jp/word/%E8%98%BF%E8%94%94-541808",
+        "https://kotobank.jp/word/%E8%98%BF%E8%97%A6-459198",
+        "https://kotobank.jp/word/%E8%92%B4%E8%97%8B-553907"
+      ]
+    },
+    {
+      "id": "JQ1-038",
+      "questionId": "038",
+      "choice": "尺璧の語義",
+      "reason": "咫尺の「尺・せき」は難しく、尺寸・尺璧が別位置の音を共有し、寸尺も末字が同じ。「尺璧」は直径一尺の璧で、根拠の「周囲一尺」を修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%92%AB%E5%B0%BA-519886",
+        "https://kotobank.jp/word/%E5%B0%BA%E5%AF%B8-524863",
+        "https://kotobank.jp/word/%E5%AF%B8%E5%B0%BA-544268",
+        "https://kotobank.jp/word/%E5%B0%BA%E7%92%A7-2054916"
+      ]
+    },
+    {
+      "id": "JQ1-040",
+      "questionId": "040",
+      "choice": "出題読みの説明",
+      "reason": "矍鑠は難度に適合。矍然は「矍・かく」、攫取は「かく」と「矍」部分を共有するが、攫取のかくしゅを「提示と同じ」とする誤記を修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%9F%8D%E9%91%A0-460309",
+        "https://kotobank.jp/word/%E7%9F%8D%E7%84%B6-2799191",
+        "https://kotobank.jp/word/%E6%94%AB%E5%8F%96-460316"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "013",
+      "reason": "繁縷はLv5相当。萵苣・蘿蔔との共通点は食用や七草で、読みだけに近い音はない。両候補が草冠二字で反復し、唯一草冠のない正答が目立つため、「外形で迷う」根拠は弱い。"
+    },
+    {
+      "questionId": "048",
+      "reason": "艫のともは難訓だが、舵（かじ）と舷（げん）は字の認知度に差があり、どちらも既知ならともを知らずに消去できる。舟偏以外に読み側の接点がない。"
+    },
+    {
+      "questionId": "049",
+      "reason": "欸乃は語義・読みとも特に難しい。欷歔と欷泣は片方ずつでは実在語だが、両者が初字の欷と「き」を共有し、一字の知識で両方を消せる。舟の声とすすり泣きの類似も読みには反映しない。"
+    },
+    {
+      "questionId": "050",
+      "reason": "晦朔全体は稀な暦語だが「晦・かい」「朔・さく」は通用音。朔望は朔が先頭、既望・望日は初字と末字も異なり、意味だけが近い組では読みからの実質的な競合が薄い。"
+    }
+  ],
+  "auditResolution": "正誤の候補・証跡指摘と品質の説明指摘を統合。040は両担当で指摘。形式の指摘0。12問を新版で修正。",
+  "additionalSourceNotes": "045は最初の正誤担当が字通で鐺・鐙の「とう」も確認しており、なべの候補重複とあわせて対処。"
+}
