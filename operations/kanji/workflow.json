@@ -3304,7 +3304,7 @@
           "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ],
-      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "正誤の10問と形式の結果を保存。日本語品質監査受領後、指摘を統合して版2を作成する。",
       "revision": 1,
       "snapshotPath": "operations/kanji/batches/lv5-reading-001-050/revisions/1",
       "snapshotSha256": "eec5ce2bbc59fee5ee44b544ed726dc16331180c750335034668115fedf3e359",
@@ -3321,10 +3321,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -3341,12 +3342,12 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_lv5_reading_001_r1",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
