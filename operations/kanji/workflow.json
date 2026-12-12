@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv2両方向とLv3読み→表記の形式結果を保存。201〜250の説明修正を指定モデルで再試行し、251〜300版3の形式追補を継続。",
+  "nextAction": "251〜300版3の形式3組を記録し、残る正誤・品質は指定モデル再開後に起動。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2478,10 +2478,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -2496,7 +2497,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "説明267のみ訂正した版3を固定。独立再監査を起動する。",
+      "nextAction": "版3形式の要修正3組を保存。正誤・日本語品質を受領後に統合して新版を作る。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
