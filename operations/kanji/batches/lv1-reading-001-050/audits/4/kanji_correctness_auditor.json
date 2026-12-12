@@ -1,0 +1,220 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 4,
+  "snapshotSha256": "9ec7277da817c0ea8a5eb36935ff35c01c55784c06bbcd6b611b5c32625456cc",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "distinctWrittenForms": 170
+  },
+  "results": [
+    {
+      "questionId": "001",
+      "status": "pass"
+    },
+    {
+      "questionId": "002",
+      "status": "pass"
+    },
+    {
+      "questionId": "003",
+      "status": "pass"
+    },
+    {
+      "questionId": "004",
+      "status": "pass"
+    },
+    {
+      "questionId": "005",
+      "status": "pass"
+    },
+    {
+      "questionId": "006",
+      "status": "pass"
+    },
+    {
+      "questionId": "007",
+      "status": "pass"
+    },
+    {
+      "questionId": "008",
+      "status": "pass"
+    },
+    {
+      "questionId": "009",
+      "status": "pass"
+    },
+    {
+      "questionId": "010",
+      "status": "pass"
+    },
+    {
+      "questionId": "011",
+      "status": "pass"
+    },
+    {
+      "questionId": "012",
+      "status": "pass"
+    },
+    {
+      "questionId": "013",
+      "status": "pass"
+    },
+    {
+      "questionId": "014",
+      "status": "pass"
+    },
+    {
+      "questionId": "015",
+      "status": "pass"
+    },
+    {
+      "questionId": "016",
+      "status": "pass"
+    },
+    {
+      "questionId": "017",
+      "status": "pass"
+    },
+    {
+      "questionId": "018",
+      "status": "pass"
+    },
+    {
+      "questionId": "019",
+      "status": "pass"
+    },
+    {
+      "questionId": "020",
+      "status": "pass"
+    },
+    {
+      "questionId": "021",
+      "status": "pass"
+    },
+    {
+      "questionId": "022",
+      "status": "pass"
+    },
+    {
+      "questionId": "023",
+      "status": "pass"
+    },
+    {
+      "questionId": "024",
+      "status": "pass"
+    },
+    {
+      "questionId": "025",
+      "status": "pass"
+    },
+    {
+      "questionId": "026",
+      "status": "pass"
+    },
+    {
+      "questionId": "027",
+      "status": "pass"
+    },
+    {
+      "questionId": "028",
+      "status": "pass"
+    },
+    {
+      "questionId": "029",
+      "status": "pass"
+    },
+    {
+      "questionId": "030",
+      "status": "pass"
+    },
+    {
+      "questionId": "031",
+      "status": "pass"
+    },
+    {
+      "questionId": "032",
+      "status": "pass"
+    },
+    {
+      "questionId": "033",
+      "status": "pass"
+    },
+    {
+      "questionId": "034",
+      "status": "pass"
+    },
+    {
+      "questionId": "035",
+      "status": "pass"
+    },
+    {
+      "questionId": "036",
+      "status": "pass"
+    },
+    {
+      "questionId": "037",
+      "status": "pass"
+    },
+    {
+      "questionId": "038",
+      "status": "pass"
+    },
+    {
+      "questionId": "039",
+      "status": "pass"
+    },
+    {
+      "questionId": "040",
+      "status": "pass"
+    },
+    {
+      "questionId": "041",
+      "status": "pass"
+    },
+    {
+      "questionId": "042",
+      "status": "pass"
+    },
+    {
+      "questionId": "043",
+      "status": "pass"
+    },
+    {
+      "questionId": "044",
+      "status": "pass"
+    },
+    {
+      "questionId": "045",
+      "status": "pass"
+    },
+    {
+      "questionId": "046",
+      "status": "pass"
+    },
+    {
+      "questionId": "047",
+      "status": "pass"
+    },
+    {
+      "questionId": "048",
+      "status": "pass"
+    },
+    {
+      "questionId": "049",
+      "status": "pass"
+    },
+    {
+      "questionId": "050",
+      "status": "pass"
+    }
+  ],
+  "findings": [],
+  "inputVerification": "固定3ファイル全文読取。TSV・根拠のSHA-256およびsnapshot再計算一致。全50行のID・正答・候補順が根拠と一致。",
+  "sources": [
+    "https://github.com/yomidevs/jmdict-yomitan/releases/tag/2026-12-09"
+  ],
+  "checks": "JMdict完全一致、有効な全170表記のコトバンク記事を取得。正答・別表記・別読みを確認。021キンショは『源平盛衰記』のルビとして確認。037板垣の普通名詞見出しも照合。",
+  "receivedAt": "2026-12-10T09:47:02.086588+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "role": "kanji_creator",
+  "revision": 2,
+  "status": "completed",
+  "snapshotSha256": "eecb0ed3354abd9d0101e6896a02126fa96d0c6dc2627f7b90554e0cd91b4627",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "responses": {
+    "109": {
+      "before": "受け皿",
+      "after": "大皿",
+      "changeRationale": "すべて漢字二字で皿・ざらを共有する。小皿は盛る量で大皿と使い分け、平皿は盛り付ける皿を形で呼ぶ。最初の字と冒頭の音を照合する。平皿の史料のひらさらも提示読みと異なる。"
+    },
+    "120": {
+      "before": "片付け",
+      "after": "水筒",
+      "changeRationale": "すべて漢字二字・四拍で「すい」と末拍が共通。水道は「と／ど」、水槽は「と／そ」の差。水をくむ場面や水をためる容器も接点。水道には別読み「すいど」があり、水頭は同音なので除外。"
+    }
+  },
+  "executionNote": "差分・辞書根拠・対応理由の全成果をサブエージェントのメッセージで受領。追加の完了応答は利用上限で中断。",
+  "receivedAt": "2026-12-10T19:43:52.805090+00:00"
+}

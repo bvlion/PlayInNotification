@@ -1,0 +1,411 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 6,
+  "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 126,
+    "wrongChoicePairs": 102,
+    "sameReadingDistractorPairs": 10
+  },
+  "inputVerification": "固定3ファイル全文、TSV・根拠の対応、SHAとsnapshot再計算一致。",
+  "findings": [
+    {
+      "id": "JQ6-005-EVIDENCE",
+      "questionId": "005",
+      "choice": "幹",
+      "reason": "幹のcandidateBasisに候補から除いた先の説明が残る。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/幹-467141"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ6-042-OPTION",
+      "questionId": "042",
+      "choice": "一枚・一念",
+      "reason": "一枚は冒頭二拍以外の近さが弱い。一念と組むと低親密度の候補が重なる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一枚-433682",
+        "https://kotobank.jp/word/一念-15369"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ6-043-OPTIONS",
+      "questionId": "043",
+      "choice": "一環・一貫",
+      "reason": "両候補ともいっかんで正答と二拍差、意味が抽象的。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一環-433971",
+        "https://kotobank.jp/word/一貫-433967"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ6-047-OPTION",
+      "questionId": "047",
+      "choice": "一升・一生",
+      "reason": "一升は日常で接する機会が少なく、一生と音と字の競合が重なる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一升-434224",
+        "https://kotobank.jp/word/一生-434226"
+      ],
+      "status": "open"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "足音・足元は第三拍差で、足の字と具体的用例が競合。016の近接出題に留意。"
+    },
+    {
+      "questionId": "002",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "愛称・相性は同音でも呼び名と関係が別。愛想も音と愛の字が近い。"
+    },
+    {
+      "questionId": "003",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "身近な一字名詞で、清濁・末尾または冒頭の子音差。"
+    },
+    {
+      "questionId": "004",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "掃除当番の語。工事・装置は初拍または末尾差。"
+    },
+    {
+      "questionId": "005",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "幹は中央一拍の有無。港は海辺と初拍が共通。幹の根拠に旧候補の先が残る。"
+    },
+    {
+      "questionId": "006",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "統計は計と長音、都会は中間母音が競合。"
+    },
+    {
+      "questionId": "007",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "末尾一拍差。良否は両手や漁師より接触が少ない。"
+    },
+    {
+      "questionId": "008",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "感謝は第二拍、代謝は初拍が異なる。代謝は接触に幅。"
+    },
+    {
+      "questionId": "009",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "同じ送り仮名で初拍差。据えるは接点がやや少ない。"
+    },
+    {
+      "questionId": "010",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "川面は字と水辺の意味、末尾一拍差。瓦屋は近音でも表記露出が少ない。"
+    },
+    {
+      "questionId": "011",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "合間は合を共有。愛護は動物愛護で身近。いずれも末拍差。"
+    },
+    {
+      "questionId": "012",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "会話は身近で槌の表記が難しい。相棒は字、合図は末尾の近さで競う。"
+    },
+    {
+      "questionId": "013",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "作動と茶道はさどうを共有するが、動きと文化活動で字と意味が違う。"
+    },
+    {
+      "questionId": "014",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "改札・警察・偵察は初拍差。日常との接点や察を共有。"
+    },
+    {
+      "questionId": "015",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "余計・予鈴は会話や学校、女帝の接点は少ない。"
+    },
+    {
+      "questionId": "016",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "足跡・足元は第三拍差で歩行場面にも接点。001と近接出題に留意。"
+    },
+    {
+      "questionId": "017",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "形式は長音、見識は撥音で競い、見識の日常の接点は少ない。"
+    },
+    {
+      "questionId": "018",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "実り・怒りは初拍または中央が違い同じ送り仮名の名詞。"
+    },
+    {
+      "questionId": "019",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "系統・生徒・経度は末尾長音、初拍、清濁と異なる軸。"
+    },
+    {
+      "questionId": "020",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "済む・住むは同音で完了と居住。涼むは第二拍の清濁差。"
+    },
+    {
+      "questionId": "021",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "金魚と緊張は身近な近音。近著は近の字と清濁で競うが接点少なめ。"
+    },
+    {
+      "questionId": "022",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "晴れる・腫れるは同音だが天候と体の変化。慣れるは冒頭一拍の有無。"
+    },
+    {
+      "questionId": "023",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "狙いは名詞でも競い、苦い・長いは語頭母音の違い。"
+    },
+    {
+      "questionId": "024",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "日常の動作で中間か初拍が異なる。"
+    },
+    {
+      "questionId": "025",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "真っ盛り等から接触。単独はもりとも読む。怒りは一拍、飾りは同母音列・子音差。"
+    },
+    {
+      "questionId": "026",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "店長は清濁。戦場・洗浄は同音でも用法が離れ、洗浄は接点少なめ。"
+    },
+    {
+      "questionId": "027",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "多彩・多才は同音で意味が近接。多彩は菜と采を共有する字形競合がある。"
+    },
+    {
+      "questionId": "028",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "荒れるは一拍と乱暴の意味。破れるは前半二拍差だが形と場面が競う。"
+    },
+    {
+      "questionId": "029",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "食材は身近で表記は仮名でも接する。消化は清濁、正月は一拍追加。"
+    },
+    {
+      "questionId": "030",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "眠い・煙いは初拍のみ異なる。煙いの接点は煙たいより少なめ。"
+    },
+    {
+      "questionId": "031",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "用具、家族、動物の一字名詞で初拍か末拍が違う。"
+    },
+    {
+      "questionId": "032",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "和むは第二拍差の心情動詞、止むは初拍の有無。"
+    },
+    {
+      "questionId": "033",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "漁港・利口は初拍差。流行は行とこうが共通。"
+    },
+    {
+      "questionId": "034",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "案外・館内は一字を共有し第三拍か初拍差。施設表示でも接する。"
+    },
+    {
+      "questionId": "035",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "物語の語。荒れ・割れは異なる位置で一拍の有無。"
+    },
+    {
+      "questionId": "036",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "高原は第三拍、応援は初拍の子音が異なる。"
+    },
+    {
+      "questionId": "037",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "垣と近音で競合。生垣の表記や板垣の普通名詞は接触が限られる。"
+    },
+    {
+      "questionId": "038",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "日常の三動詞で初拍子音だけ異なる。"
+    },
+    {
+      "questionId": "039",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "花見は字、鼻血は別の字で同じはな。末尾一拍差。"
+    },
+    {
+      "questionId": "040",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "煮物は字と末尾近音。二月は身近な月名で中央の一拍差。"
+    },
+    {
+      "questionId": "041",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "失敗は撥音と促音、先輩と乾杯は初拍が違う具体語。"
+    },
+    {
+      "questionId": "042",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "要修正",
+      "rationale": "一万は身近な一拍差。一念は接触少なめ。一枚は冒頭しか強い音の接点がない。"
+    },
+    {
+      "questionId": "043",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "要修正",
+      "rationale": "一般は近音。一環・一貫は抽象的でいっかんを共有し、正答と二拍差。"
+    },
+    {
+      "questionId": "044",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "一年・一円は第三拍差。期間と硬貨の用例が具体的。"
+    },
+    {
+      "questionId": "045",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "中身は末尾母音、仲居は字と末尾一拍差。職名への接点は限られる。"
+    },
+    {
+      "questionId": "046",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "一瞬は一拍差。一生は身近。一睡は定型句に多く二拍差。"
+    },
+    {
+      "questionId": "047",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "candidatePairQuality": "要修正",
+      "rationale": "一緒・一生は近音。一升は計量単位で親しみが低く、一生と音と字の役割が重なる。"
+    },
+    {
+      "questionId": "048",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "一旦・一端は同音でも用途が分かれる。一端は接点が少なめ。"
+    },
+    {
+      "questionId": "049",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "一倍は促音・清濁、一派は末尾の有無、一発は末尾一拍。"
+    },
+    {
+      "questionId": "050",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "一字と一時はいちじでも文字・時刻の用法で分かれる。一味も末尾一拍差。"
+    }
+  ],
+  "receivedAt": "2026-12-10T19:45:21.697783+00:00"
+}

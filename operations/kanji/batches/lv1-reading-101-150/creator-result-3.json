@@ -1,0 +1,26 @@
+{
+  "role": "kanji_creator",
+  "revision": 3,
+  "status": "completed",
+  "snapshotSha256": "8d3e6f29b35b3a9994a535c559dcffdc93873a4ff41ba36269c510ae1466b873",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "responses": {
+    "103": {
+      "before": "気持ちの現れなどの表現。",
+      "after": "「症状の現れ」のように、変化が目に見える形になる場面で使う。"
+    },
+    "115": {
+      "before": "折角",
+      "after": "寝坊"
+    },
+    "127": {
+      "before": "生物",
+      "after": "果物"
+    }
+  },
+  "receivedAt": "2026-12-11T00:52:59.019045+00:00"
+}

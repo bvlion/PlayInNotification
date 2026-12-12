@@ -1,0 +1,106 @@
+{
+  "revision": 4,
+  "snapshotSha256": "ff9aedd018ff4472b63eab53d36e57f946b7f8f5b583dd825366ad504fb7db0c",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ4-241",
+      "questionId": "241",
+      "choice": "砂場の説明の区切り",
+      "reason": "砂浜はLv・方向とも適合。砂場は砂・すな、浜辺は位置の異なる浜・はまで競合する。根拠の「身近な遊び場ですな」は区切りと砂・すなの共有を明記する必要がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/砂浜-542805",
+        "https://kotobank.jp/word/砂場-542802",
+        "https://kotobank.jp/word/浜辺-604433"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "FMT3-219",
+      "questionId": "219",
+      "choice": "雨降り・雨宿り",
+      "pair": [
+        "雨降り",
+        "雨宿り"
+      ],
+      "reason": "正答雨上がりの表示「がり」だけが提示あめあがりの末尾と長く一致する。両誤答に見えるかなは「り」。湯上がりを含む組ではこの差がない。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-228",
+      "questionId": "228",
+      "choice": "時雨・黄昏",
+      "pair": [
+        "時雨",
+        "黄昏"
+      ],
+      "reason": "正答の日暮れだけに「れ」が表示され、提示ひぐれの末尾と一致する。両誤答は漢字のみで、字数と字種差も重なる。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "JQ3-241",
+      "questionId": "241",
+      "choice": "浜辺の語義",
+      "reason": "砂浜・砂場・浜辺は身近。「砂・すな」「浜・はま」が競合する。「浜辺は波打ち際」は意味を狭めるため「海や湖のほとり」などに説明を修正。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/砂浜-542805",
+        "https://kotobank.jp/word/砂場-542802",
+        "https://kotobank.jp/word/浜辺-604433"
+      ]
+    },
+    {
+      "id": "JQ3-242",
+      "questionId": "242",
+      "choice": "山肌の語義",
+      "reason": "岩山は景色が具体的。岩場は「岩・いわ」、山肌は「山・やま」が別位置にある。「山肌は岩の見える山の表面」は岩の露出を語義に加えているため「山の表面」に修正。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/岩山-437056",
+        "https://kotobank.jp/word/岩場-437011",
+        "https://kotobank.jp/word/山肌-649554"
+      ]
+    },
+    {
+      "id": "JQ3-248",
+      "questionId": "248",
+      "choice": "路上の語義",
+      "reason": "路地は街で具体的。路上は路・ろと「じょう／じ」の近さ、小路は「路・じ」と細道の意味で競合。「路上は道で起きたことの語」は「道路の上、その場所を表す語」などに修正。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/露地-152764",
+        "https://kotobank.jp/word/路上-663631",
+        "https://kotobank.jp/word/小路-495370"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "214",
+      "reason": "海原は情景を想像できる一方、うなを語全体の既知性に頼る。草原・野原は原と広がりの点で自然。くさはらはそうげんと併存する。"
+    },
+    {
+      "questionId": "219",
+      "reason": "雨上がりは身近で湯上がりはよく競合する。四つとも表示上がりを共有し、仕上がり・出来上がりは意味も近い。値上がりとは語尾以外の競合が弱く、四候補にする価値は再判断。"
+    },
+    {
+      "questionId": "247",
+      "reason": "胡椒は食卓の身近な語。胡麻は胡とこ／ご、山椒は椒・しょうと香辛料で競合する。胡・椒の両字や読みを知らない児童にも入口になるかは判断が分かれる。"
+    }
+  ],
+  "auditResolution": "正誤・形式指摘0。日本語品質の241は根拠の区切りを訂正。248のURLは正誤担当が路地の表記・読みを照合済み。"
+}

@@ -1,0 +1,656 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 6,
+  "snapshotSha256": "c82501198fca3aa9edbfa4988a949577483a161d8f6ade03c89c79d839b16be5",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 111,
+    "wrongChoicePairs": 72
+  },
+  "summary": "全50問・72組で送り仮名、表示かな、字種、文字数、表記構造だけによる消去は0。",
+  "notes": "読みの拍数差は漢字の読みを知らないと判断できないため、見た目からの消去と区別。",
+  "inputVerification": "固定3ファイルの個別SHAとスナップショットの再計算が一致。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "151",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "朝霧",
+          "朝風"
+        ]
+      ]
+    },
+    {
+      "questionId": "152",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "初霜",
+          "初氷"
+        ]
+      ]
+    },
+    {
+      "questionId": "153",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "山際",
+          "山裾"
+        ]
+      ]
+    },
+    {
+      "questionId": "154",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "浜手",
+          "磯辺"
+        ]
+      ]
+    },
+    {
+      "questionId": "155",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "雪焼け",
+          "霜解け"
+        ]
+      ]
+    },
+    {
+      "questionId": "156",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "寝顔",
+          "素顔"
+        ],
+        [
+          "寝顔",
+          "真顔"
+        ],
+        [
+          "素顔",
+          "真顔"
+        ]
+      ]
+    },
+    {
+      "questionId": "157",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "雨漏り",
+          "雨降り"
+        ]
+      ]
+    },
+    {
+      "questionId": "158",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "余り",
+          "訛り"
+        ]
+      ]
+    },
+    {
+      "questionId": "159",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "一言",
+          "人声"
+        ],
+        [
+          "一言",
+          "一口"
+        ],
+        [
+          "人声",
+          "一口"
+        ]
+      ]
+    },
+    {
+      "questionId": "160",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "手抜き",
+          "骨抜き"
+        ],
+        [
+          "手抜き",
+          "栓抜き"
+        ],
+        [
+          "骨抜き",
+          "栓抜き"
+        ]
+      ]
+    },
+    {
+      "questionId": "161",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "身構え",
+          "気構え"
+        ]
+      ]
+    },
+    {
+      "questionId": "162",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "広間",
+          "土間"
+        ],
+        [
+          "広間",
+          "客間"
+        ],
+        [
+          "土間",
+          "客間"
+        ]
+      ]
+    },
+    {
+      "questionId": "163",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "内側",
+          "裏側"
+        ]
+      ]
+    },
+    {
+      "questionId": "164",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "小声",
+          "歌声"
+        ],
+        [
+          "小声",
+          "裏声"
+        ],
+        [
+          "歌声",
+          "裏声"
+        ]
+      ]
+    },
+    {
+      "questionId": "165",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "山盛り",
+          "特盛り"
+        ]
+      ]
+    },
+    {
+      "questionId": "166",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "多勢",
+          "大群"
+        ]
+      ]
+    },
+    {
+      "questionId": "167",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "外向き",
+          "内向き"
+        ]
+      ]
+    },
+    {
+      "questionId": "168",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "着慣れる",
+          "見慣れる"
+        ],
+        [
+          "着慣れる",
+          "場慣れる"
+        ],
+        [
+          "見慣れる",
+          "場慣れる"
+        ]
+      ]
+    },
+    {
+      "questionId": "169",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "川沿い",
+          "道沿い"
+        ]
+      ]
+    },
+    {
+      "questionId": "170",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "雨模様",
+          "雪模様"
+        ]
+      ]
+    },
+    {
+      "questionId": "171",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "豪雨",
+          "霧雨"
+        ],
+        [
+          "豪雨",
+          "長雨"
+        ],
+        [
+          "霧雨",
+          "長雨"
+        ]
+      ]
+    },
+    {
+      "questionId": "172",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "細道",
+          "横道"
+        ]
+      ]
+    },
+    {
+      "questionId": "173",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "出来高",
+          "出来物"
+        ]
+      ]
+    },
+    {
+      "questionId": "174",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "横向き",
+          "前向き"
+        ]
+      ]
+    },
+    {
+      "questionId": "175",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "小雪",
+          "大雪"
+        ],
+        [
+          "小雪",
+          "初雪"
+        ],
+        [
+          "大雪",
+          "初雪"
+        ]
+      ]
+    },
+    {
+      "questionId": "176",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "木の実",
+          "木の芽"
+        ]
+      ]
+    },
+    {
+      "questionId": "177",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "桃",
+          "梅"
+        ]
+      ]
+    },
+    {
+      "questionId": "178",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "上がる",
+          "下がる"
+        ],
+        [
+          "上がる",
+          "転がる"
+        ],
+        [
+          "下がる",
+          "転がる"
+        ]
+      ]
+    },
+    {
+      "questionId": "179",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "海風",
+          "浜風"
+        ]
+      ]
+    },
+    {
+      "questionId": "180",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "黒髪",
+          "金髪"
+        ]
+      ]
+    },
+    {
+      "questionId": "181",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "砂浜",
+          "砂地"
+        ]
+      ]
+    },
+    {
+      "questionId": "182",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "換気扇",
+          "送風機"
+        ]
+      ]
+    },
+    {
+      "questionId": "183",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "緩む",
+          "凹む"
+        ]
+      ]
+    },
+    {
+      "questionId": "184",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "帰り道",
+          "回り道"
+        ]
+      ]
+    },
+    {
+      "questionId": "185",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "上書き",
+          "手書き"
+        ],
+        [
+          "上書き",
+          "落書き"
+        ],
+        [
+          "手書き",
+          "落書き"
+        ]
+      ]
+    },
+    {
+      "questionId": "186",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "春分",
+          "秋分"
+        ]
+      ]
+    },
+    {
+      "questionId": "187",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "夜空",
+          "夕空"
+        ]
+      ]
+    },
+    {
+      "questionId": "188",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "水面",
+          "海面"
+        ]
+      ]
+    },
+    {
+      "questionId": "189",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "日暮れ",
+          "薄暮れ"
+        ]
+      ]
+    },
+    {
+      "questionId": "190",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "豆乳",
+          "豆苗"
+        ]
+      ]
+    },
+    {
+      "questionId": "191",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "工賃",
+          "家賃"
+        ]
+      ]
+    },
+    {
+      "questionId": "192",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "車体",
+          "車輪"
+        ]
+      ]
+    },
+    {
+      "questionId": "193",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "電気",
+          "元気"
+        ],
+        [
+          "電気",
+          "天候"
+        ],
+        [
+          "元気",
+          "天候"
+        ]
+      ]
+    },
+    {
+      "questionId": "194",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "木陰",
+          "日向"
+        ]
+      ]
+    },
+    {
+      "questionId": "195",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "煮物",
+          "干物"
+        ]
+      ]
+    },
+    {
+      "questionId": "196",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "夏至",
+          "冬季"
+        ]
+      ]
+    },
+    {
+      "questionId": "197",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "野原",
+          "草地"
+        ]
+      ]
+    },
+    {
+      "questionId": "198",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "暗雲",
+          "積雲"
+        ]
+      ]
+    },
+    {
+      "questionId": "199",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "秋風",
+          "夏風"
+        ]
+      ]
+    },
+    {
+      "questionId": "200",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "夜更け",
+          "朝明け"
+        ]
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-11T22:39:54.048630+00:00"
+}

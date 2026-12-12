@@ -1,0 +1,19 @@
+{
+  "role": "kanji_creator",
+  "revision": 4,
+  "status": "completed",
+  "snapshotSha256": "79c27da9edefa6e0e8ecd169f6925ec6faa4dc4eed587ef94fcda0aa7901d6eb",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 117,
+    "wrongChoicePairs": 84
+  },
+  "responses": {
+    "078": {
+      "before": "錆びる",
+      "after": "交番",
+      "reason": "漢字二字・送り仮名なし・四拍。黒板は教室で使い第二拍「く／う」が異なる。当番は給食当番などで身近。「番」と「うばん」を共有し初拍「と／こ」が異なる。"
+    }
+  },
+  "receivedAt": "2026-12-10T19:55:19.842484+00:00"
+}

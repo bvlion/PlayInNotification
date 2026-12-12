@@ -1,0 +1,59 @@
+{
+  "revision": 5,
+  "snapshotSha256": "96dc4a5c6bfddd7ee0a0fc588059c097834ec9c12339d9e601005d9b8fd314cb",
+  "status": "ai_audits_completed",
+  "findings": [],
+  "previousFindings": [
+    {
+      "id": "JQ4-241",
+      "questionId": "241",
+      "choice": "砂場の説明の区切り",
+      "reason": "砂浜はLv・方向とも適合。砂場は砂・すな、浜辺は位置の異なる浜・はまで競合する。根拠の「身近な遊び場ですな」は区切りと砂・すなの共有を明記する必要がある。",
+      "status": "resolved_in_revision_5",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/砂浜-542805",
+        "https://kotobank.jp/word/砂場-542802",
+        "https://kotobank.jp/word/浜辺-604433"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "203",
+      "reason": "日差しは日常語。日干しは日・ひと表示のし、水差しは差し・さし／ざしを共有。東は三拍で両端ひ・し、中央の母音も同じだが、漢字一字で表示のしが無く方角を表すため、競合の強さを本人精査。"
+    },
+    {
+      "questionId": "205",
+      "reason": "仲直りは身近。仲間入りは仲・なかと表示末尾り、同じ五拍で友人場面も共通。長縄はながな／なかなが清濁差だが、四拍で末尾音も意味も異なり表示のりも無い。読みを文字で見て競合するか本人精査。"
+    },
+    {
+      "questionId": "214",
+      "reason": "大きな海は想像しやすく、草原・野原は原とはら／ばらと広がりを共有。語全体のうなばらと海のうなに馴染みがない層には、絵の想起だけで表記に結び付くか本人精査。"
+    },
+    {
+      "questionId": "246",
+      "reason": "ごはん自体は日常語。赤飯・炊飯・夕飯はすべて飯・はんと食卓・調理場面を共有し、正答も同構造。小学生に御飯の御・ごを結び付けやすいかは、ご飯に親しむ層を踏まえて本人精査。"
+    },
+    {
+      "questionId": "247",
+      "reason": "こしょう自体は調味料として身近。胡麻は胡・こ／ご、山椒は椒・しょうと調味料の文脈が重なる。胡・椒がともに日常の表記として馴染みにくく、易しい表記への入口として本人精査。"
+    },
+    {
+      "questionId": "219",
+      "reason": "仕上がりと出来上がりの主な語義が重なる。読みは異なり正答は一意。候補4件の中に両方を残すか後日判断。",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/5/kanji_correctness_auditor.json"
+    }
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 112,
+    "wrongChoicePairs": 76
+  },
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv1-reading-201-250/audits/5/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv1-reading-201-250/audits/5/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv1-reading-201-250/audits/5/kanji_japanese_quality_auditor.json"
+  }
+}

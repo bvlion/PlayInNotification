@@ -1,0 +1,491 @@
+{
+  "role": "kanji_correctness_auditor",
+  "status": "completed",
+  "revision": 2,
+  "snapshotSha256": "0666185431e93185cd8962f57acd63fb4d77c7c3b1e9395202a9bf8e9b87915f",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 120,
+    "wrongChoicePairs": 90,
+    "conflictingChoices": 0
+  },
+  "inputVerification": "3固定ファイルの全文、各ハッシュ、snapshotの再計算。全50行と誤答120件が根拠と対応。",
+  "checks": "JMdictの独立照合で正答50・候補120の表記と読みを確認。072霧雨／小雨と097元旦／元日は語義が重なるが、辞書項目と読みが異なり提示の正答は一意。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "051",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1584930",
+        "1609070",
+        "1512080"
+      ]
+    },
+    {
+      "questionId": "052",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1270140",
+        "1678820",
+        "1269850"
+      ]
+    },
+    {
+      "questionId": "053",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1269500",
+        "1177920",
+        "1327380"
+      ]
+    },
+    {
+      "questionId": "054",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1218380",
+        "1218360",
+        "1348910"
+      ]
+    },
+    {
+      "questionId": "055",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1153650/1517550",
+        "1227260",
+        "1535700",
+        "1195200"
+      ]
+    },
+    {
+      "questionId": "056",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1278830",
+        "1448860",
+        "1160570",
+        "1284480"
+      ]
+    },
+    {
+      "questionId": "057",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1289160",
+        "1289150",
+        "1289180"
+      ]
+    },
+    {
+      "questionId": "058",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1582820",
+        "1338850",
+        "1550270"
+      ]
+    },
+    {
+      "questionId": "059",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1580340",
+        "1497450",
+        "1354340",
+        "1352800"
+      ]
+    },
+    {
+      "questionId": "060",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1562890",
+        "1339530",
+        "1368490",
+        "1511860"
+      ]
+    },
+    {
+      "questionId": "061",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1524500",
+        "1226510",
+        "1288790"
+      ]
+    },
+    {
+      "questionId": "062",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1351400",
+        "1202370",
+        "1314610",
+        "1360050"
+      ]
+    },
+    {
+      "questionId": "063",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1413070",
+        "2427790",
+        "1797640",
+        "1786280"
+      ]
+    },
+    {
+      "questionId": "064",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1201750",
+        "1649910",
+        "1490720"
+      ]
+    },
+    {
+      "questionId": "065",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1357160",
+        "1270930",
+        "1589820"
+      ]
+    },
+    {
+      "questionId": "066",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1511610",
+        "1259040",
+        "2588820",
+        "1511720"
+      ]
+    },
+    {
+      "questionId": "067",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1245340",
+        "1675850",
+        "1586220"
+      ]
+    },
+    {
+      "questionId": "068",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1245680",
+        "1201970",
+        "1381590",
+        "1371670"
+      ]
+    },
+    {
+      "questionId": "069",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1222510",
+        "1310270",
+        "1328260"
+      ]
+    },
+    {
+      "questionId": "070",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1220930",
+        "1218560",
+        "1190080"
+      ]
+    },
+    {
+      "questionId": "071",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1423240",
+        "1322630",
+        "1348730"
+      ]
+    },
+    {
+      "questionId": "072",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1531120",
+        "1580180",
+        "1347810",
+        "1332670"
+      ]
+    },
+    {
+      "questionId": "073",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1276630",
+        "1276110",
+        "1276890",
+        "1276420"
+      ]
+    },
+    {
+      "questionId": "074",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1586700",
+        "1539040",
+        "1351730"
+      ]
+    },
+    {
+      "questionId": "075",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1303190",
+        "1302780",
+        "1451580",
+        "1303230"
+      ]
+    },
+    {
+      "questionId": "076",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1348030",
+        "1222140",
+        "1360660"
+      ]
+    },
+    {
+      "questionId": "077",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1277500",
+        "1610270",
+        "1519620"
+      ]
+    },
+    {
+      "questionId": "078",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1299640",
+        "1358870",
+        "1410430",
+        "1547450"
+      ]
+    },
+    {
+      "questionId": "079",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1579720",
+        "1262530",
+        "1569790"
+      ]
+    },
+    {
+      "questionId": "080",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1381820",
+        "1240750",
+        "1596930",
+        "1590290"
+      ]
+    },
+    {
+      "questionId": "081",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1184910",
+        "1580370",
+        "1185370",
+        "1186260"
+      ]
+    },
+    {
+      "questionId": "082",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1322400",
+        "1610960",
+        "1156880"
+      ]
+    },
+    {
+      "questionId": "083",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1841330",
+        "1281610",
+        "1283890"
+      ]
+    },
+    {
+      "questionId": "084",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1397340",
+        "1397190",
+        "1291570"
+      ]
+    },
+    {
+      "questionId": "085",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1472800",
+        "1579210",
+        "1536930"
+      ]
+    },
+    {
+      "questionId": "086",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1246000",
+        "1278400",
+        "1199720",
+        "1245950"
+      ]
+    },
+    {
+      "questionId": "087",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1245730",
+        "1249780",
+        "1212480"
+      ]
+    },
+    {
+      "questionId": "088",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1414340",
+        "1409560",
+        "1199080"
+      ]
+    },
+    {
+      "questionId": "089",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1283240",
+        "1266570",
+        "1362680",
+        "1205780"
+      ]
+    },
+    {
+      "questionId": "090",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1415520",
+        "1422230",
+        "1204810",
+        "1581590"
+      ]
+    },
+    {
+      "questionId": "091",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1445450",
+        "1445610",
+        "1499150",
+        "1316300"
+      ]
+    },
+    {
+      "questionId": "092",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1445370",
+        "1445310",
+        "1445300"
+      ]
+    },
+    {
+      "questionId": "093",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1327660",
+        "1464070",
+        "1259590"
+      ]
+    },
+    {
+      "questionId": "094",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1327530",
+        "1222110",
+        "1611690"
+      ]
+    },
+    {
+      "questionId": "095",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1328390",
+        "1202380",
+        "1412760"
+      ]
+    },
+    {
+      "questionId": "096",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1177930",
+        "1785670",
+        "1743630",
+        "1177920"
+      ]
+    },
+    {
+      "questionId": "097",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1260950",
+        "1261010",
+        "1261020",
+        "1214330"
+      ]
+    },
+    {
+      "questionId": "098",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1381470",
+        "1413510",
+        "2013460"
+      ]
+    },
+    {
+      "questionId": "099",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1303060",
+        "1302440",
+        "1303250"
+      ]
+    },
+    {
+      "questionId": "100",
+      "status": "pass",
+      "entryIdsInChoiceOrder": [
+        "1201280",
+        "1203090",
+        "1589660"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-10T14:29:28.057187+00:00"
+}

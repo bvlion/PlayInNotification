@@ -1,0 +1,344 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "266da2bfda0f531977668e72bec35d67ea77eee52180ed5ba80dd5c45f08f9d1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 148,
+    "wrongChoicePairs": 153
+  },
+  "summary": "適合32、許容境界12、本人精査1、要修正5。5件は出題根拠の表示・語義・音の説明。",
+  "notes": "031の誤答同士の読みの重複は正誤担当が修正指摘。022の誤答同士の共通字、023の語義の明確化は観察事項。",
+  "inputVerification": "固定データの照合とスナップショットの再計算が一致。全50行を受領してSHAを照合。",
+  "findings": [
+    {
+      "id": "JQ1-003",
+      "questionId": "003",
+      "choice": "提示読みの説明",
+      "reason": "斟酌は難度適合。伸縮・浸食・進捗は「しん」と末尾「く」が共通し、拗音一拍が違う。表示かなとの照合なので「聞き分け」は修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
+        "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
+        "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441"
+      ]
+    },
+    {
+      "id": "JQ1-018",
+      "questionId": "018",
+      "choice": "音の共通点",
+      "reason": "躊躇うの難度と二字＋「う」は妥当。「ためらう」に「ま」はなく戸惑う・彷徨うとの共通音という説明は誤り。戸惑うは迷い、彷徨うは比喩的な迷い、揺蕩うは「た・う」と心の揺れで競合。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
+        "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
+        "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
+        "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
+      ]
+    },
+    {
+      "id": "JQ1-025",
+      "questionId": "025",
+      "choice": "償うの語義",
+      "reason": "拭うは表記負荷がある。掬うは手偏と母音列、繕うは「く／ぐ」と「う」、償うは「ぐ・う」が接点。償うは損害・罪の埋め合わせで、汚名の除去を語義上の競合にする説明は要修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343"
+      ]
+    },
+    {
+      "id": "JQ1-037",
+      "questionId": "037",
+      "choice": "提示読みの説明",
+      "reason": "生憎は日常語に対し字面が難しい。愛憎は「あい」と憎、皮肉は「にく」、愛嬌は「あい」だけが強い接点。愛嬌の「聞き取ったとき」は表示かなとの照合に修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
+        "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
+        "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
+        "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190"
+      ]
+    },
+    {
+      "id": "JQ1-045",
+      "questionId": "045",
+      "choice": "同音と近音の区別",
+      "reason": "懐柔は歴史・政治の語として妥当。解除は「じょ／じゅう」、改修は清濁、懐旧は懐と子音差で競合する。提示候補に同音語はなく「同音の別語」は修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
+        "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
+        "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
+        "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "judgment": "適合",
+      "rationale": "ずさんは身近でも杜撰の表記に負荷がある。珠算は母音列、試算は「さん」、図鑑は「ず・ん」が共通。"
+    },
+    {
+      "questionId": "002",
+      "judgment": "適合",
+      "rationale": "咎の訓が高校生程度。諫める・窘める・戒めるは忠告・軽い非難・戒めの違いがあり、全て「める」が表示される。"
+    },
+    {
+      "questionId": "003",
+      "judgment": "要修正",
+      "rationale": "斟酌は難度適合。伸縮・浸食・進捗は「しん」と末尾「く」が共通し、拗音一拍が違う。表示かなとの照合なので「聞き分け」は修正。"
+    },
+    {
+      "questionId": "004",
+      "judgment": "許容境界",
+      "rationale": "柊は季節の習俗や木偏＋冬が手掛かりになる下限寄り。檜の「ひ・き／ぎ」、欅・榊の木偏一字と「き／ぎ」で競合する。"
+    },
+    {
+      "questionId": "005",
+      "judgment": "適合",
+      "rationale": "憔悴は文学語彙として妥当。浄水は冒頭の清濁、昏睡は「すい」と心身の状態、精粋は「すい」が共通。"
+    },
+    {
+      "questionId": "006",
+      "judgment": "適合",
+      "rationale": "こじれるは身近で拗の字が負荷。縺れるは話が複雑になる意味と「れる」、捩れるは「じれる」と手偏が共通。"
+    },
+    {
+      "questionId": "007",
+      "judgment": "許容境界",
+      "rationale": "慚愧は文章語で上限寄り。懺悔は悔いと「ざん」、残滓は「ざんし」で一拍違い、残響は「ざんきょ」まで近い。慙愧見出しの併記とする説明は妥当。"
+    },
+    {
+      "questionId": "008",
+      "judgment": "適合",
+      "rationale": "漸の識別が必要。斬新は「しん」と斬の字形、先進は清濁と進、先陣は「せ／ぜ」「じ／し」の二箇所で競合。"
+    },
+    {
+      "questionId": "009",
+      "judgment": "適合",
+      "rationale": "四字成句として適合。異曲同工は異○同○、一口同音は後ろ三字と意味が同じで読みは促音分異なる。"
+    },
+    {
+      "questionId": "010",
+      "judgment": "適合",
+      "rationale": "罵の訓が負荷。詰るは非難と「る」、誹るは悪口と「しる」が共通。誹るの根拠はリンク先の「謗る」見出しでの併記箇所があると追いやすい。"
+    },
+    {
+      "questionId": "011",
+      "judgment": "許容境界",
+      "rationale": "趨勢は論説語で表記が上限寄り。終生は「す／しゅ」、衰勢は「う／い」と勢、時勢は勢・「せい」と世の動きが共通。"
+    },
+    {
+      "questionId": "012",
+      "judgment": "適合",
+      "rationale": "形骸の字面を選ぶ負荷がある。圏外は「い／ん」、軽快は「が／か」、形態は「形・けい」と末尾「い」、慶賀は末尾「い」の有無。"
+    },
+    {
+      "questionId": "013",
+      "judgment": "許容境界",
+      "rationale": "日常語まぶたの表記問題。睫は「ま」と目偏、眸は同じ目偏と器官の領域で競合する。眸のひとみは提示根拠上、訓欄・古典引用での確認。"
+    },
+    {
+      "questionId": "014",
+      "judgment": "適合",
+      "rationale": "傀儡政権などで触れる語。外来は冒頭の清濁、家来は「らい」と従属関係、快楽は「かいら」が共通。"
+    },
+    {
+      "questionId": "015",
+      "judgment": "適合",
+      "rationale": "労の訓の知識を問える。弔う・倣うは「らう」、敬うは他者に向ける態度、全て表示は一字＋「う」。"
+    },
+    {
+      "questionId": "016",
+      "judgment": "適合",
+      "rationale": "暢の表記に負荷がある。悠長は「ちょう」、流通は「流・りゅう」と後半の長母音が共通。"
+    },
+    {
+      "questionId": "017",
+      "judgment": "適合",
+      "rationale": "小説・評論の語で饒が負荷。常設は「せ／ぜ」、弁舌・口舌は「舌・ぜつ」と発話の領域が共通。"
+    },
+    {
+      "questionId": "018",
+      "judgment": "要修正",
+      "rationale": "躊躇うの難度と二字＋「う」は妥当。「ためらう」に「ま」はなく戸惑う・彷徨うとの共通音という説明は誤り。戸惑うは迷い、彷徨うは比喩的な迷い、揺蕩うは「た・う」と心の揺れで競合。"
+    },
+    {
+      "questionId": "019",
+      "judgment": "許容境界",
+      "rationale": "稟議は職場語寄りで接触機会に差がある。臨機・倫理は「りん」、論議・審議は「議・ぎ」と話し合い・判断の領域が共通。"
+    },
+    {
+      "questionId": "020",
+      "judgment": "適合",
+      "rationale": "生物・比喩の両用で芻の表記が負荷。搬送は「はん・う」、半周は「す／しゅ」、反訴は反とサ行、範疇は「はん・う」が共通。"
+    },
+    {
+      "questionId": "021",
+      "judgment": "適合",
+      "rationale": "拵えるは日常語の表記が難しい。誂える・設える・準えるは全て表示「える」、読み「らえる」で、前二つは作る・用意する意味でも近い。"
+    },
+    {
+      "questionId": "022",
+      "judgment": "許容境界",
+      "rationale": "漆黒は描写語として適合。失効は「しっこ」、失格・失脚は「しっ・く」を共有するが、誤答三つが全て失で正答だけ字面の型が違う。"
+    },
+    {
+      "questionId": "023",
+      "judgment": "許容境界",
+      "rationale": "左遷は処遇を下げる異動に限定して根拠を書くと正確。座禅は清濁、斜線は拗音、打線は「せん」で競合。査定は人事の文脈と冒頭「さ」が中心。"
+    },
+    {
+      "questionId": "024",
+      "judgment": "許容境界",
+      "rationale": "齟齬は論説に出会うが表記は上限寄り。錯誤は「ご」と誤りの領域、素行・祖国は「そ」と後続の「こ／ご」が近い。"
+    },
+    {
+      "questionId": "025",
+      "judgment": "要修正",
+      "rationale": "拭うは表記負荷がある。掬うは手偏と母音列、繕うは「く／ぐ」と「う」、償うは「ぐ・う」が接点。償うは損害・罪の埋め合わせで、汚名の除去を語義上の競合にする説明は要修正。"
+    },
+    {
+      "questionId": "026",
+      "judgment": "許容境界",
+      "rationale": "語彙は授業で綴りも目にする下限寄り。御意は拗音、合意は「う」の挿入、語義・語尾は「語」と後半一拍の違いで競合。"
+    },
+    {
+      "questionId": "027",
+      "judgment": "適合",
+      "rationale": "畏と敬の組合せが負荷。異見は「いけ」、威厳は「い」と「げ／け」および対象の性質、畏怖は畏と畏れが共通。"
+    },
+    {
+      "questionId": "028",
+      "judgment": "許容境界",
+      "rationale": "魚名の表記経験に差が出る。鯖は「さ」、鱈は末尾「ら」、鰍は音が遠くても魚偏と季節の旁が強い手掛かりになる。"
+    },
+    {
+      "questionId": "029",
+      "judgment": "適合",
+      "rationale": "散逸は記録・資料の文章語。散失は類義で散と一拍違い、算出・三密も「さん・つ」を共有し中間一拍が異なる。"
+    },
+    {
+      "questionId": "030",
+      "judgment": "適合",
+      "rationale": "くらむは身近でも眩の訓が負荷。霞むは視界の変化とカ行、歪むは母音列と見え方の変化、いずれも表示「む」。"
+    },
+    {
+      "questionId": "031",
+      "judgment": "本人精査",
+      "rationale": "剽窃は引用学習と接点がある一方で上限寄り。表決・評決は個々に近音だが両方とも「ひょうけつ」で役割が重なる。小説は拗音、盗窃は「窃・せつ」と盗みで競合。"
+    },
+    {
+      "questionId": "032",
+      "judgment": "適合",
+      "rationale": "作文場面と敲の表記負荷が合う。施工は「こう」、推挙は「推・すい」とカ行、推奨は「推・すい」と後半長母音が共通。"
+    },
+    {
+      "questionId": "033",
+      "judgment": "適合",
+      "rationale": "成句として適合。意気衝天は意気と「いきしょう」、意気軒昂は意気と気力の領域が共通し、いずれも語義が対照的。"
+    },
+    {
+      "questionId": "034",
+      "judgment": "適合",
+      "rationale": "報道語で捏の表記に負荷。熱情・熱量は「ねつ」と後半の長母音、偽造は「造・ぞう」と欺くために作る意味が共通。"
+    },
+    {
+      "questionId": "035",
+      "judgment": "適合",
+      "rationale": "綻の訓を問える。転ぶは冒頭「ほ」の有無、滅ぶは中の「こ」の有無、喜ぶは「ろ・こ」の順と冒頭が違い表情の意味でも隣接。"
+    },
+    {
+      "questionId": "036",
+      "judgment": "許容境界",
+      "rationale": "かたつむりは身近だが蝸牛・蛞蝓・蟷螂の表記は上限寄り。蛞蝓は殻の有無で対比され字形も近く、蟷螂は虫偏と「か・り」が共通。"
+    },
+    {
+      "questionId": "037",
+      "judgment": "要修正",
+      "rationale": "生憎は日常語に対し字面が難しい。愛憎は「あい」と憎、皮肉は「にく」、愛嬌は「あい」だけが強い接点。愛嬌の「聞き取ったとき」は表示かなとの照合に修正。"
+    },
+    {
+      "questionId": "038",
+      "judgment": "適合",
+      "rationale": "怯の訓が負荷。竦むは恐れへの反応、緩むは「ゆ／ひ」一拍違いと力が弱まる意味、両者とも「む」が表示される。"
+    },
+    {
+      "questionId": "039",
+      "judgment": "適合",
+      "rationale": "凋落は論説語として妥当。墜落・没落は「落・らく」と低下、集落は「落・らく」と前半の拗音・長母音が共通。"
+    },
+    {
+      "questionId": "040",
+      "judgment": "適合",
+      "rationale": "終焉の焉が表記の負荷。修練・終戦・終点は「しゅう・え・ん」に子音を挿入した近音で、後二つは「終」も共有する。"
+    },
+    {
+      "questionId": "041",
+      "judgment": "適合",
+      "rationale": "煩の訓を問える。紛らわしい・汚らわしいは「らわしい」、疑わしいは「わしい」が表示され、どれも設問かなの末尾と整合する。"
+    },
+    {
+      "questionId": "042",
+      "judgment": "適合",
+      "rationale": "隠匿は報道語で匿に負荷。陰刻は隠との阝と一拍差、隠遁は「隠・いんと」、委託は「い・く」と中央のタ行が共通。"
+    },
+    {
+      "questionId": "043",
+      "judgment": "適合",
+      "rationale": "享受は論説・社会科と合う。教示は「じ／じゅ」、供与は「きょう」と受け手・与え手の関係、饗応は「きょう」と後半の長母音が接点。"
+    },
+    {
+      "questionId": "044",
+      "judgment": "適合",
+      "rationale": "仰の音と反復形を問える。禍々しい・刺々しいは二拍の反復、騒々しいは連濁の「そう／ぞう」、図々しいは長母音の反復。全て表示が「々しい」。"
+    },
+    {
+      "questionId": "045",
+      "judgment": "要修正",
+      "rationale": "懐柔は歴史・政治の語として妥当。解除は「じょ／じゅう」、改修は清濁、懐旧は懐と子音差で競合する。提示候補に同音語はなく「同音の別語」は修正。"
+    },
+    {
+      "questionId": "046",
+      "judgment": "適合",
+      "rationale": "含蓄は国語で接点がある。蘊蓄は「蓄・んちく」と蓄積、建築は冒頭一拍差、貯蓄は「蓄・ちく」と蓄える意味が共通。"
+    },
+    {
+      "questionId": "047",
+      "judgment": "適合",
+      "rationale": "雪辱はスポーツ記事と語義の接点がある。屈辱は「辱・じょく」と恥、切除は末尾「く」の有無、摂食は促音化と「じょ／しょ」で競合。"
+    },
+    {
+      "questionId": "048",
+      "judgment": "適合",
+      "rationale": "謙遜は表記の遜に負荷。欠損は「ん／っ」、減損は「け／げ」、謙譲は「謙・けん」とへりくだる意味が共通。"
+    },
+    {
+      "questionId": "049",
+      "judgment": "適合",
+      "rationale": "携えるは文章語で訓が負荷。蓄える・湛えるは「た・える」と保持に関わる別の動作、支えるは「さえる」と保持の場面で競合。"
+    },
+    {
+      "questionId": "050",
+      "judgment": "許容境界",
+      "rationale": "贔屓は読みが日常的でも二字の表記は上限寄り。筆記は「い／っ」、兵器は「ひ／へ」、意気は冒頭「ひ」の有無で競合。"
+    }
+  ],
+  "receivedAt": "2026-12-12T03:47:22.585761+00:00"
+}

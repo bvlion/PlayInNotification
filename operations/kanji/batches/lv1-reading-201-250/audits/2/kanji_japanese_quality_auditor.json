@@ -1,0 +1,353 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 2,
+  "snapshotSha256": "ee3e7e7ba205944736a82451331a2bdf920abc83a73f35792556b3c7c7010ed5",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 108,
+    "wrongChoicePairs": 66
+  },
+  "inputVerification": "固定入力とSHA再計算が一致。辞書資料は固定記録に基づく。",
+  "summary": "適合23、許容境界14、本人精査6、要修正7。要修正は表示かなで除外できる個別候補。",
+  "patternObservation": "三択42問のうち23問で正答だけが各誤答と漢字を共有、先頭・末尾の交差と同じ先頭または末尾を共有する形は各19問。202正答／236誤答と213正答／245誤答で表記の重複、二つの誤答で日照りを再使用。",
+  "findings": [
+    {
+      "id": "JQ2-203",
+      "questionId": "203",
+      "choice": "日照り",
+      "reason": "Lvは外遊びの日差しで身近。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「し」で外れる。水差しは共通の「差し」と「さし／ざし」が競合する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日照り-611137"
+      ]
+    },
+    {
+      "id": "JQ2-205",
+      "questionId": "205",
+      "choice": "仲違い",
+      "reason": "Lvは友達との仲直りで身近。仲間入りは仲・なかと末尾の「り」が競合する。仲違いは意味が対照的でも表示末尾「い」で外れる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/仲違い-587844"
+      ]
+    },
+    {
+      "id": "JQ2-206",
+      "questionId": "206",
+      "choice": "押し花",
+      "reason": "Lvは花を飾る場面で具体的。生け垣は「生け・いけ」が競合する。押し花は花・ばなが一致しても、表示の「し」が提示読み「いけばな」と食い違う。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/押花-452445"
+      ]
+    },
+    {
+      "id": "JQ2-210",
+      "questionId": "210",
+      "choice": "取り皿",
+      "reason": "Lvは鉢の下で使う皿として具体的。受け口は「受け・うけ」が競合する。取り皿は皿・ざらが共通でも、表示の「り」が提示読み「うけざら」と食い違う。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/取皿-585823"
+      ]
+    },
+    {
+      "id": "JQ2-226",
+      "questionId": "226",
+      "choice": "踏み石",
+      "reason": "Lvは庭で踏む飛び石を想像できる。飛び火は「飛び・とび」が競合する。踏み石は用途と石・いしが近くても表示「み」が提示読み「とびいし」と食い違う。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/踏石-620272"
+      ]
+    },
+    {
+      "id": "JQ2-228",
+      "questionId": "228",
+      "choice": "日照り",
+      "reason": "Lvは帰り道に日が暮れる場面で具体的。夕暮れは「暮れ・ぐれ」が強く競合する。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「れ」で外れる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日照り-611137"
+      ]
+    },
+    {
+      "id": "JQ2-229",
+      "questionId": "229",
+      "choice": "夕映え",
+      "reason": "Lvは赤い空で具体的。朝焼けは「焼け・やけ」が競合する。夕映えは夕方の光と夕・ゆうを共有しても表示末尾「え」で外れる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/夕映え-651087"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "201",
+      "judgment": "適合",
+      "rationale": "Lvは物語で使う「足早に」の動きが具体的。足音は足・あしと歩行場面、足場は足・あしばの冒頭3拍が手掛かりになる。"
+    },
+    {
+      "questionId": "202",
+      "judgment": "許容境界",
+      "rationale": "Lvは通学の近道で身近。遠道は遠回りより耳にする機会が少なめだが意味が対照的で、横道とともに末尾の道・みちが競合する。"
+    },
+    {
+      "questionId": "203",
+      "judgment": "要修正",
+      "rationale": "Lvは外遊びの日差しで身近。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「し」で外れる。水差しは共通の「差し」と「さし／ざし」が競合する。"
+    },
+    {
+      "questionId": "204",
+      "judgment": "適合",
+      "rationale": "Lvは学校の集まりで身近。固まりは物のまとまり、始まりは行事の開始に結び付き、いずれも表示・読みの「まり」を共有する。"
+    },
+    {
+      "questionId": "205",
+      "judgment": "要修正",
+      "rationale": "Lvは友達との仲直りで身近。仲間入りは仲・なかと末尾の「り」が競合する。仲違いは意味が対照的でも表示末尾「い」で外れる。"
+    },
+    {
+      "questionId": "206",
+      "judgment": "要修正",
+      "rationale": "Lvは花を飾る場面で具体的。生け垣は「生け・いけ」が競合する。押し花は花・ばなが一致しても、表示の「し」が提示読み「いけばな」と食い違う。"
+    },
+    {
+      "questionId": "207",
+      "judgment": "許容境界",
+      "rationale": "Lvは食事の一人前が身近。一人称は冒頭いちにんが一致するが文法語。一人旅は「一人」の字を共有し読み分けの候補になる一方、「ひとり」と音差が大きい。"
+    },
+    {
+      "questionId": "208",
+      "judgment": "許容境界",
+      "rationale": "Lvは授業や乗り物での居眠りが身近。居残りは居・いと末尾り、眠りは「ねむり」が競合する。寝返りは睡眠場面を共有するが「ね」の位置がずれ、末尾り以外の位置対応が弱い。候補3組とも末尾りを共有。"
+    },
+    {
+      "questionId": "209",
+      "judgment": "適合",
+      "rationale": "Lvは絵や服で使う語。色違いと色使いは、いずれも色・いろと末尾いが一致し、配色や服の場面も共通する。"
+    },
+    {
+      "questionId": "210",
+      "judgment": "要修正",
+      "rationale": "Lvは鉢の下で使う皿として具体的。受け口は「受け・うけ」が競合する。取り皿は皿・ざらが共通でも、表示の「り」が提示読み「うけざら」と食い違う。"
+    },
+    {
+      "questionId": "211",
+      "judgment": "適合",
+      "rationale": "Lvは写真や絵で姿を想像できる。後ろ髪は後ろ・うしろ、寝姿は姿・すがたのまとまりを共有し、両候補とも表示かなが提示読みに収まる。"
+    },
+    {
+      "questionId": "212",
+      "judgment": "許容境界",
+      "rationale": "Lvは旅館や物語で大広間を想像できる。大部屋と大座敷は場面と大・おおが重なる。語尾はどちらも音差が大きく、大座敷は目にする場面が限られる。"
+    },
+    {
+      "questionId": "213",
+      "judgment": "適合",
+      "rationale": "Lvは毎日使う寝具で身近。座布団は布団の二字と「ふとん／ぶとん」、布巾は布・ふと末尾んを共有し、どちらも布の用具。"
+    },
+    {
+      "questionId": "214",
+      "judgment": "本人精査",
+      "rationale": "Lvは海の絵で意味を想像できるが「うな」と海の対応は日常の「うみ」から推しにくい。草原・野原はいずれも広がる原・はらを共有し「ばら」の濁りと競合する。"
+    },
+    {
+      "questionId": "215",
+      "judgment": "許容境界",
+      "rationale": "Lvは川の河口を地図で学べる。河川と河岸は河・かと水辺の意味が共通。河岸（かし）は川岸のほか荷揚げ場や魚市場の語でもあり、日常の「川岸」より語彙の負荷がある。"
+    },
+    {
+      "questionId": "216",
+      "judgment": "適合",
+      "rationale": "Lvは学校や遊びで使う語。欲張ると威張るは場面が具体的で、どちらも正答と張る・ばるを共有する。"
+    },
+    {
+      "questionId": "217",
+      "judgment": "本人精査",
+      "rationale": "Lvはニュースや買い物の場面に触れられるが「景気がよい」の経済的な意味は抽象的。元気はけ・げの清濁と気・き、天気はて・けの母音と気・きが競合する。"
+    },
+    {
+      "questionId": "218",
+      "judgment": "適合",
+      "rationale": "Lvはご飯を準備するときの米粒で具体的。豆粒と飯粒はいずれも粒・つぶが一致し、穀物や食事の小さな粒として自然。"
+    },
+    {
+      "questionId": "219",
+      "judgment": "適合",
+      "rationale": "Lvは雨がやんだ帰り道で思い浮かぶ。雨降りは雨・あめ、湯上がりは上がり・あがり、雨宿りは雨・あま／あめを共有。候補3組とも表示のりが一致し、雨降りと雨宿りは雨も共通する。"
+    },
+    {
+      "questionId": "220",
+      "judgment": "適合",
+      "rationale": "Lvは天気予報の身近な語。薄曇りは曇りの字と「ぐもり／くもり」、雲は冒頭「くも」と曇の構成部分を共有する。"
+    },
+    {
+      "questionId": "221",
+      "judgment": "適合",
+      "rationale": "Lvは毎年の行事で身近。正午は正・しょう、新月は月・げつと正答のがつが対応し、どちらも暦や時刻の語として自然。"
+    },
+    {
+      "questionId": "222",
+      "judgment": "許容境界",
+      "rationale": "Lvは身振りを表す仕草から入れる。仕業は仕・し、下草は先頭しと草・くさ／ぐさ、時雨は先頭しぐが競合。時雨は晩秋から初冬の降ったりやんだりする雨をいうことが多く、根拠に季節性があると正確。"
+    },
+    {
+      "questionId": "223",
+      "judgment": "適合",
+      "rationale": "Lvは公園や校庭の芝生で身近。芝居と芝地はいずれも芝・しばが一致し、芝地は芝の地面として意味でも競合する。"
+    },
+    {
+      "questionId": "224",
+      "judgment": "適合",
+      "rationale": "Lvは掃除で部屋の隅々を想像できる。所々は々と反復語後半の濁り、四隅は隅・すみと部屋の角を共有する。"
+    },
+    {
+      "questionId": "225",
+      "judgment": "許容境界",
+      "rationale": "Lvは竹林の景色を想像できる。森林と山林は林・りんが同位置で競合する。竹藪は言葉として自然で竹の茂みを指すが、ちく／たけの読み替え以外の音の接点が弱い。"
+    },
+    {
+      "questionId": "226",
+      "judgment": "要修正",
+      "rationale": "Lvは庭で踏む飛び石を想像できる。飛び火は「飛び・とび」が競合する。踏み石は用途と石・いしが近くても表示「み」が提示読み「とびいし」と食い違う。"
+    },
+    {
+      "questionId": "227",
+      "judgment": "許容境界",
+      "rationale": "Lvは天気予報の豪雨から入れる。雷雨は雨・うが競合し、大雨はほぼ同義だが「あめ／う」が離れる。雷雨の意味は「雷を伴う雨」と記すと正確。"
+    },
+    {
+      "questionId": "228",
+      "judgment": "要修正",
+      "rationale": "Lvは帰り道に日が暮れる場面で具体的。夕暮れは「暮れ・ぐれ」が強く競合する。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「れ」で外れる。"
+    },
+    {
+      "questionId": "229",
+      "judgment": "要修正",
+      "rationale": "Lvは赤い空で具体的。朝焼けは「焼け・やけ」が競合する。夕映えは夕方の光と夕・ゆうを共有しても表示末尾「え」で外れる。"
+    },
+    {
+      "questionId": "230",
+      "judgment": "許容境界",
+      "rationale": "Lvは正月のカレンダーで身近。元旦は元・がん、祝日は日・じつが競合する。元旦には元日の朝を指す用法と元日そのものを指す用法があり、根拠で区別すると正確。"
+    },
+    {
+      "questionId": "231",
+      "judgment": "適合",
+      "rationale": "Lvは雨と食材のどちらからも春雨に触れられる。春風は春・はる、小雨は雨・さめが一致する。"
+    },
+    {
+      "questionId": "232",
+      "judgment": "適合",
+      "rationale": "Lvは夕方の空が具体的。夜空は空・ぞら、夕日は夕・ゆうと時間帯を共有する。"
+    },
+    {
+      "questionId": "233",
+      "judgment": "適合",
+      "rationale": "Lvは雪が降りそうな雲で具体的。雨雲は雲・ぐも、雪空は雪・ゆきを共有し、どちらも同じ天候の場面に置ける。"
+    },
+    {
+      "questionId": "234",
+      "judgment": "本人精査",
+      "rationale": "Lvは春の景色で説明できるが、日常語の「若葉」から「新緑・しんりょく」への距離がある。新芽は新・しん、緑色は緑と「りょくしょく」の読みによって競合する。"
+    },
+    {
+      "questionId": "235",
+      "judgment": "適合",
+      "rationale": "Lvは寒い時季を表す身近な語。真夏は対語として真・ま、冬場は逆の位置で冬・ふゆを共有する。"
+    },
+    {
+      "questionId": "236",
+      "judgment": "適合",
+      "rationale": "Lvは遠足で通る道として具体的。山坂は山・やまと起伏のある山や坂、近道は道・みちと歩く経路を共有する。"
+    },
+    {
+      "questionId": "237",
+      "judgment": "適合",
+      "rationale": "Lvは地形や絵地図で谷の川を想像できる。谷間は谷・たに、小川は川・がわが競合する。"
+    },
+    {
+      "questionId": "238",
+      "judgment": "適合",
+      "rationale": "Lvは川の流れる向きを地図で理解できる。川上と川辺は川・かわ、風下は先頭かと下・しもが競合する。川上・川辺の組は同じ川の位置で意味も自然。"
+    },
+    {
+      "questionId": "239",
+      "judgment": "許容境界",
+      "rationale": "Lvは水と泥のある地面を想像できる。湿地は地・ち、泥沼は異なる位置に沼・ぬま。泥沼の字義は泥の多い沼で、一般のぬかるみより狭い。"
+    },
+    {
+      "questionId": "240",
+      "judgment": "適合",
+      "rationale": "Lvは波や海の表面を想像できる。水面は面・めん、海岸は海・かいが競合し、どちらも海に接点がある。"
+    },
+    {
+      "questionId": "241",
+      "judgment": "適合",
+      "rationale": "Lvは海水浴で砂浜を思い浮かべられる。砂場は砂・すな、浜辺は別位置に浜・はまを共有する。浜辺は波打ち際を含む浜のあたり。"
+    },
+    {
+      "questionId": "242",
+      "judgment": "許容境界",
+      "rationale": "Lvは岩が多い山の写真で具体的。岩場は岩・いわ、山肌は別位置の山・やまが競合する。山肌は植生のある場所を含む山の表面全般。"
+    },
+    {
+      "questionId": "243",
+      "judgment": "適合",
+      "rationale": "Lvは小学校の地理で出会う。平地は平・へい、荒野は野・や、平屋は平と末尾やを共有し、平は音訓、野と屋は同音で競合する。平地・平屋の組は平を共有。"
+    },
+    {
+      "questionId": "244",
+      "judgment": "許容境界",
+      "rationale": "Lvは田の学習で稲穂に触れられる。稲作は稲・いな、麦穂は穂・ほが一致する。麦穂は語として自然だが耳にする機会が限られ、麦穂は麦の実がつく穂全体。"
+    },
+    {
+      "questionId": "245",
+      "judgment": "適合",
+      "rationale": "Lvは寒いときに使う寝具で身近。布団は別位置に布・ふ、羽毛は別位置に毛・もうがあり、どちらも寝具に接点がある。"
+    },
+    {
+      "questionId": "246",
+      "judgment": "本人精査",
+      "rationale": "Lvは毎日使う語だが、表示の「御飯」は「ご飯」より児童が普段目にする機会が限られ、選択の負荷を本人確認。赤飯・炊飯・夕飯はいずれも飯・はんが一致し、3組とも同じ末尾漢字と読みになる。"
+    },
+    {
+      "questionId": "247",
+      "judgment": "本人精査",
+      "rationale": "Lvは食卓の語でも「胡椒」の二字と読みの対応は見慣れに左右される。胡麻は胡とこ・ご、山椒は椒・しょうと香辛料の意味が競合する。胡麻・山椒もかな表記で触れる機会がある。"
+    },
+    {
+      "questionId": "248",
+      "judgment": "許容境界",
+      "rationale": "Lvは細い道という具体物。路上は「ろじょ／ろじ」の近さ、小路は末尾じと路の別位置が手掛かり。根拠の「道で起きたこと」は用例で、路上の意味は道路の上。"
+    },
+    {
+      "questionId": "249",
+      "judgment": "許容境界",
+      "rationale": "Lvは日没の絵や物語から入れるが夕闇と宵闇には文芸的な語感がある。暗闇・宵闇は闇・やみがそろい、宵闇は時間帯も近い。"
+    },
+    {
+      "questionId": "250",
+      "judgment": "本人精査",
+      "rationale": "Lvは身近な器だが「湯飲み」も自然で「湯呑み」と呑の字に触れる頻度を本人確認。丸呑みは呑み・のみ、湯浴みは湯・ゆと末尾み、水飲みは「のみ」と飲む場面を共有する。候補3組とも表示末尾みが同じ。"
+    }
+  ],
+  "receivedAt": "2026-12-11T11:31:17.551489+00:00"
+}

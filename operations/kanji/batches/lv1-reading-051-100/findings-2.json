@@ -1,0 +1,138 @@
+{
+  "revision": 2,
+  "snapshotSha256": "0666185431e93185cd8962f57acd63fb4d77c7c3b1e9395202a9bf8e9b87915f",
+  "status": "revision_required",
+  "priorFindingDisposition": [
+    {
+      "id": "F1-056-MORA",
+      "questionId": "056",
+      "pair": [
+        "当てる",
+        "荒れる"
+      ],
+      "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
+      "status": "resolved",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "F1-060-MORA",
+      "questionId": "060",
+      "pair": [
+        "出前",
+        "手前"
+      ],
+      "reason": "腕前だけ4拍で、出前・手前は3拍。",
+      "status": "resolved",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "F1-072-MORA",
+      "questionId": "072",
+      "pair": [
+        "小雨",
+        "氷雨"
+      ],
+      "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
+      "status": "resolved",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "JQ1-080-OPTIONS",
+      "questionId": "080",
+      "choice": "豊か",
+      "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
+      "status": "revised_with_followup_finding",
+      "sourceUrls": [
+        "https://kotobank.jp/word/豊か-651934"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "JQ1-082-OPTION",
+      "questionId": "082",
+      "choice": "固め",
+      "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/固め-463729"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "JQ1-075-EVIDENCE",
+      "questionId": "075",
+      "choice": "静脈",
+      "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/静脈-79876"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "JQ1-075-OPTIONS",
+      "questionId": "075",
+      "choice": "動脈・静脈",
+      "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/動脈-104214",
+        "https://kotobank.jp/word/静脈-79876"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ2-059-OPTIONS",
+      "questionId": "059",
+      "choice": "上絵",
+      "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/上絵-442351"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-062-OPTIONS",
+      "questionId": "062",
+      "choice": "似顔",
+      "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/似顔-591088"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-080-OPTIONS",
+      "questionId": "080",
+      "choice": "僅か・微か",
+      "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/僅か-602241",
+        "https://kotobank.jp/word/幽か-462540"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
+    }
+  ]
+}

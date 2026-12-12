@@ -1,0 +1,137 @@
+{
+  "revision": 1,
+  "snapshotSha256": "35afc6af2499e70318f75de2737582eb322f8a716fe671cb5fb804ed919356bf",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ1-205",
+      "questionId": "205",
+      "choice": "友人・親友",
+      "reason": "友人はともだちと音が重ならず親友は友の位置も異なる。両候補とも意味の近さに頼る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-208",
+      "questionId": "208",
+      "choice": "寝返り・寝起き",
+      "reason": "とくに寝起きは位置の異なるねのみ。寝が誤答の先頭に集中する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json",
+      "relatedAuditPaths": [
+        "operations/kanji/batches/lv1-reading-201-250/audits/1/format-supplement.json"
+      ]
+    },
+    {
+      "id": "JQ1-213",
+      "questionId": "213",
+      "choice": "布地",
+      "reason": "布地はぬのじで共通する音がなく布団との関係も素材にとどまる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-219",
+      "questionId": "219",
+      "choice": "水溜まり",
+      "reason": "水溜まりは雨後の情景が重なるが共有は末尾のりのみ。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-220",
+      "questionId": "220",
+      "choice": "陰り・濁り",
+      "reason": "陰り・濁りとも共有する拍が末尾のりだけで実際の読みから選びにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-222",
+      "questionId": "222",
+      "choice": "動作",
+      "reason": "動作は意味が広く共有する拍は末尾のさのみ。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-224",
+      "questionId": "224",
+      "choice": "家々",
+      "reason": "家々は々以外の対応が乏しい。語自体は家が点在することを含意しない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-238",
+      "questionId": "238",
+      "choice": "風下の根拠",
+      "reason": "風下の「物が流れる側」は広すぎる。風が吹いていく側。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-243",
+      "questionId": "243",
+      "choice": "野原",
+      "reason": "野原は野の位置と読みが異なり、意味の近さに頼る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-245",
+      "questionId": "245",
+      "choice": "毛糸",
+      "reason": "毛糸は共通する拍がなく、毛の字と素材の連想が主なつながり。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "FMT1-211",
+      "questionId": "211",
+      "choice": "立ち姿・晴れ姿",
+      "reason": "「うしろすがた」に誤答表記のかな「ち」「れ」が一箇所も対応せず、両誤答を消去できる。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT1-250",
+      "questionId": "250",
+      "choice": "水飲み・茶飲み",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/format-supplement.json",
+      "reason": "誤答2件だけが「飲み」を共有し、正答「湯呑み」の別字表記が視覚的に浮く。形式・日本語品質の両担当で指摘。"
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "214",
+      "reason": "うなは一般的な海の読みから導きにくいが、草原・野原とははら／ばらで比較できる。"
+    },
+    {
+      "questionId": "246",
+      "reason": "ごはんは日常語だが御を読みに結び付ける負荷がある。誤答3件とも飯・はんを共有。"
+    },
+    {
+      "questionId": "247",
+      "reason": "こしょうは身近だが胡椒の漢字表記の接点が限られる。胡麻と胡・こ／ご、山椒と椒・しょうを共有。"
+    }
+  ],
+  "patternObservation": {
+    "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/1/format-supplement.json",
+    "status": "review_in_next_revision",
+    "reason": "語の自然な競合を維持しつつ、似た構成が連続する範囲で問題全体から推測できる手掛かりを点検する。"
+  }
+}

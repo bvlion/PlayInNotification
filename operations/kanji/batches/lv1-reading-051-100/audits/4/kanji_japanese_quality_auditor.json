@@ -1,0 +1,383 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 4,
+  "snapshotSha256": "79c27da9edefa6e0e8ecd169f6925ec6faa4dc4eed587ef94fcda0aa7901d6eb",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 117,
+    "wrongChoicePairs": 84
+  },
+  "inputVerification": "固定3ファイル全文読取、個別SHAとsnapshot再計算一致。",
+  "findings": [],
+  "observations": [
+    {
+      "questionId": "091",
+      "status": "optional_owner_review",
+      "reason": "工作の語。舞台は台、時代はだいを共有。土塁は歴史寄りで親密度が低め。"
+    },
+    {
+      "questionId": "082",
+      "status": "optional_owner_review",
+      "reason": "線の方向。眺めは一拍差、慰めは形・初拍・末拍が共通するが音や意味が離れる。"
+    },
+    {
+      "questionId": "080",
+      "status": "optional_owner_review",
+      "reason": "教室の日常語。僅かはずかが強く競うが表記負荷。確かも同形三拍。"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "051",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "割り算で身近。甘み・辺りは同形の三拍で一拍差。"
+    },
+    {
+      "questionId": "052",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "食事の感想。後足・後先と後・あとを共有、後足は末拍の清濁差。"
+    },
+    {
+      "questionId": "053",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "宿題の会話。遠回しと手回しは回しを共有し語頭で区別。"
+    },
+    {
+      "questionId": "054",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "声かけの日常語。危ういは字と意味、少ないはないを共有。"
+    },
+    {
+      "questionId": "055",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "石けんの具体語。全候補が立つ・だつを共有。"
+    },
+    {
+      "questionId": "056",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常語。当てる・育てるはてる、合わせるはあわを共有。各組に四拍の候補が残る。"
+    },
+    {
+      "questionId": "057",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "仲間の会話。今頃・今更・今時はいまが同じで後半を比較。"
+    },
+    {
+      "questionId": "058",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "建物の出入りの表記。入口・出口・裏口はぐちを共有。"
+    },
+    {
+      "questionId": "059",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "身近な衣服。上着・薄着・厚着は着・ぎが同じ。"
+    },
+    {
+      "questionId": "060",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "工作やスポーツ。出前、人前はまえ、片腕は別位置のうでが同じ。"
+    },
+    {
+      "questionId": "061",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "穴を埋める具体動作。詰める・込めるは一拍差で意味にも接点。"
+    },
+    {
+      "questionId": "062",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "身近な笑顔。絵柄・真顔・寝顔は同形三拍で一拍差。"
+    },
+    {
+      "questionId": "063",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "登下校の天気。大汗・大荒れはおおあ、長雨は雨を共有。"
+    },
+    {
+      "questionId": "064",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "水辺の場所。水辺・浜辺も辺・べが共通。"
+    },
+    {
+      "questionId": "065",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "行事・工作の飾り。語り・香りは同形で中央一拍差。"
+    },
+    {
+      "questionId": "066",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "部屋の片隅は具体的。片袖・片側は同字、肩身は語単独では場面を想像しにくい。"
+    },
+    {
+      "questionId": "067",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "通学路の場所。空き家・空き巣とは空きとあきを共有。"
+    },
+    {
+      "questionId": "068",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "図工の身近な色名。全候補で色・いろを共有。"
+    },
+    {
+      "questionId": "069",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "物語で状況を想像できる。支配・手配は一拍差だが意味がやや抽象的。"
+    },
+    {
+      "questionId": "070",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常会話。危険は清濁差、加減は初拍の母音が違う。"
+    },
+    {
+      "questionId": "071",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "行事・昔話の衣服。煮物・小物は同形一拍差で物・ものが共通。"
+    },
+    {
+      "questionId": "072",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "細かい雨の情景。候補は雨・さめを共有するが季節の雨の親密度に差。"
+    },
+    {
+      "questionId": "073",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "遊びの語。候補は口・くち、口振りはくちぶも同じ。"
+    },
+    {
+      "questionId": "074",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常の形容詞。候補としい、拍数が共通。"
+    },
+    {
+      "questionId": "075",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "地図の具体語で、山岳・山林とは山、動脈とは脈が共通。地理・理科の語彙負荷。"
+    },
+    {
+      "questionId": "076",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "買い物の語。気遣いは一拍差、心遣いは遣い・づかいを共有。"
+    },
+    {
+      "questionId": "077",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "食べ物の好み。頼みはのみが共通、望みも同表記構成の三拍。"
+    },
+    {
+      "questionId": "078",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "町の交番と教室の黒板、給食当番は身近で一拍差。"
+    },
+    {
+      "questionId": "079",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "基本の感情語。厳しいは一拍差、眩しいは字が難しめ。"
+    },
+    {
+      "questionId": "080",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "教室の日常語。僅かはずかが強く競うが表記負荷。確かも同形三拍。"
+    },
+    {
+      "questionId": "081",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "方向の語。上向きは対語、下書き・下敷きは前半と末拍で競合。"
+    },
+    {
+      "questionId": "082",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "線の方向。眺めは一拍差、慰めは形・初拍・末拍が共通するが音や意味が離れる。"
+    },
+    {
+      "questionId": "083",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "海の具体的な情景。荒波と高波は波・なみを共有。"
+    },
+    {
+      "questionId": "084",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常の性格語。素顔・砂場は同形三拍の一拍差。"
+    },
+    {
+      "questionId": "085",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "体の語。夜中と最中はなかを共有するが最中には別の身近な読みもある。"
+    },
+    {
+      "questionId": "086",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "体感しやすい語。幸福・回復はふく、空白はくうと末拍を共有。"
+    },
+    {
+      "questionId": "087",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "物語や作文。感想・構想は想・そうを共有し、構想は近音の抽象語。"
+    },
+    {
+      "questionId": "088",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常語。体積は末拍、解説は初拍が違う。"
+    },
+    {
+      "questionId": "089",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "運動の場面。固めるは入替、深めるは初拍、確かめるは挿入が異なる。"
+    },
+    {
+      "questionId": "090",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "具体的な地形。全候補が身近な一字二拍の一拍差。"
+    },
+    {
+      "questionId": "091",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "工作の語。舞台は台、時代はだいを共有。土塁は歴史寄りで親密度が低め。"
+    },
+    {
+      "questionId": "092",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "川の土手。土器と土間は土・どを共有する一拍差。土間の接触は暮らしによる。"
+    },
+    {
+      "questionId": "093",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "大きさの説明に使う。日頃・見頃は頃・ごろを共有する一拍差。大人寄りの用例もある。"
+    },
+    {
+      "questionId": "094",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "日常の作業語。気軽・身軽は軽・がるが共通。"
+    },
+    {
+      "questionId": "095",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "書写や工作。絵本は一拍差、台本も本・ほんを共有。"
+    },
+    {
+      "questionId": "096",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "帰り道の比較。大回り・小回りは回り、遠回しは末拍と送り仮名が異なる。"
+    },
+    {
+      "questionId": "097",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "正月の語。元日・元年は元、簡単は清濁が競合。"
+    },
+    {
+      "questionId": "098",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "天気の語。大空は一拍差、夕空は空・ぞらと情景を共有。"
+    },
+    {
+      "questionId": "099",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "borderline",
+      "rationale": "山登りで具体化。参上・山椒とは拗音一拍差。山椒の表記は親密度に差。"
+    },
+    {
+      "questionId": "100",
+      "levelFit": "適",
+      "directionFit": "適",
+      "status": "pass",
+      "rationale": "外出で見聞きする。階段・会館とは同形四拍で第三拍差。"
+    }
+  ],
+  "receivedAt": "2026-12-11T00:55:41.797995+00:00"
+}

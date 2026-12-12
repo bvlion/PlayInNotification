@@ -1,0 +1,322 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 7,
+  "snapshotSha256": "2eb4e98399ac6aba67dcd61fb0c0c63be90f2b4081aaffccaf1c6927a421f837",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 123,
+    "wrongChoicePairs": 96,
+    "verifiedKotobankUrls": 167,
+    "promptReadingConflicts": 0
+  },
+  "inputVerification": "固定3ファイル全文とTSV・根拠対応を確認。各SHAとsnapshot再計算一致。",
+  "checks": "登録正答50・誤答123の記載読みを出典167URLで確認。提示読みで成立する誤答・別表記0。",
+  "findings": [],
+  "additionalDictionaryReadings": {
+    "007": {
+      "両手": [
+        "りょうしゅ"
+      ]
+    },
+    "024": {
+      "開ける": [
+        "ひらける",
+        "はだける"
+      ]
+    },
+    "025": {
+      "怒り": [
+        "おこり"
+      ]
+    },
+    "029": {
+      "正月": [
+        "しょうがち",
+        "せいげつ"
+      ],
+      "生姜": [
+        "せいきよう"
+      ]
+    },
+    "032": {
+      "和む": [
+        "のどむ"
+      ]
+    },
+    "033": {
+      "流行": [
+        "るぎょう"
+      ]
+    },
+    "040": {
+      "二月": [
+        "きさらぎ"
+      ]
+    }
+  },
+  "sourceUrls": [
+    "https://kotobank.jp/word/両手-659442",
+    "https://kotobank.jp/word/開ける-601727",
+    "https://kotobank.jp/word/怒り-30057",
+    "https://kotobank.jp/word/正月-530880",
+    "https://kotobank.jp/word/生姜-1338791",
+    "https://kotobank.jp/word/和む-588561",
+    "https://kotobank.jp/word/流行-149597",
+    "https://kotobank.jp/word/如月-473407"
+  ],
+  "recordNotes": "版7のwrongAnswers欄は候補の照合に使う読みを記録する欄。さらに確認した別読みは上記。sourceDictionaryの例示にある測りと敗れるは旧版の候補で、現行TSVに含まれない。",
+  "results": [
+    {
+      "questionId": "001",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "002",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "003",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "004",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "005",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "006",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "007",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "008",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "009",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "010",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "011",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "012",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "013",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "014",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "015",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "016",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "017",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "018",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "019",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "020",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "021",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "022",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "023",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "024",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "025",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "026",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "027",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "028",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "029",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "030",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "031",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "032",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "033",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "034",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "035",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "036",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "037",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "038",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "039",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "040",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "041",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "042",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "043",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "044",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "045",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "046",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "047",
+      "status": "pass",
+      "wrongChoicesChecked": 2
+    },
+    {
+      "questionId": "048",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "049",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    },
+    {
+      "questionId": "050",
+      "status": "pass",
+      "wrongChoicesChecked": 3
+    }
+  ],
+  "receivedAt": "2026-12-10T19:58:50.015525+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "revision": 2,
+  "snapshotSha256": "eecb0ed3354abd9d0101e6896a02126fa96d0c6dc2627f7b90554e0cd91b4627",
+  "status": "revision_required",
+  "priorFindingDisposition": [
+    {
+      "id": "JQ1-109-OPTIONS",
+      "questionId": "109",
+      "choice": "受け身・受け口",
+      "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/受け身-897996",
+        "https://kotobank.jp/word/受け口-819485"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    },
+    {
+      "id": "JQ1-120-OPTIONS",
+      "questionId": "120",
+      "choice": "後付け・釘付け",
+      "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/後付-425911",
+        "https://kotobank.jp/word/釘付け-482826"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 2
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ2-115-LV",
+      "questionId": "115",
+      "choice": "折角",
+      "reason": "会話で知っているせっかくを日常で漢字の折角と結び付けにくい。近音の候補は成立する。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/折角-547918"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-127-OPTION",
+      "questionId": "127",
+      "choice": "生物",
+      "reason": "文脈なしではせいぶつ・いきものが先に浮かびやすく、なまものを前提とする競合が弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/生物-546254"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/2/kanji_japanese_quality_auditor.json"
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 2,
+  "snapshotSha256": "81c7203552d2b85f36c56d001162b654805827731d8da20f128dfec4fc018262",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "inputVerification": "固定3ファイル全文と各SHA、指定snapshotの一致を確認。",
+  "summary": "全54組で表示パターンだけでは特定できない。185の年の瀬だけ字種配置が異なる組では正答と同じ構造の年越しが残る。",
+  "sources": [],
+  "results": [
+    {
+      "questionId": "151",
+      "correct": "朝顔",
+      "choicePairs": [
+        [
+          "朝霧",
+          "朝風"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "152",
+      "correct": "初雪",
+      "choicePairs": [
+        [
+          "初霜",
+          "初氷"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "153",
+      "correct": "山里",
+      "choicePairs": [
+        [
+          "山際",
+          "山裾"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "154",
+      "correct": "浜辺",
+      "choicePairs": [
+        [
+          "浜手",
+          "磯辺"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "155",
+      "correct": "雪解け",
+      "choicePairs": [
+        [
+          "雪焼け",
+          "霜解け"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "156",
+      "correct": "粗筋",
+      "choicePairs": [
+        [
+          "大筋",
+          "本筋"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "157",
+      "correct": "雨宿り",
+      "choicePairs": [
+        [
+          "雨漏り",
+          "雨降り"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "158",
+      "correct": "誤り",
+      "choicePairs": [
+        [
+          "偽り",
+          "訛り"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "159",
+      "correct": "一際",
+      "choicePairs": [
+        [
+          "一段",
+          "一層"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "160",
+      "correct": "息抜き",
+      "choicePairs": [
+        [
+          "息継ぎ",
+          "息切れ"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "161",
+      "correct": "心構え",
+      "choicePairs": [
+        [
+          "身構え",
+          "心覚え"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "162",
+      "correct": "居間",
+      "choicePairs": [
+        [
+          "広間",
+          "土間"
+        ],
+        [
+          "広間",
+          "客間"
+        ],
+        [
+          "土間",
+          "客間"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "163",
+      "correct": "外側",
+      "choicePairs": [
+        [
+          "内側",
+          "裏側"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "164",
+      "correct": "大慌て",
+      "choicePairs": [
+        [
+          "大騒ぎ",
+          "大急ぎ"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "165",
+      "correct": "大盛り",
+      "choicePairs": [
+        [
+          "山盛り",
+          "特盛り"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "166",
+      "correct": "大勢",
+      "choicePairs": [
+        [
+          "多勢",
+          "大群"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "167",
+      "correct": "表向き",
+      "choicePairs": [
+        [
+          "外向き",
+          "内向き"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "168",
+      "correct": "手慣れる",
+      "choicePairs": [
+        [
+          "手掛ける",
+          "見慣れる"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "169",
+      "correct": "海沿い",
+      "choicePairs": [
+        [
+          "川沿い",
+          "道沿い"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "170",
+      "correct": "空模様",
+      "choicePairs": [
+        [
+          "雨模様",
+          "雪模様"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "171",
+      "correct": "小雨",
+      "choicePairs": [
+        [
+          "豪雨",
+          "霧雨"
+        ],
+        [
+          "豪雨",
+          "長雨"
+        ],
+        [
+          "霧雨",
+          "長雨"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "172",
+      "correct": "小道",
+      "choicePairs": [
+        [
+          "細道",
+          "横道"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "173",
+      "correct": "出来事",
+      "choicePairs": [
+        [
+          "出来高",
+          "出来物"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "174",
+      "correct": "風向き",
+      "choicePairs": [
+        [
+          "横向き",
+          "前向き"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "175",
+      "correct": "粉雪",
+      "choicePairs": [
+        [
+          "細雪",
+          "小雪"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "176",
+      "correct": "木の葉",
+      "choicePairs": [
+        [
+          "木の実",
+          "木の芽"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "177",
+      "correct": "桜",
+      "choicePairs": [
+        [
+          "桃",
+          "梅"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "178",
+      "correct": "騒ぐ",
+      "choicePairs": [
+        [
+          "叫ぶ",
+          "喚く"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "179",
+      "correct": "潮風",
+      "choicePairs": [
+        [
+          "海風",
+          "浜風"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "180",
+      "correct": "白髪",
+      "choicePairs": [
+        [
+          "黒髪",
+          "金髪"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "181",
+      "correct": "砂場",
+      "choicePairs": [
+        [
+          "砂浜",
+          "砂地"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "182",
+      "correct": "扇風機",
+      "choicePairs": [
+        [
+          "換気扇",
+          "送風機"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "183",
+      "correct": "縮む",
+      "choicePairs": [
+        [
+          "緩む",
+          "凹む"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "184",
+      "correct": "通り道",
+      "choicePairs": [
+        [
+          "帰り道",
+          "回り道"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "185",
+      "correct": "年明け",
+      "choicePairs": [
+        [
+          "年越し",
+          "年の瀬"
+        ]
+      ],
+      "differentSurfaceForm": [
+        [
+          "年越し",
+          "年の瀬"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "186",
+      "correct": "節分",
+      "choicePairs": [
+        [
+          "春分",
+          "秋分"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "187",
+      "correct": "星空",
+      "choicePairs": [
+        [
+          "夜空",
+          "夕空"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "188",
+      "correct": "湖面",
+      "choicePairs": [
+        [
+          "水面",
+          "海面"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "189",
+      "correct": "夕暮れ",
+      "choicePairs": [
+        [
+          "日暮れ",
+          "夕焼け"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "190",
+      "correct": "豆腐",
+      "choicePairs": [
+        [
+          "湯葉",
+          "豆乳"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "191",
+      "correct": "運賃",
+      "choicePairs": [
+        [
+          "工賃",
+          "家賃"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "192",
+      "correct": "車両",
+      "choicePairs": [
+        [
+          "車体",
+          "車輪"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "193",
+      "correct": "曇天",
+      "choicePairs": [
+        [
+          "晴天",
+          "雨天"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "194",
+      "correct": "日陰",
+      "choicePairs": [
+        [
+          "木陰",
+          "日向"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "195",
+      "correct": "漬物",
+      "choicePairs": [
+        [
+          "煮物",
+          "干物"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "196",
+      "correct": "冬至",
+      "choicePairs": [
+        [
+          "夏至",
+          "冬季"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "197",
+      "correct": "草原",
+      "choicePairs": [
+        [
+          "野原",
+          "草地"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "198",
+      "correct": "雷雲",
+      "choicePairs": [
+        [
+          "暗雲",
+          "積雲"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "199",
+      "correct": "春風",
+      "choicePairs": [
+        [
+          "秋風",
+          "夏風"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    },
+    {
+      "questionId": "200",
+      "correct": "夜明け",
+      "choicePairs": [
+        [
+          "夜更け",
+          "朝明け"
+        ]
+      ],
+      "differentSurfaceForm": [],
+      "status": "pass"
+    }
+  ],
+  "findings": [],
+  "receivedAt": "2026-12-11T01:11:37.739823+00:00"
+}

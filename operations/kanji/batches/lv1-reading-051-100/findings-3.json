@@ -1,0 +1,62 @@
+{
+  "revision": 3,
+  "snapshotSha256": "fdca19c20a183739929ec79793a295da55affa9b13555e847f8c6a6f37f77c83",
+  "status": "revision_required",
+  "priorFindingDisposition": [
+    {
+      "id": "JQ2-059-OPTIONS",
+      "questionId": "059",
+      "choice": "上絵",
+      "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/上絵-442351"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 3
+    },
+    {
+      "id": "JQ2-062-OPTIONS",
+      "questionId": "062",
+      "choice": "似顔",
+      "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/似顔-591088"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 3
+    },
+    {
+      "id": "JQ2-080-OPTIONS",
+      "questionId": "080",
+      "choice": "僅か・微か",
+      "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
+      "status": "resolved",
+      "sourceUrls": [
+        "https://kotobank.jp/word/僅か-602241",
+        "https://kotobank.jp/word/幽か-462540"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/2/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 3
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ3-078-LV",
+      "questionId": "078",
+      "choice": "錆びる",
+      "status": "open",
+      "reason": "現象は身近だが児童が錆の書き方に接する機会が限られる。帯びるを含む二組で字面が難しい選択肢が重なり、Lv1入口の負担が高くなる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/錆びる-511721",
+        "https://kotobank.jp/word/帯びる-454091"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/3/kanji_japanese_quality_auditor.json"
+    }
+  ]
+}

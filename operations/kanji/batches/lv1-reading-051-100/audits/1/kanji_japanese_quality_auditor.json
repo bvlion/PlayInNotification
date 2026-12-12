@@ -1,0 +1,358 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "0069e1113eb9bc64ee5b200ee67c6ffb32fc2b74dee551bed3f08f400f60d338",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 120,
+    "wrongChoicePairs": 90
+  },
+  "inputVerification": "3固定ファイル全文、各ハッシュとsnapshotの再計算一致。",
+  "results": [
+    {
+      "questionId": "051",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "分配で身近。甘みと辺りはともに一拍差で自然。"
+    },
+    {
+      "questionId": "052",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "食事の感想で身近。後足は清濁差、後先は後半を確認。後足は「うしろあし」も身近。"
+    },
+    {
+      "questionId": "053",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "宿題等で身近。遠回しは近い拍列、手回しは語頭が短く一段弱い。"
+    },
+    {
+      "questionId": "054",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "安全の声かけで身近。危ういは同字で意味が近く、少ないは同型・語尾一致。"
+    },
+    {
+      "questionId": "055",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "石けん等で具体的。逆立つは母音列が近い。目立つと苛立つの組は語尾外の競合が弱め。"
+    },
+    {
+      "questionId": "056",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。当てるは一拍の有無、荒れるは慌の字形が近く、合わせるは一拍差。各組成立。"
+    },
+    {
+      "questionId": "057",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "時刻表現で身近。今更と今時は時間の意味も関連し、後半の読みを選ぶ。"
+    },
+    {
+      "questionId": "058",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "標識で身近。出口は対語、裏口は別の出入口。自然な候補。"
+    },
+    {
+      "questionId": "059",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な衣服。浮気は清濁差。上辺と上絵の組は一拍差でも接触が少なめ。"
+    },
+    {
+      "questionId": "060",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "工作・運動の場面で身近。出前は初拍脱落、手前は清濁が近く、腕立ては字と場面を共有。"
+    },
+    {
+      "questionId": "061",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "具体的な行動。詰める・込めるは語頭一拍差で、満たすという意味も近い。"
+    },
+    {
+      "questionId": "062",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な表情。全候補自然で一拍差。似顔は似顔絵の用法が身近。"
+    },
+    {
+      "questionId": "063",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な天気。大汗・大荒れは末拍差、長雨は雨の特徴を表す。全組成立。"
+    },
+    {
+      "questionId": "064",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な場所。水辺・浜辺は自然で実際の場所が海辺と重なる。"
+    },
+    {
+      "questionId": "065",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "工作・行事で身近。語り・香りは中央一拍違いの同形語。"
+    },
+    {
+      "questionId": "066",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidateRationale": "部屋の片隅で具体的だが字が難しめ。肩身・片袖を組にすると接触が少なく、片側は身近。"
+    },
+    {
+      "questionId": "067",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な場所。空き家と空き巣は末拍差。空いているという意味も関連。"
+    },
+    {
+      "questionId": "068",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "図画の語。同じ色の語で、青色や水色は実際の色味にも接点がある。"
+    },
+    {
+      "questionId": "069",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "物語で理解しやすい。支配は意味が離れるが、両候補とも配を共有して一拍差。"
+    },
+    {
+      "questionId": "070",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。危険は清濁、加減は語頭が一拍差。"
+    },
+    {
+      "questionId": "071",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な衣服。煮物・小物は自然な語頭一拍差の具体物。"
+    },
+    {
+      "questionId": "072",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidateRationale": "具体的だが語の接触は少なめ。春雨・小雨は自然。氷雨を含む組は語彙負担が高め。"
+    },
+    {
+      "questionId": "073",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な動作。口振りはくちぶまで共通。口紅・口癖の組は音の競合が一段弱い。"
+    },
+    {
+      "questionId": "074",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。優しいは人物描写の意味も近い。詳しいも母音と語尾を共有して成立。"
+    },
+    {
+      "questionId": "075",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidateRationale": "地理の具体語。山岳は近音だが、動脈・静脈の組は身体語に偏り「山」で選びやすい。静脈の代表読みについて提案あり。"
+    },
+    {
+      "questionId": "076",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "お小遣いで身近。気遣いは一拍差。心遣いは改まった語で語尾外の競合が弱め。"
+    },
+    {
+      "questionId": "077",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。頼みは冒頭一拍差、望みは「の」の位置と希望の意味が近い。表記形式が共通。"
+    },
+    {
+      "questionId": "078",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidateRationale": "現象は身近だが錆の字は難しめ。全候補一拍差で自然。帯びるは抽象寄り。"
+    },
+    {
+      "questionId": "079",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な形容詞。厳しいは語頭一拍差、眩しいも共通母音や近い子音がある。"
+    },
+    {
+      "questionId": "080",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "僅かは冒頭一拍差。確かはしの位置が異なる。豊かは末尾と表記形式以外が弱く、確か＋豊かの組を要修正。"
+    },
+    {
+      "questionId": "081",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "具体的な方向。上向きは対語、下書き・下敷きは学校で身近な一拍差。"
+    },
+    {
+      "questionId": "082",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "基礎語。眺めは中央一拍差。固めは表記形式と末尾のみの共通に近く要修正。"
+    },
+    {
+      "questionId": "083",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "具体語。荒波は語頭一拍差、高波も描写の意味が近い。"
+    },
+    {
+      "questionId": "084",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。素顔は素と中央一拍差、砂場は末拍一拍差。"
+    },
+    {
+      "questionId": "085",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "身近な部位。両候補は記録上語頭一拍差。最中はさいちゅうの読みもあり競合が弱まる場合がある。"
+    },
+    {
+      "questionId": "086",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "体感しやすい語。幸福は長母音、回復はふく、空白は空と一拍差で競合。"
+    },
+    {
+      "questionId": "087",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "物語や遊びで理解。構想は思い描く意味と音、感想は身近な学校語。"
+    },
+    {
+      "questionId": "088",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。体積は末拍差、解説は語頭一拍差で競合する。"
+    },
+    {
+      "questionId": "089",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "力や集中力で自然。固めるは拍の入替、深めるは語頭一拍差、確かめるは一拍挿入。"
+    },
+    {
+      "questionId": "090",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "具体的地形。竹・柿・谷は一拍差で、谷は意味も近い。"
+    },
+    {
+      "questionId": "091",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "工作の具体語。土塁は城郭に寄り接触が少ない。舞台・時代は字や音が近い。"
+    },
+    {
+      "questionId": "092",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "川沿いの具体語。土器は授業で身近、土間はやや低頻度。どちらも末拍一拍差。"
+    },
+    {
+      "questionId": "093",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidateRationale": "大人寄りの買い物用法もある。日頃・見頃は一拍差で自然。"
+    },
+    {
+      "questionId": "094",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。気軽・身軽は意味が関連し、どちらも一拍差。"
+    },
+    {
+      "questionId": "095",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "書写等で身近。絵本は語頭一拍差、台本は一拍長いが劇で使う。"
+    },
+    {
+      "questionId": "096",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "経路選びで身近。大回り・小回りの意味、遠回しの近音でどの組も競合。"
+    },
+    {
+      "questionId": "097",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "季節語。元日・元年は暦、簡単は清濁一拍差で自然。"
+    },
+    {
+      "questionId": "098",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "日常語。大空は語頭一拍差、夕空も指示する空が共通。"
+    },
+    {
+      "questionId": "099",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "具体的な地理語。参上・山椒は用法が自然で拗音一拍差。"
+    },
+    {
+      "questionId": "100",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidateRationale": "外出や地図で身近。階段・会館は中央子音一拍差で競合。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ1-080-OPTIONS",
+      "questionId": "080",
+      "choice": "豊か",
+      "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/豊か-651934"
+      ]
+    },
+    {
+      "id": "JQ1-082-OPTION",
+      "questionId": "082",
+      "choice": "固め",
+      "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/固め-463729"
+      ]
+    },
+    {
+      "id": "JQ1-075-EVIDENCE",
+      "questionId": "075",
+      "choice": "静脈",
+      "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
+      "status": "needs_source_comparison",
+      "sourceUrls": [
+        "https://kotobank.jp/word/静脈-79876"
+      ]
+    },
+    {
+      "id": "JQ1-075-OPTIONS",
+      "questionId": "075",
+      "choice": "動脈・静脈",
+      "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/動脈-104214",
+        "https://kotobank.jp/word/静脈-79876"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-10T09:49:49.649583+00:00"
+}

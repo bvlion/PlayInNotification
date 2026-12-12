@@ -1,0 +1,372 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 1,
+  "snapshotSha256": "4e74ab44ff0513c7941c3d3ee4f6f23cfc063b6312bcc48ca27d70acfdaa84e2",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 105,
+    "wrongChoicePairs": 60
+  },
+  "summary": "全問が漢字のみの表記で送り仮名の不整合はない。15組で正答と誤答の読みの文字数が異なるが、文字数だけで正答を決められる根拠はない。形式指摘0。",
+  "inputVerification": "固定3ファイルの個別SHAと合成SHAを照合。エージェント最終文のSHA末尾省略は固定入力の再計算値で確認。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "002",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "003",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "004",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "005",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "006",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "007",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 4,
+        "wrongChoicePairs": [
+          [
+            "さんちゃげ",
+            "やまちゃか"
+          ],
+          [
+            "さんちゃげ",
+            "やまちゃばな"
+          ],
+          [
+            "やまちゃか",
+            "やまちゃばな"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "008",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "009",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "010",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 3,
+        "wrongChoicePairs": [
+          [
+            "おうきょ",
+            "かもおり"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "011",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "012",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "013",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "014",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "015",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "016",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "017",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "018",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 3,
+        "wrongChoicePairs": [
+          [
+            "しし",
+            "うじっこ"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "019",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "020",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 4,
+        "wrongChoicePairs": [
+          [
+            "ぎょうきゃく",
+            "こうきゃく"
+          ],
+          [
+            "ぎょうきゃく",
+            "ぎょうぎゃ"
+          ],
+          [
+            "こうきゃく",
+            "ぎょうぎゃ"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "021",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "022",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "023",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 4,
+        "wrongChoicePairs": [
+          [
+            "ぶし",
+            "なでこ"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "024",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 3,
+        "wrongChoicePairs": [
+          [
+            "こひゃく",
+            "こびゃく"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "025",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "026",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "027",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "028",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "029",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "030",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "031",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "032",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "033",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "034",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "035",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "036",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "037",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "038",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "039",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "040",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "041",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "042",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 2,
+        "wrongChoicePairs": [
+          [
+            "きしょう",
+            "けしょう"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "043",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "044",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 3,
+        "wrongChoicePairs": [
+          [
+            "ほしがた",
+            "かんがた"
+          ]
+        ]
+      }
+    },
+    {
+      "questionId": "045",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "046",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "047",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "048",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "049",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "050",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "readingLengthPattern": {
+        "answerLength": 3,
+        "wrongChoicePairs": [
+          [
+            "しい",
+            "ししょう"
+          ],
+          [
+            "しい",
+            "いちせい"
+          ],
+          [
+            "ししょう",
+            "いちせい"
+          ]
+        ]
+      }
+    }
+  ],
+  "receivedAt": "2026-12-11T11:28:00.001753+00:00"
+}

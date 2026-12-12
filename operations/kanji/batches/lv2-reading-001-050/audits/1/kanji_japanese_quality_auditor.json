@@ -1,0 +1,343 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "4e7f0eea439b55848a805324b498529fab4ac18c592039fc2262c3e6ea631ed6",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 137,
+    "wrongChoicePairs": 124
+  },
+  "summary": "適合23、許容境界19、本人精査3、要修正5。候補の音形・字面の競合と、正答だけに現れる表記の偏りを確認。",
+  "notes": "004・015の河馬、010・028の道筋の重複は設問間の所見。辞書本文と対象年齢の実測は担当の確認範囲外。",
+  "inputVerification": "固定データの照合とスナップショットの再計算が一致。全50行を受領してSHAを照合。",
+  "findings": [
+    {
+      "id": "JQ1-003",
+      "questionId": "003",
+      "choice": "鵜飼",
+      "reason": "烏賊のLv2と烏貝の字形競合は妥当。鵜飼は「いか」の両拍の順が逆で、鵜と烏も鳥を含むだけでは語全体の競合を説明しにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/烏賊-430852",
+        "https://kotobank.jp/word/烏貝-467422",
+        "https://kotobank.jp/word/鵜飼-439025"
+      ]
+    },
+    {
+      "id": "JQ1-013",
+      "questionId": "013",
+      "choice": "誤答3件の字種構成",
+      "reason": "蜻蛉の語全体はLv2。頓知・田圃・屯所は音が近いが、正答だけ虫偏が二字続き、読みで昆虫と分かると字面から特定しやすい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/蜻蛉-586828",
+        "https://kotobank.jp/word/頓知-586744",
+        "https://kotobank.jp/word/田圃-564722",
+        "https://kotobank.jp/word/屯所-563032"
+      ]
+    },
+    {
+      "id": "JQ1-014",
+      "questionId": "014",
+      "choice": "土蔵",
+      "reason": "土竜はLv2。神楽・小倉は「ぐら」まで一致する。土蔵の実読「どぞう」は遠く、蔵の別訓「くら」を当てた根拠に依存する。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/土竜-645422",
+        "https://kotobank.jp/word/土蔵-583694",
+        "https://kotobank.jp/word/神楽-1912953",
+        "https://kotobank.jp/word/小倉-451859"
+      ]
+    },
+    {
+      "id": "JQ1-021",
+      "questionId": "021",
+      "choice": "砂岩",
+      "reason": "流石はLv2。流砂は流と石を含む字面、砂州は「さす」で競う。砂岩は二音の順序と石だけで語全体の競合が薄く、全候補に砂を使う反復もある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/流石-510701",
+        "https://kotobank.jp/word/流砂-658708",
+        "https://kotobank.jp/word/砂岩-509264",
+        "https://kotobank.jp/word/砂州-69034"
+      ]
+    },
+    {
+      "id": "JQ1-028",
+      "questionId": "028",
+      "choice": "道草",
+      "reason": "道程はLv2で読みの対応を問える。道順・道筋は道案内の意味でも近いが、道草は寄り道の行為で後半の音も遠い。三候補の「道／みち」依存と010の道筋重複がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/道程-638533",
+        "https://kotobank.jp/word/道順-638497",
+        "https://kotobank.jp/word/道筋-638501",
+        "https://kotobank.jp/word/道草-638491"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "judgment": "適合",
+      "rationale": "煙草は身近な語の熟字訓。鱈子は中央一拍、玉子は拍数・語頭・語尾の近さで競う。玉子のURLは卵見出しのため本文の併記は固定入力では未確認。"
+    },
+    {
+      "questionId": "002",
+      "judgment": "許容境界",
+      "rationale": "玩具はLv2の語全体の対応。御茶は「も」脱落で近い。抹茶は語頭・促音が異なり、「ま／も」も位置がずれる。二候補の茶は語尾の思い込みを使う。"
+    },
+    {
+      "questionId": "003",
+      "judgment": "要修正",
+      "rationale": "烏賊のLv2と烏貝の字形競合は妥当。鵜飼は「いか」の両拍の順が逆で、鵜と烏も鳥を含むだけでは語全体の競合を説明しにくい。"
+    },
+    {
+      "questionId": "004",
+      "judgment": "許容境界",
+      "rationale": "河豚のLv2は妥当。海豚は豚と水生動物、不遇は末尾の長短で競う。河馬は河と水辺の分類のみで弱く、015の正答と重複。"
+    },
+    {
+      "questionId": "005",
+      "judgment": "許容境界",
+      "rationale": "胡瓜のLv2は妥当。西瓜は食べ物と瓜、給料は類音。胡桃は胡が一致する一方で「きゅうり」との音はカ行の語頭以外に遠い。"
+    },
+    {
+      "questionId": "006",
+      "judgment": "適合",
+      "rationale": "菖蒲は学校で触れ得る花名。丈夫は清濁、頭部は長母音を含む後半、勝利は「しょう」までの一致がある。"
+    },
+    {
+      "questionId": "007",
+      "judgment": "適合",
+      "rationale": "桔梗は花名としてLv2。吉凶は促音、気象は拗音の子音、気候は拗音の有無で差があり、三語とも全体が近い。"
+    },
+    {
+      "questionId": "008",
+      "judgment": "適合",
+      "rationale": "箪笥は生活語と難しい表記の対応。扇子は生活用品で語尾が近く、単数は長音、炭素は末尾一拍の差。"
+    },
+    {
+      "questionId": "009",
+      "judgment": "許容境界",
+      "rationale": "土筆は植物名の熟字訓。土塊は土と「つ」「く」。月日は拍形が似るが、二拍が異なり語や字面の補強がない。"
+    },
+    {
+      "questionId": "010",
+      "judgment": "許容境界",
+      "rationale": "道標は使える訓読み。道筋は道と「みち」、目印は機能と「じるし」の近さで競う。道筋は028でも使用。"
+    },
+    {
+      "questionId": "011",
+      "judgment": "適合",
+      "rationale": "湖畔は地理・描写語。河畔と湖岸は字と音の両方、後半は語頭の長音の有無で競う。"
+    },
+    {
+      "questionId": "012",
+      "judgment": "適合",
+      "rationale": "銀杏は街路樹名としてLv2。 一丁は促音、異常は拗音の違い、市長は冒頭だけが違い、音の競合が明確。"
+    },
+    {
+      "questionId": "013",
+      "judgment": "要修正",
+      "rationale": "蜻蛉の語全体はLv2。頓知・田圃・屯所は音が近いが、正答だけ虫偏が二字続き、読みで昆虫と分かると字面から特定しやすい。"
+    },
+    {
+      "questionId": "014",
+      "judgment": "要修正",
+      "rationale": "土竜はLv2。神楽・小倉は「ぐら」まで一致する。土蔵の実読「どぞう」は遠く、蔵の別訓「くら」を当てた根拠に依存する。"
+    },
+    {
+      "questionId": "015",
+      "judgment": "許容境界",
+      "rationale": "河馬はLv2。海馬は馬と一拍追加、河童は河と「か」で競う。河童は促音を含み、唇の使用だけでは音の近さが弱い。004で誤答と重複。"
+    },
+    {
+      "questionId": "016",
+      "judgment": "適合",
+      "rationale": "駱駝は身近な動物名と難しい表記の対応。落第は末尾追加、楽団は「くだ」、落語は「らく」でそれぞれ競う。"
+    },
+    {
+      "questionId": "017",
+      "judgment": "適合",
+      "rationale": "海星は生物名の熟字訓。人目・人気は「ひと」と一拍差、一手は記載読みなら末尾の清濁のみ。多読語の該当義は固定入力上未確認。"
+    },
+    {
+      "questionId": "018",
+      "judgment": "本人精査",
+      "rationale": "五月雨は学習し得る季節語。五月晴・五月闇は接頭の二字と季節性が有効。五月闇の中学生段階での認知と、五月晴の送り仮名なし表記は本文確認の余地がある。"
+    },
+    {
+      "questionId": "019",
+      "judgment": "許容境界",
+      "rationale": "時雨は俳句等で触れ得る。時化は天候と時、日暮は「ぐれ」。日暮の送り仮名なし表記は固定入力の見出し表記に基づく。"
+    },
+    {
+      "questionId": "020",
+      "judgment": "適合",
+      "rationale": "陽炎は現象と特殊な表記を対応。影絵と火影は「かげ」に影を当てる誘因があり、下郎は一拍脱落で競う。"
+    },
+    {
+      "questionId": "021",
+      "judgment": "要修正",
+      "rationale": "流石はLv2。流砂は流と石を含む字面、砂州は「さす」で競う。砂岩は二音の順序と石だけで語全体の競合が薄く、全候補に砂を使う反復もある。"
+    },
+    {
+      "questionId": "022",
+      "judgment": "適合",
+      "rationale": "仲人は触れ得る社会語。若人・蔵人はいずれも「人／うど」が共通し、実在の人物呼称として比較できる。"
+    },
+    {
+      "questionId": "023",
+      "judgment": "許容境界",
+      "rationale": "欠伸はLv2。悪筆は「あく」と「ひ／び」、悪意・悪夢は末尾一拍差。三候補すべてが同じ悪と「あく」に依存し、悪夢の唇の説明は補助的。"
+    },
+    {
+      "questionId": "024",
+      "judgment": "適合",
+      "rationale": "予めは文章語。改めは語頭と末尾、始めは「じめ」が近く、どちらも送り仮名の「め」が同じ。"
+    },
+    {
+      "questionId": "025",
+      "judgment": "適合",
+      "rationale": "如何は会話にある語の文章表記。以下・遺憾・威嚇はいずれも「いか」を保ち、末尾の有無・差で競う。"
+    },
+    {
+      "questionId": "026",
+      "judgment": "許容境界",
+      "rationale": "太刀魚は魚名としてLv2の下側。太刀筋・太刀先は前半だけが一致し、秋刀魚は刀魚と魚名で競う。「太刀」は一語として「たち」であり「各々の訓」は表現が曖昧。"
+    },
+    {
+      "questionId": "027",
+      "judgment": "許容境界",
+      "rationale": "金木犀は季節の植物名。銀木犀・柊木犀は木犀と類語に基づく。金盞花は金と植物名の一致にとどまり、柊木犀は候補としてやや専門的。"
+    },
+    {
+      "questionId": "028",
+      "judgment": "要修正",
+      "rationale": "道程はLv2で読みの対応を問える。道順・道筋は道案内の意味でも近いが、道草は寄り道の行為で後半の音も遠い。三候補の「道／みち」依存と010の道筋重複がある。"
+    },
+    {
+      "questionId": "029",
+      "judgment": "許容境界",
+      "rationale": "早瀬は川の描写語。浅瀬は瀬・意味・母音列、早寝は一拍差。早口は「早／はや」の先頭だけが手掛かりで弱い。"
+    },
+    {
+      "questionId": "030",
+      "judgment": "適合",
+      "rationale": "牛蒡は生活語の特殊表記。工房は「ぼう」、誤報は「ご」と後半の清濁、誤答は語中の子音だけが異なる。"
+    },
+    {
+      "questionId": "031",
+      "judgment": "適合",
+      "rationale": "蓮根は生活語で難度の下側。蓮華は植物・蓮、連合は後半の音が近く、連行は末尾一拍だけが異なる。"
+    },
+    {
+      "questionId": "032",
+      "judgment": "適合",
+      "rationale": "茗荷は薬味名の特殊表記。妙技は末尾母音だけの差。明朝・妙案は冒頭「みょう」が共通し、妙案は後続の母音も近い。"
+    },
+    {
+      "questionId": "033",
+      "judgment": "適合",
+      "rationale": "山椒の椒がLv2相当。山上と山頂は山と「さん」を保ち、「しょう」と近い拗長音で競う。"
+    },
+    {
+      "questionId": "034",
+      "judgment": "本人精査",
+      "rationale": "枇杷の難度は表記に由来。美化は母音列が一致するが、微雨は冒頭一拍に依存し語の認知も低そうで、中学生間の実際の競合は判断しにくい。"
+    },
+    {
+      "questionId": "035",
+      "judgment": "適合",
+      "rationale": "金柑は金と柑橘の柑を対応。金貨は長さ、金券は母音、金閣は最終拍の違いがあり、金の反復以外の差を説明できる。"
+    },
+    {
+      "questionId": "036",
+      "judgment": "許容境界",
+      "rationale": "穴子は食材と連濁表記の対応。穴場は三拍で末尾違い、穴熊・穴蔵は「あなぐ」まで同じ。後二候補は形と作り方が重なり、競合の幅が狭い。"
+    },
+    {
+      "questionId": "037",
+      "judgment": "適合",
+      "rationale": "沢庵は漬物名。沢山は「沢／たく」と語尾、拓本は冒頭二拍と末尾が同じで、いずれも読みに沿って競う。"
+    },
+    {
+      "questionId": "038",
+      "judgment": "適合",
+      "rationale": "厳かは描写語。密かは「そか」、仄かはオ段と送り仮名、疎かは一拍のみ異なり、三語とも形が自然。"
+    },
+    {
+      "questionId": "039",
+      "judgment": "許容境界",
+      "rationale": "無闇は日常語の漢字表記。暗闇は「闇／やみ」、無味は一拍脱落。無理は語頭と終母音に依存し、和語の競合としては弱い。"
+    },
+    {
+      "questionId": "040",
+      "judgment": "適合",
+      "rationale": "為替は社会科でも触れ得る。川辺は一拍差、川風は「かわ」と「せ／ぜ」、翡翠は鳥名の読みで一拍追加。"
+    },
+    {
+      "questionId": "041",
+      "judgment": "本人精査",
+      "rationale": "草鞋は昔話等で触れ得る。草履は形と履物の類で有効。藁苞・藁屋は冒頭と素材に依存し、後半の音が遠い。特に藁苞の認知が不明。"
+    },
+    {
+      "questionId": "042",
+      "judgment": "適合",
+      "rationale": "頭巾は防災頭巾などで身近。雑巾・布巾は「巾／きん」、図鑑は中間の母音が違うだけで競う。"
+    },
+    {
+      "questionId": "043",
+      "judgment": "許容境界",
+      "rationale": "法被は祭りの衣服。発表は拗長音、発布・発破は母音差で自然。三候補が発と「はっ」でそろうため選択肢の構成が単調。"
+    },
+    {
+      "questionId": "044",
+      "judgment": "許容境界",
+      "rationale": "羽織は衣服名。羽音と機織は読みが近い。羽衣は羽と着用物が補強するが読みの共通は「は」。機織の送り仮名なし表記は固定入力の見出し表記に基づく。"
+    },
+    {
+      "questionId": "045",
+      "judgment": "許容境界",
+      "rationale": "雪駄は和装語としてLv2の上側。下駄は駄と履物、接待は一拍追加、切羽は末尾の子音差で自然に競う。"
+    },
+    {
+      "questionId": "046",
+      "judgment": "適合",
+      "rationale": "半纏は衣服名と纏の表記の対応。判定・半券・反面はいずれも一拍違いで、半券は最初の字も同じ。"
+    },
+    {
+      "questionId": "047",
+      "judgment": "許容境界",
+      "rationale": "蕎麦は生活語の難表記。相場は長音、祖母は母音差が明確。祖父は語頭以外の相似が弱く、唇を使う説明の比重が大きい。"
+    },
+    {
+      "questionId": "048",
+      "judgment": "許容境界",
+      "rationale": "素麺は生活語の漢字表記。正面は拗音、生麺は麺・語義、素面は「すめん」なら一拍差。素面の該当義は固定入力上未確認。"
+    },
+    {
+      "questionId": "049",
+      "judgment": "適合",
+      "rationale": "煎餅は生活語。尖兵は濁音／半濁音、全米は語頭の清濁、鮮明も語中一拍差で自然な競合。"
+    },
+    {
+      "questionId": "050",
+      "judgment": "許容境界",
+      "rationale": "羊羹は和菓子の難表記。溶岩は清濁、予感は長音の有無で強く競う。羊毛は「羊／よう」だけで後半・食の意味が遠い。"
+    }
+  ],
+  "receivedAt": "2026-12-11T22:43:34.789869+00:00"
+}

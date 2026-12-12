@@ -1,0 +1,1393 @@
+{
+  "revision": 4,
+  "batchId": "lv1-reading-251-300",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "固定コミットの同Lv・同方向の素材から50問を再選定。作成担当が全正答・候補の辞書を照合し、先行250問との表記・読みの重複を確認。独立監査は未実施。",
+  "questions": [
+    {
+      "id": "251",
+      "correct": {
+        "writtenForm": "向日葵",
+        "reading": "ひまわり",
+        "sourceUrl": "https://kotobank.jp/word/%E5%90%91%E6%97%A5%E8%91%B5-612435"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蒲公英",
+          "reading": "たんぽぽ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%92%B2%E5%85%AC%E8%8B%B1-564750"
+        },
+        {
+          "writtenForm": "鳳仙花",
+          "reading": "ほうせんか",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B3%B3%E4%BB%99%E8%8A%B1-628076"
+        },
+        {
+          "writtenForm": "紫陽花",
+          "reading": "あじさい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%AB%E9%99%BD%E8%8A%B1-424488"
+        }
+      ],
+      "difficultyFit": "夏の花として低学年にも通じる。「ひまわり」から全体の熟字訓を想起する点に、易しい入口の読み→表記として手応えがある。別表記の日回りは候補から除いた。",
+      "directionAndCandidateRationale": "蒲公英は身近な黄色い花を表す三字の熟字訓、鳳仙花は栽培で触れる三字の花名、紫陽花は同じく初夏から夏に見られる三字の当て字の花名。"
+    },
+    {
+      "id": "252",
+      "correct": {
+        "writtenForm": "峠",
+        "reading": "とうげ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B3%A0-103424"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "峰",
+          "reading": "みね",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B3%B0-139284"
+        },
+        {
+          "writtenForm": "崖",
+          "reading": "がけ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B4%96-42083"
+        },
+        {
+          "writtenForm": "岬",
+          "reading": "みさき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B2%AC-138466"
+        }
+      ],
+      "difficultyFit": "「峠を越える」の場面を地図や物語から思い浮かべられる。一字の山の地形を見分けるので、日常語の読みからでも選択の手応えがある。",
+      "directionAndCandidateRationale": "峰は山の高い部分、崖は山道などで出会う切り立った地形、岬は山偏を含む一字の突き出た地形。どれも地形を表す一字で、漢字の輪郭と意味領域が競合する。"
+    },
+    {
+      "id": "253",
+      "correct": {
+        "writtenForm": "意地悪",
+        "reading": "いじわる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%84%8F%E5%9C%B0%E6%82%AA-432398"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "悪意",
+          "reading": "あくい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%AA%E6%84%8F-24656"
+        },
+        {
+          "writtenForm": "悪口",
+          "reading": "わるくち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%AA%E5%8F%A3-425461"
+        },
+        {
+          "writtenForm": "悪知恵",
+          "reading": "わるぢえ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%AA%E7%9F%A5%E6%81%B5-665881"
+        }
+      ],
+      "difficultyFit": "友達との会話や物語で触れる。「いじわる」のまとまりを、同じ「悪」のある言動の語から選ぶ。",
+      "directionAndCandidateRationale": "悪意は害意で「悪」と「意」の二字を共有、悪口は人を傷つける発言、悪知恵はよくないことに使う知恵で「悪」を含む三字語。"
+    },
+    {
+      "id": "254",
+      "correct": {
+        "writtenForm": "山登り",
+        "reading": "やまのぼり",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E7%99%BB%E3%82%8A-649547"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "沢登り",
+          "reading": "さわのぼり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%A2%E7%99%BB%E3%82%8A-70275"
+        },
+        {
+          "writtenForm": "岩登り",
+          "reading": "いわのぼり",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B2%A9%E7%99%BB%E3%82%8A-32714"
+        }
+      ],
+      "difficultyFit": "遠足や休日の活動を思い浮かべ、「やま」と「のぼり」の両方を表記に対応させられる。",
+      "directionAndCandidateRationale": "沢登りは谷の流れに沿い、岩登りは岩場を登る活動。どちらも野外で地形を登る活動で「登り／のぼり」を共有し、先頭の地形一字を読み分ける。"
+    },
+    {
+      "id": "255",
+      "correct": {
+        "writtenForm": "相撲",
+        "reading": "すもう",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9B%B8%E6%92%B2-85069"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "柔道",
+          "reading": "じゅうどう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9F%94%E9%81%93-77257"
+        },
+        {
+          "writtenForm": "剣道",
+          "reading": "けんどう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%89%A3%E9%81%93-60951"
+        },
+        {
+          "writtenForm": "拳闘",
+          "reading": "けんとう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8B%B3%E9%97%98-492792"
+        }
+      ],
+      "difficultyFit": "学校行事や中継で名称に親しみやすい。「すもう」と二字の表記が直接結びつきにくいところが選択の手応えになる。古い読みの「すまい」、同じ読みの別表記「角力」とも区別する。",
+      "directionAndCandidateRationale": "柔道は組み合う日本の競技、剣道は日本の一対一の武道、拳闘は一対一で勝敗を争う格闘競技の漢字表記。いずれも体を使う二字の競技名。"
+    },
+    {
+      "id": "256",
+      "correct": {
+        "writtenForm": "夕映え",
+        "reading": "ゆうばえ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%95%E6%98%A0%E3%81%88-651087"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "見映え",
+          "reading": "みばえ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A6%8B%E6%98%A0%E3%81%88-639443"
+        },
+        {
+          "writtenForm": "着映え",
+          "reading": "きばえ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9D%80%E6%98%A0%E3%81%88-475325"
+        },
+        {
+          "writtenForm": "出来映え",
+          "reading": "できばえ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%87%BA%E6%9D%A5%E6%98%A0%E3%81%88-575446"
+        }
+      ],
+      "difficultyFit": "夕日に照らされた空や町が光る場面を思い浮かべられる。どの表記も「映え」で終わるので、提示読みの「ゆう」に対応する漢字を選ぶ。",
+      "directionAndCandidateRationale": "見映えは外観がよく見えることで「映え／ばえ」を共有し、夕映えも景色の見え方を表す。着映えは着た衣服がよく見えることで同じ「映え／ばえ」を持つ。出来映えは絵や工作などの仕上がりのようすで、見た目にも使われ、同じ「映え／ばえ」で終わる。"
+    },
+    {
+      "id": "257",
+      "correct": {
+        "writtenForm": "粗筋",
+        "reading": "あらすじ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B2%97%E7%AD%8B-427931"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大筋",
+          "reading": "おおすじ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E7%AD%8B-450063"
+        },
+        {
+          "writtenForm": "筋道",
+          "reading": "すじみち",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AD%8B%E9%81%93-541672"
+        },
+        {
+          "writtenForm": "筋書",
+          "reading": "すじがき",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AD%8B%E6%9B%B8-541633"
+        }
+      ],
+      "difficultyFit": "本の「あらすじ」は読書や授業で使う。話の要点を表す「粗」の字を、物語と関わる二字の語の中から見分ける。",
+      "directionAndCandidateRationale": "大筋は細部を省いた話の中心で末尾も「すじ」、筋道は話の順序や道理で同じ「筋」を持ち、筋書は話や劇の大体の内容で意味も近い。荒筋は同じ読みで成立するため候補から除いた。"
+    },
+    {
+      "id": "258",
+      "correct": {
+        "writtenForm": "笑み",
+        "reading": "えみ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%AC%91%E3%81%BF-446450"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "微笑み",
+          "reading": "ほほえみ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%AE%E7%AC%91%E3%81%BF-628851"
+        },
+        {
+          "writtenForm": "睨み",
+          "reading": "にらみ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9D%A8%E3%81%BF-593477"
+        }
+      ],
+      "difficultyFit": "「笑みを浮かべる」で顔の動きと結び付く。「えみ」と一字に続く「み」から、表情の名を見分ける。同じ「えみ」と読む「咲み」は候補から除いた。",
+      "directionAndCandidateRationale": "微笑みはおだやかな笑いで音の末尾も「えみ」、睨みは目で表す強い表情で末尾が「み」。仮名一字はどちらも提示と合う。"
+    },
+    {
+      "id": "259",
+      "correct": {
+        "writtenForm": "入江",
+        "reading": "いりえ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%85%A5%E6%B1%9F-436375"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "河口",
+          "reading": "かこう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%B3%E5%8F%A3-461383"
+        },
+        {
+          "writtenForm": "湾口",
+          "reading": "わんこう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B9%BE%E5%8F%A3-666013"
+        },
+        {
+          "writtenForm": "海峡",
+          "reading": "かいきょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E5%B3%A1-42250"
+        }
+      ],
+      "difficultyFit": "海が陸に入り込む形を地図で理解できる。「入」と「江」の二字を水辺の地形の中から選ぶ。「入り江」も同じ語の表記なので候補から除いた。",
+      "directionAndCandidateRationale": "河口は川が海に入る水域の端、湾口は湾が外海に開く場所、海峡は陸の間に海が続く場所。どれも地図上の水の出入りや境目を表す二字の地形語。"
+    },
+    {
+      "id": "260",
+      "correct": {
+        "writtenForm": "大丈夫",
+        "reading": "だいじょうぶ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E4%B8%88%E5%A4%AB-557414"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大事",
+          "reading": "だいじ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E4%BA%8B-449882"
+        },
+        {
+          "writtenForm": "無事",
+          "reading": "ぶじ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%84%A1%E4%BA%8B-617919"
+        },
+        {
+          "writtenForm": "丈夫",
+          "reading": "じょうぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%88%E5%A4%AB-533120"
+        }
+      ],
+      "difficultyFit": "「だいじょうぶ？」と会話で耳にするので、安心を表すおなじみの読みを三字に対応させる。",
+      "directionAndCandidateRationale": "大事は先頭の「大」と語頭の2拍「だい」を共有する。第3拍は大事が「じ」、大丈夫が「じょ」。無事は事故やけががなく安否を確かめる会話で大丈夫と重なる。丈夫は末尾二字と「じょうぶ」を共有し、物や体が強く壊れたり傷んだりしにくいことを表す。"
+    },
+    {
+      "id": "261",
+      "correct": {
+        "writtenForm": "紫陽花",
+        "reading": "あじさい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%AB%E9%99%BD%E8%8A%B1-424488"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "花菖蒲",
+          "reading": "はなしょうぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8A%B1%E8%8F%96%E8%92%B2-603333"
+        },
+        {
+          "writtenForm": "金木犀",
+          "reading": "きんもくせい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%91%E6%9C%A8%E7%8A%80-481842"
+        },
+        {
+          "writtenForm": "彼岸花",
+          "reading": "ひがんばな",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BD%BC%E5%B2%B8%E8%8A%B1-608919"
+        }
+      ],
+      "difficultyFit": "梅雨に見る身近な花で、難字三字は語全体の表記として選べる。音の対応が字ごとには分かりにくく、読み→表記に適する。辞書に「しようか」も載るが、日常の花名として「あじさい」を提示する。",
+      "directionAndCandidateRationale": "花菖蒲は同じ梅雨の頃の三字の花名、金木犀は庭や道端の三字の花木名、彼岸花は季節との結びつきが強い三字の花名。"
+    },
+    {
+      "id": "262",
+      "correct": {
+        "writtenForm": "薄暗い",
+        "reading": "うすぐらい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%84%E6%9A%97%E3%81%84-439821"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "薄黒い",
+          "reading": "うすぐろい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%96%84%E9%BB%92%E3%81%84-439825"
+        },
+        {
+          "writtenForm": "仄暗い",
+          "reading": "ほのぐらい",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%84%E6%9A%97%E3%81%84-631171"
+        }
+      ],
+      "difficultyFit": "暗さの程度を身の回りで説明できる。「うすぐらい」の濁る部分と、同じ送り仮名の明暗表現を対応させる。",
+      "directionAndCandidateRationale": "薄黒いは「薄」を持つ度合いの小さい黒さで「うすぐ」まで同音、仄暗いは十分に明るくないさまで「ぐらい」が同音。どちらも見える仮名は末尾の「い」。"
+    },
+    {
+      "id": "263",
+      "correct": {
+        "writtenForm": "一日",
+        "reading": "いちにち",
+        "sourceUrl": "https://kotobank.jp/word/%E4%B8%80%E6%97%A5-433373"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "毎日",
+          "reading": "まいにち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AF%8E%E6%97%A5-633034"
+        },
+        {
+          "writtenForm": "終日",
+          "reading": "しゅうじつ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E6%97%A5-526850"
+        },
+        {
+          "writtenForm": "二日",
+          "reading": "ふつか",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BA%8C%E6%97%A5-619041"
+        }
+      ],
+      "difficultyFit": "毎日の会話で馴染みがある。「いちにち」から期間や日数を表す二字を選び、同じ「日」を持つ語を見分ける。「ついたち」などの別読もあるため、日数を表す「いちにち」を提示する。",
+      "directionAndCandidateRationale": "毎日は語末が「にち」で日ごとの反復、終日は一日じゅうを指す二字語、二日は漢数字＋日の同形で日数を指す。"
+    },
+    {
+      "id": "264",
+      "correct": {
+        "writtenForm": "雷",
+        "reading": "かみなり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%B7-46704"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "嵐",
+          "reading": "あらし",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B5%90-27744"
+        },
+        {
+          "writtenForm": "雹",
+          "reading": "ひょう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%B9-613048"
+        },
+        {
+          "writtenForm": "雪",
+          "reading": "ゆき",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%AA-144993"
+        }
+      ],
+      "difficultyFit": "雨の日に空が光って大きな音が鳴る場面が入口になる。空や天気に関わる一字を、日常の「かみなり」の読みと結び付ける。",
+      "directionAndCandidateRationale": "嵐は激しい風で雷を伴うことがある。雹は主に積乱雲から降る氷の粒や塊で、雷雨と同時に起こりやすく雨冠を共有する。雪は雲から降る身近な気象現象で、字形も雨冠を共有する。字通にある雹の別訓「あられ」と重複していた霰を外した。"
+    },
+    {
+      "id": "265",
+      "correct": {
+        "writtenForm": "居場所",
+        "reading": "いばしょ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%85%E5%A0%B4%E6%89%80-435522"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "居所",
+          "reading": "いどころ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%85%E6%89%80-434911"
+        },
+        {
+          "writtenForm": "寝床",
+          "reading": "ねどこ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AF%9D%E5%BA%8A-595433"
+        },
+        {
+          "writtenForm": "居間",
+          "reading": "いま",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%85%E9%96%93-32187"
+        }
+      ],
+      "difficultyFit": "学校や家で人が「いる場所」と説明できる生活語。似た場所の名の中で、読みを居場所の三字に対応させる。",
+      "directionAndCandidateRationale": "居所は人がいる所で「居／い」を共有、寝床は同じく人が身を置く場所、居間は家の中で人が普段いる部屋で「居／い」を共有する。"
+    },
+    {
+      "id": "266",
+      "correct": {
+        "writtenForm": "片付け",
+        "reading": "かたづけ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%89%87%E4%BB%98%E3%81%91-463524"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "後片付け",
+          "reading": "あとかたづけ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%8C%E7%89%87%E4%BB%98%E3%81%91-425862"
+        },
+        {
+          "writtenForm": "後始末",
+          "reading": "あとしまつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%8C%E5%A7%8B%E6%9C%AB-425893"
+        }
+      ],
+      "difficultyFit": "教室や家庭で使う動作の名。読みの「づけ」と書く「付け」を、近い後処理の語と区別する。",
+      "directionAndCandidateRationale": "後片付けは作業の後に片付けることで表記と読みの「片付け／かたづけ」を含み、後始末は仕事や物事の後を整える語で後片付けと実際の場面が重なる。"
+    },
+    {
+      "id": "267",
+      "correct": {
+        "writtenForm": "大雪",
+        "reading": "おおゆき",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E9%9B%AA-91507"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大雨",
+          "reading": "おおあめ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E9%9B%A8-449481"
+        },
+        {
+          "writtenForm": "豪雪",
+          "reading": "ごうせつ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B1%AA%E9%9B%AA-155664"
+        },
+        {
+          "writtenForm": "吹雪",
+          "reading": "ふぶき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%B9%E9%9B%AA-155714"
+        }
+      ],
+      "difficultyFit": "天気予報や雪の日の経験から「おおゆき」の意味を思い浮かべやすい。雨や雪に関する二字の天気の語から、提示された読みと合う表記を選ぶ。二十四節気を指す場合は「たいせつ」と読む。",
+      "directionAndCandidateRationale": "大雪は雪が多く降ることで、提示読みの「おお」「ゆき」が「大」「雪」に対応する。大雨は雨が多く降ることで、先頭の「大」と読みの「おお」、降水量の多さが共通する。豪雪は非常に多く降る雪を指し、末尾の「雪」と降雪量の多さが共通する。吹雪は強い風で雪が吹き荒れる現象で、末尾の「雪」と雪に関する天気という点が共通する。"
+    },
+    {
+      "id": "268",
+      "correct": {
+        "writtenForm": "大人しい",
+        "reading": "おとなしい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84-453482"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "優しい",
+          "reading": "やさしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%84%AA%E3%81%97%E3%81%84-648190"
+        },
+        {
+          "writtenForm": "寂しい",
+          "reading": "さびしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AF%82%E3%81%97%E3%81%84-511690"
+        }
+      ],
+      "difficultyFit": "身近な性格を表す読み。人柄を述べる「しい」のある語から、漢字と語全体の読みを合わせて選ぶ。",
+      "directionAndCandidateRationale": "優しいは穏やかな性格を述べ末尾「しい」を共有し、寂しいは静けさを感じる様子や人の気持ちを表し同じく末尾が「しい」。どちらも見える仮名だけで外せない。"
+    },
+    {
+      "id": "269",
+      "correct": {
+        "writtenForm": "縁側",
+        "reading": "えんがわ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B8%81%E5%81%B4-447425"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "廊下",
+          "reading": "ろうか",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BB%8A%E4%B8%8B-152373"
+        },
+        {
+          "writtenForm": "戸口",
+          "reading": "とぐち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%88%B8%E5%8F%A3-500292"
+        },
+        {
+          "writtenForm": "窓辺",
+          "reading": "まどべ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AA%93%E8%BE%BA-635278"
+        }
+      ],
+      "difficultyFit": "昔ながらの家で庭に面した板敷きの場所を思い浮かべられる。音の「えん」と、訓の「かわ」が連濁した「がわ」を、家の部位を表す二字に結び付ける。",
+      "directionAndCandidateRationale": "廊下は部屋をつなぐ通路で、縁側も通路に使われる。戸口は戸のある出入り口で、屋内外の境に位置する。窓辺は窓の近くで、室内から外に面した場所として競う。"
+    },
+    {
+      "id": "270",
+      "correct": {
+        "writtenForm": "鰹節",
+        "reading": "かつおぶし",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B0%B9%E7%AF%80-464102"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鯖節",
+          "reading": "さばぶし",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AF%96%E7%AF%80-511646"
+        },
+        {
+          "writtenForm": "煮干し",
+          "reading": "にぼし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%85%AE%E5%B9%B2%E3%81%97-110068"
+        },
+        {
+          "writtenForm": "生節",
+          "reading": "なまぶし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%9F%E7%AF%80-108470"
+        }
+      ],
+      "difficultyFit": "給食や家の汁物、たこ焼きの具材から「かつおぶし」に触れられる。魚の乾物の表記を、魚や加工法を表す部分で見分ける。",
+      "directionAndCandidateRationale": "鯖節は別の魚で作る節で「節／ぶし」を共有、煮干しは魚を乾かした別のだしの材料で表示末尾「し」と整合、生節はカツオなどを加熱して乾燥させた別の加工品で「節／ぶし」を共有する。"
+    },
+    {
+      "id": "271",
+      "correct": {
+        "writtenForm": "案山子",
+        "reading": "かかし",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A1%88%E5%B1%B1%E5%AD%90-43374"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鳴子",
+          "reading": "なるこ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B3%B4%E5%AD%90-108644"
+        },
+        {
+          "writtenForm": "風見鶏",
+          "reading": "かざみどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A2%A8%E8%A6%8B%E9%B6%8F-44144"
+        },
+        {
+          "writtenForm": "張子",
+          "reading": "はりこ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BC%B5%E5%AD%90-605276"
+        }
+      ],
+      "difficultyFit": "田畑のかかしを生活や物語で知ることができる。三字の当て字は難しいが、野外の作り物や飾りという語義に手掛かりがある。",
+      "directionAndCandidateRationale": "鳴子は田畑で鳥獣を追う音具、風見鶏は屋外に立てる生き物の形の道具、張子は人や動物をかたどる作り物で語末が「こ」。いずれも見た目や働きから案山子と競合し得る。"
+    },
+    {
+      "id": "272",
+      "correct": {
+        "writtenForm": "更に",
+        "reading": "さらに",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9B%B4%E3%81%AB-512327"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "既に",
+          "reading": "すでに",
+          "sourceUrl": "https://kotobank.jp/word/%E6%97%A2%E3%81%AB-542424"
+        },
+        {
+          "writtenForm": "特に",
+          "reading": "とくに",
+          "sourceUrl": "https://kotobank.jp/word/%E7%89%B9%E3%81%AB-582826"
+        },
+        {
+          "writtenForm": "先に",
+          "reading": "さきに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%88%E3%81%AB-509391"
+        }
+      ],
+      "difficultyFit": "「さらに続く」など文章や話しことばから入りやすい。末尾が「に」でそろう短い副詞から追加を表す字を選ぶ。",
+      "directionAndCandidateRationale": "既にはそこまでに成立したことを示す副詞、特には強調・取り立てを示す副詞、先には物事の順を示す副詞。全候補が一字に「に」を続ける。"
+    },
+    {
+      "id": "273",
+      "correct": {
+        "writtenForm": "女心",
+        "reading": "おんなごころ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A5%B3%E5%BF%83-456044"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "男心",
+          "reading": "おとこごころ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%B7%E5%BF%83-453343"
+        },
+        {
+          "writtenForm": "親心",
+          "reading": "おやごころ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A6%AA%E5%BF%83-455023"
+        },
+        {
+          "writtenForm": "下心",
+          "reading": "したごころ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%8B%E5%BF%83-490059"
+        }
+      ],
+      "difficultyFit": "性別や立場に結び付けて○○の気持ちを表す形が理解しやすい。濁る「ごころ」だけが共通する語から前部を選ぶ。",
+      "directionAndCandidateRationale": "男心は対にあたる心情、親心は立場に結び付いた心情、下心は心の内に隠す思い。全て末尾を「ごころ」と読み、同じ二字構成。"
+    },
+    {
+      "id": "274",
+      "correct": {
+        "writtenForm": "小包",
+        "reading": "こづつみ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B0%8F%E5%8C%85-502593"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "小箱",
+          "reading": "こばこ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%8F%E7%AE%B1-503695"
+        },
+        {
+          "writtenForm": "小袋",
+          "reading": "こぶくろ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%8F%E8%A2%8B-504007"
+        },
+        {
+          "writtenForm": "荷物",
+          "reading": "にもつ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8D%B7%E7%89%A9-592928"
+        }
+      ],
+      "difficultyFit": "荷物を郵便などで送る経験とつながる。「こづつみ」の濁りと「包」を見比べる。",
+      "directionAndCandidateRationale": "小箱と小袋はどちらも小包に使う物で「小／こ」を共有し、箱と袋の区別がある。荷物は包んで運ぶ物も含む二字の上位語。"
+    },
+    {
+      "id": "275",
+      "correct": {
+        "writtenForm": "渚",
+        "reading": "なぎさ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B8%9A-530230"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "磯",
+          "reading": "いそ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A3%AF-432684"
+        },
+        {
+          "writtenForm": "岬",
+          "reading": "みさき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B2%AC-138466"
+        },
+        {
+          "writtenForm": "湾",
+          "reading": "わん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B9%BE-154453"
+        }
+      ],
+      "difficultyFit": "海や湖で波が打ち寄せるところを思い浮かべられる。水辺の場所を表す一字から「なぎさ」と読む字を探す。",
+      "directionAndCandidateRationale": "磯は特に岩の多い波打ち際で、水辺の意味が最も近い。岬は海や湖へ細長く突き出た陸地で、海辺の地形を一字で表す。湾は海が陸へ入り込んだ場所で、水に関わる形も「渚」と共通する。字通に古訓「ナギサ」がある浜の旧字「濱」と岸を候補から外した。"
+    },
+    {
+      "id": "276",
+      "correct": {
+        "writtenForm": "気持ち",
+        "reading": "きもち",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E6%8C%81-475897"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "心持ち",
+          "reading": "こころもち",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%83%E6%8C%81-500744"
+        },
+        {
+          "writtenForm": "手持ち",
+          "reading": "てもち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E6%8C%81-576920"
+        },
+        {
+          "writtenForm": "日持ち",
+          "reading": "ひもち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%97%A5%E6%8C%81-109726"
+        }
+      ],
+      "difficultyFit": "「今の気持ち」は会話や学校で聞く表現。聞き慣れた「きもち」を、よく見る「持ち」で終わる表記の中から選ぶ。",
+      "directionAndCandidateRationale": "心持ちは心のあり方を指し、意味と後半の「持ち／もち」が重なる。手持ちは手元に持っているものを表し、「てもち」の後ろ2拍が同じで表記も先頭一字だけが異なる。日持ちは食品などの品質が保たれる期間を指し、「ひもち」の後ろ2拍が同じで、語頭の「ひ」も「き」と同じイ段。すべて漢字二字に末尾「ち」が付く。"
+    },
+    {
+      "id": "277",
+      "correct": {
+        "writtenForm": "森林",
+        "reading": "しんりん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A3%AE%E6%9E%97-82748"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "竹林",
+          "reading": "ちくりん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AB%B9%E6%9E%97-560144"
+        },
+        {
+          "writtenForm": "山林",
+          "reading": "さんりん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E6%9E%97-71614"
+        },
+        {
+          "writtenForm": "林間",
+          "reading": "りんかん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9E%97%E9%96%93-659924"
+        }
+      ],
+      "difficultyFit": "地図や理科でも目にする、木がたくさんある場所の語。「しんりん」に合う二字を木に関する場所から見分ける。",
+      "directionAndCandidateRationale": "竹林は竹の密生地、山林は山にある林、林間は林の中。全て木々がまとまる場所に関連し「林／りん」を共有する。"
+    },
+    {
+      "id": "278",
+      "correct": {
+        "writtenForm": "手回し",
+        "reading": "てまわし",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E5%9B%9E%E3%81%97-576842"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "根回し",
+          "reading": "ねまわし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A0%B9%E5%9B%9E%E3%81%97-178519"
+        },
+        {
+          "writtenForm": "早回し",
+          "reading": "はやまわし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%97%A9%E5%9B%9E%E3%81%97-679549"
+        },
+        {
+          "writtenForm": "手配",
+          "reading": "てはい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E9%85%8D-576605"
+        }
+      ],
+      "difficultyFit": "手で回す道具の説明から入りやすく、先に準備する意味もある。「てまわし」の各部分を対応させる。",
+      "directionAndCandidateRationale": "根回しは事前の調整で「回し／まわし」を共有、早回しは映像などを早く回す操作として「回し」を共有、手配は前もって準備する意味で「手／て」を共有する。"
+    },
+    {
+      "id": "279",
+      "correct": {
+        "writtenForm": "言葉",
+        "reading": "ことば",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A8%80%E8%91%89-490828"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "言語",
+          "reading": "げんご",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%80%E8%AA%9E-3198"
+        },
+        {
+          "writtenForm": "言伝",
+          "reading": "ことづて",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%80%E4%BC%9D-503111"
+        },
+        {
+          "writtenForm": "言霊",
+          "reading": "ことだま",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%80%E9%9C%8A-503099"
+        }
+      ],
+      "difficultyFit": "会話や国語で馴染みがある。口にするものや伝えることに関係する語から「ことば」の固有の表記を選ぶ。",
+      "directionAndCandidateRationale": "言語はことばの体系で「言」を共有、言伝は人づてのことばで「こと」が同音、言霊はことばに宿るとされる力で「こと」と「言」を共有。"
+    },
+    {
+      "id": "280",
+      "correct": {
+        "writtenForm": "錆びる",
+        "reading": "さびる",
+        "sourceUrl": "https://kotobank.jp/word/%E9%8C%86%E3%81%B3%E3%82%8B-511721"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "黴びる",
+          "reading": "かびる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BB%B4%E3%81%B3%E3%82%8B-465689"
+        },
+        {
+          "writtenForm": "滅びる",
+          "reading": "ほろびる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BB%85%E3%81%B3%E3%82%8B-631851"
+        }
+      ],
+      "difficultyFit": "自転車や遊具の金属にさびができる場面が入口になる。全候補に「びる」が見えるので、その変化を表す漢字を読みから見分ける。",
+      "directionAndCandidateRationale": "黴びるは食べ物などにかびが生えることで、放っておいた物の表面の変化を表し「びる」を共有する。滅びるは国がなくなる、種が絶えるなど存続が終わる変化を表し、同じ「びる」で終わる。"
+    },
+    {
+      "id": "281",
+      "correct": {
+        "writtenForm": "大晦日",
+        "reading": "おおみそか",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E6%99%A6%E6%97%A5-450908"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "晦日",
+          "reading": "みそか",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%89%E5%8D%81%E6%97%A5-638254"
+        },
+        {
+          "writtenForm": "元日",
+          "reading": "がんじつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%83%E6%97%A5-48851"
+        },
+        {
+          "writtenForm": "大掃除",
+          "reading": "おおそうじ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%A7%E6%8E%83%E9%99%A4-450124"
+        }
+      ],
+      "difficultyFit": "年末の行事で聞く読みが入口になる。年の最後の日の「晦日」を含む三字全体を選ぶ点に手応えがある。",
+      "directionAndCandidateRationale": "晦日は月の最後の日で「みそか」を共有、元日は年が切り替わる境の一日、大掃除は大晦日の頃の行事を表し三字で「おお」から始まる。"
+    },
+    {
+      "id": "282",
+      "correct": {
+        "writtenForm": "雫",
+        "reading": "しずく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%AB-1744884"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "露",
+          "reading": "つゆ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%B2-99520"
+        },
+        {
+          "writtenForm": "汗",
+          "reading": "あせ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B1%97-25641"
+        },
+        {
+          "writtenForm": "泡",
+          "reading": "あわ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B3%A1-426463"
+        }
+      ],
+      "difficultyFit": "手や葉から水がしたたり落ちる身近な場面から、液体が粒になった状態を表す一字を探す。",
+      "directionAndCandidateRationale": "露は葉などに付く水滴で、雨冠も「雫」と共通する。汗は皮膚から出る液体で、粒になってしたたることがある。泡は水や石けん液などの液体に包まれた気体で、水辺や飲み物に見える丸い形がしずくを連想させる。"
+    },
+    {
+      "id": "283",
+      "correct": {
+        "writtenForm": "力持ち",
+        "reading": "ちからもち",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8A%9B%E6%8C%81-565394"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "金持ち",
+          "reading": "かねもち",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%91%E6%8C%81-465442"
+        },
+        {
+          "writtenForm": "物持ち",
+          "reading": "ものもち",
+          "sourceUrl": "https://kotobank.jp/word/%E7%89%A9%E6%8C%81-646457"
+        }
+      ],
+      "difficultyFit": "体育や物語で使う人の呼び名。「ちから」と「持ち」を、似た形の呼び名と区別する。",
+      "directionAndCandidateRationale": "金持ちは財産を多く持つ人、物持ちは物を多く持つ人や所有物が長持ちすることをいう。どちらも「持ち／もち」を含む。"
+    },
+    {
+      "id": "284",
+      "correct": {
+        "writtenForm": "曇天",
+        "reading": "どんてん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9B%87%E5%A4%A9-586765"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "晴天",
+          "reading": "せいてん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%99%B4%E5%A4%A9-545929"
+        },
+        {
+          "writtenForm": "雨天",
+          "reading": "うてん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%A8%E5%A4%A9-441008"
+        },
+        {
+          "writtenForm": "荒天",
+          "reading": "こうてん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8D%92%E5%A4%A9-496742"
+        }
+      ],
+      "difficultyFit": "「曇り」と「空」を身近な天気として理解できる。天気を表す「てん」で終わる語から「どん」を当てる。",
+      "directionAndCandidateRationale": "晴天は晴れた空、雨天は雨の天気、荒天は荒れた天気。どれも天気を示し、二字の語末が「天／てん」。"
+    },
+    {
+      "id": "285",
+      "correct": {
+        "writtenForm": "押入れ",
+        "reading": "おしいれ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8A%BC%E5%85%A5%E3%82%8C-40233"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "物入れ",
+          "reading": "ものいれ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%89%A9%E5%85%A5%E3%82%8C-646206"
+        },
+        {
+          "writtenForm": "筆入れ",
+          "reading": "ふでいれ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AD%86%E5%85%A5%E3%82%8C-619574"
+        },
+        {
+          "writtenForm": "仕入れ",
+          "reading": "しいれ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%95%E5%85%A5%E3%82%8C-516212"
+        }
+      ],
+      "difficultyFit": "布団などをしまう場所の「おしいれ」は家の中の場面で思い浮かべやすい。読みを同じ「入れ」が付く表記から選ぶ。辞書には「押し入れ」の表記もある。",
+      "directionAndCandidateRationale": "物入れは物をしまう設備や場所で、意味と「入れ／いれ」が重なる。筆入れは鉛筆などをしまうケースで、収納という用途に加え「ふでいれ」が提示と同じ4拍で「いれ」まで一致する。仕入れは商店が商品などを買い入れることで、「おしいれ」の後ろ3拍「しいれ」と同じ。すべて漢字二字に末尾「れ」が付く。"
+    },
+    {
+      "id": "286",
+      "correct": {
+        "writtenForm": "折角",
+        "reading": "せっかく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8A%98%E8%A7%92-547918"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "直角",
+          "reading": "ちょっかく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9B%B4%E8%A7%92-98400"
+        },
+        {
+          "writtenForm": "折半",
+          "reading": "せっぱん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8A%98%E5%8D%8A-548451"
+        },
+        {
+          "writtenForm": "錯覚",
+          "reading": "さっかく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8C%AF%E8%A6%9A-69142"
+        }
+      ],
+      "difficultyFit": "「せっかく来た」のような会話で聞く。発音の近い二字語や「折」を含む語から会話語の漢字表記を選ぶため、上の学年の易しい挑戦にできる。",
+      "directionAndCandidateRationale": "直角は末尾「っかく」と「角」を共有、折半は「せっ」と「折」が一致、錯覚は「せっかく」と「さっかく」で先頭の一音だけが異なる。"
+    },
+    {
+      "id": "287",
+      "correct": {
+        "writtenForm": "秋風",
+        "reading": "あきかぜ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A7%8B%E9%A2%A8-423014"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "春風",
+          "reading": "はるかぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%A5%E9%A2%A8-530114"
+        },
+        {
+          "writtenForm": "潮風",
+          "reading": "しおかぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BD%AE%E9%A2%A8-516809"
+        },
+        {
+          "writtenForm": "秋空",
+          "reading": "あきぞら",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A7%8B%E7%A9%BA-670093"
+        }
+      ],
+      "difficultyFit": "季節と風を組み合わせて理解できる。さわやかな風や秋の景色の語から「秋」と「風」の両方を選ぶ。辞書には「しゅうふう」も載るが、語の構成が分かりやすい「あきかぜ」を提示する。",
+      "directionAndCandidateRationale": "春風は季節違いの「かぜ」、潮風は海からの「かぜ」、秋空は「秋／あき」から始まる秋の空の景色。"
+    },
+    {
+      "id": "288",
+      "correct": {
+        "writtenForm": "唐辛子",
+        "reading": "とうがらし",
+        "sourceUrl": "https://kotobank.jp/word/%E5%94%90%E8%BE%9B%E5%AD%90-579779"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "辛子",
+          "reading": "からし",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8A%A5%E5%AD%90-47099"
+        },
+        {
+          "writtenForm": "胡椒",
+          "reading": "こしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%83%A1%E6%A4%92-501436"
+        },
+        {
+          "writtenForm": "山椒",
+          "reading": "さんしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E6%A4%92-513744"
+        }
+      ],
+      "difficultyFit": "食卓の辛さや野菜として馴染みがある。「からし」と頭の「とう」の違いを三字の表記に結びつける。",
+      "directionAndCandidateRationale": "辛子は刺激のある調味料で「辛子」を共有、胡椒は料理に辛みを加える香辛料、山椒も辛みを持つ香辛料。いずれも漢字で書く身近な薬味。"
+    },
+    {
+      "id": "289",
+      "correct": {
+        "writtenForm": "隣",
+        "reading": "となり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9A%A3-584300"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "横",
+          "reading": "よこ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A8%AA-448707"
+        },
+        {
+          "writtenForm": "脇",
+          "reading": "わき",
+          "sourceUrl": "https://kotobank.jp/word/%E8%84%87-153939"
+        },
+        {
+          "writtenForm": "前",
+          "reading": "まえ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%89%8D-544359"
+        }
+      ],
+      "difficultyFit": "教室の「隣の席」のように日常の位置関係で意味が分かる。物や人の位置を示す一字を「となり」の訓で選ぶ。",
+      "directionAndCandidateRationale": "横は物の左右の方向や場所で、「机の横」のようにすぐそばを表せる。脇は物の側面に近い場所で、「机の脇」のように横の位置を示す。前は顔や物の正面の方向で、「前の席」のように同じ教室内で近い位置を示せる。脇と「わき」「かたわら」で重なる傍を外した。"
+    },
+    {
+      "id": "290",
+      "correct": {
+        "writtenForm": "年明け",
+        "reading": "としあけ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B9%B4%E6%98%8E%E3%81%91-686928"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夜明け",
+          "reading": "よあけ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%9C%E6%98%8E%E3%81%91-652583"
+        },
+        {
+          "writtenForm": "幕開け",
+          "reading": "まくあけ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B9%95%E9%96%8B%E3%81%91-633650"
+        },
+        {
+          "writtenForm": "梅雨明け",
+          "reading": "つゆあけ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A2%85%E9%9B%A8%E6%98%8E%E3%81%91-572675"
+        }
+      ],
+      "difficultyFit": "「年明け」は冬休みや正月の予定で耳にする。時期の変わり目を表す「あけ」が付く候補から「としあけ」の表記を選ぶ。辞書には「ねんあけ」の別読みもある。",
+      "directionAndCandidateRationale": "夜明けは夜から朝への切り替わりを表し「明け／あけ」を共有する。幕開けは出来事の始まりを指し、「まくあけ」は提示と同じ4拍で末尾2拍が「あけ」。梅雨明けは雨の季節から次の時期へ移る節目で、「明け／あけ」を共有し、「つゆあけ」も提示と同じ4拍。すべて末尾「け」が見え、梅雨明けを含む組にも正答と同じ漢字二字・仮名一字の誤答がある。"
+    },
+    {
+      "id": "291",
+      "correct": {
+        "writtenForm": "手拭い",
+        "reading": "てぬぐい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E6%8B%AD%E3%81%84-576554"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "布巾",
+          "reading": "ふきん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B8%83%E5%B7%BE-617050"
+        },
+        {
+          "writtenForm": "手洗い",
+          "reading": "てあらい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E6%B4%97%E3%81%84-573268"
+        },
+        {
+          "writtenForm": "手縫い",
+          "reading": "てぬい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E7%B8%AB%E3%81%84-576550"
+        }
+      ],
+      "difficultyFit": "手をぬぐう身近な用途から読みを思い起こせる。「て」と「い」の間を表す字が、道具や手を使う動作と競合する。",
+      "directionAndCandidateRationale": "布巾は拭くための布、手洗いは手を清潔にする関連動作、手縫いは「てぬ」と末尾の「い」を共有する布の扱い方。"
+    },
+    {
+      "id": "292",
+      "correct": {
+        "writtenForm": "砂丘",
+        "reading": "さきゅう",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A0%82%E4%B8%98-68650"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "砂浜",
+          "reading": "すなはま",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A0%82%E6%B5%9C-542805"
+        },
+        {
+          "writtenForm": "砂地",
+          "reading": "すなじ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A0%82%E5%9C%B0-542771"
+        },
+        {
+          "writtenForm": "砂州",
+          "reading": "さす",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A0%82%E5%B7%9E-69034"
+        }
+      ],
+      "difficultyFit": "砂の盛り上がりで、地図や地名からイメージしやすい。「さきゅう」から適切な地形の二字を選ぶ。",
+      "directionAndCandidateRationale": "砂浜は砂の堆積する海辺、砂地は砂の多い地面、砂州は水流によって砂がたまった地形で「砂／さ」が同音。全て砂の地形や地面の二字。"
+    },
+    {
+      "id": "293",
+      "correct": {
+        "writtenForm": "味噌汁",
+        "reading": "みそしる",
+        "sourceUrl": "https://kotobank.jp/word/%E5%91%B3%E5%99%8C%E6%B1%81-138738"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "豚汁",
+          "reading": "とんじる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B1%9A%E6%B1%81-586713"
+        },
+        {
+          "writtenForm": "粕汁",
+          "reading": "かすじる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B2%95%E6%B1%81-462625"
+        },
+        {
+          "writtenForm": "味噌煮",
+          "reading": "みそに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%91%B3%E5%99%8C%E7%85%AE-638311"
+        }
+      ],
+      "difficultyFit": "食卓や給食で馴染みの深い読み。「みそ」と「しる」を、和食の汁物や味噌料理の名前と見比べられる。",
+      "directionAndCandidateRationale": "豚汁は豚肉の入る汁で「汁」を共有、粕汁は酒粕の入る汁で「汁」を共有、味噌煮は味噌で調理した別の料理で「味噌／みそ」を共有。"
+    },
+    {
+      "id": "294",
+      "correct": {
+        "writtenForm": "真夜中",
+        "reading": "まよなか",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9C%9F%E5%A4%9C%E4%B8%AD-635918"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夜中",
+          "reading": "よなか",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%9C%E4%B8%AD-648544"
+        },
+        {
+          "writtenForm": "真昼",
+          "reading": "まひる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9C%9F%E6%98%BC-635582"
+        },
+        {
+          "writtenForm": "夜半",
+          "reading": "やはん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%9C%E5%8D%8A-648930"
+        }
+      ],
+      "difficultyFit": "夜の時刻を指す身近な語。深夜や時刻の中心を表す語から、読みの最初の「ま」と残りを対応させる。",
+      "directionAndCandidateRationale": "夜中は夜遅い時刻で「よなか」と末尾二字を共有、真昼は対になる時刻で「ま」と「真」を共有、夜半は真夜中に近い時刻を表す言い方。"
+    },
+    {
+      "id": "295",
+      "correct": {
+        "writtenForm": "木立",
+        "reading": "こだち",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E7%AB%8B-502143"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "並木",
+          "reading": "なみき",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%A6%E6%9C%A8-589762"
+        },
+        {
+          "writtenForm": "樹林",
+          "reading": "じゅりん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A8%B9%E6%9E%97-529542"
+        },
+        {
+          "writtenForm": "木陰",
+          "reading": "こかげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E9%99%B0-498655"
+        }
+      ],
+      "difficultyFit": "木がまとまって生える様子は公園や物語で身近。木の集まりを指す語から「こだち」の訓と二字を対応させる。辞書では「きだち」も立項されるため、提示は「こだち」とした。",
+      "directionAndCandidateRationale": "並木は列をなす木で「木」を持ち、樹林はまとまって生えた木々、木陰は木が作るかげで「木／こ」を共有する。"
+    },
+    {
+      "id": "296",
+      "correct": {
+        "writtenForm": "友達",
+        "reading": "ともだち",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8B%E9%81%94-585036"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "友人",
+          "reading": "ゆうじん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8B%E4%BA%BA-650808"
+        },
+        {
+          "writtenForm": "親友",
+          "reading": "しんゆう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A6%AA%E5%8F%8B-539175"
+        },
+        {
+          "writtenForm": "仲間",
+          "reading": "なかま",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%B2%E9%96%93-588081"
+        }
+      ],
+      "difficultyFit": "学校生活の語で、選ぶ負荷は二字の友人関係の語の区別にある。",
+      "directionAndCandidateRationale": "友人は同じ交友関係を述べ「友」を共有、親友は特に親しい友達で「友」を持つ、仲間は一緒に活動する関係を指す二字語。"
+    },
+    {
+      "id": "297",
+      "correct": {
+        "writtenForm": "天麩羅",
+        "reading": "てんぷら",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A9%E9%BA%A9%E7%BE%85-578873"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "天丼",
+          "reading": "てんどん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%A9%E4%B8%BC-578662"
+        },
+        {
+          "writtenForm": "串揚",
+          "reading": "くしあげ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%B2%E6%8F%9A-677503"
+        },
+        {
+          "writtenForm": "揚物",
+          "reading": "あげもの",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8F%9A%E7%89%A9-423828"
+        }
+      ],
+      "difficultyFit": "給食や飲食店の読みが入口になり、当て字三字全体を天ぷら関連の料理から選ぶ。別表記の天婦羅・天ぷらは避けた。",
+      "directionAndCandidateRationale": "天丼は天ぷらをご飯にのせる料理で「天／てん」を共有、串揚は食材に衣を付けて揚げる別の料理、揚物は同じ調理法の料理の総称。"
+    },
+    {
+      "id": "298",
+      "correct": {
+        "writtenForm": "落葉",
+        "reading": "おちば",
+        "sourceUrl": "https://kotobank.jp/word/%E8%90%BD%E8%91%89-147049"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "枯葉",
+          "reading": "かれは",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9E%AF%E8%91%89-505041"
+        },
+        {
+          "writtenForm": "落花",
+          "reading": "らっか",
+          "sourceUrl": "https://kotobank.jp/word/%E8%90%BD%E8%8A%B1-656221"
+        },
+        {
+          "writtenForm": "紅葉",
+          "reading": "こうよう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%85%E8%91%89-63295"
+        }
+      ],
+      "difficultyFit": "秋の道に落ちる葉の名で、漢字も意味から推測しやすい。「らくよう」の音読みがあるため、提示では身近な訓「おちば」で選ぶ。",
+      "directionAndCandidateRationale": "枯葉は秋に見かける枯れた葉、落花は花が落ちることや落ちた花で「落」を共有、紅葉は秋に色づく葉で「葉」を共有する。"
+    },
+    {
+      "id": "299",
+      "correct": {
+        "writtenForm": "雨合羽",
+        "reading": "あまがっぱ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%A8%E5%90%88%E7%BE%BD-1264045"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "雨具",
+          "reading": "あまぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%A8%E5%85%B7-426931"
+        },
+        {
+          "writtenForm": "合羽",
+          "reading": "かっぱ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%88%E7%BE%BD-45344"
+        },
+        {
+          "writtenForm": "雨傘",
+          "reading": "あまがさ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%A8%E5%82%98-426898"
+        }
+      ],
+      "difficultyFit": "雨の日の通学から雨よけの服を思い浮かべられる。「あまがっぱ」の読みを、「雨」と合羽の当て字を組み合わせた三字へ結び付ける。",
+      "directionAndCandidateRationale": "雨具は雨を防ぐ服や道具の総称で「雨／あま」を共有する。合羽は雨を防ぐ外衣で末尾二字を共有する。単独では「かっぱ」と読み、「雨合羽」では連濁して「がっぱ」になる。雨傘は雨を防ぐ道具で、先頭の字と読みの「あまが」までを共有する。"
+    },
+    {
+      "id": "300",
+      "correct": {
+        "writtenForm": "細長い",
+        "reading": "ほそながい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%B0%E9%95%B7%E3%81%84-630285"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "長細い",
+          "reading": "ながほそい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%95%B7%E7%B4%B0%E3%81%84-588078"
+        },
+        {
+          "writtenForm": "幅広い",
+          "reading": "はばひろい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B9%85%E5%BA%83%E3%81%84-604113"
+        },
+        {
+          "writtenForm": "細い",
+          "reading": "ほそい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%B0%E3%81%84-504306"
+        }
+      ],
+      "difficultyFit": "鉛筆やひものように細くて長いものを思い浮かべられる。全候補の末尾が「い」なので、形を表す漢字の並びを「ほそなが」の読みで選ぶ。",
+      "directionAndCandidateRationale": "長細いは同じ二字を逆の順で使い、長くて細い形を表す独立した語で、辞書の見出しは「ながほそい」。幅広いは横に広がった形を表し、道など同じ対象に使える二字と「い」の形容詞。細いは幅や径が小さい形を表し、先頭の「細／ほそ」と末尾の「い」を共有する。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "3": 43,
+    "2": 7
+  },
+  "wrongChoicePairs": 136,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "revisionResponse": {
+    "260": {
+      "before": "大丈夫",
+      "after": "大丈夫",
+      "oldOptions": [
+        "大事",
+        "無事",
+        "丈夫"
+      ],
+      "newOptions": [
+        "大事",
+        "無事",
+        "丈夫"
+      ],
+      "reason": "大事は先頭の「大」と語頭の2拍「だい」を共有する。第3拍は大事が「じ」、大丈夫が「じょ」。無事は事故やけががなく安否を確かめる会話で大丈夫と重なる。丈夫は末尾二字と「じょうぶ」を共有し、物や体が強く壊れたり傷んだりしにくいことを表す。"
+    },
+    "276": {
+      "before": "気持ち",
+      "after": "気持ち",
+      "oldOptions": [
+        "心持ち",
+        "気分",
+        "気心"
+      ],
+      "newOptions": [
+        "心持ち",
+        "手持ち",
+        "日持ち"
+      ],
+      "reason": "心持ちは心のあり方を指し、意味と後半の「持ち／もち」が重なる。手持ちは手元に持っているものを表し、「てもち」の後ろ2拍が同じで表記も先頭一字だけが異なる。日持ちは食品などの品質が保たれる期間を指し、「ひもち」の後ろ2拍が同じで、語頭の「ひ」も「き」と同じイ段。すべて漢字二字に末尾「ち」が付く。"
+    },
+    "285": {
+      "before": "押入れ",
+      "after": "押入れ",
+      "oldOptions": [
+        "物入れ",
+        "納戸",
+        "戸棚"
+      ],
+      "newOptions": [
+        "物入れ",
+        "筆入れ",
+        "仕入れ"
+      ],
+      "reason": "物入れは物をしまう設備や場所で、意味と「入れ／いれ」が重なる。筆入れは鉛筆などをしまうケースで、収納という用途に加え「ふでいれ」が提示と同じ4拍で「いれ」まで一致する。仕入れは商店が商品などを買い入れることで、「おしいれ」の後ろ3拍「しいれ」と同じ。すべて漢字二字に末尾「れ」が付く。"
+    },
+    "290": {
+      "before": "年明け",
+      "after": "年明け",
+      "oldOptions": [
+        "年始",
+        "年末",
+        "夜明け"
+      ],
+      "newOptions": [
+        "夜明け",
+        "幕開け",
+        "梅雨明け"
+      ],
+      "reason": "夜明けは夜から朝への切り替わりを表し「明け／あけ」を共有する。幕開けは出来事の始まりを指し、「まくあけ」は提示と同じ4拍で末尾2拍が「あけ」。梅雨明けは雨の季節から次の時期へ移る節目で、「明け／あけ」を共有し、「つゆあけ」も提示と同じ4拍。すべて末尾「け」が見え、梅雨明けを含む組にも正答と同じ漢字二字・仮名一字の誤答がある。"
+    }
+  }
+}
