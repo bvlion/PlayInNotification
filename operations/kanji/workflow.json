@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "201〜250版5の説明修正は指定モデル再利用後。Lv1、Lv2両方向、Lv3の固定版の形式監査を進める。",
+  "nextAction": "Lv2両方向とLv3読み→表記の形式結果を保存。201〜250の説明修正を指定モデルで再試行し、251〜300版3の形式追補を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1705,16 +1705,15 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_201_r4",
+        "path": "/root/creator_201_r5",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 4,
+        "taskRevision": 5,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-4.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -1903,6 +1902,19 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-3.json",
           "notes": "表示かなに起因する7問の修正。時雨は222・228で別設問の誤答として再登場。候補構成の反復は新版の形式・品質監査で評価。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_201_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 4,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-4.json"
         }
       ],
       "formatRecheckNotes": "前の担当は205の漢字「入」を表示かなに含めて評価した。真の表示は仮名「り」のみ。固定版を再点検。"
@@ -1961,10 +1973,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -1979,7 +1992,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版3の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2227,10 +2240,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/2/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -2245,7 +2259,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2670,10 +2684,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -2688,7 +2703,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
