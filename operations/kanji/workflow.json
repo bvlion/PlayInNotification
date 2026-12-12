@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "251〜300版3の説明訂正、201〜250版4の再監査、Lv2表記→読み版3の修正、Lv3読み→表記の正誤監査を進める。",
+  "nextAction": "251〜300版3を保存。Lv4表記→読みの最初の50問を作成し、Lv1〜Lv3の再監査・修正を並行継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2434,7 +2434,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2449,56 +2449,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 2,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/2",
-      "snapshotSha256": "f3c81728eca2092366213c67975ad240ca73cc5ea62a410847b1cf2cf70cdf14",
+      "revision": 3,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/3",
+      "snapshotSha256": "97136291f2cdbb29fe512c328b88333d3d90ca93adf8999d9ac3609b6032e97e",
       "userApproval": {
         "status": "pending",
-        "revision": 2,
+        "revision": 3,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_251_r2",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_251_r2",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_251_r2",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "267の説明だけを版3で訂正し、50問全体を独立3担当で再監査。",
+      "nextAction": "説明267のみ訂正した版3を固定。独立再監査を起動する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2511,7 +2508,7 @@
           "questionId": "267",
           "choice": "説明の「雪の量や現象」",
           "reason": "雪の日を思い浮かべられる。大雨は「大／おお」、豪雪・吹雪は雪を共有。大雨は雨量を表すため「雪の量や現象を表す二字から選ぶ」は天気を含めた説明に修正が必要。問題自体は適合。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2529,10 +2526,11 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-3.json"
       },
       "auditAssignmentHistory": [
         {
@@ -2573,6 +2571,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_251_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_251_r2",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
@@ -2634,10 +2671,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2654,18 +2692,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_lv3_reading_001_r1",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "形式指摘0。独立正誤と日本語品質の初回監査を継続。",
+      "nextAction": "正誤指摘1組を記録。独立日本語品質を受領後、初回指摘を統合。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2684,6 +2722,32 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "セッション切替前に保存可能な最終結果を未受領。同じ固定版を再点検する。"
+        }
+      ]
+    },
+    {
+      "batchId": "lv4-written-001-050",
+      "difficulty": 4,
+      "direction": "written_form_to_reading",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ]
     }
