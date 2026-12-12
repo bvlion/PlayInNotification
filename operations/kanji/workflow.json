@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "251〜300版5修正、Lv2読み→表記版3の品質監査、Lv4・Lv5の作成を継続。",
+  "nextAction": "251〜300版5とLv5読み→表記001〜050版1を固定。独立監査を進め、Lv4表記→読みの作成案を受領する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2477,7 +2477,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2492,56 +2492,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 4,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/4",
-      "snapshotSha256": "3bb5c060f3bbe3ca26eee3c1ce87cccfaa9d5425e997b828313947f7304cf006",
+      "revision": 5,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/5",
+      "snapshotSha256": "2a0d789f3c65294b8140baaca7e40f0e765590a8725977183eabe2fc894b3a6f",
       "userApproval": {
         "status": "pending",
-        "revision": 4,
+        "revision": 5,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_251_r4_resume",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_251_r4",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_251_r4_resume",
+          "path": "/root/quality_251_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "252・257・265・269・274・296を版5で修正し、全50問を独立再監査。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2554,7 +2551,7 @@
           "questionId": "252",
           "choice": "岬の説明",
           "reason": "「峠を越える」は易しい入口。峰と崖は山の地形一字、岬は山偏と地形名が競合するが海などに突き出た陸地。難易度の根拠にある「一字の山の地形」を水辺も含む地形に直す。全候補が漢字一字で、候補自体は成立。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2569,7 +2566,7 @@
           "questionId": "257",
           "choice": "粗筋の説明",
           "reason": "読書で身近な語。大筋は「すじ」と要点、筋道は「筋」と話の順序、筋書は「筋」と物語の筋が競合し、全て仮名なし。根拠の「話の要点を表す『粗』の字」は不正確で、「粗」は概略、「筋」は話の展開を表す。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2584,7 +2581,7 @@
           "questionId": "265",
           "choice": "寝床",
           "reason": "「いばしょ」は生活語。居所・居間は「居／い」と人がいる場所で具体的に競合する。寝床の根拠は人が身を置く場所という広い意味だけで、読みや表記に結び付く手掛かりが薄い。全誤答は二字で仮名なし。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2599,7 +2596,7 @@
           "questionId": "269",
           "choice": "廊下・戸口・窓辺",
           "reason": "家の構造を知れば語は理解できる。廊下は通路、戸口は出入り口、窓辺は窓のそばで、いずれも家の部位という根拠しかなく、二字・仮名なしの共通点を除くと「えんがわ」や縁・側との競合が示せていない。語の体験差は本人判断の余地。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2614,7 +2611,7 @@
           "questionId": "274",
           "choice": "荷物",
           "reason": "郵便の生活語。小箱・小袋は容器と「小／こ」で競合する。荷物は二字の上位語という説明にとどまり、「こづつみ」の表記・読みを選ぶ上で具体的な競合が薄い。全候補が仮名なし。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2629,7 +2626,7 @@
           "questionId": "296",
           "choice": "仲間",
           "reason": "「ともだち」の平易さはLv1に合う。友人・親友は友と近い関係で競合するが、仲間は二字で関係が近いという根拠にとどまり、提示読みや表記に結び付く具体的な競合が薄い。全候補とも仮名なし。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2647,10 +2644,11 @@
         "requestedEffort": "high",
         "taskRevision": 5,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-5.json"
       },
       "auditAssignmentHistory": [
         {
@@ -2795,6 +2793,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "指定モデルの利用上限。全問の結果は未受領。"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_251_r4_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_251_r4",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r4_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
@@ -3148,18 +3185,19 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv5_reading_001_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "completed",
           "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv5-reading-001-050/creator-result-1.json"
         }
       ],
       "assignmentHistory": [
@@ -3176,7 +3214,53 @@
           "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ],
-      "nextAction": "指定モデルの再利用を確認し、全50問の作成を再開。"
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。",
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv5-reading-001-050/revisions/1",
+      "snapshotSha256": "eec5ce2bbc59fee5ee44b544ed726dc16331180c750335034668115fedf3e359",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv5_reading_001_r1",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
     }
   ]
 }
