@@ -4067,7 +4067,15 @@
           "measuredModel": null,
           "measuredEffort": null
         }
-      ]
+      ],
+      "creationCheckpoint": {
+        "path": "operations/kanji/batches/lv3-written-001-050/creator-draft.tsv",
+        "sha256": "31084b9008a8883180931deb5a28bd0313abd2ab705f68585848dd5567a77239",
+        "questionCount": 50,
+        "status": "draft_unverified",
+        "assignment": "/root/creator_lv3_written_001",
+        "nextAction": "作成担当が辞書見出し・本文の別読み、正答の重複、難易度と候補を照合し、完成案を出す。"
+      }
     },
     {
       "batchId": "lv4-reading-001-050",
