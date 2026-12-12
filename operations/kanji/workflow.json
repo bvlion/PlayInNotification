@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv5読み→表記版2の修正に着手。Lv1、Lv2、Lv4の作成・監査も並行する。",
+  "nextAction": "251〜300版6を固定して形式を再監査。Lv2とLv5の修正、Lv4の正誤監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2531,7 +2531,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2546,56 +2546,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 5,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/5",
-      "snapshotSha256": "2a0d789f3c65294b8140baaca7e40f0e765590a8725977183eabe2fc894b3a6f",
+      "revision": 6,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/6",
+      "snapshotSha256": "747941abd6412c23aecd996d6948ced3aeea3de66c78c325509e97510be5052c",
       "userApproval": {
         "status": "pending",
-        "revision": 5,
+        "revision": 6,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_251_r5_resume",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_251_r5",
+          "path": "/root/format_251_r6",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_251_r5",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "288・291の説明を版6で訂正する。",
+      "nextAction": "288・291の説明を訂正した版6。独立3担当で全50問を再監査。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2608,7 +2605,7 @@
           "questionId": "288",
           "choice": "唐辛子の音の説明",
           "reason": "設問は食卓から入れ、辛子は末尾二字、胡椒・山椒は風味を加える香辛料として競合する。根拠文の「からし」と語頭「とう」の違いでは構成を説明できず、唐／とう＋辛子／がらしの連濁を示す必要がある。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2623,7 +2620,7 @@
           "questionId": "291",
           "choice": "手拭いの語全体の競合根拠",
           "reason": "設問と選択肢は自然。布巾は拭く布、手洗いは手の衛生と「手…い」、手縫いは布と「てぬ…い」で競合する。根拠文の「て」と「い」の間の字が道具・動作と競合するという説明は、比較の主体を語全体に戻す必要がある。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -2641,10 +2638,11 @@
         "requestedEffort": "high",
         "taskRevision": 6,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-6.json"
       },
       "auditAssignmentHistory": [
         {
@@ -2841,6 +2839,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "利用上限のため全問の完了結果未受領。"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_251_r5_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_251_r5",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r5",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
