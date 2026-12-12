@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "251〜300版4を固定し独立形式を起動。Lv2読み→表記の品質、Lv4・Lv5作成を継続。",
+  "nextAction": "Lv2読み→表記版3の説明訂正、251〜300版4の再監査、Lv4・Lv5最初の作成を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2243,7 +2243,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2300,13 +2300,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版2の正誤・形式指摘0。日本語品質の独立再監査を起動する。",
+      "nextAction": "021の説明だけを版3で訂正。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2380,96 +2381,51 @@
           "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv2-reading-001-050/findings-1.json",
+      "findingsPath": "operations/kanji/batches/lv2-reading-001-050/findings-2.json",
       "unresolvedFindings": [
         {
-          "id": "JQ1-003",
-          "questionId": "003",
-          "choice": "鵜飼",
-          "reason": "烏賊のLv2と烏貝の字形競合は妥当。鵜飼は「いか」の両拍の順が逆で、鵜と烏も鳥を含むだけでは語全体の競合を説明しにくい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/烏賊-430852",
-            "https://kotobank.jp/word/烏貝-467422",
-            "https://kotobank.jp/word/鵜飼-439025"
-          ]
-        },
-        {
-          "id": "JQ1-013",
-          "questionId": "013",
-          "choice": "誤答3件の字種構成",
-          "reason": "蜻蛉の語全体はLv2。頓知・田圃・屯所は音が近いが、正答だけ虫偏が二字続き、読みで昆虫と分かると字面から特定しやすい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/蜻蛉-586828",
-            "https://kotobank.jp/word/頓知-586744",
-            "https://kotobank.jp/word/田圃-564722",
-            "https://kotobank.jp/word/屯所-563032"
-          ]
-        },
-        {
-          "id": "JQ1-014",
-          "questionId": "014",
-          "choice": "土蔵",
-          "reason": "土竜はLv2。神楽・小倉は「ぐら」まで一致する。土蔵の実読「どぞう」は遠く、蔵の別訓「くら」を当てた根拠に依存する。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/土竜-645422",
-            "https://kotobank.jp/word/土蔵-583694",
-            "https://kotobank.jp/word/神楽-1912953",
-            "https://kotobank.jp/word/小倉-451859"
-          ]
-        },
-        {
-          "id": "JQ1-021",
+          "id": "JQ2-021",
           "questionId": "021",
-          "choice": "砂岩",
-          "reason": "流石はLv2。流砂は流と石を含む字面、砂州は「さす」で競う。砂岩は二音の順序と石だけで語全体の競合が薄く、全候補に砂を使う反復もある。",
-          "status": "revised_pending_reaudit",
+          "choice": "砂州の競合根拠",
+          "reason": "流砂と浮石の字形、砂州の実読さすは競合の根拠になる。砂州の説明の「砂には石が含まれる」は一般化が粗く、音で競う理由にもならないため説明を修正。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
             "https://kotobank.jp/word/流石-510701",
-            "https://kotobank.jp/word/流砂-658708",
-            "https://kotobank.jp/word/砂岩-509264",
+            "https://kotobank.jp/word/流砂-149619",
+            "https://kotobank.jp/word/浮石-124827",
             "https://kotobank.jp/word/砂州-69034"
-          ]
-        },
-        {
-          "id": "JQ1-028",
-          "questionId": "028",
-          "choice": "道草",
-          "reason": "道程はLv2で読みの対応を問える。道順・道筋は道案内の意味でも近いが、道草は寄り道の行為で後半の音も遠い。三候補の「道／みち」依存と010の道筋重複がある。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/道程-638533",
-            "https://kotobank.jp/word/道順-638497",
-            "https://kotobank.jp/word/道筋-638501",
-            "https://kotobank.jp/word/道草-638491"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv2_reading_001_r2",
+        "path": "/root/creator_lv2_reading_001_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 2,
+        "taskRevision": 3,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv2-reading-001-050/creator-result-2.json"
-      }
+        "measuredEffort": null
+      },
+      "revisionAssignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 2,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-reading-001-050/creator-result-2.json"
+        }
+      ]
     },
     {
       "batchId": "lv1-reading-251-300",
