@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv2読み→表記版3を固定。251〜300版4の正誤・日本語品質、Lv4とLv5最初の作成を継続。",
+  "nextAction": "利用上限後に251〜300版4の正誤・品質およびLv4・Lv5の作成を再開。固定済みの他範囲も未完了の独立監査を順次起動。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2501,7 +2501,7 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_251_r4",
+          "path": "/root/correct_251_r4_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -2526,7 +2526,7 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_251_r4",
+          "path": "/root/quality_251_r4_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -2537,7 +2537,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "版4の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "版4の形式指摘0を引き継ぎ、正誤・日本語品質を同じ指定モデルで再開。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2731,6 +2731,32 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_251_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "指定モデルの利用上限。全問の結果は未受領。"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "指定モデルの利用上限。全問の結果は未受領。"
         }
       ],
       "revisionAssignmentHistory": [
@@ -3021,7 +3047,7 @@
       "assignments": [
         {
           "role": "kanji_creator",
-          "path": "/root/creator_lv4_written_001_resume",
+          "path": "/root/creator_lv4_written_001_retry02",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "status": "started",
@@ -3031,7 +3057,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "指定モデルで全50問の作成を再開。",
+      "nextAction": "指定モデルの再利用を確認し、全50問の作成を再開。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3044,6 +3070,18 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "gpt-6.2-solの利用上限。固定版の作成案は未受領。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_written_001_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "interrupted",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ]
     },
@@ -3062,7 +3100,7 @@
       "assignments": [
         {
           "role": "kanji_creator",
-          "path": "/root/creator_lv5_reading_001",
+          "path": "/root/creator_lv5_reading_001_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "status": "started",
@@ -3071,7 +3109,22 @@
           "measuredModel": null,
           "measuredEffort": null
         }
-      ]
+      ],
+      "assignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv5_reading_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "interrupted",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "指定モデルの利用上限。完成版なし。"
+        }
+      ],
+      "nextAction": "指定モデルの再利用を確認し、全50問の作成を再開。"
     }
   ]
 }
