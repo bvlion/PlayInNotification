@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv5読み→表記の最初の50問を独自作成。Lv4表記→読みの作成、251〜300版3の再監査、Lv2・Lv3の不足監査を継続。",
+  "nextAction": "251〜300の版4を作成。Lv2読み→表記の品質再監査とLv4・Lv5の作成を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2295,12 +2295,12 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_lv2_reading_001_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -2482,7 +2482,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2513,10 +2513,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2538,48 +2539,87 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版3形式の要修正3組を保存。正誤・日本語品質を受領後に統合して新版を作る。",
+      "nextAction": "260、276、285、290を版4で修正し、全50問を独立3再監査。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50
       },
-      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-2.json",
+      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "JQ2-267",
-          "questionId": "267",
-          "choice": "説明の「雪の量や現象」",
-          "reason": "雪の日を思い浮かべられる。大雨は「大／おお」、豪雪・吹雪は雪を共有。大雨は雨量を表すため「雪の量や現象を表す二字から選ぶ」は天気を含めた説明に修正が必要。問題自体は適合。",
-          "status": "revised_pending_reaudit",
+          "id": "FMT3-276",
+          "questionId": "276",
+          "choice": "気分・気心",
+          "pair": [
+            "気分",
+            "気心"
+          ],
+          "reason": "気持ちだけに「ち」が見え、提示きもちの末尾と一致。",
+          "status": "open",
+          "sourceRole": "kanji_format_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "id": "FMT3-285",
+          "questionId": "285",
+          "choice": "納戸・戸棚",
+          "pair": [
+            "納戸",
+            "戸棚"
+          ],
+          "reason": "押入れだけに「れ」が見え、提示おしいれの末尾と一致。",
+          "status": "open",
+          "sourceRole": "kanji_format_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "id": "FMT3-290",
+          "questionId": "290",
+          "choice": "年始・年末",
+          "pair": [
+            "年始",
+            "年末"
+          ],
+          "reason": "年明けだけに「け」が見え、提示としあけの末尾と一致。",
+          "status": "open",
+          "sourceRole": "kanji_format_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "id": "JQ3-260",
+          "questionId": "260",
+          "choice": "大事との共通音",
+          "reason": "問題は身近。大事は大と語頭、無事は安否、丈夫は末尾二字と「じょうぶ」で競う。根拠の「だいじまでの音を共有」は「じょ」と「じ」の違いを無視しており、音の完全一致は「だい」まで。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E5%A4%A7%E9%9B%AA-91507",
-            "https://kotobank.jp/word/%E5%A4%A7%E9%9B%A8-449481",
-            "https://kotobank.jp/word/%E8%B1%AA%E9%9B%AA-155664",
-            "https://kotobank.jp/word/%E5%90%B9%E9%9B%AA-155714"
+            "https://kotobank.jp/word/%E5%A4%A7%E4%B8%88%E5%A4%AB-557414",
+            "https://kotobank.jp/word/%E5%A4%A7%E4%BA%8B-449882",
+            "https://kotobank.jp/word/%E7%84%A1%E4%BA%8B-617919",
+            "https://kotobank.jp/word/%E4%B8%88%E5%A4%AB-533120"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_251_r3",
+        "path": "/root/creator_251_r4",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-3.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -2675,6 +2715,19 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-2.json",
           "deliveryNotes": "切替前に辞書照合中との所見を受領。指定された一時ファイルの9行がそろい、組・重複を管理役が検証して固定した。正式な独立監査を新版で開始。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_251_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-3.json"
         }
       ]
     },

@@ -1,0 +1,101 @@
+{
+  "revision": 3,
+  "snapshotSha256": "97136291f2cdbb29fe512c328b88333d3d90ca93adf8999d9ac3609b6032e97e",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "FMT3-276",
+      "questionId": "276",
+      "choice": "気分・気心",
+      "pair": [
+        "気分",
+        "気心"
+      ],
+      "reason": "気持ちだけに「ち」が見え、提示きもちの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-285",
+      "questionId": "285",
+      "choice": "納戸・戸棚",
+      "pair": [
+        "納戸",
+        "戸棚"
+      ],
+      "reason": "押入れだけに「れ」が見え、提示おしいれの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-290",
+      "questionId": "290",
+      "choice": "年始・年末",
+      "pair": [
+        "年始",
+        "年末"
+      ],
+      "reason": "年明けだけに「け」が見え、提示としあけの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "JQ3-260",
+      "questionId": "260",
+      "choice": "大事との共通音",
+      "reason": "問題は身近。大事は大と語頭、無事は安否、丈夫は末尾二字と「じょうぶ」で競う。根拠の「だいじまでの音を共有」は「じょ」と「じ」の違いを無視しており、音の完全一致は「だい」まで。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%A4%A7%E4%B8%88%E5%A4%AB-557414",
+        "https://kotobank.jp/word/%E5%A4%A7%E4%BA%8B-449882",
+        "https://kotobank.jp/word/%E7%84%A1%E4%BA%8B-617919",
+        "https://kotobank.jp/word/%E4%B8%88%E5%A4%AB-533120"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ2-267",
+      "questionId": "267",
+      "choice": "説明の「雪の量や現象」",
+      "reason": "雪の日を思い浮かべられる。大雨は「大／おお」、豪雪・吹雪は雪を共有。大雨は雨量を表すため「雪の量や現象を表す二字から選ぶ」は天気を含めた説明に修正が必要。問題自体は適合。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%A4%A7%E9%9B%AA-91507",
+        "https://kotobank.jp/word/%E5%A4%A7%E9%9B%A8-449481",
+        "https://kotobank.jp/word/%E8%B1%AA%E9%9B%AA-155664",
+        "https://kotobank.jp/word/%E5%90%B9%E9%9B%AA-155714"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "255",
+      "reason": "すもうは親しみやすい。柔道は組み合い、剣道は対戦、拳闘は格闘とつながるが、いずれも正答との音・用字の接点を欠く。競技名の二字だけで迷いを作る易しさは判断を要する。"
+    },
+    {
+      "questionId": "265",
+      "reason": "学校や家で使う語。居所は語義と居、居間は居と「い」で競う。寝床は具体的に眠る場所で、単に人が身を置くという説明からは「いばしょ」に対する迷いが弱い。"
+    },
+    {
+      "questionId": "266",
+      "reason": "教室でも使う。後片付けは「片付け」と「け」を共有し、後始末は後処理の場面が重なる。両誤答が同じ後で始まるため、語全体を知らずに「あとの付かない方」として解ける場合がある。"
+    },
+    {
+      "questionId": "269",
+      "reason": "家の図や昔話で意味を示せる。廊下は通路、戸口は出入口、窓辺は外に面した場所で競うが、どれも「えんがわ」に音や用字の接点がなく、家の部位という共通点への依存が大きい。"
+    },
+    {
+      "questionId": "297",
+      "reason": "食卓の語を当て字で選ぶ。天丼は「天／てん」と料理のつながり。串揚・揚物は揚げ料理で競うが、送り仮名を省いた両表記と正答だけの三字が子ども向けの表示として自然か要判断。"
+    }
+  ],
+  "auditResolution": "正誤指摘0。267説明の訂正を確認。可視かなの3組と260の音の説明を新版で修正。"
+}
