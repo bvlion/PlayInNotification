@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "本人精査対象と未完了範囲の状態を確認し、残りの作成・独立監査・修正・再監査を継続。",
+  "nextAction": "Lv5読み→表記の最初の50問を独自作成。Lv4表記→読みの作成、251〜300版3の再監査、Lv2・Lv3の不足監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2274,10 +2274,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/2/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2305,7 +2306,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "版2の正誤・形式指摘0。日本語品質の独立再監査を起動する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2958,6 +2959,32 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "gpt-6.2-solの利用上限。固定版の作成案は未受領。"
+        }
+      ]
+    },
+    {
+      "batchId": "lv5-reading-001-050",
+      "difficulty": 5,
+      "direction": "reading_to_written_form",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv5_reading_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
         }
       ]
     }
