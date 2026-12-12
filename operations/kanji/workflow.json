@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "251〜300版6の独立正誤・品質を再開。Lv4の17問修正とLv2版4の形式監査を起動。Lv5版2は独立監査を順に起動。",
+  "nextAction": "Lv3表記→読みの最初の50問を作成。Lv1の正誤再監査、Lv2の正誤再監査、Lv4版2の作成を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2634,13 +2634,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版6の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "品質で2問の競合に指摘。形式・正誤と統合して新版で修正する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3965,6 +3966,32 @@
         "resultPath": "operations/kanji/batches/lv5-reading-001-050/creator-result-2.json",
         "deliveryNotes": "モデル利用上限到達前に12行の完成案とSHAを受領し、管理役が照合して固定。"
       }
+    },
+    {
+      "batchId": "lv3-written-001-050",
+      "difficulty": 3,
+      "direction": "written_form_to_reading",
+      "range": [
+        1,
+        50
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
     }
   ]
 }
