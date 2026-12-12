@@ -1656,10 +1656,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -1674,7 +1675,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "版3正誤の指摘0。形式再点検と日本語品質監査を継続。",
+      "nextAction": "版3の形式2組を記録。日本語品質を受領後、指摘を統合し修正する。",
       "supplementalFormatAudit": {
         "path": "/root/format_201_r1",
         "requestedModel": "gpt-6-luna",
