@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv3表記→読みの最初の50問を作成。Lv1の正誤再監査、Lv2の正誤再監査、Lv4版2の作成を継続。",
+  "nextAction": "251〜300版7の修正、Lv2版4の正誤、Lv3表記→読みの作成とLv4版2の修正を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -2274,10 +2274,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-001-050/audits/4/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2294,18 +2295,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/quality_lv2_reading_001_r4",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "版4の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "版4の正誤・形式は指摘0。独立日本語品質を受領して統合する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2578,7 +2579,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2609,10 +2610,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2641,57 +2643,114 @@
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "品質で2問の競合に指摘。形式・正誤と統合して新版で修正する。",
+      "nextAction": "255・263・271・279・294・296の版7を作成し、全問を独立再監査。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50
       },
-      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-5.json",
+      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-6.json",
       "unresolvedFindings": [
         {
-          "id": "JQ5-288",
-          "questionId": "288",
-          "choice": "唐辛子の音の説明",
-          "reason": "設問は食卓から入れ、辛子は末尾二字、胡椒・山椒は風味を加える香辛料として競合する。根拠文の「からし」と語頭「とう」の違いでは構成を説明できず、唐／とう＋辛子／がらしの連濁を示す必要がある。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
+          "id": "COR6-263",
+          "questionId": "263",
+          "choice": "終日",
+          "reason": "複数著者が一日じゅうを表す文脈で、終日に提示と同じいちにちのルビを付けている。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E5%94%90%E8%BE%9B%E5%AD%90-579779",
-            "https://kotobank.jp/word/%E8%8A%A5%E5%AD%90-47099",
-            "https://kotobank.jp/word/%E8%83%A1%E6%A4%92-501436",
-            "https://kotobank.jp/word/%E5%B1%B1%E6%A4%92-513744"
+            "https://www.aozora.gr.jp/cards/000096/card936.html",
+            "https://www.aozora.gr.jp/cards/000183/card45300.html",
+            "https://www.aozora.gr.jp/cards/000212/card46451.html"
           ]
         },
         {
-          "id": "JQ5-291",
-          "questionId": "291",
-          "choice": "手拭いの語全体の競合根拠",
-          "reason": "設問と選択肢は自然。布巾は拭く布、手洗いは手の衛生と「手…い」、手縫いは布と「てぬ…い」で競合する。根拠文の「て」と「い」の間の字が道具・動作と競合するという説明は、比較の主体を語全体に戻す必要がある。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
+          "id": "COR6-279",
+          "questionId": "279",
+          "choice": "言語",
+          "reason": "複数著者が言葉を表す文脈で、言語に提示と同じことばのルビを付けている。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%89%8B%E6%8B%AD%E3%81%84-576554",
-            "https://kotobank.jp/word/%E5%B8%83%E5%B7%BE-617050",
-            "https://kotobank.jp/word/%E6%89%8B%E6%B4%97%E3%81%84-573268",
-            "https://kotobank.jp/word/%E6%89%8B%E7%B8%AB%E3%81%84-576550"
+            "https://www.aozora.gr.jp/cards/000006/card46659.html",
+            "https://www.aozora.gr.jp/cards/000023/card1702.html",
+            "https://www.aozora.gr.jp/cards/000050/card4582.html"
+          ]
+        },
+        {
+          "id": "COR6-294",
+          "questionId": "294",
+          "choice": "夜中・夜半",
+          "reason": "誤答同士のよなかを本文で確認。夜半は複数著者・翻訳者で夜の半ばを同じように表す。提示まよなかの正答の一意性は保たれる。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+          "sourceUrls": [
+            "https://www.aozora.gr.jp/cards/000012/card198.html",
+            "https://www.aozora.gr.jp/cards/000019/card44423.html",
+            "https://www.aozora.gr.jp/cards/000025/card1146.html"
+          ]
+        },
+        {
+          "id": "COR6-296",
+          "questionId": "296",
+          "choice": "友人・親友",
+          "reason": "複数著者が友人、親友を友達の意味でともだちと振る。提示読みと衝突し、誤答同士でも重なる。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+          "sourceUrls": [
+            "https://www.aozora.gr.jp/cards/000077/card1323.html",
+            "https://www.aozora.gr.jp/cards/000150/card46615.html",
+            "https://www.aozora.gr.jp/cards/000153/card45460.html",
+            "https://www.aozora.gr.jp/cards/000207/card47129.html",
+            "https://www.aozora.gr.jp/cards/000255/card47436.html"
+          ]
+        },
+        {
+          "id": "JQ6-255",
+          "questionId": "255",
+          "choice": "柔道・剣道・拳闘",
+          "reason": "易しい競技名だが、柔道・剣道・拳闘は二字の競技名という共通性にとどまる。とくに柔道×剣道は共通の「道／どう」で二つを一度に外せ、「すもう」に対応する表記の競合が乏しい。表示かななし。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E7%9B%B8%E6%92%B2-85069",
+            "https://kotobank.jp/word/%E6%9F%94%E9%81%93-77257",
+            "https://kotobank.jp/word/%E5%89%A3%E9%81%93-60951",
+            "https://kotobank.jp/word/%E6%8B%B3%E9%97%98-492792"
+          ]
+        },
+        {
+          "id": "JQ6-271",
+          "questionId": "271",
+          "choice": "鳴子・張子",
+          "reason": "かかしは身近だが、張子は形を作るという接点にとどまり「かかし」への読み・字形の対応が薄い。鳴子×張子では双方が「子／こ」で同時に外れやすく、風見鶏だけが三字の競合になる。表示かななし。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%A1%88%E5%B1%B1%E5%AD%90-43374",
+            "https://kotobank.jp/word/%E9%B3%B4%E5%AD%90-108644",
+            "https://kotobank.jp/word/%E9%A2%A8%E8%A6%8B%E9%B6%8F-44144",
+            "https://kotobank.jp/word/%E5%BC%B5%E5%AD%90-605276"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_251_r6",
+        "path": "/root/creator_251_r7",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 6,
+        "taskRevision": 7,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-6.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -3009,6 +3068,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-5.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_251_r6",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 6,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-6.json"
         }
       ]
     },
