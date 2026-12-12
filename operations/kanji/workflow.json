@@ -2554,12 +2554,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_251_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -2571,10 +2571,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -2590,7 +2591,7 @@
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版2の日本語品質で説明1件。形式・正誤の独立再監査と統合する。",
+      "nextAction": "版2の形式と日本語品質を保存。正誤の結果を確認し、説明指摘と字数の判断点を統合。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",

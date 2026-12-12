@@ -1,0 +1,371 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 2,
+  "snapshotSha256": "f3c81728eca2092366213c67975ad240ca73cc5ea62a410847b1cf2cf70cdf14",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 143,
+    "wrongChoicePairs": 136
+  },
+  "summary": "送り仮名や表示かなだけでの消去および正答だけの可視かなは0。正答だけが長い7問は視覚的な推測要因として記録。一意の根拠とは区別。",
+  "inputVerification": "固定3ファイルの個別値と再計算したスナップショットが一致。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "251",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "252",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "253",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "254",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "255",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "256",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "257",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "258",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "259",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "260",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "大事",
+          "無事"
+        ],
+        [
+          "大事",
+          "丈夫"
+        ],
+        [
+          "無事",
+          "丈夫"
+        ]
+      ],
+      "answer": "大丈夫",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "261",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "262",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "263",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "264",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "265",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "居所",
+          "寝床"
+        ],
+        [
+          "居所",
+          "居間"
+        ],
+        [
+          "寝床",
+          "居間"
+        ]
+      ],
+      "answer": "居場所",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "266",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "267",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "268",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "優しい",
+          "寂しい"
+        ]
+      ],
+      "answer": "大人しい",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "269",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "270",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "271",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "272",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "273",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "274",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "275",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "276",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "277",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "278",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "279",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "280",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "281",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "282",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "283",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "284",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "285",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "286",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "287",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "288",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "辛子",
+          "胡椒"
+        ],
+        [
+          "辛子",
+          "山椒"
+        ],
+        [
+          "胡椒",
+          "山椒"
+        ]
+      ],
+      "answer": "唐辛子",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "289",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "290",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "291",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "292",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "293",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "294",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "夜中",
+          "真昼"
+        ],
+        [
+          "夜中",
+          "夜半"
+        ],
+        [
+          "真昼",
+          "夜半"
+        ]
+      ],
+      "answer": "真夜中",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "295",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "296",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "297",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "天丼",
+          "串揚"
+        ],
+        [
+          "天丼",
+          "揚物"
+        ],
+        [
+          "串揚",
+          "揚物"
+        ]
+      ],
+      "answer": "天麩羅",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "298",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "299",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "雨具",
+          "合羽"
+        ],
+        [
+          "雨具",
+          "雨傘"
+        ],
+        [
+          "合羽",
+          "雨傘"
+        ]
+      ],
+      "answer": "雨合羽",
+      "note": "正答側だけが長い。字数による推測は可能だが、提示読みから漢字数を決める規則はない。"
+    },
+    {
+      "questionId": "300",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T03:38:05.227997+00:00"
+}
