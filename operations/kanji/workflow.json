@@ -1668,13 +1668,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/5/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版5の形式指摘0。独立正誤・日本語品質を受領して統合する。",
+      "nextAction": "版5の形式と品質は要修正0。独立正誤の結果を受領したら全50問を本人精査の対象に整理。",
       "supplementalFormatAudit": {
         "path": "/root/format_201_r1",
         "requestedModel": "gpt-6-luna",
@@ -2499,12 +2500,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_251_r3",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
