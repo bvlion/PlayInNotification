@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "Lv2表記→読み版2とLv3読み→表記001〜050版1を保存。固定版の独立監査を進め、201〜250版3の再監査、251〜300版2の修正を継続。",
+  "nextAction": "251〜300版2を固定。201〜250版3の正誤・形式、251〜300版2の日本語品質、Lv2表記→読み版2の正誤を再監査。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1638,19 +1638,19 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_201_r3",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_201_r3",
+          "path": "/root/format_201_r3_resume",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -1862,6 +1862,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_201_r3",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "セッション切替前に保存可能な最終結果を未受領。同じ固定版を再点検する。"
         }
       ],
       "patternNotes": "隣接問の構成を分散する追加案（218米粉、229日焼け、232青空）は新版に未収録。まず版2の候補の自然さと実際に予測に使える規則性を独立再監査する。",
@@ -1906,7 +1919,8 @@
           "measuredEffort": null,
           "interruptionReason": "利用上限で完成ファイル未受領。"
         }
-      ]
+      ],
+      "formatRecheckNotes": "前の担当は205の漢字「入」を表示かなに含めて評価した。真の表示は仮名「り」のみ。固定版を再点検。"
     },
     {
       "batchId": "lv2-written-001-050",
@@ -1945,7 +1959,7 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv2_written_001_r2",
+          "path": "/root/correct_lv2_written_001_r2_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -2250,6 +2264,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/1/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv2_written_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "セッション切替前に保存可能な最終結果を未受領。同じ固定版を再点検する。"
         }
       ]
     },
@@ -2501,7 +2528,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2516,15 +2543,216 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 1,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/1",
-      "snapshotSha256": "b49af00cf5f05afd891e84cf1a7a02436bc660cd46abe848cc0f440f7787ac81",
+      "revision": 2,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/2",
+      "snapshotSha256": "f3c81728eca2092366213c67975ad240ca73cc5ea62a410847b1cf2cf70cdf14",
       "userApproval": {
         "status": "pending",
-        "revision": 1,
+        "revision": 2,
         "record": null
       },
       "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_251_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "started",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ],
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "referenceMaterialVerification": {
+        "path": "app/src/main/assets/difficult_kanji_questions.tsv",
+        "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
+        "matchedLevelDirectionAndCorrectTerm": 50
+      },
+      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-1.json",
+      "unresolvedFindings": [
+        {
+          "id": "COR1-264",
+          "questionId": "264",
+          "choice": "雹・霰",
+          "pair": [
+            "雹",
+            "霰"
+          ],
+          "reason": "字通で雹の字訓あられを確認。霰と誤答同士の別読みが重なる。",
+          "status": "revised_pending_reaudit",
+          "sourceUrls": [
+            "https://kotobank.jp/word/雹-613048",
+            "https://kotobank.jp/word/霰-428112"
+          ],
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+        },
+        {
+          "id": "COR1-275",
+          "questionId": "275",
+          "choice": "浜・岸",
+          "pair": [
+            "浜",
+            "岸"
+          ],
+          "reason": "字通で岸と旧字濱の古訓ナギサを確認。提示なぎさと重なり、誤答同士にはきしも共通。",
+          "status": "revised_pending_reaudit",
+          "sourceUrls": [
+            "https://kotobank.jp/word/浜-116171",
+            "https://kotobank.jp/word/岸-469124",
+            "https://kotobank.jp/word/渚-530230"
+          ],
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+        },
+        {
+          "id": "COR1-289",
+          "questionId": "289",
+          "choice": "傍・脇",
+          "pair": [
+            "傍",
+            "脇"
+          ],
+          "reason": "大辞泉のわきの語義と日国のかたわらの見出しで同じ語の別表記。",
+          "status": "revised_pending_reaudit",
+          "sourceUrls": [
+            "https://kotobank.jp/word/脇-153939",
+            "https://kotobank.jp/word/傍ら-463844"
+          ],
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+        },
+        {
+          "id": "JQ1-256",
+          "questionId": "256",
+          "choice": "正答だけが示す末尾え",
+          "reason": "夕景・夕闇・夕影は夕と意味が競うが、語末「え」が見えるのは夕映えだけで、読みの末尾を照合すると選べる。夕闇は暮れ方の薄暗がりをいう。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%A4%95%E6%98%A0%E3%81%88-651087",
+            "https://kotobank.jp/word/%E5%A4%95%E6%99%AF-547098",
+            "https://kotobank.jp/word/%E5%A4%95%E9%97%87-651247",
+            "https://kotobank.jp/word/%E5%A4%95%E5%BD%B1-650406"
+          ]
+        },
+        {
+          "id": "JQ1-269",
+          "questionId": "269",
+          "choice": "縁側の音訓根拠",
+          "reason": "家の部位として廊下・戸口・窓辺は二字の意味で競う。難度の入口はあるが、根拠の「訓で選ぶ」は不正確。縁の「えん」は音、側の「がわ」は訓の連濁形。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E7%B8%81%E5%81%B4-447425",
+            "https://kotobank.jp/word/%E5%BB%8A%E4%B8%8B-152373",
+            "https://kotobank.jp/word/%E6%88%B8%E5%8F%A3-500292",
+            "https://kotobank.jp/word/%E7%AA%93%E8%BE%BA-635278"
+          ]
+        },
+        {
+          "id": "JQ1-280",
+          "questionId": "280",
+          "choice": "滅びるの語義",
+          "reason": "錆びるは自転車などで想像でき、黴びる・滅びるも見える「びる」を共有する。滅びるは国や生物の種などが存続しなくなることで、「衰える」だけでは語義を満たさない。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%8C%86%E3%81%B3%E3%82%8B-511721",
+            "https://kotobank.jp/word/%E9%BB%B4%E3%81%B3%E3%82%8B-465689",
+            "https://kotobank.jp/word/%E6%BB%85%E3%81%B3%E3%82%8B-631851"
+          ]
+        },
+        {
+          "id": "JQ1-282",
+          "questionId": "282",
+          "choice": "泡の語義",
+          "reason": "水のしずくは身近。露・汗は水滴や液滴として競い、泡も液体に関係する一字。泡は液体などに包まれた気体で、「小さな丸い粒」だけでは雫との語義差が伝わらない。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%9B%AB-1744884",
+            "https://kotobank.jp/word/%E9%9C%B2-99520",
+            "https://kotobank.jp/word/%E6%B1%97-25641",
+            "https://kotobank.jp/word/%E6%B3%A1-426463"
+          ]
+        },
+        {
+          "id": "JQ1-299",
+          "questionId": "299",
+          "choice": "合羽の連濁",
+          "reason": "雨の日の道具で入りやすい。雨具・雨傘は雨と「あま」、合羽は末尾二字を共有する。読みの末尾は「あまがっぱ」の「がっぱ」で、根拠の「かっぱ」をそのまま共有する説明には連濁の訂正が必要。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%9B%A8%E5%90%88%E7%BE%BD-1264045",
+            "https://kotobank.jp/word/%E9%9B%A8%E5%85%B7-426931",
+            "https://kotobank.jp/word/%E5%90%88%E7%BE%BD-45344",
+            "https://kotobank.jp/word/%E9%9B%A8%E5%82%98-426898"
+          ]
+        },
+        {
+          "id": "JQ1-300",
+          "questionId": "300",
+          "choice": "正答だけが示すかい",
+          "reason": "学校で使う語で、細い・細長いは細と末尾「い」を共有する。ただし細かいだけに「かい」が露出し、「こま」の表記を知らなくても仮名の部分一致で選びやすい。",
+          "status": "revised_pending_reaudit",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E7%B4%B0%E3%81%8B%E3%81%84-504328",
+            "https://kotobank.jp/word/%E7%B4%B0%E3%81%84-504306",
+            "https://kotobank.jp/word/%E7%B4%B0%E9%95%B7%E3%81%84-630285"
+          ]
+        }
+      ],
+      "revisionAssignment": {
+        "role": "kanji_creator",
+        "path": "/root/creator_251_r2",
+        "requestedModel": "gpt-6.2-sol",
+        "requestedEffort": "high",
+        "taskRevision": 2,
+        "forkTurns": "none",
+        "status": "completed",
+        "threadId": null,
+        "measuredModel": null,
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-2.json",
+        "deliveryNotes": "切替前に辞書照合中との所見を受領。指定された一時ファイルの9行がそろい、組・重複を管理役が検証して固定した。正式な独立監査を新版で開始。"
+      },
+      "auditAssignmentHistory": [
         {
           "role": "kanji_correctness_auditor",
           "path": "/root/correct_251_r1",
@@ -2564,168 +2792,7 @@
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json"
         }
-      ],
-      "nextAction": "正誤3件と品質6件を版2で修正し、全50問を独立3担当で再監査する。",
-      "referenceMaterialVerification": {
-        "path": "app/src/main/assets/difficult_kanji_questions.tsv",
-        "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
-        "matchedLevelDirectionAndCorrectTerm": 50
-      },
-      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-1.json",
-      "unresolvedFindings": [
-        {
-          "id": "COR1-264",
-          "questionId": "264",
-          "choice": "雹・霰",
-          "pair": [
-            "雹",
-            "霰"
-          ],
-          "reason": "字通で雹の字訓あられを確認。霰と誤答同士の別読みが重なる。",
-          "status": "open",
-          "sourceUrls": [
-            "https://kotobank.jp/word/雹-613048",
-            "https://kotobank.jp/word/霰-428112"
-          ],
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
-        },
-        {
-          "id": "COR1-275",
-          "questionId": "275",
-          "choice": "浜・岸",
-          "pair": [
-            "浜",
-            "岸"
-          ],
-          "reason": "字通で岸と旧字濱の古訓ナギサを確認。提示なぎさと重なり、誤答同士にはきしも共通。",
-          "status": "open",
-          "sourceUrls": [
-            "https://kotobank.jp/word/浜-116171",
-            "https://kotobank.jp/word/岸-469124",
-            "https://kotobank.jp/word/渚-530230"
-          ],
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
-        },
-        {
-          "id": "COR1-289",
-          "questionId": "289",
-          "choice": "傍・脇",
-          "pair": [
-            "傍",
-            "脇"
-          ],
-          "reason": "大辞泉のわきの語義と日国のかたわらの見出しで同じ語の別表記。",
-          "status": "open",
-          "sourceUrls": [
-            "https://kotobank.jp/word/脇-153939",
-            "https://kotobank.jp/word/傍ら-463844"
-          ],
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
-        },
-        {
-          "id": "JQ1-256",
-          "questionId": "256",
-          "choice": "正答だけが示す末尾え",
-          "reason": "夕景・夕闇・夕影は夕と意味が競うが、語末「え」が見えるのは夕映えだけで、読みの末尾を照合すると選べる。夕闇は暮れ方の薄暗がりをいう。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E5%A4%95%E6%98%A0%E3%81%88-651087",
-            "https://kotobank.jp/word/%E5%A4%95%E6%99%AF-547098",
-            "https://kotobank.jp/word/%E5%A4%95%E9%97%87-651247",
-            "https://kotobank.jp/word/%E5%A4%95%E5%BD%B1-650406"
-          ]
-        },
-        {
-          "id": "JQ1-269",
-          "questionId": "269",
-          "choice": "縁側の音訓根拠",
-          "reason": "家の部位として廊下・戸口・窓辺は二字の意味で競う。難度の入口はあるが、根拠の「訓で選ぶ」は不正確。縁の「えん」は音、側の「がわ」は訓の連濁形。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E7%B8%81%E5%81%B4-447425",
-            "https://kotobank.jp/word/%E5%BB%8A%E4%B8%8B-152373",
-            "https://kotobank.jp/word/%E6%88%B8%E5%8F%A3-500292",
-            "https://kotobank.jp/word/%E7%AA%93%E8%BE%BA-635278"
-          ]
-        },
-        {
-          "id": "JQ1-280",
-          "questionId": "280",
-          "choice": "滅びるの語義",
-          "reason": "錆びるは自転車などで想像でき、黴びる・滅びるも見える「びる」を共有する。滅びるは国や生物の種などが存続しなくなることで、「衰える」だけでは語義を満たさない。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E9%8C%86%E3%81%B3%E3%82%8B-511721",
-            "https://kotobank.jp/word/%E9%BB%B4%E3%81%B3%E3%82%8B-465689",
-            "https://kotobank.jp/word/%E6%BB%85%E3%81%B3%E3%82%8B-631851"
-          ]
-        },
-        {
-          "id": "JQ1-282",
-          "questionId": "282",
-          "choice": "泡の語義",
-          "reason": "水のしずくは身近。露・汗は水滴や液滴として競い、泡も液体に関係する一字。泡は液体などに包まれた気体で、「小さな丸い粒」だけでは雫との語義差が伝わらない。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E9%9B%AB-1744884",
-            "https://kotobank.jp/word/%E9%9C%B2-99520",
-            "https://kotobank.jp/word/%E6%B1%97-25641",
-            "https://kotobank.jp/word/%E6%B3%A1-426463"
-          ]
-        },
-        {
-          "id": "JQ1-299",
-          "questionId": "299",
-          "choice": "合羽の連濁",
-          "reason": "雨の日の道具で入りやすい。雨具・雨傘は雨と「あま」、合羽は末尾二字を共有する。読みの末尾は「あまがっぱ」の「がっぱ」で、根拠の「かっぱ」をそのまま共有する説明には連濁の訂正が必要。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E9%9B%A8%E5%90%88%E7%BE%BD-1264045",
-            "https://kotobank.jp/word/%E9%9B%A8%E5%85%B7-426931",
-            "https://kotobank.jp/word/%E5%90%88%E7%BE%BD-45344",
-            "https://kotobank.jp/word/%E9%9B%A8%E5%82%98-426898"
-          ]
-        },
-        {
-          "id": "JQ1-300",
-          "questionId": "300",
-          "choice": "正答だけが示すかい",
-          "reason": "学校で使う語で、細い・細長いは細と末尾「い」を共有する。ただし細かいだけに「かい」が露出し、「こま」の表記を知らなくても仮名の部分一致で選びやすい。",
-          "status": "open",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E7%B4%B0%E3%81%8B%E3%81%84-504328",
-            "https://kotobank.jp/word/%E7%B4%B0%E3%81%84-504306",
-            "https://kotobank.jp/word/%E7%B4%B0%E9%95%B7%E3%81%84-630285"
-          ]
-        }
-      ],
-      "revisionAssignment": {
-        "role": "kanji_creator",
-        "path": "/root/creator_251_r2",
-        "requestedModel": "gpt-6.2-sol",
-        "requestedEffort": "high",
-        "taskRevision": 2,
-        "forkTurns": "none",
-        "status": "started",
-        "threadId": null,
-        "measuredModel": null,
-        "measuredEffort": null
-      }
+      ]
     },
     {
       "batchId": "lv3-reading-001-050",
@@ -2776,12 +2843,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_lv3_reading_001_r1",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -2804,7 +2871,22 @@
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 18
-      }
+      },
+      "auditAssignmentHistory": [
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv3_reading_001_r1",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "セッション切替前に保存可能な最終結果を未受領。同じ固定版を再点検する。"
+        }
+      ]
     }
   ]
 }
