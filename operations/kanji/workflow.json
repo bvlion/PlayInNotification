@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "251〜300版3の形式3組を記録し、残る正誤・品質は指定モデル再開後に起動。",
+  "nextAction": "指定モデルで201〜250の版5を固定し独立再監査。Lv4表記→読み作成を再開し、251〜300とLv2・Lv3の不足監査を順次起動する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1611,7 +1611,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -1627,56 +1627,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-1.json"
         }
       ],
-      "revision": 4,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-201-250/revisions/4",
-      "snapshotSha256": "ff9aedd018ff4472b63eab53d36e57f946b7f8f5b583dd825366ad504fb7db0c",
+      "revision": 5,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-201-250/revisions/5",
+      "snapshotSha256": "96dc4a5c6bfddd7ee0a0fc588059c097834ec9c12339d9e601005d9b8fd314cb",
       "userApproval": {
         "status": "pending",
-        "revision": 4,
+        "revision": 5,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_201_r4",
+          "path": "/root/correct_201_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_201_r4",
+          "path": "/root/format_201_r5",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_201_r4",
+          "path": "/root/quality_201_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "241の説明を版5で訂正し、全50問を独立3再監査。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "supplementalFormatAudit": {
         "path": "/root/format_201_r1",
         "requestedModel": "gpt-6-luna",
@@ -1693,7 +1690,7 @@
           "questionId": "241",
           "choice": "砂場の説明の区切り",
           "reason": "砂浜はLv・方向とも適合。砂場は砂・すな、浜辺は位置の異なる浜・はまで競合する。根拠の「身近な遊び場ですな」は区切りと砂・すなの共有を明記する必要がある。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -1710,10 +1707,11 @@
         "requestedEffort": "high",
         "taskRevision": 5,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-201-250/creator-result-5.json"
       },
       "auditAssignmentHistory": [
         {
@@ -1845,6 +1843,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_201_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_201_r4",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_201_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-201-250/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
       "patternNotes": "隣接問の構成を分散する追加案（218米粉、229日焼け、232青空）は新版に未収録。まず版2の候補の自然さと実際に予測に使える規則性を独立再監査する。",
@@ -2889,6 +2926,20 @@
       "assignments": [
         {
           "role": "kanji_creator",
+          "path": "/root/creator_lv4_written_001_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ],
+      "nextAction": "指定モデルで全50問の作成を再開。",
+      "assignmentHistory": [
+        {
+          "role": "kanji_creator",
           "path": "/root/creator_lv4_written_001",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
@@ -2899,8 +2950,7 @@
           "measuredEffort": null,
           "interruptionReason": "gpt-6.2-solの利用上限。固定版の作成案は未受領。"
         }
-      ],
-      "nextAction": "gpt-6.2-sol high が再利用可能になり次第、50問の作成を再開。"
+      ]
     }
   ]
 }
