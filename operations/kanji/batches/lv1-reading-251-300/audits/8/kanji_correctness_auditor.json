@@ -1,0 +1,690 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 8,
+  "snapshotSha256": "36c9fa471dff6e33b5ce7cfae8bf5f6f6aeaf429ebd29297272e2af891ac16a2",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 145,
+    "wrongChoicePairs": 141
+  },
+  "reportSha256": "6608e7208098323a66269d162b0036a16dfc7c400fc6b2c33c5032f7a91101bb",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "固定辞書193ページ、JMdict、青空文庫の2023年固定複製17,106件等を照合。正誤の追加修正なし。268・284は本文ルビと辞書見出しの違いを記録し本人判断。",
+  "findings": [],
+  "boundaryNotes": [
+    {
+      "questionId": "268",
+      "judgment": "本人判断",
+      "reason": "優しいの辞書見出しは「やさしい」。泉鏡花『葛飾砂子』は人物評「深切で、優（おとな）しいので」に提示読みを付す。辞書の別読みに未収録で、照合した本文に独立した第2例なし。作品固有のルビも除外するか本人判断。寂しいの「さみしい・さむしい」も照合。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000050/files/48390_35164.html",
+        "https://kotobank.jp/word/%E5%84%AA-648167",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000050/files/48390_35164.html"
+      ]
+    },
+    {
+      "questionId": "284",
+      "judgment": "本人判断",
+      "reason": "雨天「うてん」、荒天「こうてん」。荒天（しけ）は林不忘・服部之総・坂口安吾の独立3例。雨天（しけ）は坪内逍遙訳で目を海・体を船にたとえる1例。精選版日国「時化・湿気」の長雨義の実例は「林雨（シケ）」、字通「荒天」の「しけ」は語釈。単発の翻訳ルビを共有読みに採るか本人判断。提示の「どんてん」との一致例は確認範囲になし。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000264/files/42773_39853.html",
+        "https://www.aozora.gr.jp/cards/000290/files/1806_31625.html",
+        "https://www.aozora.gr.jp/cards/001095/files/42972_58925.html",
+        "https://www.aozora.gr.jp/cards/001263/files/50370_40671.html",
+        "https://kotobank.jp/word/%E6%99%82%E5%8C%96-518320",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000264/files/42773_39853.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000290/files/1806_31625.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001095/files/42972_58925.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001263/files/50370_40671.html"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "251",
+      "prompt": "ひまわり",
+      "answerEvidence": "向日葵（ひまわり） https://kotobank.jp/word/%E5%90%91%E6%97%A5%E8%91%B5-612435",
+      "wrongAnswerEvidence": "蒲公英（たんぽぽ） https://kotobank.jp/word/%E8%92%B2%E5%85%AC%E8%8B%B1-564750 | 鳳仙花（ほうせんか） https://kotobank.jp/word/%E9%B3%B3%E4%BB%99%E8%8A%B1-628076 | 紫陽花（あじさい） https://kotobank.jp/word/%E7%B4%AB%E9%99%BD%E8%8A%B1-424488",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "向日葵は大辞泉・日国の「ひまわり」。蒲公英「ほこうえい」、鳳仙花「こうせんか」、紫陽花「しようか・あじさえ」および本文の旧表記を照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000153/files/49677_49237.html"
+      ]
+    },
+    {
+      "questionId": "252",
+      "prompt": "とうげ",
+      "answerEvidence": "峠（とうげ） https://kotobank.jp/word/%E5%B3%A0-103424",
+      "wrongAnswerEvidence": "峰（みね） https://kotobank.jp/word/%E5%B3%B0-139284 | 崖（がけ） https://kotobank.jp/word/%E5%B4%96-42083 | 岬（みさき） https://kotobank.jp/word/%E5%B2%AC-138466",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "峰「お・ね・ほう」、崖「まま・ほき・がい」、岬「こう」および本文の「峰（たけ）」「崖（なぎ）」「岬（はな）」を照合。峰の「たけ」は峠の「とうげ」と別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000083/files/46289_49775.html",
+        "https://www.aozora.gr.jp/cards/000933/files/24379_14244.html",
+        "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+      ]
+    },
+    {
+      "questionId": "253",
+      "prompt": "いじわる",
+      "answerEvidence": "意地悪（いじわる） https://kotobank.jp/word/%E6%84%8F%E5%9C%B0%E6%82%AA-432398",
+      "wrongAnswerEvidence": "悪意（あくい） https://kotobank.jp/word/%E6%82%AA%E6%84%8F-24656 | 悪口（わるくち） https://kotobank.jp/word/%E6%82%AA%E5%8F%A3-425461 | 悪知恵（わるぢえ） https://kotobank.jp/word/%E6%82%AA%E7%9F%A5%E6%81%B5-665881",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "意地悪の「いじわる」を確認。悪口の「あっこう・あっく・あくぐち・あくこう・あくたれぐち」と本文ルビ、悪意・悪知恵の読みを比較。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://github.com/takahashim/aozorabunko_html/tree/de24369241d095792a8fb3af9155df231df9baae/cards"
+      ]
+    },
+    {
+      "questionId": "254",
+      "prompt": "やまのぼり",
+      "answerEvidence": "山登り（やまのぼり） https://kotobank.jp/word/%E5%B1%B1%E7%99%BB%E3%82%8A-649547",
+      "wrongAnswerEvidence": "沢登り（さわのぼり） https://kotobank.jp/word/%E6%B2%A2%E7%99%BB%E3%82%8A-70275 | 岩登り（いわのぼり） https://kotobank.jp/word/%E5%B2%A9%E7%99%BB%E3%82%8A-32714",
+      "wrongChoicePairs": 1,
+      "judgment": "問題なし",
+      "rationale": "山登り・沢登り・岩登りはそれぞれ独立した見出し。本文の岩登り「クレットライ」は別言語のルビで、沢登り・提示読みとは異なる。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000277/files/1680_10254.html"
+      ]
+    },
+    {
+      "questionId": "255",
+      "prompt": "こいし",
+      "answerEvidence": "小石（こいし） https://kotobank.jp/word/%E5%B0%8F%E7%9F%B3-493582",
+      "wrongAnswerEvidence": "碁石（ごいし） https://kotobank.jp/word/%E7%A2%81%E7%9F%B3-493586 | 小枝（こえだ） https://kotobank.jp/word/%E5%B0%8F%E6%9E%9D-498106 | 小粒（こつぶ） https://kotobank.jp/word/%E5%B0%8F%E7%B2%92-502658",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "本文の「碁石（いし）」と辞書の小枝「さえだ」、小粒「しょうりゅう」を確認。「碁石（ごいし）」と「小石（こいし）」は清濁が異なる。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000260/files/1433_19790.html",
+        "https://www.aozora.gr.jp/cards/000008/files/47386_69118.html"
+      ]
+    },
+    {
+      "questionId": "256",
+      "prompt": "ゆうばえ",
+      "answerEvidence": "夕映え（ゆうばえ） https://kotobank.jp/word/%E5%A4%95%E6%98%A0%E3%81%88-651087",
+      "wrongAnswerEvidence": "見映え（みばえ） https://kotobank.jp/word/%E8%A6%8B%E6%98%A0%E3%81%88-639443 | 着映え（きばえ） https://kotobank.jp/word/%E7%9D%80%E6%98%A0%E3%81%88-475325 | 出来映え（できばえ） https://kotobank.jp/word/%E5%87%BA%E6%9D%A5%E6%98%A0%E3%81%88-575446",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "大辞泉の「ゆうばえ・みばえ・きばえ・できばえ」を確認。見栄え・出来栄えは各候補の別表記。本文には夕映えの「ゆふばえ」もある。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001059/files/56884_63901.html"
+      ]
+    },
+    {
+      "questionId": "257",
+      "prompt": "あらすじ",
+      "answerEvidence": "粗筋（あらすじ） https://kotobank.jp/word/%E7%B2%97%E7%AD%8B-427931",
+      "wrongAnswerEvidence": "大筋（おおすじ） https://kotobank.jp/word/%E5%A4%A7%E7%AD%8B-450063 | 筋道（すじみち） https://kotobank.jp/word/%E7%AD%8B%E9%81%93-541672 | 筋書（すじがき） https://kotobank.jp/word/%E7%AD%8B%E6%9B%B8-541633",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "粗筋・大筋・筋道の歴史的仮名遣いと筋書「すじがき」を照合。「荒筋」は粗筋の別表記。本文の筋書「プロット」等は語義を示すルビ。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000125/files/1317_23268.html"
+      ]
+    },
+    {
+      "questionId": "258",
+      "prompt": "えみ",
+      "answerEvidence": "笑み（えみ） https://kotobank.jp/word/%E7%AC%91%E3%81%BF-446450",
+      "wrongAnswerEvidence": "睨み（にらみ） https://kotobank.jp/word/%E7%9D%A8%E3%81%BF-593477 | 凄み（すごみ） https://kotobank.jp/word/%E5%87%84%E3%81%BF-541555 | 緩み（ゆるみ） https://kotobank.jp/word/%E7%B7%A9%E3%81%BF-652480 | 苦み（にがみ） https://kotobank.jp/word/%E8%8B%A6%E3%81%BF-591122",
+      "wrongChoicePairs": 6,
+      "judgment": "問題なし",
+      "rationale": "睨み・凄み・苦みの見出しと緩みの「ゆるみ・ゆらみ」を照合。苦みの「くるしみ」は「苦（くるし）み」という別の読みとして比較済み。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000034/files/56908_64142.html"
+      ]
+    },
+    {
+      "questionId": "259",
+      "prompt": "いりえ",
+      "answerEvidence": "入江（いりえ） https://kotobank.jp/word/%E5%85%A5%E6%B1%9F-436375",
+      "wrongAnswerEvidence": "河口（かこう） https://kotobank.jp/word/%E6%B2%B3%E5%8F%A3-461383 | 湾口（わんこう） https://kotobank.jp/word/%E6%B9%BE%E5%8F%A3-666013 | 海峡（かいきょう） https://kotobank.jp/word/%E6%B5%B7%E5%B3%A1-42250",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "入江は普通名詞「入（り）江」の見出しも掲載。河口「かわぐち」、海峡「せと」等の本文ルビと湾口「わんこう」を照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000107/files/1530_54106.html",
+        "https://www.aozora.gr.jp/cards/000933/files/13213_14433.html"
+      ]
+    },
+    {
+      "questionId": "260",
+      "prompt": "だいじょうぶ",
+      "answerEvidence": "大丈夫（だいじょうぶ） https://kotobank.jp/word/%E5%A4%A7%E4%B8%88%E5%A4%AB-557414",
+      "wrongAnswerEvidence": "大事（だいじ） https://kotobank.jp/word/%E5%A4%A7%E4%BA%8B-449882 | 無事（ぶじ） https://kotobank.jp/word/%E7%84%A1%E4%BA%8B-617919 | 丈夫（じょうぶ） https://kotobank.jp/word/%E4%B8%88%E5%A4%AB-533120",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "大丈夫の「だいじょうふ・だいじょぶ」、大事「おおごと」、無事「むじ」、丈夫「じょうふ」や本文の「ますらお・じょぶ」まで比較。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000280/files/1706_44742.html"
+      ]
+    },
+    {
+      "questionId": "261",
+      "prompt": "あじさい",
+      "answerEvidence": "紫陽花（あじさい） https://kotobank.jp/word/%E7%B4%AB%E9%99%BD%E8%8A%B1-424488",
+      "wrongAnswerEvidence": "花菖蒲（はなしょうぶ） https://kotobank.jp/word/%E8%8A%B1%E8%8F%96%E8%92%B2-603333 | 金木犀（きんもくせい） https://kotobank.jp/word/%E9%87%91%E6%9C%A8%E7%8A%80-481842 | 彼岸花（ひがんばな） https://kotobank.jp/word/%E5%BD%BC%E5%B2%B8%E8%8A%B1-608919",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "花菖蒲の「はなあやめ」および本文「花菖蒲（あやめ）」を含め、金木犀・彼岸花と紫陽花「あじさい・しようか・あじさえ」を比較。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001749/files/55797_55505.html"
+      ]
+    },
+    {
+      "questionId": "262",
+      "prompt": "うすぐらい",
+      "answerEvidence": "薄暗い（うすぐらい） https://kotobank.jp/word/%E8%96%84%E6%9A%97%E3%81%84-439821",
+      "wrongAnswerEvidence": "薄黒い（うすぐろい） https://kotobank.jp/word/%E8%96%84%E9%BB%92%E3%81%84-439825 | 仄暗い（ほのぐらい） https://kotobank.jp/word/%E4%BB%84%E6%9A%97%E3%81%84-631171",
+      "wrongChoicePairs": 1,
+      "judgment": "問題なし",
+      "rationale": "薄暗い「うすぐらい・うそぐらい」。本文には薄暗いへの「うすぐろい」もある。提示した「うすぐらい」を薄黒いへ付した例は確認範囲になく、仄暗いの「ほのくらい・ほのぐらい」とも区別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000082/files/49682_51215.html",
+        "https://www.aozora.gr.jp/cards/000158/files/4709_14364.html",
+        "https://www.aozora.gr.jp/cards/000050/files/3315_19574.html"
+      ]
+    },
+    {
+      "questionId": "263",
+      "prompt": "いちにち",
+      "answerEvidence": "一日（いちにち） https://kotobank.jp/word/%E4%B8%80%E6%97%A5-433373",
+      "wrongAnswerEvidence": "毎日（まいにち） https://kotobank.jp/word/%E6%AF%8E%E6%97%A5-633034 | 二日（ふつか） https://kotobank.jp/word/%E4%BA%8C%E6%97%A5-619041 | 一年（いちねん） https://kotobank.jp/word/%E4%B8%80%E5%B9%B4-433522",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "一日の「ついたち・ひとひ・いちじつ・いっぴ・いちんち」等と毎日「まいじつ」、二日「ふたひ」、一年「ひととせ」を照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000064/files/55664_70961.html",
+        "https://www.aozora.gr.jp/cards/000038/files/42199_48119.html"
+      ]
+    },
+    {
+      "questionId": "264",
+      "prompt": "かみなり",
+      "answerEvidence": "雷（かみなり） https://kotobank.jp/word/%E9%9B%B7-46704",
+      "wrongAnswerEvidence": "嵐（あらし） https://kotobank.jp/word/%E5%B5%90-27744 | 雹（ひょう） https://kotobank.jp/word/%E9%9B%B9-613048 | 雪（ゆき） https://kotobank.jp/word/%E9%9B%AA-144993",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "嵐「あらし・らん」、雹の「ひょう」ほか本文の旧仮名「へう」、雪「ゆき・よき・せつ」を照合。雷の別訓「いかずち・かんなり」等も確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000050/files/50775_44656.html"
+      ]
+    },
+    {
+      "questionId": "265",
+      "prompt": "いばしょ",
+      "answerEvidence": "居場所（いばしょ） https://kotobank.jp/word/%E5%B1%85%E5%A0%B4%E6%89%80-435522",
+      "wrongAnswerEvidence": "居所（いどころ） https://kotobank.jp/word/%E5%B1%85%E6%89%80-434911 | 現住所（げんじゅうしょ） https://kotobank.jp/word/%E7%8F%BE%E4%BD%8F%E6%89%80-492211 | 仕事場（しごとば） https://kotobank.jp/word/%E4%BB%95%E4%BA%8B%E5%A0%B4-518749",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "居所の「いどころ・きょしょ・いどこ・いど・おりどころ」を確認。大辞泉の語釈「居場所」は「いばしょ」を居所に付した読みの用例と区別。現住所・仕事場も照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://github.com/takahashim/aozorabunko_html/tree/de24369241d095792a8fb3af9155df231df9baae/cards"
+      ]
+    },
+    {
+      "questionId": "266",
+      "prompt": "かたづけ",
+      "answerEvidence": "片付け（かたづけ） https://kotobank.jp/word/%E7%89%87%E4%BB%98%E3%81%91-463524",
+      "wrongAnswerEvidence": "後片付け（あとかたづけ） https://kotobank.jp/word/%E5%BE%8C%E7%89%87%E4%BB%98%E3%81%91-425862 | 後始末（あとしまつ） https://kotobank.jp/word/%E5%BE%8C%E5%A7%8B%E6%9C%AB-425893",
+      "wrongChoicePairs": 1,
+      "judgment": "問題なし",
+      "rationale": "「あとかたづけ」と「あとしまつ」はそれぞれ独立した読み。「跡片付け・跡始末」は各候補の別表記。本文ルビでも二語の「あと」を確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000248/files/51228_43444.html",
+        "https://www.aozora.gr.jp/cards/000052/files/5028_11650.html"
+      ]
+    },
+    {
+      "questionId": "267",
+      "prompt": "おおゆき",
+      "answerEvidence": "大雪（おおゆき） https://kotobank.jp/word/%E5%A4%A7%E9%9B%AA-91507",
+      "wrongAnswerEvidence": "大雨（おおあめ） https://kotobank.jp/word/%E5%A4%A7%E9%9B%A8-449481 | 豪雪（ごうせつ） https://kotobank.jp/word/%E8%B1%AA%E9%9B%AA-155664 | 吹雪（ふぶき） https://kotobank.jp/word/%E5%90%B9%E9%9B%AA-155714",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "大雪「たいせつ」、大雨「たいう・ひさめ・ひため・ひちさめ・ひじさめ」、吹雪「すいせつ」および本文の「ふぶき」等を照合。豪雪の見出しは「ごうせつ」。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000050/files/3245_19570.html",
+        "https://www.aozora.gr.jp/cards/000019/files/46318_23027.html"
+      ]
+    },
+    {
+      "questionId": "268",
+      "prompt": "おとなしい",
+      "answerEvidence": "大人しい（おとなしい） https://kotobank.jp/word/%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84-453482",
+      "wrongAnswerEvidence": "優しい（やさしい） https://kotobank.jp/word/%E5%84%AA%E3%81%97%E3%81%84-648190 | 寂しい（さびしい） https://kotobank.jp/word/%E5%AF%82%E3%81%97%E3%81%84-511690",
+      "wrongChoicePairs": 1,
+      "judgment": "本人判断",
+      "rationale": "優しいの辞書見出しは「やさしい」。泉鏡花『葛飾砂子』は人物評「深切で、優（おとな）しいので」に提示読みを付す。辞書の別読みに未収録で、照合した本文に独立した第2例なし。作品固有のルビも除外するか本人判断。寂しいの「さみしい・さむしい」も照合。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000050/files/48390_35164.html",
+        "https://kotobank.jp/word/%E5%84%AA-648167",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000050/files/48390_35164.html"
+      ]
+    },
+    {
+      "questionId": "269",
+      "prompt": "えんがわ",
+      "answerEvidence": "縁側（えんがわ） https://kotobank.jp/word/%E7%B8%81%E5%81%B4-447425",
+      "wrongAnswerEvidence": "縁先（えんさき） https://kotobank.jp/word/%E7%B8%81%E5%85%88-447629 | 縁台（えんだい） https://kotobank.jp/word/%E7%B8%81%E5%8F%B0-447892 | 内側（うちがわ） https://kotobank.jp/word/%E5%86%85%E5%81%B4-440313",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "縁側の歴史的仮名遣い「えんがは・ゑんがは」と本文の「ヴェランダ」、縁先の「ゑんさき」、内側「ないそく」を確認。縁先と縁台の見出し・本文ルビは別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000083/files/13217_18030.html",
+        "https://www.aozora.gr.jp/cards/000064/files/55671_64594.html"
+      ]
+    },
+    {
+      "questionId": "270",
+      "prompt": "かつおぶし",
+      "answerEvidence": "鰹節（かつおぶし） https://kotobank.jp/word/%E9%B0%B9%E7%AF%80-464102",
+      "wrongAnswerEvidence": "鯖節（さばぶし） https://kotobank.jp/word/%E9%AF%96%E7%AF%80-511646 | 煮干し（にぼし） https://kotobank.jp/word/%E7%85%AE%E5%B9%B2%E3%81%97-110068 | 生節（なまぶし） https://kotobank.jp/word/%E7%94%9F%E7%AF%80-108470",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "鰹節「かつおぶし・かつぶし」。鯖節「さばぶし」、煮干し「にぼし」、生節「なまぶし・なまりぶし」および本文の「なまり」等を照合。生節の説明中の「鰹節」は語釈。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001346/files/49510_36005.html"
+      ]
+    },
+    {
+      "questionId": "271",
+      "prompt": "みずたま",
+      "answerEvidence": "水玉（みずたま） https://kotobank.jp/word/%E6%B0%B4%E7%8E%89-138625",
+      "wrongAnswerEvidence": "水草（みずくさ） https://kotobank.jp/word/%E6%B0%B4%E8%8D%89-138598 | 白玉（しらたま） https://kotobank.jp/word/%E7%99%BD%E7%8E%89-80853 | 目玉（めだま） https://kotobank.jp/word/%E7%9B%AE%E7%8E%89-643906",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "水草「みくさ・すいそう」と図鑑の「みずぐさ」、白玉「はくぎょく」および本文の「しろたま・しろだま」、目玉「めだま」を確認。水玉の別読「すいぎょく」も照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000296/files/1864_61590.html"
+      ]
+    },
+    {
+      "questionId": "272",
+      "prompt": "さらに",
+      "answerEvidence": "更に（さらに） https://kotobank.jp/word/%E6%9B%B4%E3%81%AB-512327",
+      "wrongAnswerEvidence": "既に（すでに） https://kotobank.jp/word/%E6%97%A2%E3%81%AB-542424 | 特に（とくに） https://kotobank.jp/word/%E7%89%B9%E3%81%AB-582826 | 先に（さきに） https://kotobank.jp/word/%E5%85%88%E3%81%AB-509391",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "既に「すんでに」、先に「せんに・さっきに」、本文の特に「ことに・ことさらに・ひとりに」を比較。「ことさらに」は提示「さらに」全体とは異なる。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000051/files/1436_29428.html"
+      ]
+    },
+    {
+      "questionId": "273",
+      "prompt": "おんなごころ",
+      "answerEvidence": "女心（おんなごころ） https://kotobank.jp/word/%E5%A5%B3%E5%BF%83-456044",
+      "wrongAnswerEvidence": "男心（おとこごころ） https://kotobank.jp/word/%E7%94%B7%E5%BF%83-453343 | 親心（おやごころ） https://kotobank.jp/word/%E8%A6%AA%E5%BF%83-455023 | 下心（したごころ） https://kotobank.jp/word/%E4%B8%8B%E5%BF%83-490059",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "「おんなごころ」と男心「おとこごころ」、親心「おやごころ」、下心「したごころ・げしん」を照合。本文の「をんなごゝろ」「をとこごゝろ」や清濁のゆれも確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000064/files/4527_27840.html",
+        "https://www.aozora.gr.jp/cards/000064/files/55668_72130.html",
+        "https://www.aozora.gr.jp/cards/000082/files/1020_14993.html"
+      ]
+    },
+    {
+      "questionId": "274",
+      "prompt": "こづつみ",
+      "answerEvidence": "小包（こづつみ） https://kotobank.jp/word/%E5%B0%8F%E5%8C%85-502593",
+      "wrongAnswerEvidence": "小箱（こばこ） https://kotobank.jp/word/%E5%B0%8F%E7%AE%B1-503695 | 小袋（こぶくろ） https://kotobank.jp/word/%E5%B0%8F%E8%A2%8B-504007 | 小荷物（こにもつ） https://kotobank.jp/word/%E5%B0%8F%E8%8D%B7%E7%89%A9-65684",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "小包「こづつみ」の見出しと旧表記「こづゝみ」を確認。小箱・小袋・小荷物は「こばこ・こぶくろ・こにもつ」。本文の小箱「プティコフル」は別言語のルビ。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001111/files/42789_64147.html"
+      ]
+    },
+    {
+      "questionId": "275",
+      "prompt": "なぎさ",
+      "answerEvidence": "渚（なぎさ） https://kotobank.jp/word/%E6%B8%9A-530230",
+      "wrongAnswerEvidence": "磯（いそ） https://kotobank.jp/word/%E7%A3%AF-432684 | 岬（みさき） https://kotobank.jp/word/%E5%B2%AC-138466 | 湾（わん） https://kotobank.jp/word/%E6%B9%BE-154453",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "磯の古い別訓「そ」、岬の本文「さき・はな」、湾「のたれ」と本文「いりうみ・いりえ」を照合。渚の「なぎさ」との一致例は確認範囲になし。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html",
+        "https://www.aozora.gr.jp/cards/000019/files/4376_19283.html"
+      ]
+    },
+    {
+      "questionId": "276",
+      "prompt": "きもち",
+      "answerEvidence": "気持ち（きもち） https://kotobank.jp/word/%E6%B0%97%E6%8C%81-475897",
+      "wrongAnswerEvidence": "心持ち（こころもち） https://kotobank.jp/word/%E5%BF%83%E6%8C%81-500744 | 手持ち（てもち） https://kotobank.jp/word/%E6%89%8B%E6%8C%81-576920 | 日持ち（ひもち） https://kotobank.jp/word/%E6%97%A5%E6%8C%81-109726",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "心持ち・手持ち・日持ちの「こころもち・てもち・ひもち」を確認。同一ページの日持「にちじ」は「ち」を含まない僧名。心持ちを定義する「気持ち」は語釈。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%97%A5%E6%8C%81%E3%81%A1-2078328",
+        "https://www.aozora.gr.jp/cards/000112/files/2605_22639.html"
+      ]
+    },
+    {
+      "questionId": "277",
+      "prompt": "しんりん",
+      "answerEvidence": "森林（しんりん） https://kotobank.jp/word/%E6%A3%AE%E6%9E%97-82748",
+      "wrongAnswerEvidence": "竹林（ちくりん） https://kotobank.jp/word/%E7%AB%B9%E6%9E%97-560144 | 山林（さんりん） https://kotobank.jp/word/%E5%B1%B1%E6%9E%97-71614 | 林間（りんかん） https://kotobank.jp/word/%E6%9E%97%E9%96%93-659924",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "竹林「たけばやし・たかばやし」や山林「やまはやし」、本文の「やぶ」「やま」を照合。「森林（はやし・もり）」は正答側の本文別読。林間は「りんかん」。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000255/files/1403_41259.html",
+        "https://www.aozora.gr.jp/cards/000093/files/2537_21654.html",
+        "https://www.aozora.gr.jp/cards/000023/files/1701_9313.html"
+      ]
+    },
+    {
+      "questionId": "278",
+      "prompt": "てまわし",
+      "answerEvidence": "手回し（てまわし） https://kotobank.jp/word/%E6%89%8B%E5%9B%9E%E3%81%97-576842",
+      "wrongAnswerEvidence": "根回し（ねまわし） https://kotobank.jp/word/%E6%A0%B9%E5%9B%9E%E3%81%97-178519 | 早回し（はやまわし） https://kotobank.jp/word/%E6%97%A9%E5%9B%9E%E3%81%97-679549 | 手配（てはい） https://kotobank.jp/word/%E6%89%8B%E9%85%8D-576605",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "手回し「てまわし」、根回し「ねまわし」、早回し「はやまわし」、手配「てはい・てくばり」を確認。手回し・手配の語義の近さと表記の読みを区別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000051/files/2709_23559.html"
+      ]
+    },
+    {
+      "questionId": "279",
+      "prompt": "ことば",
+      "answerEvidence": "言葉（ことば） https://kotobank.jp/word/%E8%A8%80%E8%91%89-490828",
+      "wrongAnswerEvidence": "言伝（ことづて） https://kotobank.jp/word/%E8%A8%80%E4%BC%9D-503111 | 言霊（ことだま） https://kotobank.jp/word/%E8%A8%80%E9%9C%8A-503099 | 葉書（はがき） https://kotobank.jp/word/%E8%91%89%E6%9B%B8-113465",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "言葉「けとば・ことのは」、言伝「ことづたえ・いいつたえ」および本文「ことつて」、言霊「ことだま」、葉書「はがき」を照合。字通の葉書「ようしょ」も確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000129/files/2084_17397.html"
+      ]
+    },
+    {
+      "questionId": "280",
+      "prompt": "さびる",
+      "answerEvidence": "錆びる（さびる） https://kotobank.jp/word/%E9%8C%86%E3%81%B3%E3%82%8B-511721",
+      "wrongAnswerEvidence": "黴びる（かびる） https://kotobank.jp/word/%E9%BB%B4%E3%81%B3%E3%82%8B-465689 | 滅びる（ほろびる） https://kotobank.jp/word/%E6%BB%85%E3%81%B3%E3%82%8B-631851",
+      "wrongChoicePairs": 1,
+      "judgment": "問題なし",
+      "rationale": "錆びる「さびる」、黴びる「かびる」、滅びる「ほろびる」は各見出し・本文ルビで区別。錆の旧字・異体字を使う「銹びる」は正答の別表記。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001670/files/55342_75304.html",
+        "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html"
+      ]
+    },
+    {
+      "questionId": "281",
+      "prompt": "おおみそか",
+      "answerEvidence": "大晦日（おおみそか） https://kotobank.jp/word/%E5%A4%A7%E6%99%A6%E6%97%A5-450908",
+      "wrongAnswerEvidence": "晦日（みそか） https://kotobank.jp/word/%E4%B8%89%E5%8D%81%E6%97%A5-638254 | 元日（がんじつ） https://kotobank.jp/word/%E5%85%83%E6%97%A5-48851 | 大掃除（おおそうじ） https://kotobank.jp/word/%E5%A4%A7%E6%8E%83%E9%99%A4-450124",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "晦日「みそか・かいじつ・つごもり」。大晦日に「おおつごもり」の本文例があり、晦日とは長さが異なる。元日「がんにち」、大掃除の旧仮名も照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%99%A6%E6%97%A5-457473",
+        "https://kotobank.jp/word/%E3%81%A4%E3%81%94%E3%82%82%E3%82%8A-1564518",
+        "https://www.aozora.gr.jp/cards/001562/files/52421_49661.html"
+      ]
+    },
+    {
+      "questionId": "282",
+      "prompt": "しずく",
+      "answerEvidence": "雫（しずく） https://kotobank.jp/word/%E9%9B%AB-1744884",
+      "wrongAnswerEvidence": "露（つゆ） https://kotobank.jp/word/%E9%9C%B2-99520 | 汗（あせ） https://kotobank.jp/word/%E6%B1%97-25641 | 泡（あわ） https://kotobank.jp/word/%E6%B3%A1-426463",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "露「あらわ・ろ」等、汗「かん・ハン」、泡「あぶく」を照合。雫に「つゆ」の本文例があるが正答側の別ルビで、誤答の露を提示「しずく」と読む例ではない。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000183/files/45370_30092.html",
+        "https://www.aozora.gr.jp/cards/000026/files/46578_25525.html"
+      ]
+    },
+    {
+      "questionId": "283",
+      "prompt": "ちからもち",
+      "answerEvidence": "力持ち（ちからもち） https://kotobank.jp/word/%E5%8A%9B%E6%8C%81-565394",
+      "wrongAnswerEvidence": "金持ち（かねもち） https://kotobank.jp/word/%E9%87%91%E6%8C%81-465442 | 物持ち（ものもち） https://kotobank.jp/word/%E7%89%A9%E6%8C%81-646457",
+      "wrongChoicePairs": 1,
+      "judgment": "問題なし",
+      "rationale": "力持ち・金持ち・物持ちの「ちからもち・かねもち・ものもち」を確認。本文の「金持（まるも）ち」は単独例で物持ちの読みに該当しない。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000025/files/204_19524.html"
+      ]
+    },
+    {
+      "questionId": "284",
+      "prompt": "どんてん",
+      "answerEvidence": "曇天（どんてん） https://kotobank.jp/word/%E6%9B%87%E5%A4%A9-586765",
+      "wrongAnswerEvidence": "晴天（せいてん） https://kotobank.jp/word/%E6%99%B4%E5%A4%A9-545929 | 雨天（うてん） https://kotobank.jp/word/%E9%9B%A8%E5%A4%A9-441008 | 荒天（こうてん） https://kotobank.jp/word/%E8%8D%92%E5%A4%A9-496742",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "雨天「うてん」、荒天「こうてん」。荒天（しけ）は林不忘・服部之総・坂口安吾の独立3例。雨天（しけ）は坪内逍遙訳で目を海・体を船にたとえる1例。精選版日国「時化・湿気」の長雨義の実例は「林雨（シケ）」、字通「荒天」の「しけ」は語釈。単発の翻訳ルビを共有読みに採るか本人判断。提示の「どんてん」との一致例は確認範囲になし。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000264/files/42773_39853.html",
+        "https://www.aozora.gr.jp/cards/000290/files/1806_31625.html",
+        "https://www.aozora.gr.jp/cards/001095/files/42972_58925.html",
+        "https://www.aozora.gr.jp/cards/001263/files/50370_40671.html",
+        "https://kotobank.jp/word/%E6%99%82%E5%8C%96-518320",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000264/files/42773_39853.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000290/files/1806_31625.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001095/files/42972_58925.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001263/files/50370_40671.html"
+      ]
+    },
+    {
+      "questionId": "285",
+      "prompt": "おしいれ",
+      "answerEvidence": "押入れ（おしいれ） https://kotobank.jp/word/%E6%8A%BC%E5%85%A5%E3%82%8C-40233",
+      "wrongAnswerEvidence": "物入れ（ものいれ） https://kotobank.jp/word/%E7%89%A9%E5%85%A5%E3%82%8C-646206 | 筆入れ（ふでいれ） https://kotobank.jp/word/%E7%AD%86%E5%85%A5%E3%82%8C-619574 | 仕入れ（しいれ） https://kotobank.jp/word/%E4%BB%95%E5%85%A5%E3%82%8C-516212",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "押入れ「おしいれ」、物入れ「ものいれ」、筆入れ「ふでいれ」、仕入れ「しいれ」を照合。本文の物入れ「トランク」は収納具の説明を兼ねるルビ。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001224/files/46146_37004.html"
+      ]
+    },
+    {
+      "questionId": "286",
+      "prompt": "せっかく",
+      "answerEvidence": "折角（せっかく） https://kotobank.jp/word/%E6%8A%98%E8%A7%92-547918",
+      "wrongAnswerEvidence": "直角（ちょっかく） https://kotobank.jp/word/%E7%9B%B4%E8%A7%92-98400 | 折半（せっぱん） https://kotobank.jp/word/%E6%8A%98%E5%8D%8A-548451 | 錯覚（さっかく） https://kotobank.jp/word/%E9%8C%AF%E8%A6%9A-69142",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "折角「せっかく」。字通の錯覚「さくかく」、本文の直角「かね」も、各候補の通常読み「ちょっかく・せっぱん・さっかく」と併せて照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000933/files/24379_14244.html",
+        "https://www.aozora.gr.jp/cards/000291/files/52236_58934.html"
+      ]
+    },
+    {
+      "questionId": "287",
+      "prompt": "あきかぜ",
+      "answerEvidence": "秋風（あきかぜ） https://kotobank.jp/word/%E7%A7%8B%E9%A2%A8-423014",
+      "wrongAnswerEvidence": "春風（はるかぜ） https://kotobank.jp/word/%E6%98%A5%E9%A2%A8-530114 | 潮風（しおかぜ） https://kotobank.jp/word/%E6%BD%AE%E9%A2%A8-516809 | 秋空（あきぞら） https://kotobank.jp/word/%E7%A7%8B%E7%A9%BA-670093",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "秋風「しゅうふう」、春風「しゅんぷう」、潮風の旧仮名と本文「ていふう」、秋空の字通「しゅうくう」を照合。春風の通常訓は「はるかぜ」。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000077/files/1323_31842.html"
+      ]
+    },
+    {
+      "questionId": "288",
+      "prompt": "とうがらし",
+      "answerEvidence": "唐辛子（とうがらし） https://kotobank.jp/word/%E5%94%90%E8%BE%9B%E5%AD%90-579779",
+      "wrongAnswerEvidence": "辛子（からし） https://kotobank.jp/word/%E8%8A%A5%E5%AD%90-47099 | 胡椒（こしょう） https://kotobank.jp/word/%E8%83%A1%E6%A4%92-501436 | 山椒（さんしょう） https://kotobank.jp/word/%E5%B1%B1%E6%A4%92-513744",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "辛子「からし」。同ページの「けし・かいし」は芥子表記。「胡椒」の唐辛子・山椒の実の義は「こしょう」の語釈。日外の胡椒「まるはじかみ」と山椒「はじかみ」は別。山椒（はじかみ）は本文にも確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000118/files/613_36802.html",
+        "https://kotobank.jp/word/%E3%81%AF%E3%81%98%E3%81%8B%E3%81%BF-3232800"
+      ]
+    },
+    {
+      "questionId": "289",
+      "prompt": "となり",
+      "answerEvidence": "隣（となり） https://kotobank.jp/word/%E9%9A%A3-584300",
+      "wrongAnswerEvidence": "横（よこ） https://kotobank.jp/word/%E6%A8%AA-448707 | 脇（わき） https://kotobank.jp/word/%E8%84%87-153939 | 前（まえ） https://kotobank.jp/word/%E5%89%8D-544359",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "横「よこ」、脇「わき」、前「まえ」のほか、横「おう」、前「ぜん・さき」等を照合。種田山頭火作品の横と前の「マヽ」はママ注記。隣の本文「とな（り）」とは区別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000146/files/50413_40526.html",
+        "https://www.aozora.gr.jp/cards/000146/files/49784_39690.html",
+        "https://www.aozora.gr.jp/cards/000006/files/3310_8291.html"
+      ]
+    },
+    {
+      "questionId": "290",
+      "prompt": "としあけ",
+      "answerEvidence": "年明け（としあけ） https://kotobank.jp/word/%E5%B9%B4%E6%98%8E%E3%81%91-686928",
+      "wrongAnswerEvidence": "夜明け（よあけ） https://kotobank.jp/word/%E5%A4%9C%E6%98%8E%E3%81%91-652583 | 幕開け（まくあけ） https://kotobank.jp/word/%E5%B9%95%E9%96%8B%E3%81%91-633650 | 梅雨明け（つゆあけ） https://kotobank.jp/word/%E6%A2%85%E9%9B%A8%E6%98%8E%E3%81%91-572675",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "年明けの「としあけ・ねんあけ」を確認。夜明けの本文「あけぼの」、幕開け「まくあけ」、梅雨明け「つゆあけ」も照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001885/files/59516_67844.html"
+      ]
+    },
+    {
+      "questionId": "291",
+      "prompt": "てぬぐい",
+      "answerEvidence": "手拭い（てぬぐい） https://kotobank.jp/word/%E6%89%8B%E6%8B%AD%E3%81%84-576554",
+      "wrongAnswerEvidence": "布巾（ふきん） https://kotobank.jp/word/%E5%B8%83%E5%B7%BE-617050 | 手洗い（てあらい） https://kotobank.jp/word/%E6%89%8B%E6%B4%97%E3%81%84-573268 | 手縫い（てぬい） https://kotobank.jp/word/%E6%89%8B%E7%B8%AB%E3%81%84-576550",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "手拭い「てぬぐい」と布巾「ふきん」、手洗い「てあらい」、手縫い「てぬい」を照合。旧仮名の「てぬぐひ・てあらひ・てぬひ」も同様に区別できる。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000160/files/56914_55358.html"
+      ]
+    },
+    {
+      "questionId": "292",
+      "prompt": "さきゅう",
+      "answerEvidence": "砂丘（さきゅう） https://kotobank.jp/word/%E7%A0%82%E4%B8%98-68650",
+      "wrongAnswerEvidence": "砂浜（すなはま） https://kotobank.jp/word/%E7%A0%82%E6%B5%9C-542805 | 砂地（すなじ） https://kotobank.jp/word/%E7%A0%82%E5%9C%B0-542771 | 砂州（さす） https://kotobank.jp/word/%E7%A0%82%E5%B7%9E-69034",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "砂丘「さきゅう・しゃきゅう」、砂浜「すなはま・さひん」、砂地「すなじ・すなち」、砂州「さす・さしゅう」を照合。本文「砂地（いさごぢ）」「砂州（すなす）」も確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001404/files/49966_44769.html",
+        "https://www.aozora.gr.jp/cards/000256/files/43840_48692.html"
+      ]
+    },
+    {
+      "questionId": "293",
+      "prompt": "みそしる",
+      "answerEvidence": "味噌汁（みそしる） https://kotobank.jp/word/%E5%91%B3%E5%99%8C%E6%B1%81-138738",
+      "wrongAnswerEvidence": "豚汁（とんじる） https://kotobank.jp/word/%E8%B1%9A%E6%B1%81-586713 | 粕汁（かすじる） https://kotobank.jp/word/%E7%B2%95%E6%B1%81-462625 | 味噌煮（みそに） https://kotobank.jp/word/%E5%91%B3%E5%99%8C%E7%85%AE-638311",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "味噌汁の「みそしる」と本文の「みそじる・おみおつけ」を確認。豚汁「とんじる・ぶたじる」、粕汁「かすじる」、味噌煮「みそに」の読みを比較。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html"
+      ]
+    },
+    {
+      "questionId": "294",
+      "prompt": "まよなか",
+      "answerEvidence": "真夜中（まよなか） https://kotobank.jp/word/%E7%9C%9F%E5%A4%9C%E4%B8%AD-635918",
+      "wrongAnswerEvidence": "夜中（よなか） https://kotobank.jp/word/%E5%A4%9C%E4%B8%AD-648544 | 真昼（まひる） https://kotobank.jp/word/%E7%9C%9F%E6%98%BC-635582 | 夜長（よなが） https://kotobank.jp/word/%E5%A4%9C%E9%95%B7-654676",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "夜中「よなか・やちゅう・よじゅう」と本文の「ここのつ」等、真昼「まっぴる」、夜長「よなが」を照合。真夜中の提示読み「まよなか」は大辞泉の見出しと本文で確認。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001670/files/56286_67342.html",
+        "https://www.aozora.gr.jp/cards/000096/files/2099_22206.html"
+      ]
+    },
+    {
+      "questionId": "295",
+      "prompt": "こだち",
+      "answerEvidence": "木立（こだち） https://kotobank.jp/word/%E6%9C%A8%E7%AB%8B-502143",
+      "wrongAnswerEvidence": "並木（なみき） https://kotobank.jp/word/%E4%B8%A6%E6%9C%A8-589762 | 樹林（じゅりん） https://kotobank.jp/word/%E6%A8%B9%E6%9E%97-529542 | 木陰（こかげ） https://kotobank.jp/word/%E6%9C%A8%E9%99%B0-498655",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "木立「こだち・きだち」、並木「なみき」と本文の「へいぼく」、樹林「じゅりん」と本文「きはやし・きばやし」、木陰「こかげ」と本文「ぼくいん」を照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001310/files/47740_37658.html",
+        "https://www.aozora.gr.jp/cards/000050/files/1179_23556.html",
+        "https://www.aozora.gr.jp/cards/000165/files/891_20724.html"
+      ]
+    },
+    {
+      "questionId": "296",
+      "prompt": "てあし",
+      "answerEvidence": "手足（てあし） https://kotobank.jp/word/%E6%89%8B%E8%B6%B3-528739",
+      "wrongAnswerEvidence": "手首（てくび） https://kotobank.jp/word/%E6%89%8B%E9%A6%96-575593 | 素足（すあし） https://kotobank.jp/word/%E7%B4%A0%E8%B6%B3-539424 | 足先（あしさき） https://kotobank.jp/word/%E8%B6%B3%E5%85%88-196101",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "手足「てあし・しゅそく・てだり・てだれ」。手首「たなくび」、素足「はだし」、足先「つまさき」の各本文ルビを候補の見出しと併せて比較。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000051/files/43290_30044.html",
+        "https://www.aozora.gr.jp/cards/000153/files/4103_9484.html",
+        "https://www.aozora.gr.jp/cards/001475/files/50981_46255.html"
+      ]
+    },
+    {
+      "questionId": "297",
+      "prompt": "てんぷら",
+      "answerEvidence": "天麩羅（てんぷら） https://kotobank.jp/word/%E5%A4%A9%E9%BA%A9%E7%BE%85-578873",
+      "wrongAnswerEvidence": "天丼（てんどん） https://kotobank.jp/word/%E5%A4%A9%E4%B8%BC-578662 | 串揚（くしあげ） https://kotobank.jp/word/%E4%B8%B2%E6%8F%9A-677503 | 揚物（あげもの） https://kotobank.jp/word/%E6%8F%9A%E7%89%A9-423828",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "天麩羅「てんぷら」、天丼「てんどん」、串揚「くしあげ」、揚物「あげもの」を確認。天丼の語源説明・揚物の例示にある「てんぷら」は語釈。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/001930/files/58400_69157.html",
+        "https://www.aozora.gr.jp/cards/000035/files/2253_14908.html"
+      ]
+    },
+    {
+      "questionId": "298",
+      "prompt": "おちば",
+      "answerEvidence": "落葉（おちば） https://kotobank.jp/word/%E8%90%BD%E8%91%89-147049",
+      "wrongAnswerEvidence": "枯葉（かれは） https://kotobank.jp/word/%E6%9E%AF%E8%91%89-505041 | 落花（らっか） https://kotobank.jp/word/%E8%90%BD%E8%8A%B1-656221 | 紅葉（こうよう） https://kotobank.jp/word/%E7%B4%85%E8%91%89-63295",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "落葉「おちば・らくよう」、枯葉「かれは・からは・かれっぱ・こよう」、落花の本文「おちばな」、紅葉「こうよう・もみじ・もみじば」を照合。落葉と紅葉の旧仮名「らくえふ・こうえふ」は別。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000106/files/53049_63557.html",
+        "https://www.aozora.gr.jp/cards/000038/files/42210_48330.html",
+        "https://www.aozora.gr.jp/cards/000879/files/3738_27300.html"
+      ]
+    },
+    {
+      "questionId": "299",
+      "prompt": "あまがっぱ",
+      "answerEvidence": "雨合羽（あまがっぱ） https://kotobank.jp/word/%E9%9B%A8%E5%90%88%E7%BE%BD-1264045",
+      "wrongAnswerEvidence": "雨具（あまぐ） https://kotobank.jp/word/%E9%9B%A8%E5%85%B7-426931 | 合羽（かっぱ） https://kotobank.jp/word/%E5%90%88%E7%BE%BD-45344 | 雨傘（あまがさ） https://kotobank.jp/word/%E9%9B%A8%E5%82%98-426898",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "雨合羽「あまがっぱ」。雨具「あまぐ・うぐ」、合羽「かっぱ」と文中の連濁「がっぱ」、雨傘「あまがさ」と本文の「あべがさ」を照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000158/files/1504_14585.html",
+        "https://www.aozora.gr.jp/cards/001094/files/42603_26041.html"
+      ]
+    },
+    {
+      "questionId": "300",
+      "prompt": "ほそながい",
+      "answerEvidence": "細長い（ほそながい） https://kotobank.jp/word/%E7%B4%B0%E9%95%B7%E3%81%84-630285",
+      "wrongAnswerEvidence": "長細い（ながほそい） https://kotobank.jp/word/%E9%95%B7%E7%B4%B0%E3%81%84-588078 | 幅広い（はばひろい） https://kotobank.jp/word/%E5%B9%85%E5%BA%83%E3%81%84-604113 | 細い（ほそい） https://kotobank.jp/word/%E7%B4%B0%E3%81%84-504306",
+      "wrongChoicePairs": 3,
+      "judgment": "問題なし",
+      "rationale": "細長い「ほそながい」、長細い「ながほそい」、幅広い「はばひろい」を確認。細い「ほそい・こまい」と本文「こまかい・ぼそい」も照合。 提示読みとの衝突・誤答同士の共有読みは確認範囲で認めず。",
+      "sources": [
+        "https://www.aozora.gr.jp/cards/000023/files/199_44926.html"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-13T01:49:35.605748+00:00"
+}

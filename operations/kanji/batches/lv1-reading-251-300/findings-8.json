@@ -1,0 +1,82 @@
+{
+  "revision": 8,
+  "snapshotSha256": "36c9fa471dff6e33b5ce7cfae8bf5f6f6aeaf429ebd29297272e2af891ac16a2",
+  "status": "ai_audits_completed",
+  "findings": [],
+  "previousFindings": [
+    {
+      "id": "COR7-258",
+      "questionId": "258",
+      "choice": "微笑み",
+      "reason": "微笑みに「ほほえみ・ほおえみ」の見出し。近松秋江の2作品に「微笑《え》み」、尾佐竹猛校訂『大岡政談』に「微笑《ゑ》み」。いずれも本文中の動詞連用形で、名詞の独立見出しとしての「微笑み／えみ」は未確認。提示と同形・同音の複数作品実例があるため候補差替えを推奨。",
+      "status": "resolved_in_revision_8",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000275/card1675.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000275/files/1675_ruby_21585/1675_ruby_21585.txt",
+        "https://www.aozora.gr.jp/cards/000275/card4713.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000275/files/4713_ruby_16267/4713_ruby_16267.txt",
+        "https://www.aozora.gr.jp/cards/001529/card50685.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001529/files/50685_ruby_67979/50685_ruby_67979.txt"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "259",
+      "judgment": "監査間で判断が分かれた",
+      "reason": "版7の品質監査では、湾口・海峡と「いりえ」の音の接点とLv1の難しさを本人精査としました。版8では「入＝いり」と二字の地形語の競合を評価して許容境界としています。"
+    },
+    {
+      "questionId": "268",
+      "judgment": "本人判断",
+      "reason": "優しいの辞書見出しは「やさしい」。泉鏡花『葛飾砂子』は人物評「深切で、優（おとな）しいので」に提示読みを付す。辞書の別読みに未収録で、照合した本文に独立した第2例なし。作品固有のルビも除外するか本人判断。寂しいの「さみしい・さむしい」も照合。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000050/files/48390_35164.html",
+        "https://kotobank.jp/word/%E5%84%AA-648167",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000050/files/48390_35164.html"
+      ]
+    },
+    {
+      "questionId": "282",
+      "judgment": "監査間で判断が分かれた",
+      "reason": "版6の品質監査では、汗と泡は水や形の連想が中心で、雫との読み・字形の接点が薄いとしました。版8では身近な水滴、一字の語の意味、露との雨冠の共通性を根拠に適合としています。"
+    },
+    {
+      "questionId": "284",
+      "judgment": "本人判断",
+      "reason": "雨天「うてん」、荒天「こうてん」。荒天（しけ）は林不忘・服部之総・坂口安吾の独立3例。雨天（しけ）は坪内逍遙訳で目を海・体を船にたとえる1例。精選版日国「時化・湿気」の長雨義の実例は「林雨（シケ）」、字通「荒天」の「しけ」は語釈。単発の翻訳ルビを共有読みに採るか本人判断。提示の「どんてん」との一致例は確認範囲になし。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000264/files/42773_39853.html",
+        "https://www.aozora.gr.jp/cards/000290/files/1806_31625.html",
+        "https://www.aozora.gr.jp/cards/001095/files/42972_58925.html",
+        "https://www.aozora.gr.jp/cards/001263/files/50370_40671.html",
+        "https://kotobank.jp/word/%E6%99%82%E5%8C%96-518320",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000264/files/42773_39853.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/000290/files/1806_31625.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001095/files/42972_58925.html",
+        "https://github.com/takahashim/aozorabunko_html/blob/de24369241d095792a8fb3af9155df231df9baae/cards/001263/files/50370_40671.html"
+      ]
+    },
+    {
+      "questionId": "289",
+      "judgment": "監査間で判断が分かれた",
+      "reason": "版7の品質監査では、「前」は隣・横・脇と向きが異なり、読みや字形の接点も薄いとしました。版8では席順を題材とする一字の位置語として適合としています。"
+    },
+    {
+      "questionId": "297",
+      "reason": "食卓の「てんぷら」は身近で、三組とも表記と通常の読みから正答は一意。ただし正答だけ三字で、天丼は「天＝てん」が比較の足場になる一方、串揚＋揚物では同じ料理分野という以外に音の近さがない。字数での選択は推測に留まり、麩羅を含む当て字全体を知っているか、送り仮名を省いた串揚・揚物を読んで絞ることになる。Lv1の入口としてこの負荷を許容するか確認したい。"
+    }
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 145,
+    "wrongChoicePairs": 141
+  },
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv1-reading-251-300/audits/8/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv1-reading-251-300/audits/8/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv1-reading-251-300/audits/8/kanji_japanese_quality_auditor.json"
+  }
+}

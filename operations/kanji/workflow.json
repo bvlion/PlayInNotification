@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "lv5-written-001-050の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
+  "nextAction": "本人精査対象と未完了範囲の状態を確認し、残りの作成・独立監査・修正・再監査を継続。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -1030,6 +1030,26 @@
       "userApproval": {
         "status": "pending",
         "revision": 4,
+        "record": null
+      }
+    },
+    {
+      "batchId": "lv1-reading-251-300",
+      "difficulty": 1,
+      "direction": "reading_to_written_form",
+      "range": [
+        251,
+        300
+      ],
+      "revision": 8,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/8",
+      "snapshotSha256": "36c9fa471dff6e33b5ce7cfae8bf5f6f6aeaf429ebd29297272e2af891ac16a2",
+      "status": "needs_user_decision",
+      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-8.json",
+      "reviewPath": "operations/kanji/batches/lv1-reading-251-300/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 8,
         "record": null
       }
     }
@@ -2544,7 +2564,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "needs_user_decision",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2575,10 +2595,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 8,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/8/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2600,38 +2621,21 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 8,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/8/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版8の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "本人の精査対象として保存。連続作業承認に基づいて残範囲へ進む。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50
       },
-      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-7.json",
-      "unresolvedFindings": [
-        {
-          "id": "COR7-258",
-          "questionId": "258",
-          "choice": "微笑み",
-          "reason": "微笑みに「ほほえみ・ほおえみ」の見出し。近松秋江の2作品に「微笑《え》み」、尾佐竹猛校訂『大岡政談』に「微笑《ゑ》み」。いずれも本文中の動詞連用形で、名詞の独立見出しとしての「微笑み／えみ」は未確認。提示と同形・同音の複数作品実例があるため候補差替えを推奨。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_correctness_auditor.json",
-          "sourceUrls": [
-            "https://www.aozora.gr.jp/cards/000275/card1675.html",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000275/files/1675_ruby_21585/1675_ruby_21585.txt",
-            "https://www.aozora.gr.jp/cards/000275/card4713.html",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000275/files/4713_ruby_16267/4713_ruby_16267.txt",
-            "https://www.aozora.gr.jp/cards/001529/card50685.html",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001529/files/50685_ruby_67979/50685_ruby_67979.txt"
-          ]
-        }
-      ],
+      "findingsPath": "operations/kanji/batches/lv1-reading-251-300/findings-8.json",
+      "unresolvedFindings": [],
       "revisionAssignment": {
         "role": "kanji_creator",
         "path": "/root/creator_251_r8",
@@ -3067,7 +3071,8 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-7.json"
         }
-      ]
+      ],
+      "reviewPath": "operations/kanji/batches/lv1-reading-251-300/review.md"
     },
     {
       "batchId": "lv3-reading-001-050",
@@ -3376,12 +3381,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_lv4_written_001_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4329,6 +4334,32 @@
         }
       ],
       "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+    },
+    {
+      "batchId": "lv2-reading-051-100",
+      "difficulty": 2,
+      "direction": "reading_to_written_form",
+      "range": [
+        51,
+        100
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_051",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
     }
   ]
 }
