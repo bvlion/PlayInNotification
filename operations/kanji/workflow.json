@@ -2544,7 +2544,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2559,56 +2559,53 @@
           "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-1.json"
         }
       ],
-      "revision": 7,
-      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/7",
-      "snapshotSha256": "c6535278c1b951a69f7b1766942d359ae1256e58f2f1cc2b6028ef013f73a4be",
+      "revision": 8,
+      "snapshotPath": "operations/kanji/batches/lv1-reading-251-300/revisions/8",
+      "snapshotSha256": "36c9fa471dff6e33b5ce7cfae8bf5f6f6aeaf429ebd29297272e2af891ac16a2",
       "userApproval": {
         "status": "pending",
-        "revision": 7,
+        "revision": 8,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv1_reading_251_r7",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "completed",
           "forkTurns": "none",
+          "taskRevision": 8,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "taskRevision": 7,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_lv1_reading_251_r7",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
-          "status": "completed",
           "forkTurns": "none",
+          "taskRevision": 8,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "taskRevision": 7,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv1_reading_251_r7",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "completed",
           "forkTurns": "none",
+          "taskRevision": 8,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "taskRevision": 7,
-          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "258を修正して版8に固定し、50問全体で独立3監査を再実行する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -2621,7 +2618,7 @@
           "questionId": "258",
           "choice": "微笑み",
           "reason": "微笑みに「ほほえみ・ほおえみ」の見出し。近松秋江の2作品に「微笑《え》み」、尾佐竹猛校訂『大岡政談』に「微笑《ゑ》み」。いずれも本文中の動詞連用形で、名詞の独立見出しとしての「微笑み／えみ」は未確認。提示と同形・同音の複数作品実例があるため候補差替えを推奨。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -2641,10 +2638,12 @@
         "requestedEffort": "high",
         "taskRevision": 8,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv1-reading-251-300/creator-result-8.json",
+        "sourceChecks": "正答の重複を同Lv同方向6版で照合。全採用語の辞書見出し・本文を取得し、青空文庫固定ミラー14,021件のルビ、誤答間6組の異読を照合したと作成担当から報告。"
       },
       "auditAssignmentHistory": [
         {
@@ -2945,6 +2944,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv1_reading_251_r7",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "completed",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "taskRevision": 7,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv1_reading_251_r7",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "status": "completed",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "taskRevision": 7,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv1_reading_251_r7",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "completed",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "taskRevision": 7,
+          "auditPath": "operations/kanji/batches/lv1-reading-251-300/audits/7/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
