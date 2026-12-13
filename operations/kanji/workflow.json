@@ -3195,7 +3195,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3252,13 +3252,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版2の正誤結果を保存。日本語品質の受領後に指摘を統合する。",
+      "nextAction": "2問を版3へ修正し、50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3331,115 +3332,71 @@
           "interruptionReason": "指定モデルの利用上限までに全50行の結果未受領。"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-1.json",
+      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-2.json",
       "unresolvedFindings": [
         {
-          "id": "COR1-031",
-          "questionId": "031",
-          "choice": "表決・評決",
-          "pair": [
-            "表決",
-            "評決"
-          ],
-          "status": "revised_pending_reaudit",
-          "reason": "正答剽窃の提示ひょうせつとは異なるが、同じ設問の表決と評決はどちらもひょうけつ。",
-          "sourceUrls": [
-            "https://kotobank.jp/word/表決-121234",
-            "https://kotobank.jp/word/評決-613199"
-          ],
+          "id": "COR2-013",
+          "questionId": "013",
+          "choice": "睫",
+          "reason": "睫《まぶた》が泉鏡花『草迷宮』、樋口一葉『闇桜』、野村胡堂『釣針の鯉』の3作品・3著者にあり、各文脈も瞼の意。誤答睫が提示「まぶた」に適合する。字通所引の名義抄の睫「まなぶた」は瞼の別読にも一致。眸は「ひとみ／ぼう」、字通に古訓「まなこ／まなじり」。啄木の瞼《ひとみ》は提示外の孤立例。",
+          "status": "open",
           "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_correctness_auditor.json"
-        },
-        {
-          "id": "JQ1-003",
-          "questionId": "003",
-          "choice": "提示読みの説明",
-          "reason": "斟酌は難度適合。伸縮・浸食・進捗は「しん」と末尾「く」が共通し、拗音一拍が違う。表示かなとの照合なので「聞き分け」は修正。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
-            "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
-            "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
-            "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441"
+            "https://kotobank.jp/word/%E7%9E%BC-635406",
+            "https://kotobank.jp/word/%E7%9D%AB-634823",
+            "https://kotobank.jp/word/%E7%9C%B8-626979",
+            "https://kotobank.jp/word/%E7%9D%AB-2957161",
+            "https://kotobank.jp/word/%E7%9C%B8-2960000",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3586_ruby_12102/3586_ruby_12102.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000064/files/4527_ruby_27466/4527_ruby_27466.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001670/files/54577_ruby_57537/54577_ruby_57537.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/4103_ruby_9483/4103_ruby_9483.txt"
           ]
         },
         {
-          "id": "JQ1-018",
-          "questionId": "018",
-          "choice": "音の共通点",
-          "reason": "躊躇うの難度と二字＋「う」は妥当。「ためらう」に「ま」はなく戸惑う・彷徨うとの共通音という説明は誤り。戸惑うは迷い、彷徨うは比喩的な迷い、揺蕩うは「た・う」と心の揺れで競合。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ2-030",
+          "questionId": "030",
+          "choice": "霞む・歪む",
+          "reason": "Lv相当の正答表記だが候補競合不足。霞むは「かすむ」で「くらむ」と一致する読みは可視の「む」のみ。歪むは「ゆがむ」で母音列は同じだが出だし二拍が異なり、視覚を指すのも用法の一つ。両誤答とも提示だけから視界の文脈を得られず、誤答間でも見える「む」以外に同じかながない。少なくとも一方には提示読みに対する具体的な競合が必要（1組）。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
-            "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
-            "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
-            "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
-          ]
-        },
-        {
-          "id": "JQ1-025",
-          "questionId": "025",
-          "choice": "償うの語義",
-          "reason": "拭うは表記負荷がある。掬うは手偏と母音列、繕うは「く／ぐ」と「う」、償うは「ぐ・う」が接点。償うは損害・罪の埋め合わせで、汚名の除去を語義上の競合にする説明は要修正。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
-            "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
-            "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
-            "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343"
-          ]
-        },
-        {
-          "id": "JQ1-037",
-          "questionId": "037",
-          "choice": "提示読みの説明",
-          "reason": "生憎は日常語に対し字面が難しい。愛憎は「あい」と憎、皮肉は「にく」、愛嬌は「あい」だけが強い接点。愛嬌の「聞き取ったとき」は表示かなとの照合に修正。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
-            "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
-            "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
-            "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190"
-          ]
-        },
-        {
-          "id": "JQ1-045",
-          "questionId": "045",
-          "choice": "同音と近音の区別",
-          "reason": "懐柔は歴史・政治の語として妥当。解除は「じょ／じゅう」、改修は清濁、懐旧は懐と子音差で競合する。提示候補に同音語はなく「同音の別語」は修正。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
-            "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
-            "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
-            "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019"
+            "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788",
+            "https://kotobank.jp/word/%E9%9C%9E%E3%82%80-462768",
+            "https://kotobank.jp/word/%E6%AD%AA%E3%82%80-431003"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv3_reading_001_r2",
+        "path": "/root/creator_lv3_reading_001_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 2,
+        "taskRevision": 3,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-2.json",
-        "notes": "利用上限の直前に作成された一時ファイルの6行を検証して固定。"
-      }
+        "measuredEffort": null
+      },
+      "revisionAssignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_reading_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 2,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-2.json",
+          "notes": "利用上限の直前に作成された一時ファイルの6行を検証して固定。"
+        }
+      ]
     },
     {
       "batchId": "lv4-written-001-050",
@@ -3467,7 +3424,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版3の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3517,15 +3474,16 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv4_written_001_r3",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -3815,12 +3773,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv5_reading_001_r2",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4253,15 +4211,16 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv4_reading_001_r1",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-reading-001-050/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4276,7 +4235,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
     },
     {
       "batchId": "lv5-written-001-050",
@@ -4421,10 +4380,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4439,7 +4399,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
     }
   ]
 }
