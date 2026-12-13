@@ -1,0 +1,777 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "e489b1dcc94bc10e2d5fbed1df5d1f2bef92e539cc7e130dfaf0e6242ca4ad56",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 100,
+    "wrongChoicePairs": 50
+  },
+  "reportSha256": "c9d720f94fdba4f55f9b4734c6a2c65f0dcf251c3927418c73a818c1799ba6d7",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "正答50を辞書照合しJMdict・JMnedictおよび青空文庫HTML17,159件の本文・分割ルビを確認。虹梁の辞書異読1件を要修正。",
+  "findings": [
+    {
+      "id": "COR2-027",
+      "questionId": "027",
+      "choice": "こうばり",
+      "reason": "誤答「こうばり」を精選日国「こうりょう【虹梁】」の本文が同語の読みとして明記する。「にじりょう」の一致は確認されない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390",
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390#E7.B2.BE.E9.81.B8.E7.89.88.20.E6.97.A5.E6.9C.AC.E5.9B.BD.E8.AA.9E.E5.A4.A7.E8.BE.9E.E5.85.B8",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001395/files/49891_41902.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001566/files/54403_54217.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    }
+  ],
+  "boundaryNotes": [],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "蹂躙",
+      "answerEvidence": "じゅうりん（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1573300）",
+      "wrongAnswerEvidence": "にゅうりん|じゅうらん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の旧仮名はジウリン。青空文庫では活用する「ふみにじ」のルビも複数作者にある。提示の二候補に一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B9%82%E8%BA%99-527867",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000091/files/522_19603.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000158/files/1510_40740.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "嘯く",
+      "answerEvidence": "うそぶく（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1565630）",
+      "wrongAnswerEvidence": "つぶやく|ささやく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書に「うそむく」と古い「うそふく」。青空文庫では「嘯」に「うそふ」、後続に「く」の例がある。つぶやく・ささやくとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%98%AF%E3%81%8F-440060",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000933/files/24379_14244.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "謗る",
+      "answerEvidence": "そしる（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1634550）",
+      "wrongAnswerEvidence": "なじる|たばかる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "そしるの表記に「譏る・誹る」もある。なじる・たばかるは辞書と用例にこの表記の読みとして現れない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "気圧される",
+      "answerEvidence": "けおされる（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1873430）",
+      "wrongAnswerEvidence": "きおされる|きあつされる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「け」は接頭語。きおされる・きあつされるは字ごとの分割では作れるが、見出し・用例はけおされる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%97%E5%9C%A7%E3%81%95%E3%82%8C%E3%82%8B-489573",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "噤む",
+      "answerEvidence": "つぐむ（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1573760）",
+      "wrongAnswerEvidence": "かむ|つつしむ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉が古形「つくむ」と別表記「鉗む」を明記。かむ・つつしむとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "擽る",
+      "answerEvidence": "くすぐる（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1003740/2843575）",
+      "wrongAnswerEvidence": "こする|さする",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書・JMdictに「こそぐる」もあり、青空文庫に複数作品で用例がある。こする・さするとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "収斂",
+      "answerEvidence": "しゅうれん（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1331000）",
+      "wrongAnswerEvidence": "しゅうけん|しゅうげん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "Mozcでも「しゅうけん」から「しゅうれん」への読み訂正を登録。しゅうげんも同表記の読みとして確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8E%E6%96%82-77516",
+        "https://github.com/google/mozc/blob/master/src/data/dictionary_oss/reading_correction.tsv#L166",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "霹靂",
+      "answerEvidence": "へきれき（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1574110）",
+      "wrongAnswerEvidence": "へきえき|へきらい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空文庫の「はたたがみ」は複数作者に見られる。へきえき・へきらいは辞書と全文ルビに一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9C%B9%E9%9D%82-624682",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000082/files/480_39601.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000879/files/79_14954.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "忸怩",
+      "answerEvidence": "じくじ（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1566750）",
+      "wrongAnswerEvidence": "ちゅうじ|じくに",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "旧仮名「ぢくぢ」は辞書と全文ルビで確認。ちゅうじ・じくにとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BF%B8%E6%80%A9-518214",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "脚絆",
+      "answerEvidence": "きゃはん（デジタル大辞泉・日本大百科全書（ニッポニカ）・JMdict 1226900）",
+      "wrongAnswerEvidence": "きゃくはん|きゃっぱん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "旧仮名「きやはん」のほか青空文庫に「はばき」「ゲートル」等のルビ用例。きゃくはん・きゃっぱんとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%84%9A%E7%B5%86-51807",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000119/files/1743_14532.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000150/files/42241_50948.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "海棠",
+      "answerEvidence": "かいどう（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 1773060）",
+      "wrongAnswerEvidence": "かいとう|かいしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "一般の植物名とJMnedictの姓のいずれも「かいどう」。かいとう・かいしょうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E6%A3%A0-458137",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "納戸色",
+      "answerEvidence": "なんどいろ（デジタル大辞泉・精選版 日本国語大辞典・色名がわかる辞典・JMdict 1792120）",
+      "wrongAnswerEvidence": "のうどいろ|なっとういろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "色名はなんどいろ。青空文庫には「おなんどいろ」のルビもある。のうどいろ・なっとういろとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8%E8%89%B2-192899",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "鴇色",
+      "answerEvidence": "ときいろ（デジタル大辞泉・精選版 日本国語大辞典・色名がわかる辞典・JMdict 1944270）",
+      "wrongAnswerEvidence": "さぎいろ|つるいろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "鴇色・朱鷺色はともにときいろ。さぎいろ・つるいろとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "鉄紺",
+      "answerEvidence": "てつこん（精選版 日本国語大辞典・色名がわかる辞典・Mozc）",
+      "wrongAnswerEvidence": "てっこん|てっかん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "てつこんを精選日国と色名辞典が収録し、Mozcにも同じ読みがある。てっこん・てっかんとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%89%84%E7%B4%BA-192878",
+        "https://github.com/google/mozc/blob/master/src/data/dictionary_oss/dictionary08.txt",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "気触れる",
+      "answerEvidence": "かぶれる（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1222350）",
+      "wrongAnswerEvidence": "きふれる|きぶれる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "きふれる・きぶれるは個別の字の読みから組み立てられる形で、同表記の語の見出し・用例はかぶれる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%97%E8%A7%A6%E3%82%8C%E3%82%8B-465954",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "蝦蛄",
+      "answerEvidence": "しゃこ（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 1195700）",
+      "wrongAnswerEvidence": "えびこ|かこ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "蝦姑・青竜蝦は辞書上の同音表記。えびこ・かことの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9D%A6%E8%9B%84-525054",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "呻く",
+      "answerEvidence": "うめく（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1565140）",
+      "wrongAnswerEvidence": "なげく|つぶやく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉の異読「すたく」は候補外。なげくは「嘆息する」という語義に近い。なげく・つぶやくの同表記用例は確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%91%BB%E3%81%8F-441604",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "海鞘",
+      "answerEvidence": "ほや（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 1919530）",
+      "wrongAnswerEvidence": "うみさや|かいしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "うみさや・かいしょうは個別の字の読みから組み立てられる形。辞書の動物名と全文ルビではほや。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "攫う",
+      "answerEvidence": "さらう（デジタル大辞泉・JMdict 1593870）",
+      "wrongAnswerEvidence": "うばう|すくう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "うばうは大辞泉で類語「奪う」。すくうも同表記の異読資料なし。「さろう」は青空文庫の「引っ攫うて」のルビに現れる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%94%AB%E3%81%86-512228",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001562/files/56492_54205.html",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "朝東風",
+      "answerEvidence": "あさごち（精選版 日本国語大辞典）",
+      "wrongAnswerEvidence": "あさとうふう|ちょうとうふう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国が「万葉集」のあさごちを挙げる。あさこちは北原白秋の同一作品の異版を含む用例で、提示二候補とは一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%9D%E6%9D%B1%E9%A2%A8-195725",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000106/files/52391_55378.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000106/files/56910_55379.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "築地塀",
+      "answerEvidence": "ついじべい（デジタル大辞泉・精選版 日本国語大辞典・防府市歴史用語集・JMdict 2597090）",
+      "wrongAnswerEvidence": "つきじべい|ついじへい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "旧仮名「ついぢべい」を確認。つきじべい・ついじへいは分割候補で、辞書と全文ルビに語としての一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%AF%89%E5%9C%B0%E5%A1%80-570243",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "風鐸",
+      "answerEvidence": "ふうたく（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 2086350）",
+      "wrongAnswerEvidence": "ふうやく|ふうえき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "全文ルビには「すず」「ふうりん」の例がある。後者は泉鏡花の「風鐸蕎麦」の一部。ふうやく・ふうえきとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A2%A8%E9%90%B8-615921",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000050/files/48416_42914.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "唐破風",
+      "answerEvidence": "からはふ（デジタル大辞泉・精選版 日本国語大辞典・山川 日本史小辞典 改訂新版・JMdict 1774750）",
+      "wrongAnswerEvidence": "とうはふ|からはっぷ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "伊波普猷の「からはーふ」は本文の個別ルビ。とうはふ・からはっぷは建築用語としての裏付けなし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%94%90%E7%A0%B4%E9%A2%A8-467593",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000232/files/60235_73872.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "猩々緋",
+      "answerEvidence": "しょうじょうひ（精選版 日本国語大辞典・日本大百科全書（ニッポニカ）・色名がわかる辞典・JMdict 1594950）",
+      "wrongAnswerEvidence": "しょうしょうひ|しょうじょうあけ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "猩々緋・猩猩緋を同語として照合。旧仮名・繰り返し符号の例があり、しょうしょうひ・しょうじょうあけとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%8C%A9%E3%80%85%E7%B7%8B-1339460",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "錆浅葱",
+      "answerEvidence": "さびあさぎ（色名がわかる辞典）",
+      "wrongAnswerEvidence": "さびあさねぎ|さびせんそう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "色名辞典が錆浅葱をさびあさぎと採録。さびあさねぎ・さびせんそうは浅葱の色名として裏付けなし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "木斛",
+      "answerEvidence": "もっこく（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 2828609）",
+      "wrongAnswerEvidence": "もっかく|もっかい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "モクコクは大辞泉に示された歴史的な形。もっかく・もっかいとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%A8%E6%96%9B-645856",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "虹梁",
+      "answerEvidence": "こうりょう（デジタル大辞泉・精選版 日本国語大辞典・日本大百科全書（ニッポニカ）・JMdict 2630930）",
+      "wrongAnswerEvidence": "にじりょう|こうばり",
+      "wrongChoicePairs": 1,
+      "judgment": "要修正",
+      "rationale": "誤答「こうばり」を精選日国「こうりょう【虹梁】」の本文が同語の読みとして明記する。「にじりょう」の一致は確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390",
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390#E7.B2.BE.E9.81.B8.E7.89.88.20.E6.97.A5.E6.9C.AC.E5.9B.BD.E8.AA.9E.E5.A4.A7.E8.BE.9E.E5.85.B8",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001395/files/49891_41902.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001566/files/54403_54217.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "紺青",
+      "answerEvidence": "こんじょう（デジタル大辞泉・精選版 日本国語大辞典・色名がわかる辞典・JMdict 1290610）",
+      "wrongAnswerEvidence": "こんせい|こんぺき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国の異読は「こんぞう」。こんぺきは大辞泉本文に別語「紺碧」で現れる。こんせいは字ごとの分割で、同じ見出しの読み資料なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776",
+        "https://kotobank.jp/word/%E7%B4%BA%E7%A2%A7-506682",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "螟蛉",
+      "answerEvidence": "めいれい（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 2230810）",
+      "wrongAnswerEvidence": "みょうれい|めいりょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「あおむし／あをむし」は別作者の本文ルビに見られる。みょうれい・めいりょうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9E%9F%E8%9B%89-643279",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000279/files/1704_6917.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000264/files/42773_39853.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "慫慂",
+      "answerEvidence": "しょうよう（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 2396380）",
+      "wrongAnswerEvidence": "じゅうよう|しょうゆう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "あて読み「すすめ」「そそのか」等の本文ルビがある。じゅうよう・しょうゆうは同表記の読みとして確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%85%AB%E6%85%82-533558",
+        "https://github.com/google/mozc/blob/master/src/data/dictionary_oss/reading_correction.tsv",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "薫風",
+      "answerEvidence": "くんぷう（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1247370）",
+      "wrongAnswerEvidence": "くんふう|かんぷう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国の「かおる風」は訓読した別表現。JMnedictの姓・人名の読みも確認し、一般語のくんぷうおよび候補のくんふう・かんぷうを区別した。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%96%AB%E9%A2%A8-487895",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "鹿茸",
+      "answerEvidence": "ろくじょう（デジタル大辞泉・精選版 日本国語大辞典・日本大百科全書（ニッポニカ）・JMdict 2860945）",
+      "wrongAnswerEvidence": "ろくじ|ろくたけ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "ろくじょうは袋角・生薬の語。辞書の「しかたけ・ししたけ」等はキノコ名の別義。ろくじ・ろくたけに読みの一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B9%BF%E8%8C%B8-663373",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "顰蹙",
+      "answerEvidence": "ひんしゅく（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1574360）",
+      "wrongAnswerEvidence": "ひんせき|ひんしゅつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国に頻・頻蹙の表記もあり、本文に「しか＋める」の例がある。ひんせき・ひんしゅつとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A1%B0%E8%B9%99-614634",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "屹立",
+      "answerEvidence": "きつりつ（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 2056280）",
+      "wrongAnswerEvidence": "きりつ|こつりつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "本文には「つった＋つ」「そそりた＋つ」等の語義に沿ったルビがある。きりつ・こつりつとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B1%B9%E7%AB%8B-474860",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "老獪",
+      "answerEvidence": "ろうかい（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1840790）",
+      "wrongAnswerEvidence": "ろうがい|ろうそう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "旧仮名「らうくわい」や「ずる＋い」の本文ルビがある。ろうがい・ろうそうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%80%81%E7%8D%AA-662497",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "茫洋",
+      "answerEvidence": "ぼうよう（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1571430）",
+      "wrongAnswerEvidence": "もうよう|ぼうしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "別表記「芒洋」もぼうよう。JMnedictの人名はぼうよう。もうよう・ぼうしょうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8C%AB%E6%B4%8B-628642",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "滅法",
+      "answerEvidence": "めっぽう（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1533020）",
+      "wrongAnswerEvidence": "めつほう|めつぼう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "仏語・副詞を両辞書で照合。旧い「めつぽふ」「めつぱふ」や本文の「めつぽう」には半濁点がある。めつほう・めつぼうの一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BB%85%E6%B3%95-644050",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000165/files/891_20724.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001670/files/54748_61245.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001670/files/54689_60485.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "椋鳥",
+      "answerEvidence": "むくどり（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 1531150）",
+      "wrongAnswerEvidence": "きょうどり|りょうどり",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "字通に「りようちよう（りょうちょう）」もある。きょうどり・りょうどりとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A4%8B%E9%B3%A5-641162",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "齟齬",
+      "answerEvidence": "そご（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1575540）",
+      "wrongAnswerEvidence": "さくご|しょご",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国の本文に異読「そぎょ」。青空文庫に「くいちがい」等のルビもある。さくご・しょごとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "颪",
+      "answerEvidence": "おろし（デジタル大辞泉・JMdict 1574380）",
+      "wrongAnswerEvidence": "あらし|したかぜ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "山などから吹き下ろす風で、JMnedictにも同音の地名あり。あらし・したかぜとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A2%AA-455559",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "鳩羽色",
+      "answerEvidence": "はとばいろ（デジタル大辞泉・精選版 日本国語大辞典・色名がわかる辞典・JMdict 1783830）",
+      "wrongAnswerEvidence": "はとはいろ|はとばねいろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "色名をはとばいろと確認。はとはいろ・はとばねいろはこの色名の読みとして確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B3%A9%E7%BE%BD%E8%89%B2-192916",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "藪柑子",
+      "answerEvidence": "やぶこうじ（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 2147850）",
+      "wrongAnswerEvidence": "やぶかんじ|やぶこうし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "旧仮名「やぶかうじ」を辞書と全文ルビで確認。やぶかんじ・やぶこうしとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%97%AA%E6%9F%91%E5%AD%90-648976",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "須弥壇",
+      "answerEvidence": "しゅみだん（デジタル大辞泉・日本大百科全書（ニッポニカ）・ブリタニカ国際大百科事典 小項目事典・JMdict 1882230）",
+      "wrongAnswerEvidence": "しゅみどう|しゅみざ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉の「須弥座」は同義の別表記の語。本文ルビに「しゃみだん」「すみだん」の個別例あり。しゅみどう・しゅみざとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A0%88%E5%BC%A5%E5%A3%87-78247",
+        "https://kotobank.jp/word/%E9%A0%88%E5%BC%A5%E5%BA%A7-529341",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001870/files/57496_60805.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001168/files/46669_25695.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "悍ましい",
+      "answerEvidence": "おぞましい（デジタル大辞泉・精選版 日本国語大辞典・JMdict 1001290）",
+      "wrongAnswerEvidence": "すさましい|たくましい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "義が近い場合でも「すさましい・たくましい」の同表記読みに裏付けなし。「たけだけしく」は辞書の語釈に現れる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "頑迷",
+      "answerEvidence": "がんめい（デジタル大辞泉・精選版 日本国語大辞典・普及版 字通・JMdict 1217710）",
+      "wrongAnswerEvidence": "がんまい|がんもう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国の本文に「頑昧」「頑蒙」が別語で現れる。がんまい・がんもうを頑迷の読みとする一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A0%91%E8%BF%B7-471573",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "栴檀",
+      "answerEvidence": "せんだん（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 2096330）",
+      "wrongAnswerEvidence": "せんたん|せんしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書に「せんだ」もあり、JMnedictにはせんだんの姓がある。せんたん・せんしょうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80-550613",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "花頭窓",
+      "answerEvidence": "かとうまど（ブリタニカ国際大百科事典 小項目事典・世界大百科事典（旧版）・JMdict 2843933）",
+      "wrongAnswerEvidence": "かとうそう|はながしらまど",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "花頭窓・火頭窓のかとうまどを確認。かとうそう・はながしらまどは同表記の建築用語の読みとして確認されない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8A%B1%E9%A0%AD%E7%AA%93-45582",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "海鼠腸",
+      "answerEvidence": "このわた（デジタル大辞泉・精選版 日本国語大辞典・世界の料理がわかる辞典・JMdict 1950480）",
+      "wrongAnswerEvidence": "なまこちょう|かいそちょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選日国は古い表記「海鼠膓」でもこのわたを挙げる。なまこちょう・かいそちょうとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0%E8%85%B8-503650",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "朧月",
+      "answerEvidence": "おぼろづき（デジタル大辞泉・精選版 日本国語大辞典・動植物名よみかた辞典・JMdict 1823750）",
+      "wrongAnswerEvidence": "おぼろげつ|ろうづき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "両辞書の「ろうげつ」は北原白秋・上田敏の独立した用例でも確認。JMnedictは別に「ほろり」の人名。おぼろげつ・ろうづきとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%A7%E6%9C%88-454363",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000106/files/4850_13918.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000235/files/2259_34474.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "御櫃",
+      "answerEvidence": "おひつ（デジタル大辞泉・精選版 日本国語大辞典・食器・調理器具がわかる辞典・JMdict 2067640）",
+      "wrongAnswerEvidence": "おはこ|おびつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「おはち」は辞書本文にあり、漱石と長谷川時雨が御櫃にこのルビを付す。「みひつ」は吉川英治の別義の用例。おはこ・おびつとの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033",
+        "https://kotobank.jp/word/%E3%81%8A%E3%81%AF%E3%81%A1-1514240",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000148/files/56143_50921.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/000726/files/4980_11308.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001562/files/52432_49713.html",
+        "https://pypi.org/project/unidic-lite/1.0.8/",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-13T06:43:59.308134+00:00"
+}
