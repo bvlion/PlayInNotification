@@ -3170,12 +3170,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_lv3_reading_001_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -3402,7 +3402,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "版2の形式・日本語品質監査を保存。正誤を受領後に修正箇所を統合する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3470,10 +3470,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
       "referenceMaterialVerification": {
