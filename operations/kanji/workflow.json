@@ -3209,7 +3209,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3224,56 +3224,53 @@
           "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-1.json"
         }
       ],
-      "revision": 2,
-      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/2",
-      "snapshotSha256": "23972314add179b7330aace97567555a913a0c06d332ad36ecbf2b580e74a810",
+      "revision": 3,
+      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/3",
+      "snapshotSha256": "edf971ad65d5d300b30770bb369a7d30616881abfd40eae0d31c2996b137f104",
       "userApproval": {
         "status": "pending",
-        "revision": 2,
+        "revision": 3,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv3_reading_001_r2",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_lv3_reading_001_r2",
+          "path": "/root/format_lv3_reading_001_r3",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv3_reading_001_r2_resume",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 2,
-          "status": "completed",
+          "taskRevision": 3,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "2問を版3へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3344,6 +3341,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "指定モデルの利用上限までに全50行の結果未受領。"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv3_reading_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv3_reading_001_r2",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv3_reading_001_r2_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-2.json",
@@ -3353,7 +3389,7 @@
           "questionId": "013",
           "choice": "睫",
           "reason": "睫《まぶた》が泉鏡花『草迷宮』、樋口一葉『闇桜』、野村胡堂『釣針の鯉』の3作品・3著者にあり、各文脈も瞼の意。誤答睫が提示「まぶた」に適合する。字通所引の名義抄の睫「まなぶた」は瞼の別読にも一致。眸は「ひとみ／ぼう」、字通に古訓「まなこ／まなじり」。啄木の瞼《ひとみ》は提示外の孤立例。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -3373,7 +3409,7 @@
           "questionId": "030",
           "choice": "霞む・歪む",
           "reason": "Lv相当の正答表記だが候補競合不足。霞むは「かすむ」で「くらむ」と一致する読みは可視の「む」のみ。歪むは「ゆがむ」で母音列は同じだが出だし二拍が異なり、視覚を指すのも用法の一つ。両誤答とも提示だけから視界の文脈を得られず、誤答間でも見える「む」以外に同じかながない。少なくとも一方には提示読みに対する具体的な競合が必要（1組）。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3390,10 +3426,11 @@
         "requestedEffort": "high",
         "taskRevision": 3,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-3.json"
       },
       "revisionAssignmentHistory": [
         {
@@ -3489,12 +3526,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/correct_lv4_written_001_r3",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4327,15 +4364,16 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/format_lv5_written_001_r1",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv5-written-001-050/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4350,7 +4388,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
     },
     {
       "batchId": "lv2-reading-051-100",
@@ -4434,13 +4472,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
+      "nextAction": "版1の形式と日本語品質を保存。正誤受領後に修正・本人判断事項を統合する。"
     }
   ]
 }

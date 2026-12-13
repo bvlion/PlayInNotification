@@ -1,0 +1,318 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 1,
+  "snapshotSha256": "c5cd6122b6bc18c3ce25b4ef9266b3bd50e60dec4dda4cfca1b75c19c228610e",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 106,
+    "wrongChoicePairs": 62
+  },
+  "summary": "全50問・誤答106件・62組。語彙知識なしに表示形式だけで正答が確定する組はなし。",
+  "notes": "001〜003は送り仮名が全選択肢で一致。003・014・016・025・029・045の文字長差は補助所見。",
+  "inputVerification": "固定3ファイルの個別SHAとスナップショット再計算が一致。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "002",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "003",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "answer": "たしなめる",
+      "pairs": [
+        [
+          "いさめる",
+          "きわめる"
+        ],
+        [
+          "いさめる",
+          "とがめる"
+        ],
+        [
+          "きわめる",
+          "とがめる"
+        ]
+      ]
+    },
+    {
+      "questionId": "004",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "005",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "006",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "007",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "008",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "009",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "010",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "011",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "012",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "013",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "014",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "answer": "すうまつ",
+      "pairs": [
+        [
+          "しゅうまつ",
+          "すうみ"
+        ]
+      ]
+    },
+    {
+      "questionId": "015",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "016",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "answer": "きゆ",
+      "pairs": [
+        [
+          "がいゆ",
+          "きゆう"
+        ]
+      ]
+    },
+    {
+      "questionId": "017",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "018",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "019",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "020",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "021",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "022",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "023",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "024",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "025",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "answer": "べんそ",
+      "pairs": [
+        [
+          "べんしょ",
+          "べんりゅう"
+        ]
+      ]
+    },
+    {
+      "questionId": "026",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "027",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "028",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "029",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "answer": "とくひつ",
+      "pairs": [
+        [
+          "しゅうひつ",
+          "きひつ"
+        ]
+      ]
+    },
+    {
+      "questionId": "030",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "031",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "032",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "033",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "034",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "035",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "036",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "037",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "038",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "039",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "040",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "041",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "042",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "043",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "044",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "045",
+      "wrongChoicePairs": 1,
+      "judgment": "推測の余地",
+      "answer": "ていそ",
+      "pairs": [
+        [
+          "ていしょ",
+          "ていじょ"
+        ]
+      ]
+    },
+    {
+      "questionId": "046",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "047",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "048",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "049",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "050",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-13T15:19:08.027595+00:00"
+}
