@@ -3149,7 +3149,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3164,57 +3164,53 @@
           "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-1.json"
         }
       ],
-      "revision": 3,
-      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/3",
-      "snapshotSha256": "edf971ad65d5d300b30770bb369a7d30616881abfd40eae0d31c2996b137f104",
+      "revision": 4,
+      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/4",
+      "snapshotSha256": "a4bfc7b4e72590bd8bcc3d6cdd01b7e3d3c1bfd3d84c37f4cf291efb47a02a36",
       "userApproval": {
         "status": "pending",
-        "revision": 3,
+        "revision": 4,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv3_reading_001_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。",
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_lv3_reading_001_r3",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv3_reading_001_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "2問を版4へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3324,6 +3320,46 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv3_reading_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。",
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv3_reading_001_r3",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv3_reading_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-3.json",
@@ -3333,7 +3369,7 @@
           "questionId": "002",
           "choice": "諫める・戒める",
           "reason": "諫める・戒めるが「いましめる」を共有。夢野久作『ドグラ・マグラ』の諫《いまし》めてもと、佐藤垢石『酒渇記』の連用形由来の名詞「貴殿の諫《いまし》め」が独立して同じ読みを示す。字通「諫」は『名義抄』の「イマシム」を引く。逆方向の戒《いさ》めは豊島与志雄訳『レ・ミゼラブル』の単例。窘めるは提示読みともこの他候補とも異なる。類語欄の「とがめる」は窘めるの異読として扱わない。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -3354,7 +3390,7 @@
           "questionId": "018",
           "choice": "戸惑う・彷徨う・揺蕩う",
           "reason": "躊躇うの表記はLv3相当。戸惑う「とまどう」と彷徨う「さまよう」を同時に出すと、音はほぼ「う」しか共通せず、意味で迷う語を並べる形になる。揺蕩う「たゆたう」も「た・う」以外は離れる。見える「う」は全て合うため字形上の一意化ではなく、読みから競う候補の不足。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3367,15 +3403,17 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": null,
+        "path": "/root/creator_lv3_reading_001_r3_resume",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 4,
         "forkTurns": "none",
-        "status": "pending",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
+        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-4.json"
       },
       "revisionAssignmentHistory": [
         {
@@ -3748,15 +3786,16 @@
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": null,
+        "path": "/root/creator_lv4_written_001_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
         "taskRevision": 4,
         "forkTurns": "none",
-        "status": "pending",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。"
       },
       "revisionAssignmentHistory": [
         {
@@ -4636,6 +4675,60 @@
           "measuredModel": null,
           "measuredEffort": null,
           "note": "作成担当の既存スレッドに、別範囲の作成を追加。新規担当の登録が実行基盤で失敗したため。"
+        }
+      ]
+    },
+    {
+      "batchId": "lv3-written-051-100",
+      "difficulty": 3,
+      "direction": "written_form_to_reading",
+      "range": [
+        51,
+        100
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_written_001_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "note": "指定モデル・推論の作成担当へ新しい範囲の作成を割り当てた。"
+        }
+      ]
+    },
+    {
+      "batchId": "lv3-reading-051-100",
+      "difficulty": 3,
+      "direction": "reading_to_written_form",
+      "range": [
+        51,
+        100
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_reading_001_r3_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "note": "指定モデル・推論で稼働できる既存の作成担当に別範囲の作成を割り当てた。"
         }
       ]
     }
