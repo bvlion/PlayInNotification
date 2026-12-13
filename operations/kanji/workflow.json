@@ -3149,7 +3149,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3180,11 +3180,12 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。"
+          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。",
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -3213,7 +3214,7 @@
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版3の形式・日本語品質を保存。残る正誤を受領して指摘を統合する。",
+      "nextAction": "2問を版4へ修正し、50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3325,55 +3326,56 @@
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-2.json",
+      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "COR2-013",
-          "questionId": "013",
-          "choice": "睫",
-          "reason": "睫《まぶた》が泉鏡花『草迷宮』、樋口一葉『闇桜』、野村胡堂『釣針の鯉』の3作品・3著者にあり、各文脈も瞼の意。誤答睫が提示「まぶた」に適合する。字通所引の名義抄の睫「まなぶた」は瞼の別読にも一致。眸は「ひとみ／ぼう」、字通に古訓「まなこ／まなじり」。啄木の瞼《ひとみ》は提示外の孤立例。",
-          "status": "revised_pending_reaudit",
+          "id": "COR3-002",
+          "questionId": "002",
+          "choice": "諫める・戒める",
+          "reason": "諫める・戒めるが「いましめる」を共有。夢野久作『ドグラ・マグラ』の諫《いまし》めてもと、佐藤垢石『酒渇記』の連用形由来の名詞「貴殿の諫《いまし》め」が独立して同じ読みを示す。字通「諫」は『名義抄』の「イマシム」を引く。逆方向の戒《いさ》めは豊島与志雄訳『レ・ミゼラブル』の単例。窘めるは提示読みともこの他候補とも異なる。類語欄の「とがめる」は窘めるの異読として扱わない。",
+          "status": "open",
           "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E7%9E%BC-635406",
-            "https://kotobank.jp/word/%E7%9D%AB-634823",
-            "https://kotobank.jp/word/%E7%9C%B8-626979",
-            "https://kotobank.jp/word/%E7%9D%AB-2957161",
-            "https://kotobank.jp/word/%E7%9C%B8-2960000",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3586_ruby_12102/3586_ruby_12102.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000064/files/4527_ruby_27466/4527_ruby_27466.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001670/files/54577_ruby_57537/54577_ruby_57537.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/4103_ruby_9483/4103_ruby_9483.txt"
+            "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+            "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+            "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+            "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+            "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46784_ruby_26290/46784_ruby_26290.txt",
+            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001094/files/42600_ruby_25027/42600_ruby_25027.txt",
+            "https://kotobank.jp/word/%E8%AB%AB-469092"
           ]
         },
         {
-          "id": "JQ2-030",
-          "questionId": "030",
-          "choice": "霞む・歪む",
-          "reason": "Lv相当の正答表記だが候補競合不足。霞むは「かすむ」で「くらむ」と一致する読みは可視の「む」のみ。歪むは「ゆがむ」で母音列は同じだが出だし二拍が異なり、視覚を指すのも用法の一つ。両誤答とも提示だけから視界の文脈を得られず、誤答間でも見える「む」以外に同じかながない。少なくとも一方には提示読みに対する具体的な競合が必要（1組）。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-018",
+          "questionId": "018",
+          "choice": "戸惑う・彷徨う・揺蕩う",
+          "reason": "躊躇うの表記はLv3相当。戸惑う「とまどう」と彷徨う「さまよう」を同時に出すと、音はほぼ「う」しか共通せず、意味で迷う語を並べる形になる。揺蕩う「たゆたう」も「た・う」以外は離れる。見える「う」は全て合うため字形上の一意化ではなく、読みから競う候補の不足。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788",
-            "https://kotobank.jp/word/%E9%9C%9E%E3%82%80-462768",
-            "https://kotobank.jp/word/%E6%AD%AA%E3%82%80-431003"
+            "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
+            "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
+            "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
+            "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv3_reading_001_r3_resume",
+        "path": null,
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "pending",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-3.json"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -3402,6 +3404,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "interruptionReason": "指定モデルの利用上限で修正版未受領。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_reading_001_r3_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-3.json"
         }
       ]
     },
@@ -3416,7 +3431,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3431,7 +3446,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "版3の形式・正誤を保存。残る日本語品質を受領して指摘を統合する。",
+      "nextAction": "8問を版4へ修正し、50問全体を独立3担当で再監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3501,10 +3516,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "referenceMaterialVerification": {
@@ -3631,75 +3647,116 @@
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-2.json",
+      "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "JQ2-016",
-          "questionId": "016",
-          "choice": "えびこ・かこ",
-          "reason": "Lv4は身近な食材名の難しい表記として適合。えびこ・かこはともに「蛄」を「古」の音の「こ」に固定し、違いは蝦をえび／かで機械的につなぐことだけ。えびこには食材名として蝦を認識する足掛かりがあるが、かこは造語的。かこと正答は二拍で、主因は字数より組の読み違いの偏り。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-002",
+          "questionId": "002",
+          "choice": "つぶやく",
+          "reason": "Lv4適合。つぶやくの呟は旁が簡単な玄で、嘯の肅とは大きく違う。ささやくの囁には口偏と旁の密度が近い余地があるが、耳三つと肅の違いが残る。「く」は全択で合う一方、両誤答が発話の種類と口偏を頼りに同じ推測へ寄り、つぶやくの表記からの競合が弱い。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E8%9D%A6%E8%9B%84-525054"
+            "https://kotobank.jp/word/%E5%98%AF%E3%81%8F-440060"
           ]
         },
         {
-          "id": "JQ2-018",
+          "id": "JQ3-003",
+          "questionId": "003",
+          "choice": "なじる",
+          "reason": "Lv4適合。たばかるは謀と謗の言偏と旁の上下構成で競合し得る。なじるは詰の吉と謗の旁が離れ、提示される「謗る」だけでは言偏・「る」・悪口に近い意味を超える手掛かりが乏しい。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+          ]
+        },
+        {
+          "id": "JQ3-006",
+          "questionId": "006",
+          "choice": "こする・さする",
+          "reason": "Lv4適合。こする・さするはどちらも「擦る」の読みで、手偏・旁の画数・「る」が重なる。同じ別表記一字への取り違えを両択が共有し、「擽」と「擦」が違うと見抜くだけで二択を一度に除外できる。各候補の単独の自然さに比べ、組にした際の競合が弱い。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+          ]
+        },
+        {
+          "id": "JQ3-013",
+          "questionId": "013",
+          "choice": "さぎいろ",
+          "reason": "Lv4適合。つるいろは鴇・鶴で右側の鳥が一致して競う。さぎいろは鷺の鳥が下で、上部の路も鴇の左側と似ない。提示に鳥の種を鷺へ絞る手掛かりがなく、二つの鳥名のうちこちらが表記に根ざさない。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881"
+          ]
+        },
+        {
+          "id": "JQ3-017",
+          "questionId": "017",
+          "choice": "つぶやく",
+          "reason": "Lv4適合。なげくは「嘆く」と口偏・「く」・苦痛を声にする動作が重なり候補になり得る。つぶやくは呻の申と呟の玄が離れ、口偏と「く」から小声の語を挙げる以上の根拠が乏しい。同じ発声動詞の連想に両択が寄る。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%91%BB%E3%81%8F-441604"
+          ]
+        },
+        {
+          "id": "JQ3-018",
           "questionId": "018",
-          "choice": "かいしょう",
-          "reason": "Lv4は海産物名の熟字訓として適合。うみさやは海と刀の鞘の素直な訓で競う。かいしょうは全体を漢語と読む場合に生じ、鞘自体にも「しょう」の音があるため同表記の別読としての実例確認が重要。正答二拍に対し誤答はともに四拍で、三択の短さが強い手掛かりになる。",
-          "status": "revised_pending_reaudit",
+          "choice": "つねいわいろ",
+          "reason": "Lv4適合。じょうばんいろは地名の読み、ときわしょくは色名末尾を音にする読みで競う。つねいわいろは「常」「磐」の一字ずつの訓をつなぎ、色の語幹となる「つねいわ」のまとまりや具体的な類例がない。これを含む二組に弱さが残る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376"
+            "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90%E8%89%B2-192882"
           ]
         },
         {
-          "id": "JQ2-020",
-          "questionId": "020",
-          "choice": "あさとうふう・ちょうとうふう",
-          "reason": "季語・東風の熟字訓と濁りを問う語としてLv4に適合。あさとうふう・ちょうとうふうは両方とも東風を「とうふう」に固定し、いずれも六拍で正答だけ四拍。朝と東風の実際の分かち方から「あさこち」も強く浮かぶため、同語の別読に当たるかを含めて組を再確認したい。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-025",
+          "questionId": "025",
+          "choice": "さびせんそう",
+          "reason": "Lv4適合。さびあさねぎは普通の訓、さびあさつきは浅葱を既知の植物名として捉える誤読。さびせんそうだけは浅海と葱嶺から独立に音を採っており、「浅葱」を色名または植物名として読む二経路に匹敵する具体的な切り分けがない。この候補を含む二組に弱さが残る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%9C%9D%E6%9D%B1%E9%A2%A8-195725"
+            "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784"
           ]
         },
         {
-          "id": "COR2-027",
-          "questionId": "027",
-          "choice": "こうばり",
-          "reason": "誤答「こうばり」を精選日国「こうりょう【虹梁】」の本文が同語の読みとして明記する。「にじりょう」の一致は確認されない。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_correctness_auditor.json",
+          "id": "JQ3-045",
+          "questionId": "045",
+          "choice": "頑迷・がんもう",
+          "reason": "Lv4適合に難あり。「頑固」の頑と「迷路」の迷を通常音で続ければ解ける。がんまいは米と未の取り違えを説明できるが、がんもうは迷と蒙に似た形や同じ旁がなく、「頑蒙」という難しい別語の意味に頼る。三択にした場合も誤答の方が難しくなりやすい。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390",
-            "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390#E7.B2.BE.E9.81.B8.E7.89.88.20.E6.97.A5.E6.9C.AC.E5.9B.BD.E8.AA.9E.E5.A4.A7.E8.BE.9E.E5.85.B8",
-            "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001395/files/49891_41902.html",
-            "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001566/files/54403_54217.html",
-            "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
-            "https://github.com/takahashim/aozorabunko_html"
+            "https://kotobank.jp/word/%E9%A0%91%E8%BF%B7-471573"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv4_written_001_r3",
+        "path": null,
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "pending",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-3.json",
-        "recoveryNote": "作成担当が候補と参照資料の照合を報告した後、利用上限で停止。必須4問と追加候補025の別ファイルを回収し、行・出題対象・重複・全件を照合して固定。"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -3715,6 +3772,20 @@
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-2.json",
           "candidateSearchNotes": "001のなだめるは本文ルビ、いさめるは字形との接点不足。きわめるのみ残せても別の安全な候補を確保できず設問を差し替え。003のののしるは字形との接点不足、かたる等も検討して除外。2件で打ち切らず、自然に成立する候補を選定。025のさびあさつきは追加検討案で固定案には未収録。"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_written_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-3.json",
+          "recoveryNote": "作成担当が候補と参照資料の照合を報告した後、利用上限で停止。必須4問と追加候補025の別ファイルを回収し、行・出題対象・重複・全件を照合して固定。"
         }
       ]
     },
