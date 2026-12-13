@@ -2016,7 +2016,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -2047,10 +2047,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -2079,64 +2080,107 @@
           "auditPath": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版3の正誤・日本語品質の再監査を受領し、修正要否を統合する。",
+      "nextAction": "6問を修正し版4に固定。50問の独立3再監査を行う。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
         "matchedLevelDirectionAndCorrectTerm": 50
       },
-      "findingsPath": "operations/kanji/batches/lv2-written-001-050/findings-2.json",
+      "findingsPath": "operations/kanji/batches/lv2-written-001-050/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "JQ2-018",
-          "questionId": "018",
-          "choice": "うじっこ",
-          "reason": "祭りの語でLv2・表記→読み。ししは氏名・子孫の音で選び得る。うじっこは江戸っ子型というが、例では促音が表記され、氏子の字面から補う根拠が弱い。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-002",
+          "questionId": "002",
+          "choice": "こへん",
+          "reason": "Lv2風景描写。こばんは畔と半を共有する伴の音で自然。こへんは同義の別語である湖辺に置き換えたもの。畔と辺は字形を共有せず、表示の畔をヘンと読む字音・部品の類例も証拠にないため、二候補のうち片方が書字から選びにくい。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%B0%8F%E5%AD%90-34483"
+            "https://kotobank.jp/word/%E6%B9%96%E7%95%94-503788"
           ]
         },
         {
-          "id": "JQ2-045",
-          "questionId": "045",
-          "choice": "ちひつ",
-          "reason": "文章・生活語でLv2・表記→読み。しみつは緻に含まれる至に引かれ得る。ちひつは見慣れた密で宀と山を外して必だけ読む想定で弱く、正答が浮きやすい。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-012",
+          "questionId": "012",
+          "choice": "れんね",
+          "reason": "Lv2価格語。けんかは廉の中の兼による自然な誤読。れんねは提示されていない値のネへの意味上の置換に依存し、表示された価を語末でネと判断する読みの類例が証拠にない。二択分の競争が実質一候補に寄る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E7%B7%BB%E5%AF%86-566496"
+            "https://kotobank.jp/word/%E5%BB%89%E4%BE%A1-662014"
           ]
         },
         {
-          "id": "JQ2-046",
-          "questionId": "046",
-          "choice": "かっしつ",
-          "reason": "人物関係の文章語でLv2上寄り・表記→読み。かくじつは確実への引き寄せが自然。かっしつは、カ行前で促音化する確固ではシの前の促音化を説明できない。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ3-038",
+          "questionId": "038",
+          "choice": "しばしり",
+          "reason": "Lv2の月名。しそうは師弟・疾走で自然。しばしりは師が走るという理解が助けになるが、根拠の「先走り」には候補末尾のリが実際に書かれ、表示の走から単独でバシリを選ばせる同型例がない。二候補の成立度に差がある。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E7%A2%BA%E5%9F%B7-460271"
+            "https://kotobank.jp/word/%E5%B8%AB%E8%B5%B0-522848"
+          ]
+        },
+        {
+          "id": "JQ3-039",
+          "questionId": "039",
+          "choice": "しおさわぎ",
+          "reason": "Lv2海辺の描写語。ちょうそうは潮流・騒音から自然。しおさわぎは根拠の大騒ぎのほか胸騒ぎなどでもギが表記され、表示された末字の騒だけをサワギとする裏付けが薄い。意味の言い換えに頼る分、二候補の成立度に差がある。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%BD%AE%E9%A8%92-516854"
+          ]
+        },
+        {
+          "id": "COR3-040",
+          "questionId": "040",
+          "choice": "ざんじ",
+          "reason": "「ざんじ」は坪井正五郎『コロボックル風俗考』の石器成形に1件、牧野富太郎『植物知識』のヤマユリ輸出とミカンの内壁の毛に計2件。いずれも「次第に」の意味で全文字に付くルビ。大辞泉・日国・字通では「ぜんじ」、別語「暫時」は「ざんじ」。異なる著者の実例があるため候補の交換を要する。「ぜんし」は見当たらない。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019",
+            "https://www.aozora.gr.jp/cards/001242/card46443.html",
+            "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001242/files/46443_ruby_33559/46443_ruby_33559.txt",
+            "https://www.aozora.gr.jp/cards/001266/card46821.html",
+            "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46821_ruby_29302/46821_ruby_29302.txt",
+            "https://kotobank.jp/word/暫時-513530"
+          ]
+        },
+        {
+          "id": "COR3-048",
+          "questionId": "048",
+          "choice": "こんりつ",
+          "reason": "「こんりつ」は三遊亭圓朝『怪談牡丹灯籠』で濡れ仏を建てる場面、小川未明『稚子ヶ淵』で村人が小祠を建てる場面に各1件。いずれも正答と同義で全文字に付くルビ。辞書の異読「けんりつ」とは別に、異なる作品の実例があるため候補の交換を要する。「けんりゅう」は見当たらない。",
+          "status": "open",
+          "sourceRole": "kanji_correctness_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278",
+            "https://www.aozora.gr.jp/cards/000989/card2577.html",
+            "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000989/files/2577_ruby_37419/2577_ruby_37419.txt",
+            "https://www.aozora.gr.jp/cards/001475/card53154.html",
+            "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001475/files/53154_ruby_59512/53154_ruby_59512.txt"
           ]
         }
       ],
       "revisionAssignment": {
         "role": "kanji_creator",
-        "path": "/root/creator_lv2_written_001_r3",
+        "path": "/root/creator_lv2_written_001_r4",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv2-written-001-050/creator-result-3.json",
-        "notes": "氏子の誤答1件を差し替え、山椒・強面を同Lv同方向の固定素材から補充。"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -2177,6 +2221,20 @@
           "measuredModel": null,
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv2-written-001-050/creator-result-2.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_written_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-written-001-050/creator-result-3.json",
+          "notes": "氏子の誤答1件を差し替え、山椒・強面を同Lv同方向の固定素材から補充。"
         }
       ],
       "auditAssignmentHistory": [
@@ -3382,7 +3440,7 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv4_written_001_r2",
+          "path": "/root/correct_lv4_written_001_r2_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -3407,7 +3465,7 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv4_written_001_r2",
+          "path": "/root/quality_lv4_written_001_r2_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
@@ -3475,6 +3533,32 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv4_written_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "Cloudの利用上限により全50問の完成報告未受領。"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv4_written_001_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 2,
+          "status": "interrupted",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "Cloudの利用上限により全50問の完成報告未受領。"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-1.json",
@@ -4351,7 +4435,7 @@
       "assignments": [
         {
           "role": "kanji_creator",
-          "path": "/root/creator_lv2_reading_051",
+          "path": "/root/creator_lv2_reading_051_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "status": "started",
@@ -4359,6 +4443,20 @@
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
+        }
+      ],
+      "assignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_051",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "interrupted",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "interruptionReason": "Cloudの利用上限。作成の完成案は未受領。"
         }
       ]
     }

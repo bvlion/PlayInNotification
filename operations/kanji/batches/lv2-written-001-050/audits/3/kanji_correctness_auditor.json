@@ -1,0 +1,690 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 3,
+  "snapshotSha256": "8af2e51dd50c236d1db88af8ae5fd137ec6447af93d1f9c6b30c3755306907cc",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "reportSha256": "a82d4c432a761274a94d3fe8d361c2c428826e739b1c49620165dff2fd39c461",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "全50正答を辞書照合、JMdictで同表記の別読み一括確認、青空文庫17,436テキストで全語・分割ルビを照合。二つ以上の独立文献で衝突を確認した040・048を要修正、単独文献の011・028を本人判断。",
+  "findings": [
+    {
+      "id": "COR3-040",
+      "questionId": "040",
+      "choice": "ざんじ",
+      "reason": "「ざんじ」は坪井正五郎『コロボックル風俗考』の石器成形に1件、牧野富太郎『植物知識』のヤマユリ輸出とミカンの内壁の毛に計2件。いずれも「次第に」の意味で全文字に付くルビ。大辞泉・日国・字通では「ぜんじ」、別語「暫時」は「ざんじ」。異なる著者の実例があるため候補の交換を要する。「ぜんし」は見当たらない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019",
+        "https://www.aozora.gr.jp/cards/001242/card46443.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001242/files/46443_ruby_33559/46443_ruby_33559.txt",
+        "https://www.aozora.gr.jp/cards/001266/card46821.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46821_ruby_29302/46821_ruby_29302.txt",
+        "https://kotobank.jp/word/暫時-513530"
+      ]
+    },
+    {
+      "id": "COR3-048",
+      "questionId": "048",
+      "choice": "こんりつ",
+      "reason": "「こんりつ」は三遊亭圓朝『怪談牡丹灯籠』で濡れ仏を建てる場面、小川未明『稚子ヶ淵』で村人が小祠を建てる場面に各1件。いずれも正答と同義で全文字に付くルビ。辞書の異読「けんりつ」とは別に、異なる作品の実例があるため候補の交換を要する。「けんりゅう」は見当たらない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278",
+        "https://www.aozora.gr.jp/cards/000989/card2577.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000989/files/2577_ruby_37419/2577_ruby_37419.txt",
+        "https://www.aozora.gr.jp/cards/001475/card53154.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001475/files/53154_ruby_59512/53154_ruby_59512.txt"
+      ]
+    }
+  ],
+  "boundaryNotes": [
+    {
+      "questionId": "011",
+      "judgment": "本人判断",
+      "reason": "佐藤垢石『想い出』で鮎を引き抜く場面に「牛蒡《ごほう》抜き」が1件。蒡のホウは字音で、ルビは「牛蒡」の二字に付く。辞書の「牛蒡抜き」は「ごぼうぬき」で、単独語「牛蒡」の「ごほう」は辞書・他作品で未確認。底本のルビか誤植か判断できない。「ぎゅうぼう」は見当たらない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%89%9B%E8%92%A1-504180",
+        "https://www.aozora.gr.jp/cards/001248/card46771.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46771_ruby_26747/46771_ruby_26747.txt",
+        "https://kotobank.jp/word/牛蒡抜き-504200"
+      ]
+    },
+    {
+      "questionId": "028",
+      "judgment": "本人判断",
+      "reason": "石川啄木『葬列』で稲荷社の白狐へ油揚などを供える場面に「供物《くぶつ》」が1件。二字の音読みが一致し同じ意味で使われるが、辞書見出し・他作品ではこの読みを確認できず、定着した異読か判断できない。「きょうもつ」は見当たらない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101",
+        "https://www.aozora.gr.jp/cards/000153/card45465.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/45465_ruby_32323/45465_ruby_32323.txt"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "菖蒲",
+      "answerEvidence": "しょうぶ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "しょうほ|しょうふ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書には「あやめ・そうぶ」もある。蒲のホ・フは字音として確認できるが、提示語で「しょうほ・しょうふ」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8F%96%E8%92%B2-79791"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "湖畔",
+      "answerEvidence": "こはん（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "こへん|こばん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の語義は湖のほとり。「湖辺（こへん）」は別表記・別語として確認でき、湖畔の異読は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B9%96%E7%95%94-503788"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "若人",
+      "answerEvidence": "わこうど（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "じゃくじん|わかじん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「わかうど・わかびと」も見出しにあり、人名資料には「わかと」もある。候補の「じゃくじん・わかじん」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8B%A5%E4%BA%BA-664505"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "忖度",
+      "answerEvidence": "そんたく（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "そんど|すんたく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "度のドは字音。辞書は忖と度の双方を「はかる」意と説明し、熟語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BF%96%E5%BA%A6-555929"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "膠着",
+      "answerEvidence": "こうちゃく（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "こうじゃく|ぼうちゃく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "着のジャクは字音。提示語の見出し・本文ルビは「こうちゃく」およびその旧仮名が中心で、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%86%A0%E7%9D%80-496548"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "太刀魚",
+      "answerEvidence": "たちうお（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "たちぎょ|たちざかな",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「たちのうお・たちいお」も辞書見出しにある。魚のギョ・ザカナは各字の読みで、両候補は提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%A4%AA%E5%88%80%E9%AD%9A-560892"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "山茶花",
+      "answerEvidence": "さざんか（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "さんちゃげ|やまちゃばな",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「さんざか・さんさか」を辞書で確認。JMdictには俗形「さんちゃか」もあるが、花がゲの「さんちゃげ」と「やまちゃばな」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B1%B1%E8%8C%B6%E8%8A%B1-510279"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "沈丁花",
+      "answerEvidence": "じんちょうげ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "じんていげ|じんちょうか",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「ちんちょうげ」も見出しにあり、本文には旧仮名系の「ぢんてうげ」が1件ある。候補の「じんていげ・じんちょうか」と一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B2%88%E4%B8%81%E8%8A%B1-538435"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "金木犀",
+      "answerEvidence": "きんもくせい（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きんもくさい|きんぼくせい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "木のボク・犀のサイは字音。提示語については辞書・本文とも「きんもくせい」を確認し、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%87%91%E6%9C%A8%E7%8A%80-481842"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "雑炊",
+      "answerEvidence": "ぞうすい（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ざつすい|ざっすい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "雑のザツは字音。辞書の「ざふすい」は「ぞうすい」の旧仮名で、現候補の「ざつすい・ざっすい」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9B%91%E7%82%8A-89482"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "牛蒡",
+      "answerEvidence": "ごぼう（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ぎゅうぼう|ごほう",
+      "wrongChoicePairs": 1,
+      "judgment": "本人判断",
+      "rationale": "佐藤垢石『想い出』で鮎を引き抜く場面に「牛蒡《ごほう》抜き」が1件。蒡のホウは字音で、ルビは「牛蒡」の二字に付く。辞書の「牛蒡抜き」は「ごぼうぬき」で、単独語「牛蒡」の「ごほう」は辞書・他作品で未確認。底本のルビか誤植か判断できない。「ぎゅうぼう」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%89%9B%E8%92%A1-504180",
+        "https://www.aozora.gr.jp/cards/001248/card46771.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46771_ruby_26747/46771_ruby_26747.txt",
+        "https://kotobank.jp/word/牛蒡抜き-504200"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "廉価",
+      "answerEvidence": "れんか（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "けんか|れんね",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "廉の字音はレン。価には「カ・ケ・あたい」があるが、提示語の読みとして両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BB%89%E4%BE%A1-662014"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "炬燵",
+      "answerEvidence": "こたつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きょたつ|こたち",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "炬のキョは字音。本文には「こた・ごたつ」などもあるが、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%82%AC%E7%87%B5-502145"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "手際",
+      "answerEvidence": "てぎわ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "てさい|てきわ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "際にサイ・キワ、複合語用のギワがある。辞書・本文とも「てぎわ」（旧仮名「てぎは」）を確認し、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%89%8B%E9%9A%9B-575507"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "煎餅",
+      "answerEvidence": "せんべい（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "せんもち|せんへい|せんぺい",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "「せんぺい」の読みで引ける『普及版 字通』の項目は別語。『日本大百科全書』の「いりもち」は『和名抄』の読みを伝える語釈。本文ルビにも現3候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%85%8E%E9%A4%85-551216",
+        "https://kotobank.jp/word/せんぺい"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "御萩",
+      "answerEvidence": "おはぎ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ごはぎ|おしゅう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "御のゴと萩のシュウは字音。辞書・本文の「御萩」は「おはぎ」で、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BE%A1%E8%90%A9-453882"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "若布",
+      "answerEvidence": "わかめ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "わかぬの|わかぶ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "『動植物名よみかた辞典』に「ニキメ」があり、一般辞書の語釈には「にぎめ」もある。両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8B%A5%E5%B8%83-664679"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "氏子",
+      "answerEvidence": "うじこ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "しし|うじし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「しし」の辞書項目には副詞や呼びかけの同音語がある。辞書見出しと本文ルビ（旧仮名「うぢこ」を含む）で現2候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%8F%E5%AD%90-34483"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "宮司",
+      "answerEvidence": "ぐうじ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きゅうし|ぐうし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「みやづかさ・みやつかさ」という異読がある。辞書本文の「ぐうし」は別語「中宮職（ちゅうぐうしき）」の一部。人名資料の「きゅうじ」も候補とは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AE%AE%E5%8F%B8-54875"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "行脚",
+      "answerEvidence": "あんぎゃ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ぎょうきゃく|こうきゃく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "JMdictには「ゆきあし・いきあし」の別語義もある。行・脚の字音の組み合わせである両候補は提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A1%8C%E8%84%9A-29064"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "托鉢",
+      "answerEvidence": "たくはつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "たくはち|たくばち",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "鉢のハチ・ハツは字音。辞書・本文で「たくはつ」を確認し、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%89%98%E9%89%A2-92958"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "数珠",
+      "answerEvidence": "じゅず（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "すうじゅ|かずだま",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の「ずず・ずじゅ」は別読み。数・珠の読みを継いだ両候補は提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%B0%E7%8F%A0-77740"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "茗荷",
+      "answerEvidence": "みょうが（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "めいが|みょうか",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出しには「めが」もある。「めいが」で検索すると「螟蛾」などの別語があり、提示語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8C%97%E8%8D%B7-640163"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "琥珀",
+      "answerEvidence": "こはく（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "こひゃく|こびゃく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版 日本国語大辞典には「くはく」もある。珀の字音はハクで、両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%90%A5%E7%8F%80-65771"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "袈裟",
+      "answerEvidence": "けさ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "かさ|けしゃ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "袈のカと裟のシャは字音。百科事典本文の「かさーや」はサンスクリット語の音写であり、提示語の「かさ・けしゃ」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A2%88%E8%A3%9F-59349"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "金槌",
+      "answerEvidence": "かなづち（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きんつい|きんづち",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "槌のツイ・ツチは字音・字訓。辞書・本文の確認範囲で提示語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%87%91%E6%A7%8C-465118"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "脚立",
+      "answerEvidence": "きゃたつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きゃくりつ|あしだち|きゃくたつ",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "脚にキャク・アシ、立にリツ・タツの字音・字訓がある。辞書・本文の「きゃたつ／きやたつ」はキャクと区別でき、現3候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%84%9A%E7%AB%8B-51765"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "供物",
+      "answerEvidence": "くもつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きょうもつ|くぶつ",
+      "wrongChoicePairs": 1,
+      "judgment": "本人判断",
+      "rationale": "石川啄木『葬列』で稲荷社の白狐へ油揚などを供える場面に「供物《くぶつ》」が1件。二字の音読みが一致し同じ意味で使われるが、辞書見出し・他作品ではこの読みを確認できず、定着した異読か判断できない。「きょうもつ」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101",
+        "https://www.aozora.gr.jp/cards/000153/card45465.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/45465_ruby_32323/45465_ruby_32323.txt"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "雑巾",
+      "answerEvidence": "ぞうきん（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ざつきん|ざっきん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "雑のザツは字音。「ざっきん」周辺の辞書項目は彫刻家ザッキンなどの別語。本文の「ざふきん・ざうきん」は現2候補と一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9B%91%E5%B7%BE-552074"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "急須",
+      "answerEvidence": "きゅうす（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きゅうこう|きゅうじゅん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "須のス・シュは字音。本文には「きびしょ」のルビもあるが、現候補の「きゅうこう・きゅうじゅん」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%80%A5%E9%A0%88-52096"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "庫裏",
+      "answerEvidence": "くり（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "こり|くらうら",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "庫のコ・クラと裏のリ・ウラは字音・字訓。辞書・本文で両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BA%AB%E8%A3%8F-56699"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "白夜",
+      "answerEvidence": "びゃくや（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "はくよ|びゃくよ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・日国に自然現象の「はくや」「びゃくや」の両見出しがある。白のハク・ビャクと夜の訓ヨをつないだ現2候補は辞書・本文とも見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%99%BD%E5%A4%9C-20384"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "納戸",
+      "answerEvidence": "なんど（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "のうど|なと",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "『普及版 字通』の「のうこ」は納税の家をいう別義で、人名資料「のうと・のと」も現候補と異なる。「のうど・なと」は提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8-590642"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "唐紙",
+      "answerEvidence": "からかみ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "とうかみ|からし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「とうし（旧仮名たうし）」は辞書の別見出しで本文にもある。「からし」の辞書項目は「芥子」などの別語。両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%94%90%E7%B4%99-47048"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "友禅",
+      "answerEvidence": "ゆうぜん（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ゆうたん|ともぜん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "友のトモは字訓。「ゆうたん」の検索で出る見出しは別語で、提示語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8B%E7%A6%85-144782"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "八朔",
+      "answerEvidence": "はっさく（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "はちさく|やさく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "本文の「はつさく」は大書のツで、JMnedictには姓の「はつさく」もある。ハチを保つ「はちさく」と「やさく」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%85%AB%E6%9C%94-115038"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "洒脱",
+      "answerEvidence": "しゃだつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "しゅだつ|せいだつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "洒のシャ・セイは字音。辞書・本文は「しゃだつ／しやだつ」で、現2候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B4%92%E8%84%B1-525347"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "師走",
+      "answerEvidence": "しわす（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "しばしり|しそう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「しはす」は旧仮名形の見出しにもある。「しそう」で引ける日国の「走」は別語で、提示語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B8%AB%E8%B5%B0-522848"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "潮騒",
+      "answerEvidence": "しおさい（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ちょうそう|しおさわぎ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "JMdictと本文ルビで「しおざい」も確認。「潮が騒ぐ」の語義から作れる現2候補は、提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BD%AE%E9%A8%92-516854"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "漸次",
+      "answerEvidence": "ぜんじ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ざんじ|ぜんし",
+      "wrongChoicePairs": 1,
+      "judgment": "要修正",
+      "rationale": "「ざんじ」は坪井正五郎『コロボックル風俗考』の石器成形に1件、牧野富太郎『植物知識』のヤマユリ輸出とミカンの内壁の毛に計2件。いずれも「次第に」の意味で全文字に付くルビ。大辞泉・日国・字通では「ぜんじ」、別語「暫時」は「ざんじ」。異なる著者の実例があるため候補の交換を要する。「ぜんし」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019",
+        "https://www.aozora.gr.jp/cards/001242/card46443.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001242/files/46443_ruby_33559/46443_ruby_33559.txt",
+        "https://www.aozora.gr.jp/cards/001266/card46821.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46821_ruby_29302/46821_ruby_29302.txt",
+        "https://kotobank.jp/word/暫時-513530"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "形相",
+      "answerEvidence": "ぎょうそう（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "かたちそう|ぎょうしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の「けいそう」は外見や哲学用語。仏像の外見は百科事典でも「ぎょうそう」。本文の「かたち」は現候補「かたちそう」と異なり、「ぎょうしょう」も見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BD%A2%E7%9B%B8-52853"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "気障",
+      "answerEvidence": "きざ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きしょう|けしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国では「きざわり」も見出し。「きしょう・けしょう」は気と障の字音を合わせた読みとして説明できるが、提示語の用例は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%97%E9%9A%9C-473328"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "更迭",
+      "answerEvidence": "こうてつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "こうちつ|こうしつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "迭の字音はテツ。「こうちつ・こうしつ」で引ける字通の見出しは別語で、両候補は提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9B%B4%E8%BF%AD-496727"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "干潟",
+      "answerEvidence": "ひがた（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ほしがた|かんがた",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "地名「ひかた」は辞書・本文にある。干の「ほす・カン」は字訓・字音だが、提示語の両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B9%B2%E6%BD%9F-119188"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "山椒",
+      "answerEvidence": "さんしょう（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "やましょう|さんしゅく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「さんしょ・はじかみ」も辞書と本文で確認。両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B1%B1%E6%A4%92-513744"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "強面",
+      "answerEvidence": "こわもて（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "きょうめん|つよづら",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「こわおもて」は辞書見出しにもある。本文の「つれなく」などは文脈のルビであり、現2候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BC%B7%E9%9D%A2-505706"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "凡例",
+      "answerEvidence": "はんれい（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "ぼんれい|はんれつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "凡のボン・ハンは字音。「はんれつ」で引ける字通は別語。辞書・本文では両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%87%A1%E4%BE%8B-118735"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "建立",
+      "answerEvidence": "こんりゅう（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "けんりゅう|こんりつ",
+      "wrongChoicePairs": 1,
+      "judgment": "要修正",
+      "rationale": "「こんりつ」は三遊亭圓朝『怪談牡丹灯籠』で濡れ仏を建てる場面、小川未明『稚子ヶ淵』で村人が小祠を建てる場面に各1件。いずれも正答と同義で全文字に付くルビ。辞書の異読「けんりつ」とは別に、異なる作品の実例があるため候補の交換を要する。「けんりゅう」は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278",
+        "https://www.aozora.gr.jp/cards/000989/card2577.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000989/files/2577_ruby_37419/2577_ruby_37419.txt",
+        "https://www.aozora.gr.jp/cards/001475/card53154.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001475/files/53154_ruby_59512/53154_ruby_59512.txt"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "遵守",
+      "answerEvidence": "じゅんしゅ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "そんしゅ|じゅんす",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "守にシュ・スの字音があるが、熟語見出し・本文で両候補は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%81%B5%E5%AE%88-529908"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "稚拙",
+      "answerEvidence": "ちせつ（デジタル大辞泉・JMdict）",
+      "wrongAnswerEvidence": "すいせつ|ちしゅつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "拙の字音はセツ。旁の出や稚の旁と似た字形から導く両候補は、提示語の読みとして見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A8%9A%E6%8B%99-565915"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-13T06:36:14.652123+00:00"
+}
