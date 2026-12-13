@@ -3469,7 +3469,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3484,7 +3484,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "8問を版4へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3511,54 +3511,50 @@
           "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ],
-      "revision": 3,
-      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/3",
-      "snapshotSha256": "bba2368ec1a6d3c4f854b21f14b9b6939535202b062a5e577b1eb0503595620e",
+      "revision": 4,
+      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/4",
+      "snapshotSha256": "1fd0d377cb76222ea72cba816f9e46a5238457b7486299eef04b2f30a900e5c7",
       "userApproval": {
         "status": "pending",
-        "revision": 3,
+        "revision": 4,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/correct_lv4_written_001_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_correctness_auditor.json",
-          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/format_lv4_written_001_r3",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/quality_lv4_written_001_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
       "referenceMaterialVerification": {
@@ -3683,6 +3679,46 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/correct_lv4_written_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_correctness_auditor.json",
+          "resumeNote": "利用上限後に同じ固定版・同じ担当の独立監査を再開。"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/format_lv4_written_001_r3",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/quality_lv4_written_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-3.json",
@@ -3692,7 +3728,7 @@
           "questionId": "002",
           "choice": "つぶやく",
           "reason": "Lv4適合。つぶやくの呟は旁が簡単な玄で、嘯の肅とは大きく違う。ささやくの囁には口偏と旁の密度が近い余地があるが、耳三つと肅の違いが残る。「く」は全択で合う一方、両誤答が発話の種類と口偏を頼りに同じ推測へ寄り、つぶやくの表記からの競合が弱い。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3704,7 +3740,7 @@
           "questionId": "003",
           "choice": "なじる",
           "reason": "Lv4適合。たばかるは謀と謗の言偏と旁の上下構成で競合し得る。なじるは詰の吉と謗の旁が離れ、提示される「謗る」だけでは言偏・「る」・悪口に近い意味を超える手掛かりが乏しい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3716,7 +3752,7 @@
           "questionId": "006",
           "choice": "こする・さする",
           "reason": "Lv4適合。こする・さするはどちらも「擦る」の読みで、手偏・旁の画数・「る」が重なる。同じ別表記一字への取り違えを両択が共有し、「擽」と「擦」が違うと見抜くだけで二択を一度に除外できる。各候補の単独の自然さに比べ、組にした際の競合が弱い。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3728,7 +3764,7 @@
           "questionId": "013",
           "choice": "さぎいろ",
           "reason": "Lv4適合。つるいろは鴇・鶴で右側の鳥が一致して競う。さぎいろは鷺の鳥が下で、上部の路も鴇の左側と似ない。提示に鳥の種を鷺へ絞る手掛かりがなく、二つの鳥名のうちこちらが表記に根ざさない。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3740,7 +3776,7 @@
           "questionId": "017",
           "choice": "つぶやく",
           "reason": "Lv4適合。なげくは「嘆く」と口偏・「く」・苦痛を声にする動作が重なり候補になり得る。つぶやくは呻の申と呟の玄が離れ、口偏と「く」から小声の語を挙げる以上の根拠が乏しい。同じ発声動詞の連想に両択が寄る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3752,7 +3788,7 @@
           "questionId": "018",
           "choice": "つねいわいろ",
           "reason": "Lv4適合。じょうばんいろは地名の読み、ときわしょくは色名末尾を音にする読みで競う。つねいわいろは「常」「磐」の一字ずつの訓をつなぎ、色の語幹となる「つねいわ」のまとまりや具体的な類例がない。これを含む二組に弱さが残る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3764,7 +3800,7 @@
           "questionId": "025",
           "choice": "さびせんそう",
           "reason": "Lv4適合。さびあさねぎは普通の訓、さびあさつきは浅葱を既知の植物名として捉える誤読。さびせんそうだけは浅海と葱嶺から独立に音を採っており、「浅葱」を色名または植物名として読む二経路に匹敵する具体的な切り分けがない。この候補を含む二組に弱さが残る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3776,7 +3812,7 @@
           "questionId": "045",
           "choice": "頑迷・がんもう",
           "reason": "Lv4適合に難あり。「頑固」の頑と「迷路」の迷を通常音で続ければ解ける。がんまいは米と未の取り違えを説明できるが、がんもうは迷と蒙に似た形や同じ旁がなく、「頑蒙」という難しい別語の意味に頼る。三択にした場合も誤答の方が難しくなりやすい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3791,11 +3827,12 @@
         "requestedEffort": "high",
         "taskRevision": 4,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
         "measuredEffort": null,
-        "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。"
+        "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
+        "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-4.json"
       },
       "revisionAssignmentHistory": [
         {
