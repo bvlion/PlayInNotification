@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
+  "nextAction": "lv2-written-051-100の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -4699,21 +4699,69 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv2_reading_051_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "completed",
           "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "note": "作成担当の既存スレッドに、別範囲の作成を追加。新規担当の登録が実行基盤で失敗したため。"
+          "note": "作成担当の既存スレッドに、別範囲の作成を追加。新規担当の登録が実行基盤で失敗したため。",
+          "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-1.json"
         }
-      ]
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv2-written-051-100/revisions/1",
+      "snapshotSha256": "2eb8c91195da85f93659f5687571191b4637d1b76fa7caa5e4fbf0cc8ff42447",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ],
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
     },
     {
       "batchId": "lv3-written-051-100",
