@@ -4743,7 +4743,8 @@
           "status": "started",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "resumeNote": "指定管理役から利用上限で中断した独立正誤担当を再開。"
         },
         {
           "role": "kanji_format_auditor",
@@ -4798,7 +4799,15 @@
           "measuredEffort": null,
           "note": "指定モデル・推論の作成担当へ新しい範囲の作成を割り当てた。"
         }
-      ]
+      ],
+      "creationCheckpoint": {
+        "path": "operations/kanji/batches/lv3-written-051-100/creator-draft.tsv",
+        "sha256": "4166ae3b96bfddb40813cc2e72a01e1ddad36314085a59300f7f5adc47bd1c73",
+        "questionCount": 50,
+        "status": "draft_unverified",
+        "assignment": "/root/creator_lv3_written_001_resume",
+        "nextAction": "利用上限解除後に既存担当で、未完の作成と全50問の最終照合を再開。"
+      }
     },
     {
       "batchId": "lv3-reading-051-100",
@@ -4825,7 +4834,15 @@
           "measuredEffort": null,
           "note": "指定モデル・推論で稼働できる既存の作成担当に別範囲の作成を割り当てた。"
         }
-      ]
+      ],
+      "creationCheckpoint": {
+        "path": "operations/kanji/batches/lv3-reading-051-100/creator-draft.tsv",
+        "sha256": "c76745b83b7c57b32c854efa3fdf4185e4795274a209b2eb188b9abb8f2d2302",
+        "questionCount": 40,
+        "status": "draft_unverified",
+        "assignment": "/root/creator_lv3_reading_001_r3_resume",
+        "nextAction": "利用上限解除後に既存担当で、未完の作成と全50問の最終照合を再開。"
+      }
     }
   ]
 }
