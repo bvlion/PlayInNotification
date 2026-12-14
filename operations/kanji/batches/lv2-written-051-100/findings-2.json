@@ -1,0 +1,142 @@
+{
+  "revision": 2,
+  "snapshotSha256": "ca5a1b79629566f6dd317352563457aa6c51c2ea08532df53ee196bdd2f9db88",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ1-055",
+      "questionId": "055",
+      "choice": "踏襲",
+      "reason": "Lv2適合。方針を引き継ぐ語の二字の読みを問える。とうしゅには襲の長音を落とす筋がある。ふみしゅうは「踏み」とシュウの合成として弱く、とうじゅうも襲を濁らせる手掛かりが乏しい。とうじゅう＋ふみしゅうの組では正答が浮きやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/踏襲-580492"
+      ]
+    },
+    {
+      "id": "JQ1-070",
+      "questionId": "070",
+      "choice": "雉鳩",
+      "reason": "Lv2適合。鳥名と鳩の連濁を表記から問える。きじはとは自然な清音の誤読。ちきゅう＋きじきゅうは共に鳩首などのキュウに頼り、鳥の名としていずれも選びにくく、この組で正答が浮きやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雉鳩-473553"
+      ]
+    },
+    {
+      "id": "JQ1-072",
+      "questionId": "072",
+      "choice": "針鼠",
+      "reason": "Lv2適合。動物名を二字の訓から導く出題は成立する。しんそには針路・鼠径部からの音読みの筋がある。はりそは「はり」に動物名で普通使わないソを足した形で、両誤答ともソを使う組では正答が浮きやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/針鼠-605365"
+      ]
+    },
+    {
+      "id": "JQ1-077",
+      "questionId": "077",
+      "choice": "螺子",
+      "reason": "Lv2適合。身近な道具に当てられた二字の読みを問える。らす＋らじは同じラに椅子のスと障子のジを機械的に足した組で、単独の子から各音を選ぶ根拠に乏しく、正答が浮きやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/螺子-594892"
+      ]
+    },
+    {
+      "id": "JQ1-080",
+      "questionId": "080",
+      "choice": "手水",
+      "reason": "Lv2上寄りで適合。神社などでの語と表記を対応させられる。しゅすいは手段・水道の音に引かれる。しゅみず＋てすいは字音と訓を入れ替えただけの組で、語としての手掛かりが薄い。別読「てみず」は選択肢外。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/手水-568633"
+      ]
+    },
+    {
+      "id": "JQ1-086",
+      "questionId": "086",
+      "choice": "剽軽",
+      "reason": "Lv2上寄りで適合。人物描写の語と独特な「軽」の読みの対応は表記→読みで問える。ひょうがる＋ひょうかるはいずれもヒョウに「かる」の清濁を足した形で、実際の形容動詞の読みとして選ぶ根拠が薄い。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/剽軽-613178"
+      ]
+    },
+    {
+      "id": "JQ1-100",
+      "questionId": "100",
+      "choice": "所以",
+      "reason": "Lv2上限も要確認。論説語として語全体の読みを問う方向は成立する。ところゆえ＋しょゆえは正答の意味だけを手掛かりに、以に通常の字訓でない「ゆえ」を共通で足した形で、表記からどちらも選びにくい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/所以-651383"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ2-059",
+      "questionId": "059",
+      "choice": "とどみ",
+      "reason": "淀むの活用と末尾「み」を問う設問はLv2相当。ていみには淀の旁「定」の音がある。とどみも「み」を保つが、根拠が「とどまる」の意味連想に偏り、淀から「とど」を選ぶ字形や字音の手掛かりが乏しい。組として競う根拠が片方に偏る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/淀み-654661"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "066",
+      "reason": "Lv2表記→読みの形式は成立するが、衣類入れの「行李」は中学生が接する機会が少なく、Lv2上限で本人判断を要する。ぎょうりは行列、こうきは李を季に見誤る読みで、組は成立する。根拠文の「禾偏」は季の上部の禾を指す。"
+    },
+    {
+      "questionId": "074",
+      "judgment": "本人判断",
+      "reason": "候補「どんくり」。火野葦平『花と龍』の複合語「団栗眼《どんくりめ》」が1例（同作の《どんぐりめ》は6例）。日国「団栗目」の室町末〜近世初の引用「目がどんくり目での」にも清音が出る。複合語で時代の異なる例があるが、単独の「団栗」の通常読みとしては未確認。JMnedictの人名「だんくり」も候補外。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/団栗-586655",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/001488/card56224.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001488/files/56224_ruby_63512/56224_ruby_63512.txt",
+        "https://kotobank.jp/word/団栗目-344816",
+        "https://kotobank.jp/word/団栗眼-586657",
+        "https://www.aozora.gr.jp/cards/000037/card1418.html"
+      ]
+    },
+    {
+      "questionId": "087",
+      "reason": "Lv2相当の暦語。しそうは師匠・走行の字音から出る。しばしり・しはしりは共に表記に出ない「り」を含む「走り」を補い、同組の差が連濁に集中する。全3組を比較すると、この清濁の組に比べ、しそうとの2組には読み方の実質的な差がある。"
+    },
+    {
+      "questionId": "089",
+      "reason": "「朔」の表記と暦語の知識を問うLv2上寄り。さくび・さくひは誕生日と単独の日にそれぞれ手掛かりがあるが、両方がサク＋同じ和語「ひ」の清濁差で、唯一の誤答組が一つの読み方に集中する。一般語の別読「さくじつ」は候補に含まれない。"
+    },
+    {
+      "questionId": "092",
+      "reason": "表記→読みは成立する。「滝」の文章語としても瀑布と瀑に触れる機会が少なく、Lv2上限で本人判断を要する。ぼうふは「暴」、ばくぶは布の濁音化、ばくほは布袋のホに根拠があり3組とも成立するが、ばくぶ＋ばくほでは布のフを外す同方向に寄る。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json"
+  }
+}

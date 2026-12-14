@@ -3224,24 +3224,24 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/manager_check/correct_lv3_reading_001_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv3_reading_001_r5",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4739,7 +4739,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -4797,97 +4797,26 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "形式・正誤再監査を保存。日本語品質再監査を受領した後に所見を統合する。",
-      "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-1.json",
+      "nextAction": "1問を版3へ修正し、50問全体を独立3担当で再監査する。",
+      "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-2.json",
       "unresolvedFindings": [
         {
-          "id": "JQ1-055",
-          "questionId": "055",
-          "choice": "踏襲",
-          "reason": "Lv2適合。方針を引き継ぐ語の二字の読みを問える。とうしゅには襲の長音を落とす筋がある。ふみしゅうは「踏み」とシュウの合成として弱く、とうじゅうも襲を濁らせる手掛かりが乏しい。とうじゅう＋ふみしゅうの組では正答が浮きやすい。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ2-059",
+          "questionId": "059",
+          "choice": "とどみ",
+          "reason": "淀むの活用と末尾「み」を問う設問はLv2相当。ていみには淀の旁「定」の音がある。とどみも「み」を保つが、根拠が「とどまる」の意味連想に偏り、淀から「とど」を選ぶ字形や字音の手掛かりが乏しい。組として競う根拠が片方に偏る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/踏襲-580492"
-          ]
-        },
-        {
-          "id": "JQ1-070",
-          "questionId": "070",
-          "choice": "雉鳩",
-          "reason": "Lv2適合。鳥名と鳩の連濁を表記から問える。きじはとは自然な清音の誤読。ちきゅう＋きじきゅうは共に鳩首などのキュウに頼り、鳥の名としていずれも選びにくく、この組で正答が浮きやすい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/雉鳩-473553"
-          ]
-        },
-        {
-          "id": "JQ1-072",
-          "questionId": "072",
-          "choice": "針鼠",
-          "reason": "Lv2適合。動物名を二字の訓から導く出題は成立する。しんそには針路・鼠径部からの音読みの筋がある。はりそは「はり」に動物名で普通使わないソを足した形で、両誤答ともソを使う組では正答が浮きやすい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/針鼠-605365"
-          ]
-        },
-        {
-          "id": "JQ1-077",
-          "questionId": "077",
-          "choice": "螺子",
-          "reason": "Lv2適合。身近な道具に当てられた二字の読みを問える。らす＋らじは同じラに椅子のスと障子のジを機械的に足した組で、単独の子から各音を選ぶ根拠に乏しく、正答が浮きやすい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/螺子-594892"
-          ]
-        },
-        {
-          "id": "JQ1-080",
-          "questionId": "080",
-          "choice": "手水",
-          "reason": "Lv2上寄りで適合。神社などでの語と表記を対応させられる。しゅすいは手段・水道の音に引かれる。しゅみず＋てすいは字音と訓を入れ替えただけの組で、語としての手掛かりが薄い。別読「てみず」は選択肢外。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/手水-568633"
-          ]
-        },
-        {
-          "id": "JQ1-086",
-          "questionId": "086",
-          "choice": "剽軽",
-          "reason": "Lv2上寄りで適合。人物描写の語と独特な「軽」の読みの対応は表記→読みで問える。ひょうがる＋ひょうかるはいずれもヒョウに「かる」の清濁を足した形で、実際の形容動詞の読みとして選ぶ根拠が薄い。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/剽軽-613178"
-          ]
-        },
-        {
-          "id": "JQ1-100",
-          "questionId": "100",
-          "choice": "所以",
-          "reason": "Lv2上限も要確認。論説語として語全体の読みを問う方向は成立する。ところゆえ＋しょゆえは正答の意味だけを手掛かりに、以に通常の字訓でない「ゆえ」を共通で足した形で、表記からどちらも選びにくい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/所以-651383"
+            "https://kotobank.jp/word/淀み-654661"
           ]
         }
       ],
@@ -4896,13 +4825,12 @@
         "path": "/root/creator_lv2_reading_051_r2",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 2,
+        "taskRevision": 3,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-2.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -4944,6 +4872,21 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_japanese_quality_auditor.json"
+        }
+      ],
+      "revisionAssignmentHistory": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_051_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 2,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-2.json"
         }
       ]
     },
