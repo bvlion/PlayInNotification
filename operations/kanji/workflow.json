@@ -3493,7 +3493,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "版4の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "版4の形式・正誤を保存。日本語品質を受領後に独立3監査の所見を統合する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3536,10 +3536,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -4544,12 +4545,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/manager_check/correct_lv2_reading_051_r2",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4749,12 +4750,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv2_written_051_r2",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null

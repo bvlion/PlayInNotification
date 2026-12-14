@@ -1,0 +1,644 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 4,
+  "snapshotSha256": "1fd0d377cb76222ea72cba816f9e46a5238457b7486299eef04b2f30a900e5c7",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 103,
+    "wrongChoicePairs": 56
+  },
+  "reportSha256": "0afcb5fa68ebb127db16020d9a57465f822f942e1253b947fe5e887eaf5e909f",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "全50問・103誤答・56組を辞書見出し・本文と青空文庫17,436本文で照合。要修正なしで、020の候補の姓登録を本人判断に記録。",
+  "findings": [],
+  "boundaryNotes": [
+    {
+      "questionId": "020",
+      "judgment": "本人判断",
+      "reason": "「たまひびき」はJMnedict #5225372の姓に完全一致する。大辞泉・精選版日国・JMdictの一般語は「たまゆら」。大辞泉本文の万葉集の別訓は「たまかぎる」。姓の読みも文脈のない出題で許容するかは本人判断。残る二候補に衝突なし。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921",
+        "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmnedict-all-3.6.2%2B20261208010459.json.tgz"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "蹂躙",
+      "answerEvidence": "じゅうりん。デジタル大辞泉の見出し「じゅう‐りん〔ジウ‐〕【×蹂×躙／×蹂×躪】」。JMdict #1573300。青空文庫の全語・分割ルビで148カード",
+      "wrongAnswerEvidence": "にゅうりん|じゅうらん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B9%82%E8%BA%99-527867"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "直垂",
+      "answerEvidence": "ひたたれ。デジタル大辞泉の見出し「ひた‐たれ【▽直垂】」。JMdict #1431080。青空文庫の全語・分割ルビで58カード",
+      "wrongAnswerEvidence": "じかだれ|ちょくすい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "稚子法師に「直垂《したたれ》」1作品がある。候補の読みとは一致しない。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%9B%B4%E5%9E%82-119992",
+        "https://www.aozora.gr.jp/cards/000255/card43588.html"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "鴟尾",
+      "answerEvidence": "しび。デジタル大辞泉の見出し「し‐び【×鴟尾／×鵄尾／×蚩尾】」。JMdict #1594490。青空文庫の全語・分割ルビで3カード",
+      "wrongAnswerEvidence": "しお|ていび",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日本国語大辞典には「とびのお」「とみのお」の見出しもある。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B4%9F%E5%B0%BE-74798"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "気圧される",
+      "answerEvidence": "けおされる。デジタル大辞泉の見出し「け‐おさ・れる【気▽圧される】」。JMdict #1873430。青空文庫の全語・分割ルビで8カード",
+      "wrongAnswerEvidence": "きおされる|きあつされる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%97%E5%9C%A7%E3%81%95%E3%82%8C%E3%82%8B-489573"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "噤む",
+      "answerEvidence": "つぐむ。デジタル大辞泉の見出し「つぐ・む【×噤む／×鉗む】」。JMdict #1573760。青空文庫の全語・分割ルビで20カード",
+      "wrongAnswerEvidence": "かむ|つつしむ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "擽る",
+      "answerEvidence": "くすぐる。デジタル大辞泉の見出し「くすぐ・る【×擽る】」。JMdict #1003740。青空文庫の全語・分割ルビで28カード",
+      "wrongAnswerEvidence": "こする|さぐる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "同ページ上部は「こそぐる」を表示する。大辞泉・精選版日国は「くすぐる」も別見出しで収載。青空文庫でも「こそぐる」を4カードで確認。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "収斂",
+      "answerEvidence": "しゅうれん。デジタル大辞泉の見出し「しゅう‐れん〔シウ‐〕【収×斂】」。JMdict #1331000。青空文庫の全語・分割ルビで12カード",
+      "wrongAnswerEvidence": "しゅうけん|しゅうげん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8E%E6%96%82-77516"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "霹靂",
+      "answerEvidence": "へきれき。デジタル大辞泉の見出し「へき‐れき【×霹×靂】」。JMdict #1574110。青空文庫の全語・分割ルビで87カード",
+      "wrongAnswerEvidence": "へきえき|へきらい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空文庫に「霹靂《はたたがみ》」などのルビもある。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9C%B9%E9%9D%82-624682"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "忸怩",
+      "answerEvidence": "じくじ。デジタル大辞泉の見出し「じく‐じ〔ヂクヂ〕【×忸×怩】」。JMdict #1566750。青空文庫の全語・分割ルビで26カード",
+      "wrongAnswerEvidence": "ちゅうじ|じくに",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉に歴史的仮名遣い「ぢくぢ」の併記がある。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BF%B8%E6%80%A9-518214"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "脚絆",
+      "answerEvidence": "きゃはん。デジタル大辞泉の見出し「きゃ‐はん【脚×絆／脚半】」。JMdict #1226900。青空文庫の全語・分割ルビで163カード",
+      "wrongAnswerEvidence": "きゃくはん|きゃっぱん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%84%9A%E7%B5%86-51807"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "海棠",
+      "answerEvidence": "かいどう。デジタル大辞泉の見出し「かい‐どう〔‐ダウ〕【海×棠】」。JMdict #1773060。青空文庫の全語・分割ルビで30カード",
+      "wrongAnswerEvidence": "かいとう|かいしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E6%A3%A0-458137"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "納戸色",
+      "answerEvidence": "なんどいろ。デジタル大辞泉の見出し「なんど‐いろ【納戸色】」。JMdict #1792120。青空文庫の全語・分割ルビで10カード",
+      "wrongAnswerEvidence": "のうどいろ|なっとういろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8%E8%89%B2-192899"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "鴇色",
+      "answerEvidence": "ときいろ。デジタル大辞泉の見出し「とき‐いろ【×鴇色】」。JMdict #1944270。青空文庫の全語・分割ルビで11カード",
+      "wrongAnswerEvidence": "つるいろ|ほういろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "鉄紺",
+      "answerEvidence": "てつこん。精選版 日本国語大辞典の見出し「てつ‐こん【鉄紺】」",
+      "wrongAnswerEvidence": "てっこん|てっかん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国と色名がわかる辞典の読みが一致。JMdictに提示表記の登録なし。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%89%84%E7%B4%BA-192878"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "気触れる",
+      "answerEvidence": "かぶれる。デジタル大辞泉の見出し「か‐ぶ・れる【▽気触れる】」。JMdict #1222350",
+      "wrongAnswerEvidence": "きふれる|きぶれる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%97%E8%A7%A6%E3%82%8C%E3%82%8B-465954"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "弟切草",
+      "answerEvidence": "おとぎりそう。デジタル大辞泉の見出し「おとぎり‐そう〔‐サウ〕【▽弟切草】」。JMdict #2601600。青空文庫の全語・分割ルビで3カード",
+      "wrongAnswerEvidence": "おとぎりぐさ|ていせつそう|おとうとぎりそう",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "植物は大辞泉・精選版日国・動植物名よみかた辞典で「おとぎりそう」。同表記のゲーム名も同じ読み。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BC%9F%E5%88%87%E8%8D%89-453287"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "木鼻",
+      "answerEvidence": "きばな。デジタル大辞泉の見出し「き‐ばな【木鼻】」",
+      "wrongAnswerEvidence": "もくび|こばな",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・精選版日国・山川日本史小辞典の建築用語の読みが一致。JMdictに提示表記の登録なし。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%A8%E9%BC%BB-51402"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "常磐色",
+      "answerEvidence": "ときわいろ。精選版 日本国語大辞典の見出し「ときわ‐いろときは‥【常磐色】」",
+      "wrongAnswerEvidence": "じょうばんいろ|ときわしょく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国と色名がわかる辞典の読みが一致。JMdictに提示表記の登録なし。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90%E8%89%B2-192882"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "攫う",
+      "answerEvidence": "さらう。デジタル大辞泉の見出し「さら・う〔さらふ〕【×攫う／×掠う】」。JMdict #1593870。青空文庫の全語・分割ルビで13カード",
+      "wrongAnswerEvidence": "うばう|すくう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国は「掠う」のページにも「さら・う【掠・攫】」を収載。大辞泉で「奪う」は類語。字通の「攫」の字訓は「つかむ・とる」。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%94%AB%E3%81%86-512228",
+        "https://kotobank.jp/word/%E6%8E%A0%E3%81%86-3137754",
+        "https://kotobank.jp/word/%E6%94%AB-2785229"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "玉響",
+      "answerEvidence": "たまゆら。デジタル大辞泉の見出し「たま‐ゆら【玉▽響】」。JMdict #2564590",
+      "wrongAnswerEvidence": "たまひびき|ぎょくきょう|ぎょくおん",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "「たまひびき」はJMnedict #5225372の姓に完全一致する。大辞泉・精選版日国・JMdictの一般語は「たまゆら」。大辞泉本文の万葉集の別訓は「たまかぎる」。姓の読みも文脈のない出題で許容するかは本人判断。残る二候補に衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921",
+        "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmnedict-all-3.6.2%2B20261208010459.json.tgz"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "築地塀",
+      "answerEvidence": "ついじべい。デジタル大辞泉の見出し「ついじ‐べい〔ついぢ‐〕【▽築地塀】」。JMdict #2597090。青空文庫の全語・分割ルビで17カード",
+      "wrongAnswerEvidence": "つきじべい|ついじへい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉と精選版日国の見出しが一致。防府市歴史用語集の項目は本文に読みを記さない。青空文庫に「ついじべい」17カード・「ついぢべい」1カード。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%AF%89%E5%9C%B0%E5%A1%80-570243"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "風鐸",
+      "answerEvidence": "ふうたく。デジタル大辞泉の見出し「ふう‐たく【風×鐸】」。JMdict #2086350。青空文庫の全語・分割ルビで9カード",
+      "wrongAnswerEvidence": "ふうやく|ふうえき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A2%A8%E9%90%B8-615921"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "唐破風",
+      "answerEvidence": "からはふ。デジタル大辞泉の見出し「から‐はふ【唐破風】」。JMdict #1774750",
+      "wrongAnswerEvidence": "とうはふ|からはっぷ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "伊波普猷「浦添考」の沖縄語を含む文脈に「唐破風《からはーふ》」1作品。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%94%90%E7%A0%B4%E9%A2%A8-467593",
+        "https://www.aozora.gr.jp/cards/000232/card60235.html"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "猩々緋",
+      "answerEvidence": "しょうじょうひ。日本大百科全書(ニッポニカ)の見出し「猩々緋しょうじょうひ」。JMdict #1594950。青空文庫の全語・分割ルビで26カード",
+      "wrongAnswerEvidence": "しょうしょうひ|しょうじょうあけ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "ニッポニカは提示と同じ「猩々緋」で収載。精選版日国・色名がわかる辞典は「猩猩緋」。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%8C%A9%E3%80%85%E7%B7%8B-1339460"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "錆浅葱",
+      "answerEvidence": "さびあさぎ。色名がわかる辞典の見出し「さびあさぎ【錆浅葱】」",
+      "wrongAnswerEvidence": "さびあさねぎ|さびあさつき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "色名がわかる辞典で読みを確認。JMdictに提示表記の登録なし。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "木斛",
+      "answerEvidence": "もっこく。デジタル大辞泉の見出し「もっ‐こく〔モク‐〕【木×斛】」。JMdict #2828609。青空文庫の全語・分割ルビで6カード",
+      "wrongAnswerEvidence": "もっかく|もっかい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%A8%E6%96%9B-645856"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "虹梁",
+      "answerEvidence": "こうりょう。デジタル大辞泉の見出し「こう‐りょう〔コウリヤウ｜カウリヤウ〕【▽虹×梁／高×梁】」。JMdict #2630930。青空文庫の全語・分割ルビで2カード",
+      "wrongAnswerEvidence": "にじりょう|こうせん|こうきょう",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "紺青",
+      "answerEvidence": "こんじょう。デジタル大辞泉の見出し「こん‐じょう〔‐ジヤウ〕【紺青】」。JMdict #1290610。青空文庫の全語・分割ルビで53カード",
+      "wrongAnswerEvidence": "こんせい|こんぺき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国の別見出しは「こんぞう」。大辞泉本文の「こんぺき」は類語「紺碧」の読み。中原中也「在りし日の歌」の「紺青《こあを》」1作品も候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776",
+        "https://www.aozora.gr.jp/cards/000026/card219.html"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "螟蛉",
+      "answerEvidence": "めいれい。デジタル大辞泉の見出し「めい‐れい【×螟×蛉】」。JMdict #2230810。青空文庫の全語・分割ルビで2カード",
+      "wrongAnswerEvidence": "みょうれい|めいりょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9E%9F%E8%9B%89-643279"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "慫慂",
+      "answerEvidence": "しょうよう。デジタル大辞泉の見出し「しょう‐よう【×慫×慂】」。JMdict #2396380。青空文庫の全語・分割ルビで43カード",
+      "wrongAnswerEvidence": "じゅうよう|しょうゆう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%85%AB%E6%85%82-533558"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "薫風",
+      "answerEvidence": "くんぷう。デジタル大辞泉の見出し「くん‐ぷう【薫風】」。JMdict #1247370。青空文庫の全語・分割ルビで20カード",
+      "wrongAnswerEvidence": "くんふう|かんぷう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・精選版日国・字通は「くんぷう」。JMnedictの姓「いさかぜ」、名「かおる」「くんぷう」も両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%96%AB%E9%A2%A8-487895"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "鹿茸",
+      "answerEvidence": "ろくじょう。デジタル大辞泉の見出し「ろく‐じょう【▽鹿×茸】」。JMdict #2860945",
+      "wrongAnswerEvidence": "ろくじ|ろくたけ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国・動植物名よみかた辞典にはキノコ名の別読みもある。本文中の「ろくじ」は「ろくじょう」等の一部。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B9%BF%E8%8C%B8-663373"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "顰蹙",
+      "answerEvidence": "ひんしゅく。デジタル大辞泉の見出し「ひん‐しゅく【×顰×蹙】」。JMdict #1574360。青空文庫の全語・分割ルビで50カード",
+      "wrongAnswerEvidence": "ひんせき|ひんしゅつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A1%B0%E8%B9%99-614634"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "屹立",
+      "answerEvidence": "きつりつ。デジタル大辞泉の見出し「きつ‐りつ【×屹立】」。JMdict #2056280。青空文庫の全語・分割ルビで57カード",
+      "wrongAnswerEvidence": "きりつ|こつりつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B1%B9%E7%AB%8B-474860"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "老獪",
+      "answerEvidence": "ろうかい。デジタル大辞泉の見出し「ろう‐かい〔ラウクワイ〕【老×獪】」。JMdict #1840790。青空文庫の全語・分割ルビで65カード",
+      "wrongAnswerEvidence": "ろうがい|ろうそう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%80%81%E7%8D%AA-662497"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "茫洋",
+      "answerEvidence": "ぼうよう。デジタル大辞泉の見出し「ぼう‐よう〔バウヤウ〕【×茫洋／×芒洋】」。JMdict #1571430。青空文庫の全語・分割ルビで17カード",
+      "wrongAnswerEvidence": "もうよう|ぼうしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8C%AB%E6%B4%8B-628642"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "滅法",
+      "answerEvidence": "めっぽう。デジタル大辞泉の見出し「めっ‐ぽう〔‐ポフ〕【滅法】」。JMdict #1533020。青空文庫の全語・分割ルビで32カード",
+      "wrongAnswerEvidence": "めつほう|めつぼう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・精選版日国は副詞・仏語とも「めっぽう」の見出し。青空文庫に「めつぽう」1カードもある。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BB%85%E6%B3%95-644050",
+        "https://www.aozora.gr.jp/cards/001670/card54689.html"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "椋鳥",
+      "answerEvidence": "むくどり。デジタル大辞泉の見出し「むく‐どり【×椋鳥】」。JMdict #1531150。青空文庫の全語・分割ルビで37カード",
+      "wrongAnswerEvidence": "きょうどり|りょうどり",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "字通は「りようちよう」（りょうちょう）、梶井基次郎「のんきな患者」は「椋鳥《むく》」。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A4%8B%E9%B3%A5-641162",
+        "https://www.aozora.gr.jp/cards/000074/card425.html"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "齟齬",
+      "answerEvidence": "そご。デジタル大辞泉の見出し「そ‐ご【×齟×齬／×鉏×鋙】」。JMdict #1575540。青空文庫の全語・分割ルビで91カード",
+      "wrongAnswerEvidence": "さくご|しょご",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "颪",
+      "answerEvidence": "おろし。デジタル大辞泉の見出し「おろし【×颪】」。JMdict #1574380。青空文庫の全語・分割ルビで45カード",
+      "wrongAnswerEvidence": "あらし|したかぜ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉の「颪」は山から吹き下ろす風を表す国字。候補単独の大辞泉・百科事典「あらし」見出しに同字はない。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A2%AA-455559",
+        "https://kotobank.jp/word/%E3%81%82%E3%82%89%E3%81%97-27742"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "鳩羽色",
+      "answerEvidence": "はとばいろ。デジタル大辞泉の見出し「はとば‐いろ【×鳩羽色】」。JMdict #1783830。青空文庫の全語・分割ルビで1カード",
+      "wrongAnswerEvidence": "はとはいろ|はとばねいろ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B3%A9%E7%BE%BD%E8%89%B2-192916"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "藪柑子",
+      "answerEvidence": "やぶこうじ。デジタル大辞泉の見出し「やぶ‐こうじ〔‐カウジ〕【×藪×柑子】」。JMdict #2147850。青空文庫の全語・分割ルビで6カード",
+      "wrongAnswerEvidence": "やぶかんじ|やぶこうし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%97%AA%E6%9F%91%E5%AD%90-648976"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "須弥壇",
+      "answerEvidence": "しゅみだん。デジタル大辞泉の見出し「しゅみ‐だん【▽須▽弥壇】」。JMdict #1882230。青空文庫の全語・分割ルビで20カード",
+      "wrongAnswerEvidence": "しゅみどう|しゅみざ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A0%88%E5%BC%A5%E5%A3%87-78247"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "悍ましい",
+      "answerEvidence": "おぞましい。デジタル大辞泉の見出し「おぞまし・い【×悍ましい】」。JMdict #1001290",
+      "wrongAnswerEvidence": "すさましい|たくましい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "小林多喜二「工場細胞」の「悍《たくま》しい」は1作品で、ルビを除く表記は「悍しい」。提示表記「悍ましい」と候補「たくましい」の一致例は確認できない。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731",
+        "https://www.aozora.gr.jp/cards/000156/card1466.html"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "跋扈",
+      "answerEvidence": "ばっこ。デジタル大辞泉の見出し「ばっ‐こ【×跋×扈】」。JMdict #1573260。青空文庫の全語・分割ルビで89カード",
+      "wrongAnswerEvidence": "はっこ|ばっと",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B7%8B%E6%89%88-602516"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "栴檀",
+      "answerEvidence": "せんだん。デジタル大辞泉の見出し「せん‐だん【×栴×檀／×楝】」。JMdict #2096330。青空文庫の全語・分割ルビで27カード",
+      "wrongAnswerEvidence": "せんたん|せんしょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "精選版日国・動植物名よみかた辞典には「せんだ」もある。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80-550613"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "花頭窓",
+      "answerEvidence": "かとうまど。ブリタニカ国際大百科事典 小項目事典の見出し「花頭窓かとうまど」。JMdict #2843933",
+      "wrongAnswerEvidence": "かとうそう|はながしらまど",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "ブリタニカ見出しで提示と同じ表記を収載。世界大百科事典「社寺建築構造」の本文にも「花頭(灯)窓（かとうまど）」と明記。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8A%B1%E9%A0%AD%E7%AA%93-45582"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "海鼠腸",
+      "answerEvidence": "このわた。精選版 日本国語大辞典の見出し「こ‐の‐わた【海鼠腸】」。JMdict #1950480。青空文庫の全語・分割ルビで8カード",
+      "wrongAnswerEvidence": "なまこちょう|かいそちょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0%E8%85%B8-503650"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "朧月",
+      "answerEvidence": "おぼろづき。デジタル大辞泉の見出し「おぼろ‐づき【×朧月】」。JMdict #1823750。青空文庫の全語・分割ルビで43カード",
+      "wrongAnswerEvidence": "おぼろげつ|ろうづき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・精選版日国の別見出しは「ろうげつ」。青空文庫でも4カード。両候補と異なる。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%A7%E6%9C%88-454363"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "御櫃",
+      "answerEvidence": "おひつ。デジタル大辞泉の見出し「お‐ひつ【▽御×櫃】」。JMdict #2067640。青空文庫の全語・分割ルビで3カード",
+      "wrongAnswerEvidence": "おはこ|おびつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「御櫃《おはち》」は夏目漱石と長谷川時雨の計5作品、異版を含め6カードで確認。候補の「おはこ」「おびつ」と異なる。JMnedictの地名「御櫃」も「おひつ」。辞書見出し・本文、JMdict・JMnedict、青空文庫の照合範囲で誤答候補の読みの衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033",
+        "https://www.aozora.gr.jp/cards/000148/card56143.html",
+        "https://www.aozora.gr.jp/cards/000148/card56923.html",
+        "https://www.aozora.gr.jp/cards/000148/card774.html",
+        "https://www.aozora.gr.jp/cards/000148/card789.html",
+        "https://www.aozora.gr.jp/cards/000726/card4980.html"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-14T02:20:52.432016+00:00"
+}
