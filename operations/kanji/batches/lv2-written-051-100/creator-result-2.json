@@ -1,0 +1,30 @@
+{
+  "role": "kanji_creator",
+  "revision": 2,
+  "snapshotSha256": "ca5a1b79629566f6dd317352563457aa6c51c2ea08532df53ee196bdd2f9db88",
+  "status": "completed",
+  "changedQuestionIds": [
+    "055",
+    "070",
+    "072",
+    "077",
+    "080",
+    "086",
+    "100"
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 110,
+    "wrongChoicePairs": 70
+  },
+  "receivedAt": "2026-12-14T02:19:51.747547+00:00",
+  "rubySourceUrls": {
+    "055": "https://www.aozora.gr.jp/cards/000076/card1279.html",
+    "070": "https://www.aozora.gr.jp/cards/001093/card42593.html",
+    "072": "https://www.aozora.gr.jp/cards/000160/card1252.html",
+    "077": "https://www.aozora.gr.jp/cards/000025/card207.html",
+    "080": "https://www.aozora.gr.jp/cards/000042/card24394.html",
+    "086": "https://www.aozora.gr.jp/cards/000023/card199.html",
+    "100": "https://www.aozora.gr.jp/cards/000012/card1092.html"
+  }
+}
