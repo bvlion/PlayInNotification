@@ -1,0 +1,185 @@
+{
+  "revision": 4,
+  "snapshotSha256": "1fd0d377cb76222ea72cba816f9e46a5238457b7486299eef04b2f30a900e5c7",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ3-002",
+      "questionId": "002",
+      "choice": "つぶやく",
+      "reason": "Lv4適合。つぶやくの呟は旁が簡単な玄で、嘯の肅とは大きく違う。ささやくの囁には口偏と旁の密度が近い余地があるが、耳三つと肅の違いが残る。「く」は全択で合う一方、両誤答が発話の種類と口偏を頼りに同じ推測へ寄り、つぶやくの表記からの競合が弱い。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%98%AF%E3%81%8F-440060"
+      ]
+    },
+    {
+      "id": "JQ3-003",
+      "questionId": "003",
+      "choice": "なじる",
+      "reason": "Lv4適合。たばかるは謀と謗の言偏と旁の上下構成で競合し得る。なじるは詰の吉と謗の旁が離れ、提示される「謗る」だけでは言偏・「る」・悪口に近い意味を超える手掛かりが乏しい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+      ]
+    },
+    {
+      "id": "JQ3-006",
+      "questionId": "006",
+      "choice": "こする・さする",
+      "reason": "Lv4適合。こする・さするはどちらも「擦る」の読みで、手偏・旁の画数・「る」が重なる。同じ別表記一字への取り違えを両択が共有し、「擽」と「擦」が違うと見抜くだけで二択を一度に除外できる。各候補の単独の自然さに比べ、組にした際の競合が弱い。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+      ]
+    },
+    {
+      "id": "JQ3-013",
+      "questionId": "013",
+      "choice": "さぎいろ",
+      "reason": "Lv4適合。つるいろは鴇・鶴で右側の鳥が一致して競う。さぎいろは鷺の鳥が下で、上部の路も鴇の左側と似ない。提示に鳥の種を鷺へ絞る手掛かりがなく、二つの鳥名のうちこちらが表記に根ざさない。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881"
+      ]
+    },
+    {
+      "id": "JQ3-017",
+      "questionId": "017",
+      "choice": "つぶやく",
+      "reason": "Lv4適合。なげくは「嘆く」と口偏・「く」・苦痛を声にする動作が重なり候補になり得る。つぶやくは呻の申と呟の玄が離れ、口偏と「く」から小声の語を挙げる以上の根拠が乏しい。同じ発声動詞の連想に両択が寄る。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%91%BB%E3%81%8F-441604"
+      ]
+    },
+    {
+      "id": "JQ3-018",
+      "questionId": "018",
+      "choice": "つねいわいろ",
+      "reason": "Lv4適合。じょうばんいろは地名の読み、ときわしょくは色名末尾を音にする読みで競う。つねいわいろは「常」「磐」の一字ずつの訓をつなぎ、色の語幹となる「つねいわ」のまとまりや具体的な類例がない。これを含む二組に弱さが残る。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90%E8%89%B2-192882"
+      ]
+    },
+    {
+      "id": "JQ3-025",
+      "questionId": "025",
+      "choice": "さびせんそう",
+      "reason": "Lv4適合。さびあさねぎは普通の訓、さびあさつきは浅葱を既知の植物名として捉える誤読。さびせんそうだけは浅海と葱嶺から独立に音を採っており、「浅葱」を色名または植物名として読む二経路に匹敵する具体的な切り分けがない。この候補を含む二組に弱さが残る。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784"
+      ]
+    },
+    {
+      "id": "JQ3-045",
+      "questionId": "045",
+      "choice": "頑迷・がんもう",
+      "reason": "Lv4適合に難あり。「頑固」の頑と「迷路」の迷を通常音で続ければ解ける。がんまいは米と未の取り違えを説明できるが、がんもうは迷と蒙に似た形や同じ旁がなく、「頑蒙」という難しい別語の意味に頼る。三択にした場合も誤答の方が難しくなりやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%A0%91%E8%BF%B7-471573"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ4-005",
+      "questionId": "005",
+      "choice": "つつしむ",
+      "reason": "Lv4適合。表記→読みの成立は可。かむは噛むとの口偏・送りの一致から選び得る。つつしむは可視のむを保つが、噤の禁から自制の意味を経て慎むへ語を取り替える発想に依存し、口の文脈が出ない同組では字形に根拠のあるかむより弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+      ]
+    },
+    {
+      "id": "JQ4-028",
+      "questionId": "028",
+      "choice": "こんぺき",
+      "reason": "Lv4適合。表記→読みの成立は可。こんせいは青色・青銅と同じ可視字の音で競う。こんぺきは紺を保持するが、青から碧のぺきを選ばせる字形・音の手掛かりが薄く、同組では似た色名への語の置換に偏る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776"
+      ]
+    },
+    {
+      "id": "JQ4-050",
+      "questionId": "050",
+      "choice": "おはこ",
+      "reason": "Lv4適合。表記→読みの成立は可。おびつは小櫃の読みと可視の櫃で競う。おはこは御を保つが、櫃と箱の全体構成は明瞭に違い、同組では収納具という意味で別語に置き換える経路に偏る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "010",
+      "reason": "Lv4適合。表記→読みは語全体の正答一意性を要確認。きゃくはんは脚の通常音を保つだけでなく、きゃはんに縮まる前の語形としても自然で、同一表記の見出し・異読の範囲を固定資料では確定できない。きゃっぱんは促音・半濁音の類推として競うが、前者が認められる場合は組全体が成立しない。"
+    },
+    {
+      "questionId": "020",
+      "judgment": "本人判断",
+      "reason": "「たまひびき」はJMnedict #5225372の姓に完全一致する。大辞泉・精選版日国・JMdictの一般語は「たまゆら」。大辞泉本文の万葉集の別訓は「たまかぎる」。姓の読みも文脈のない出題で許容するかは本人判断。残る二候補に衝突なし。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921",
+        "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmnedict-all-3.6.2%2B20261208010459.json.tgz"
+      ]
+    },
+    {
+      "questionId": "021",
+      "reason": "Lv4適合。表記→読みは語全体の正答一意性を要確認。つきじべいは地名の築地から自然。ついじへいは建築語の前半と塀の通常音で成立し、連濁なしが建築資料等で同じ表記の通用読となるかは固定資料で確認できない。"
+    },
+    {
+      "questionId": "030",
+      "reason": "方向・候補は適合。「從」のじゅうと「甬」系のゆうが競う。語そのものの出現域が狭くLv4上限。「部品から推測できるため上限寄り」は因果が逆で、希少性の根拠を明示したい。"
+    },
+    {
+      "questionId": "032",
+      "reason": "生薬名で日常の接触が少なく、一般向けLv4の上限を超えないか精査したい。ろくじは茸の耳を拾う部分形への短絡。ろくたけは茸自体の訓だが生薬名で音訓を混ぜる足掛かりが弱く、表記を読んだ競合が薄い。正答だけ仮名五文字だが「ろくたけ」は同じ四拍。"
+    },
+    {
+      "questionId": "044",
+      "reason": "Lv4適合。たくましいは可視の「ましい」と字の内部の四角・横画が重なる。すさましいも送りは一致するが、広く馴染む「凄まじい」の送りは「まじい」。提示証拠の「凄ましい」が現代の読みとして成立する範囲と、促される誤読として十分自然かを精査したい。"
+    },
+    {
+      "questionId": "047",
+      "reason": "Lv4上限寄り。表記→読みは語全体の正答一意性を要確認。かとうそうは音読みの自然な形で、火灯窓・華頭窓等の異表記を含む建築語の併読が花頭窓にも通用するか固定資料で確認できない。はながしらまどは形状名の和語読みとして競うが、前者が併読なら組全体が成立しない。"
+    },
+    {
+      "questionId": "048",
+      "reason": "Lv4は食品名に特有の読みとして適合。なまこちょうは海鼠を実際の動物名で読み、かいそちょうは三字の音を順に拾う機械的な組み立てに寄る。正答だけ仮名が二文字短く、拍では一拍差。「なまこわた」等の自然な訓の組み合わせも、別読確認を前提に比較したい。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
+  }
+}
