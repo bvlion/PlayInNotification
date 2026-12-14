@@ -3513,7 +3513,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版5の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3551,36 +3551,37 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/manager_check/correct_lv4_written_001_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv4_written_001_r5",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/manager_check/quality_lv4_written_001_r5",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -5038,6 +5039,33 @@
         }
       ],
       "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
+    },
+    {
+      "batchId": "lv4-reading-051-100",
+      "difficulty": 4,
+      "direction": "reading_to_written_form",
+      "range": [
+        51,
+        100
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_reading_001_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "note": "同じ指定モデル・推論の問題作成担当に次の範囲を依頼。"
+        }
+      ]
     }
   ]
 }
