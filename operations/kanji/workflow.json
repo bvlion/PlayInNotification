@@ -3198,7 +3198,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3229,10 +3229,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -3254,13 +3255,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版5の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "2問を版6へ修正し、50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3451,26 +3453,35 @@
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-4.json",
+      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-5.json",
       "unresolvedFindings": [
         {
-          "id": "COR4-025",
-          "questionId": "025",
-          "choice": "繕う・償う",
-          "reason": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json",
+          "id": "JQ5-015",
+          "questionId": "015",
+          "choice": "敬う",
+          "reason": "Lv3は「ねぎらう」を「労」の訓に結び付ける課題として妥当。弔う・倣うは互いにも「らう」を共有して正答と競う。敬うは両者とも「らう／まう」程度の対応で、提示読みとの接点は「う」と直前の母音にほぼ限られ、相手に向けた行為という広い意味の共通性では弱い。全肢の可視かなは「う」。敬うの音または字形の競合を見直す。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
-            "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
-            "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
-            "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
-            "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
-            "https://github.com/aozorahack/aozorabunko_text",
-            "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343#w-571355",
-            "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt#L103",
-            "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000082/files/476_ruby_33083/476_ruby_33083.txt#L409"
+            "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722",
+            "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914",
+            "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961",
+            "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686"
+          ]
+        },
+        {
+          "id": "JQ5-038",
+          "questionId": "038",
+          "choice": "竦む",
+          "reason": "Lv3は「ひるむ」と「怯」の訓の識別として妥当。緩むは「ひ／ゆ」の一拍差で競う。竦むは心理・身体の反応が近いが、字形の近さが乏しく「すくむ」と「ひるむ」の完全一致は可視かなの「む」だけ。誤答同士の「すくむ／ゆるむ」もウ段の三拍と「む」が中心。竦むは読みから表記を選ぶ誤答として音か字形の競合を見直す。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240",
+            "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309",
+            "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481"
           ]
         }
       ],
@@ -3479,13 +3490,12 @@
         "path": "/root/creator_lv3_reading_001_r3_resume",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 5,
+        "taskRevision": 6,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-5.json"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -3541,6 +3551,19 @@
           "measuredEffort": null,
           "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
           "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-4.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_reading_001_r3_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 5,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-5.json"
         }
       ]
     },
@@ -4779,12 +4802,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv2_written_051_r3",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null

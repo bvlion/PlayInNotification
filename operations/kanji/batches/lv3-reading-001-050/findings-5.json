@@ -1,0 +1,103 @@
+{
+  "revision": 5,
+  "snapshotSha256": "e1e3e49e6478d9f78d39f3636716470a997ac65e8c876c0d62e0432b3a247c8b",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "COR4-025",
+      "questionId": "025",
+      "choice": "繕う・償う",
+      "reason": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343#w-571355",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt#L103",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000082/files/476_ruby_33083/476_ruby_33083.txt#L409"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ5-015",
+      "questionId": "015",
+      "choice": "敬う",
+      "reason": "Lv3は「ねぎらう」を「労」の訓に結び付ける課題として妥当。弔う・倣うは互いにも「らう」を共有して正答と競う。敬うは両者とも「らう／まう」程度の対応で、提示読みとの接点は「う」と直前の母音にほぼ限られ、相手に向けた行為という広い意味の共通性では弱い。全肢の可視かなは「う」。敬うの音または字形の競合を見直す。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722",
+        "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914",
+        "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961",
+        "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686"
+      ]
+    },
+    {
+      "id": "JQ5-038",
+      "questionId": "038",
+      "choice": "竦む",
+      "reason": "Lv3は「ひるむ」と「怯」の訓の識別として妥当。緩むは「ひ／ゆ」の一拍差で競う。竦むは心理・身体の反応が近いが、字形の近さが乏しく「すくむ」と「ひるむ」の完全一致は可視かなの「む」だけ。誤答同士の「すくむ／ゆるむ」もウ段の三拍と「む」が中心。竦むは読みから表記を選ぶ誤答として音か字形の競合を見直す。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240",
+        "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309",
+        "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "004",
+      "reason": "樹名柊の一字訓はLv3相当。檜は「ひ」と末尾の清濁が近い。欅×榊では両方の読みが「ひいらぎ」と末尾の清濁以外で離れ、競合は木偏と樹名であることに寄る。旁の冬は手掛かりになるが、表示かなとの照合だけで答えは確定しない。"
+    },
+    {
+      "questionId": "021",
+      "judgment": "本人判断",
+      "reason": "誤答「設える」に提示読みの実例、谷譲次『踊る地平線』「デッキに設《こしら》えたプウル」。字通「設」の訓義「こしらえる」は一字の意味の説明。設えるの独立見出しでは「しつらえる」、本文の独立した第二例は未確認。誂の字に『名義抄』『字鏡集』の古訓「コシラフ」があるが、現代形「誂える」の見出し読みや近代本文の同読は未確認。拵える側には「あつらえる」「しつらえる」の独立した複数の用例、準える側には「ととのえる」の複数の用例がある。誤答同士に実用上の共有は未確認。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000009/files/43471_ruby_16500/43471_ruby_16500.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000272/files/4363_ruby_5763/4363_ruby_5763.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001373/files/55992_ruby_53548/55992_ruby_53548.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/4586_ruby_44371/4586_ruby_44371.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001397/files/51243_ruby_65932/51243_ruby_65932.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000290/files/48051_ruby_31590/48051_ruby_31590.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001341/files/49640_ruby_37909/49640_ruby_37909.txt",
+        "https://kotobank.jp/word/%E8%A8%AD-547830",
+        "https://kotobank.jp/word/%E8%AA%82-2002576"
+      ]
+    },
+    {
+      "questionId": "031",
+      "reason": "Lv3上限寄りで、引用や出典の文脈で理解できるが「剽」の表記負荷が高い。評決・小説は一拍差の自然な候補。盗窃は「窃」と「せつ」を共有するが、現代の対象層に独立した日本語の選択肢としてどの程度自然に映るかは、記録の出典URLと音比較だけでは確定できない。可視かななし。"
+    },
+    {
+      "questionId": "036",
+      "reason": "Lv3は名称が身近でも、虫名の難しい熟字訓三表記にどの程度接するかで上限が変わる。蛞蝓は音が遠いが殻の有無で比較される近い生き物で虫偏二字、蟷螂は「か」「り」と虫偏二字で競う。誤答同士も虫偏二字の熟字訓だが音の対応は薄い。可視かななし。音より特殊な表記知識に比重を置く出題をLv3に含めるか精査したい。"
+    },
+    {
+      "questionId": "044",
+      "reason": "仰々しいはLv3の下寄り。禍々しい・刺々しい・騒々しい・図々しいは「々しい」が共通するが、反復部分の音はぎょうから離れる。特に騒々しい×図々しいは日常的で読みやすく、仰天の音からも絞りやすい。形が違うだけで確定する組はない。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv3-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
+  }
+}
