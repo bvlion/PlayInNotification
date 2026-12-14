@@ -1,0 +1,970 @@
+{
+  "revision": 5,
+  "batchId": "lv4-written-001-050",
+  "direction": "written_form_to_reading",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "同じLv・方向の固定素材から50問を再選定。コトバンク掲載辞書を照合し、JMdict・JMnedictの既知の読みとの候補衝突を点検。独立監査未実施。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "蹂躙",
+        "reading": "じゅうりん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B9%82%E8%BA%99-527867"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "にゅうりん"
+        },
+        {
+          "reading": "じゅうらん"
+        }
+      ],
+      "difficultyFit": "人権や秩序を荒々しく踏みにじることを表す書き言葉。足偏が二つ続く高度な表記から、旁に引かれず二字の音を確定する必要がある。",
+      "directionAndCandidateRationale": "にゅうりん＝「蹂」の右側の「柔」を「柔和」の「にゅう」で読む。じゅうらん＝「躙」の右側の門構えを、同じく「門」の内側に数本の縦横の画がある「闌（らん）」と取り違える。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "直垂",
+        "reading": "ひたたれ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9B%B4%E5%9E%82-119992"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じかだれ"
+        },
+        {
+          "reading": "ちょくすい"
+        }
+      ],
+      "difficultyFit": "時代物や武家の装束に出てくる服の名。「直」を「ひた」とし、「垂」を「たれ」と合わせる読みは、日常的な「直」「垂」の読みからは決まらない。",
+      "directionAndCandidateRationale": "じかだれ＝「直火（じかび）」の「直」と「垂れ幕」の「垂れ」を拾い、複合語の後ろで「垂れ」を濁らせる。ちょくすい＝「垂直」で馴染みのある二字を提示の順に「直（ちょく）」「垂（すい）」と読む。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "鴟尾",
+        "reading": "しび",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B4%9F%E5%B0%BE-74798"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しお"
+        },
+        {
+          "reading": "ていび"
+        }
+      ],
+      "difficultyFit": "古い寺院や宮殿の屋根に付く瓦の飾りで、唐招提寺金堂にも見られる。鳥を表す「鴟」の見慣れない音と、「尾」の音訓のうち名称に定着した読みを判断する。",
+      "directionAndCandidateRationale": "しお＝「鴟」は「し」と読んだ上で、「尾」を「尾ひれ」のように「お」と取る。ていび＝「鴟」の左側に見える「氐」を「底」「邸」の「てい」と同じ音だと思い、後ろに「尾行」の「尾（び）」を続ける。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "気圧される",
+        "reading": "けおされる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E5%9C%A7%E3%81%95%E3%82%8C%E3%82%8B-489573"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きおされる"
+        },
+        {
+          "reading": "きあつされる"
+        }
+      ],
+      "difficultyFit": "相手の勢いなどに押される場面の表現。「気圧」という別の見慣れた分かち方を越えて「けおす」を認識する必要がある。",
+      "directionAndCandidateRationale": "きおされる＝「圧される」を「おされる」と捉えても、実熟語「気圧」に引かれ「気」を「き」と読みやすい。きあつされる＝「気圧」全体を先に名詞「きあつ」と処理してから後続の「される」を読む切り分けで競う。どちらも「される」を保つ。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "噤む",
+        "reading": "つぐむ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かむ"
+        },
+        {
+          "reading": "いさむ"
+        }
+      ],
+      "difficultyFit": "「口を噤む」に用いる動詞。口偏と旁の「禁」から口を閉じる意味は推測できても、可視の「む」に先立つ「つぐ」という訓は語を知っている必要がある。",
+      "directionAndCandidateRationale": "かむ＝「噛む」と口偏・右に細かな画が集まる字形・可視の「む」が重なり、口に関わる動詞として見違える。いさむ＝右側に現れる「禁」そのものを見て、「禁める（いさめる）」の「いさ」を可視の「む」につなぐ。『字通』が引く『名義抄』にも「禁」の訓「イサム」がある（https://kotobank.jp/word/%E7%A6%81-480698）。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "擽る",
+        "reading": "くすぐる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こする"
+        },
+        {
+          "reading": "さぐる"
+        }
+      ],
+      "difficultyFit": "行為は身近でも、提示の手偏の字から「くすぐ」という訓を読めるかは、表記を見知っているかに左右される。",
+      "directionAndCandidateRationale": "こする＝手偏に画数の多い旁を持つ「擦る」と取り違える。可視の「る」と、手を皮膚に当てて動かす点が重なる。さぐる＝「探る」とは手偏と旁の下部の「木」がそろう。双方とも指先で触れる動作を表し、可視の「る」まで一致する。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "収斂",
+        "reading": "しゅうれん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8E%E6%96%82-77516"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しゅうけん"
+        },
+        {
+          "reading": "しゅうげん"
+        }
+      ],
+      "difficultyFit": "議論や数列などに使う高度な語。「収」が読めても、後ろの「斂」の複雑な字形から実際の音を識別する必要がある。",
+      "directionAndCandidateRationale": "しゅうけん＝「斂」の左側にそのまま現れる「僉」を、「険」の旧字「險」や「倹」の旧字「儉」で用いる「けん」と読む。しゅうげん＝二字目の左の「僉」を、同じ形を右側に持つ「驗（験）」の「げん」で読む。旁に当てる読みが後半だけ変わり、「収」の「しゅう」はそのまま残る。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "霹靂",
+        "reading": "へきれき",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9C%B9%E9%9D%82-624682"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "へきえき"
+        },
+        {
+          "reading": "へきらい"
+        }
+      ],
+      "difficultyFit": "「青天の霹靂」で聞く機会がある一方、単独の表記は高画数の雨冠二字から成り、句の助けなしで読みを識別する難度がある。",
+      "directionAndCandidateRationale": "へきえき＝一字目にある「辟」が実語「辟易」の見慣れた字で、その読みのまとまりを当ててしまう。へきらい＝両字の雨冠と雷の用法から、二字目「靂」を「雷」と見誤った場合の「らい」が競う。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "忸怩",
+        "reading": "じくじ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%B8%E6%80%A9-518214"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ちゅうじ"
+        },
+        {
+          "reading": "じくに"
+        }
+      ],
+      "difficultyFit": "「忸怩たる」と使う文章語。同じ立心偏が並ぶ表記を見て、旁が似た常用語の読みと区別する必要がある。",
+      "directionAndCandidateRationale": "ちゅうじ＝一字目の旁「丑」を共有する「紐帯」の「ちゅう」に引かれる。じくに＝二字目の旁そのものが「尼」で、「に」の読みを転用したときに競う。字通に載る旧表記「ぢくぢ」は外した。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "脚絆",
+        "reading": "きゃはん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%84%9A%E7%B5%86-51807"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きゃくはん"
+        },
+        {
+          "reading": "きゃっぱん"
+        }
+      ],
+      "difficultyFit": "時代小説や服飾の説明に出る語。後続がハ行に来る熟語で、見慣れた「脚」の通常音をどのように処理するかが難しい。",
+      "directionAndCandidateRationale": "きゃくはん＝「脚本」のように「脚」の音「きゃく」を保ったまま「絆（はん）」につなぐ。きゃっぱん＝「脚（きゃく）」の語末のクを「落下（らっか）」と同じように促音化し、後ろの「絆（はん）」も「鉄板（てっぱん）」にならって半濁音でつなぐ。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "海棠",
+        "reading": "かいどう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E6%A3%A0-458137"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かいとう"
+        },
+        {
+          "reading": "かいしょう"
+        }
+      ],
+      "difficultyFit": "園芸や古い詩文に現れる木の名。二字目の「棠」を、旁や上部が似た字から区別して読む必要がある。",
+      "directionAndCandidateRationale": "かいとう＝「棠」の下にある「木」から、木偏で右下にも木の形が出る「棟」を思い浮かべると、「病棟」などの「とう」に引かれる。かいしょう＝「棠」の上半分が「掌」と重なり、「手掌」などの「しょう」を当てやすい。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "納戸色",
+        "reading": "なんどいろ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8%E8%89%B2-192899"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "のうどいろ"
+        },
+        {
+          "reading": "なっとういろ"
+        }
+      ],
+      "difficultyFit": "伝統色名で、納戸という住居語を知らない場合に、前二字の「なんど」を表記から引き出しにくい。",
+      "directionAndCandidateRationale": "のうどいろ＝「納入」「収納」などで馴染みのある「納」の読みを起点に、後半を「戸色」と区切ってしまう。なっとういろ＝納が共通する食品名「納豆」との取り違え。食品に由来する色名があり、「色」まで一続きとして競う。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "鴇色",
+        "reading": "ときいろ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "つるいろ"
+        },
+        {
+          "reading": "ほういろ"
+        }
+      ],
+      "difficultyFit": "トキの羽にちなむ伝統色名。提示表記の意味を色名と見抜いても、鳥を表す「鴇」に定着した訓が要る。",
+      "directionAndCandidateRationale": "つるいろ＝右側の「鳥」が同じ配置の「鶴」と見違え、鳥の羽に由来する色名として「いろ」につなぐ。ほういろ＝『字通』にある「鴇」の字音「ホウ」を選び、色名の末尾を「いろ」と読む（https://kotobank.jp/word/%E9%B4%87-582199）。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "鉄紺",
+        "reading": "てつこん",
+        "sourceUrl": "https://kotobank.jp/word/%E9%89%84%E7%B4%BA-192878"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "てっこん"
+        },
+        {
+          "reading": "てっかん"
+        }
+      ],
+      "difficultyFit": "伝統色名。個々の漢字が読めても、「鉄」の促音が現れやすい位置で「てつ」を保つ語全体の読みを判断する必要がある。",
+      "directionAndCandidateRationale": "てっこん＝「鉄骨」「鉄鋼」と同じく後続のカ行の前で「鉄」を「てっ」にする。てっかん＝「紺」の旁「甘」を「甘味」の「かん」で拾い、続けてカ行の前の「鉄」を促音化する。読み上げると既知語の「鉄管」に重なる。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "気触れる",
+        "reading": "かぶれる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E8%A7%A6%E3%82%8C%E3%82%8B-465954"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きふれる"
+        },
+        {
+          "reading": "きぶれる"
+        }
+      ],
+      "difficultyFit": "皮膚が炎症を起こすことや傾倒を表す身近な語でも、前二字の当て字がその読みを示さないため表記からの判断が難しい。",
+      "directionAndCandidateRationale": "きふれる＝「気が触れる」を知っていると「気」を「き」、「触れる」を「ふれる」と捉えて読む分割が生じる。きぶれる＝後半を連濁させても「気分」「気振り」の「き」が既知のまま残る誤り。両方が「れる」と一致する。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "弟切草",
+        "reading": "おとぎりそう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BC%9F%E5%88%87%E8%8D%89-453287"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "おとぎりぐさ"
+        },
+        {
+          "reading": "ていせつそう"
+        },
+        {
+          "reading": "おとうとぎりそう"
+        }
+      ],
+      "difficultyFit": "山野に生える身近な野草で、秋の季語にもなっている。提示表記から「弟」を「おと」、「草」を「そう」とする植物名の慣用を選ぶ必要があり、見慣れた三字の字音だけでは読めない。",
+      "directionAndCandidateRationale": "おとぎりぐさ＝「弟切」を「小弟切（こおとぎり）」と同じ読みで捉え、「忘れな草」型の「ぐさ」でつなぐ。ていせつそう＝「師弟」の「てい」、「切断」の「せつ」、「薬草」の「そう」を並べ、漢語の薬草名と見なす。おとうとぎりそう＝「弟」を日常語の「おとうと」と読み、「首切り（くびきり）」のような「切り」の形を連濁させて植物名の「そう」につなぐ。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "木鼻",
+        "reading": "きばな",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E9%BC%BB-51402"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "もくび"
+        },
+        {
+          "reading": "こばな"
+        }
+      ],
+      "difficultyFit": "寺社で柱から突き出し、象や獅子などを彫ることもある木部の名称。身近な二字でも「木」の訓と「鼻」の連濁を選んで初めて、建築の読みになる。",
+      "directionAndCandidateRationale": "もくび＝部材名を漢語と考え、「木版」の「木（もく）」と「鼻音」の「鼻（び）」で通す。こばな＝「木陰」「木立」で使う「木（こ）」を見た上で、「小鼻（こばな）」と同じように「鼻」を連濁させる。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "常磐色",
+        "reading": "ときわいろ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90%E8%89%B2-192882"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じょうばんいろ"
+        },
+        {
+          "reading": "ときわしょく"
+        }
+      ],
+      "difficultyFit": "常緑樹の葉にちなんだ伝統色で、和服や和装小物に用いられる。「常磐」を色名の「ときわ」と捉え、「色」まで含む慣用の読みを選ぶ。",
+      "directionAndCandidateRationale": "じょうばんいろ＝「常磐線」の「じょうばん」を色名の語幹と見て「いろ」を付ける。ときわしょく＝「常磐」を「ときわ」と見抜いた上で、「乳白色」のように色調を表す末尾の「色」を「しょく」と読む。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "攫う",
+        "reading": "さらう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%94%AB%E3%81%86-512228"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "うばう"
+        },
+        {
+          "reading": "すくう"
+        }
+      ],
+      "difficultyFit": "人や物を無理に持っていく語。複雑な「攫」を見て、似た部品や送りの動詞と区別して読む必要がある。",
+      "directionAndCandidateRationale": "うばう＝「奪う」と鳥を含む旁・部品が似ており、奪い取る用法と「う」が一致する。すくう＝同じ手偏で複雑な旁を持つ「掬う」と「う」が共通し、物を取って動かす語として視認時に競う。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "玉響",
+        "reading": "たまゆら",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "たまひびき"
+        },
+        {
+          "reading": "ぎょくきょう"
+        },
+        {
+          "reading": "ぎょくおん"
+        }
+      ],
+      "difficultyFit": "短い時間を表す古典由来の語で、現代の作品名にも用いられる。「玉が触れ合う音」の意味を知っていても、「響」の一般的な読みから「ゆら」を導きにくい。",
+      "directionAndCandidateRationale": "たまひびき＝「玉（たま）」と、音を表す名詞「響（ひびき）」を合わせ、玉が触れ合う音を指す名詞として読む。ぎょくきょう＝「玉石（ぎょくせき）」の「玉」と「音響」の「響」を合わせ、両字を漢語の音で読む。ぎょくおん＝「響」の下半分の「音」に目が止まり、実在語「玉音（ぎょくおん）」として捉える。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "築地塀",
+        "reading": "ついじべい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%AF%89%E5%9C%B0%E5%A1%80-570243"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "つきじべい"
+        },
+        {
+          "reading": "ついじへい"
+        }
+      ],
+      "difficultyFit": "神社仏閣や古建築の説明で見かける語。地名で馴染みのある表記と、建築語「築地」の訓を区別して読む必要がある。",
+      "directionAndCandidateRationale": "つきじべい＝地名「築地」の既知の読みが先に出て、塀の連濁を保つ読み違い。ついじへい＝建築語「築地」まで読めても、後半を単独の普通名詞「塀（へい）」のまま処理する誤り。「ついぢ」は旧仮名。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "風鐸",
+        "reading": "ふうたく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A2%A8%E9%90%B8-615921"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ふうやく"
+        },
+        {
+          "reading": "ふうえき"
+        }
+      ],
+      "difficultyFit": "寺院などの軒に吊るす器具の名。「風」が読めても、高画数の金偏の字と、その旁から類推しやすい読みを区別する必要がある。",
+      "directionAndCandidateRationale": "ふうやく＝「鐸」右の「睪」を、同じ旁を持つ「譯（訳）」の「やく」で読む。ふうえき＝「鐸」右の「睪」を、旧字「驛（駅）」や「繹（えき）」に共通する「えき」で読む。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "唐破風",
+        "reading": "からはふ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%94%90%E7%A0%B4%E9%A2%A8-467593"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "とうはふ"
+        },
+        {
+          "reading": "からはっぷ"
+        }
+      ],
+      "difficultyFit": "寺社や銭湯の屋根の形をいう建築語。複合語「唐破風」では「唐」の訓と、建築用語「破風」の固有の音を続けて読む必要がある。",
+      "directionAndCandidateRationale": "とうはふ＝「唐風」などで身近な「唐（とう）」を初めの切れ目に持ち込む競合。からはっぷ＝「破風」を埼玉県皆野町の「破風山（はっぷさん）」という地名と同じ読みで処理してしまう。「からはっぷ」は建築語「唐破風」の辞書見出しにない。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "猩々緋",
+        "reading": "しょうじょうひ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8C%A9%E3%80%85%E7%B7%8B-1339460"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しょうしょうひ"
+        },
+        {
+          "reading": "しょうじょうあけ"
+        }
+      ],
+      "difficultyFit": "古い服飾や染色の文章で見かける色名。猩々という名と伝統色の「緋」が一続きになり、それぞれの音を知る必要がある。",
+      "directionAndCandidateRationale": "しょうしょうひ＝踊り字「々」を「少々」などと同じく直前の清音を反復すると判断する誤り。しょうじょうあけ＝「緋色」にも現れる「緋（あけ）」の訓を色の部分に当てる読み違い。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "錆浅葱",
+        "reading": "さびあさぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "さびあさねぎ"
+        },
+        {
+          "reading": "さびあさつき"
+        }
+      ],
+      "difficultyFit": "くすんだ青緑の伝統色名。「浅葱」を一つの色名として読めるかを問う。表示上の「葱」には身近な野菜名の読みも見える。",
+      "directionAndCandidateRationale": "さびあさねぎ＝「浅緑」の「浅（あさ）」と、野菜の「葱（ねぎ）」をそのまま続ける。さびあさつき＝「浅葱」の二字を独立した植物名「あさつき」と読み、「錆（さび）」につなぐ。精選版日本国語大辞典の「あさつき」は植物名の項（https://kotobank.jp/word/%E6%B5%85%E8%91%B1-424019#w-1864880）。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "木斛",
+        "reading": "もっこく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E6%96%9B-645856"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "もっかく"
+        },
+        {
+          "reading": "もっかい"
+        }
+      ],
+      "difficultyFit": "造園の説明で出る庭木の名。「木」も「斛」も通常の動植物名の読みから一通りに導けず、類字に引かれる。",
+      "directionAndCandidateRationale": "もっかく＝「斛」の左側を一字の「角」と先に捉えると、「角（かく）」に引かれる。もっかい＝「角」を同じ位置に持つ「解」との見違い。両候補は「木」を促音でつなぐ点では正答と競う。大辞泉は促音形に「モク」の注記を併記する。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "虹梁",
+        "reading": "こうりょう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "にじりょう"
+        },
+        {
+          "reading": "こうせん"
+        },
+        {
+          "reading": "こうきょう"
+        }
+      ],
+      "difficultyFit": "一般の寺社見学でも目にする、虹形に反った梁の名称。「虹」は音訓が使われ、「梁」にも「はり」「りょう」があるため、建築語として定着した読みを判断する必要がある。",
+      "directionAndCandidateRationale": "にじりょう＝日常語の「虹（にじ）」に「梁上（りょうじょう）」の「梁」の音を続ける。こうせん＝「虹彩」の「虹（こう）」を保ち、上に水の形と下に「木」がある「梁」を、同じ位置に「氵」「木」を持つ「染（せん）」と見誤る。こうきょう＝「橋梁」で組になる「橋」と「梁」を、共通する「木」と弓形の橋を表す実在語「虹橋（こうきょう）」の連想から取り違える。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "紺青",
+        "reading": "こんじょう",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こんせい"
+        },
+        {
+          "reading": "かんじょう"
+        },
+        {
+          "reading": "こんしょう"
+        }
+      ],
+      "difficultyFit": "絵の具や工芸に使われる青色顔料の名で、色名にも使われる。馴染みのある二字でも、「青」を「じょう」と読む組合せを知っているかを問う。",
+      "directionAndCandidateRationale": "こんせい＝「青色」「青銅」のように「青」を「せい」と読み、「紺（こん）」に続ける。かんじょう＝「紺」の旁をなす「甘」の音「かん」に引かれ、「群青」と同じ「じょう」を続ける。『字通』にも「紺」の字音「カン」がある（https://kotobank.jp/word/%E7%B4%BA-505765）。こんしょう＝「紺」は通常の「こん」を保ち、「青蓮（しょうれん）」にある「青（しょう）」を濁らせずに読む（https://kotobank.jp/word/%E9%9D%92%E8%93%AE-533749）。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "螟蛉",
+        "reading": "めいれい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9E%9F%E8%9B%89-643279"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "みょうれい"
+        },
+        {
+          "reading": "めいりょう"
+        }
+      ],
+      "difficultyFit": "「螟蛉の子」など古い文章に現れる熟語。虫偏の二字と読みの似た日常の熟語とを、表記で見分ける必要がある。",
+      "directionAndCandidateRationale": "みょうれい＝「螟」が「冥利」の「冥」を含み、「蛉」と「齢」も右が「令」なので、実語「妙齢」に引かれる。めいりょう＝「蛉」の旁「令」に「律令」の「りょう」を当てると、馴染みのある二字熟語「明瞭」の読みと重なる。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "慫慂",
+        "reading": "しょうよう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%AB%E6%85%82-533558"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じゅうよう"
+        },
+        {
+          "reading": "しょうゆう"
+        }
+      ],
+      "difficultyFit": "強く勧める意味で記事や文芸に現れる文章語。なじみのある旁や部品から推測できるため、一般向けの高度な読みの上限寄り。",
+      "directionAndCandidateRationale": "じゅうよう＝一字目の上の「從」を現行の「従」の音で捉えると、一般的な熟語「重要」などの読みのまとまりに引かれる。しょうゆう＝二字目の上の「甬」を、同じ部品を持つ「勇」の「ゆう」と捉えると、後半の読みを取り違えやすい。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "薫風",
+        "reading": "くんぷう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%AB%E9%A2%A8-487895"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "くんふう"
+        },
+        {
+          "reading": "かんぷう"
+        }
+      ],
+      "difficultyFit": "初夏の文章や季節の挨拶で見かける語。「風」を含む馴染みのある語と見比べると、「薫」の音と後半の半濁音の両方が問われる。",
+      "directionAndCandidateRationale": "くんふう＝「春風（しゅんふう）」のように撥音の直後でも「風」が「ふう」の気象語があり、その型に引かれる。かんぷう＝共に季節の風を表す二字熟語「寒風」の、後半まで似た読みが競う。人名辞書の別読み「いさかぜ」「かおる」は外した。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "鹿茸",
+        "reading": "ろくじょう",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B9%BF%E8%8C%B8-663373"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ろくじ"
+        },
+        {
+          "reading": "ろくたけ"
+        }
+      ],
+      "difficultyFit": "鹿の若い角を使う生薬の名。後半を食用キノコなどの「茸」の訓に頼らず、漢語として読む必要がある。使用域が狭くLv4上限寄り。",
+      "directionAndCandidateRationale": "ろくじ＝「鹿」は「鹿鳴」の「ろく」で読み、「茸」の中央下部の「耳」に引かれて「外耳」と同じ「じ」を当てる。ろくたけ＝「鹿」は「鹿鳴」と同じ「ろく」のまま、末字に「松茸」の「たけ」を使う。生薬名をキノコ名の読み方へ引き寄せる。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "顰蹙",
+        "reading": "ひんしゅく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A1%B0%E8%B9%99-614634"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ひんせき"
+        },
+        {
+          "reading": "ひんしゅつ"
+        }
+      ],
+      "difficultyFit": "「顰蹙を買う」で耳にする語だが、前後とも高画数の熟語で、通知に単独表示されると目で音を結びつける難度が上がる。",
+      "directionAndCandidateRationale": "ひんせき＝「蹙」の上にある「戚」を「姻戚」の「せき」と認識してしまう読み違い。ひんしゅつ＝第一字の上がそのまま「頻」なので、既知の熟語「頻出」の音から「つ」を補ってしまう。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "屹立",
+        "reading": "きつりつ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%B9%E7%AB%8B-474860"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きりつ"
+        },
+        {
+          "reading": "こつりつ"
+        }
+      ],
+      "difficultyFit": "険しい峰や建造物などを描く文章語。「立」から意味は推測できても、冒頭の「屹」を「きつ」と読む語の知識が要る。",
+      "directionAndCandidateRationale": "きりつ＝立つことを表す既知の実語「起立」を、共通する「立」と似た音のきっかけから選んでしまう。こつりつ＝「屹」に含まれる「乞」から「乞食」の「こつ」を当てると、一字目だけ読みがずれる。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "老獪",
+        "reading": "ろうかい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%80%81%E7%8D%AA-662497"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ろうがい"
+        },
+        {
+          "reading": "ろうそう"
+        }
+      ],
+      "difficultyFit": "人物評として使われる文章語。語頭の老から人物を形容する語と見当を付けても、「獪」を似た形の字と見分けて読む必要がある。",
+      "directionAndCandidateRationale": "ろうがい＝「老」を共有する人物評「老害」と、後半の「かい／がい」の近い音が競う。ろうそう＝「老僧」は一字目が共通し、「獪」の右の「會」と「僧」の右の「曽」も形が近く、二字目まで見違え得る。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "茫洋",
+        "reading": "ぼうよう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8C%AB%E6%B4%8B-628642"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "もうよう"
+        },
+        {
+          "reading": "ぼうしょう"
+        }
+      ],
+      "difficultyFit": "広々とした様子や、人物のとらえどころのなさを描く文章語。普段は目にしにくい一字目と、形が似た常用字の多い二字目を読む必要がある。",
+      "directionAndCandidateRationale": "もうよう＝異表記「芒洋」の「芒」と同様、一字目を部品「亡」の「亡者（もうじゃ）」側の音で捉える競合。ぼうしょう＝「洋」と同じ「羊」を旁に持つ「詳」「祥」の「しょう」を転用してしまう。「茫洋」の氏名読みとして収録されるのは「ぼうよう」。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "滅法",
+        "reading": "めっぽう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BB%85%E6%B3%95-644050"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "めつほう"
+        },
+        {
+          "reading": "めつぼう"
+        }
+      ],
+      "difficultyFit": "日常でも聞く語だが、前後二字から、熟語として促音と半濁音が重なる「めっぽう」を導く必要がある。",
+      "directionAndCandidateRationale": "めつほう＝「教法」などと同じく「法（ほう）」が残る語だと捉え、前半も「滅亡」などと同じ「めつ」を保つ競合。めつぼう＝「滅」を共有し、後半の唇音と長音も近い実語「滅亡」に引かれる。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "椋鳥",
+        "reading": "むくどり",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A4%8B%E9%B3%A5-641162"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きょうどり"
+        },
+        {
+          "reading": "りょうどり"
+        }
+      ],
+      "difficultyFit": "身近な鳥の名を普段は仮名で知っていても、木偏の「椋」の訓を表記から引き出す必要がある。実物の身近さに対して表記が難しい。",
+      "directionAndCandidateRationale": "きょうどり＝「椋」の右側にある「京」の通常音「きょう」を取り、鳥名の「どり」を後ろにつなぐ。りょうどり＝「椋」の音「りょう」を用い、「椋鳥」にある字書の漢語音「りょうちょう」の先頭だけを保って「どり」とつなぐ。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "齟齬",
+        "reading": "そご",
+        "sourceUrl": "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "さくご"
+        },
+        {
+          "reading": "しょご"
+        }
+      ],
+      "difficultyFit": "意見や説明の食い違いを表す書き言葉。難しい歯偏が二字並ぶため、同じ語末を持つ表記を手掛かりにしても正確な読みは絞りにくい。",
+      "directionAndCandidateRationale": "さくご＝「齬」と右の「吾」が一致する「誤」を含む「錯誤」が、意味の近い文章で出る語として競う。しょご＝一字目の旁「且」を「鉏（しょ）」などの「しょ」で読む競合。後者は「初語」などと同じ普通の二拍形。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "颪",
+        "reading": "おろし",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A2%AA-455559"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "あらし"
+        },
+        {
+          "reading": "したかぜ"
+        }
+      ],
+      "difficultyFit": "山などから吹き下ろす風を表す一字の国字。部品から意味を推測できても、語全体の訓を選ぶには知識が要る。",
+      "directionAndCandidateRationale": "あらし＝上に短い字、下に「風」を置く「嵐」と字形が近く、風の現象を表す一字としても競う。したかぜ＝見える「下」と「風」を、日本語の風の名称「下風（したかぜ）」と同じ語に分けて捉える誤り。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "鳩羽色",
+        "reading": "はとばいろ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B3%A9%E7%BE%BD%E8%89%B2-192916"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はとはいろ"
+        },
+        {
+          "reading": "はとばねいろ"
+        }
+      ],
+      "difficultyFit": "伝統色名。鳩の羽にちなむと分かっても、羽を「は」「はね」のどちらの形で続け、どこを濁らせるかを知る必要がある。",
+      "directionAndCandidateRationale": "はとはいろ＝「羽（は）」の清音を、鳥名から続けるときにも保つ読み違い。はとばねいろ＝「赤羽（あかばね）」などと同様の、複合語末の「ばね」を手掛かりにすると競う。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "藪柑子",
+        "reading": "やぶこうじ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%97%AA%E6%9F%91%E5%AD%90-648976"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "やぶかんじ"
+        },
+        {
+          "reading": "やぶこうし"
+        }
+      ],
+      "difficultyFit": "庭木や正月の飾りに使われる植物名。「藪」が読めても、柑橘類にも用いる「柑子」の音のうち、この植物名で使う一組を識別する必要がある。",
+      "directionAndCandidateRationale": "やぶかんじ＝柑橘を指す「柑子」の別読「かんじ」を、字の並びが共通するこの植物名にも持ち込む。やぶこうし＝「柑子（こうじ）」の前半の形を保ち、末字の「子」には「種子」「胞子」といった植物の語で馴染みのある「し」を当てる。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "須弥壇",
+        "reading": "しゅみだん",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A0%88%E5%BC%A5%E5%A3%87-78247"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しゅみどう"
+        },
+        {
+          "reading": "しゅみざ"
+        }
+      ],
+      "difficultyFit": "寺院の仏像を置く台。一般の熟語でほとんど出ない「須弥」を読み、末字も同じ寺院で使う語と区別する必要がある。",
+      "directionAndCandidateRationale": "しゅみどう＝「壇」と「堂」の字に「土」があり、「仏壇」と「仏堂」がいずれも仏を祀る場所に関わることから末字の読みが競う。しゅみざ＝仏像の台座を表す同じ「須弥」を冠する「須弥座」に引かれる。末字にも「土」が現れる。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "悍ましい",
+        "reading": "おぞましい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "すさましい"
+        },
+        {
+          "reading": "たくましい"
+        }
+      ],
+      "difficultyFit": "恐ろしく嫌なさまを強く表す文章語。「ましい」から形容詞と分かっても「悍」から「おぞ」を出すには語を知る必要がある。",
+      "directionAndCandidateRationale": "すさましい＝「凄ましい」と「ましい」が一致し、恐ろしく感じるほどの強さを表す場面が重なる。たくましい＝「逞ましい」の「呈」と「悍」の「旱」は上に四角い部品、下に横画が並ぶ構成が似ており、「ましい」も一致する。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "跋扈",
+        "reading": "ばっこ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B7%8B%E6%89%88-602516"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はっこ"
+        },
+        {
+          "reading": "ばっと"
+        }
+      ],
+      "difficultyFit": "勝手な振る舞いが広がることを言う文章語で、熟語「跳梁跋扈」にも現れる。「跋」の複数の字音のうち語に定着したものと、馴染みの薄い「扈」の音を選ぶ。",
+      "directionAndCandidateRationale": "はっこ＝『字通』に「跋」の字音として実際に載る「ハツ」を取り、「扈（こ）」の前で促音にする（https://kotobank.jp/word/%E8%B7%8B-602177）。ばっと＝「跋文」の「跋（ばつ）」を促音にし、「扈」の上部に見える「戸」の訓「と」を字全体に当てる。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "栴檀",
+        "reading": "せんだん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80-550613"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "せんたん"
+        },
+        {
+          "reading": "せんしょう"
+        }
+      ],
+      "difficultyFit": "慣用句や樹木の解説に現れる語。二字とも木偏で、二字目の旁の読みをそのまま当てるか、類似する別の木の字として読むかで迷いやすい。",
+      "directionAndCandidateRationale": "せんたん＝「檀」の右側の「亶」を清音の「たん」で読み、耳慣れた「先端」と同音になる。せんしょう＝木偏と、右に重なる横画・「日」に似た囲みを手掛かりに、別の木を表す「樟（しょう）」の音を当てる。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "花頭窓",
+        "reading": "かとうまど",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8A%B1%E9%A0%AD%E7%AA%93-45582"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かとうそう"
+        },
+        {
+          "reading": "はながしらまど"
+        }
+      ],
+      "difficultyFit": "寺院などの装飾窓の名称。字義で建築物らしいと分かっても、前半を音、最後を訓で読むまとまりを知る必要がある。",
+      "directionAndCandidateRationale": "かとうそう＝「車窓」など「窓（そう）」を含む実語に引かれ、冒頭を「かとう」と読んだまま末字も音で読む競合。はながしらまど＝形に由来する名だと分かっても、「頭」の「かしら」と花を結び、花の頭をかたどる窓と和語風に読む誤り。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "海鼠腸",
+        "reading": "このわた",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0%E8%85%B8-503650"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "なまこちょう"
+        },
+        {
+          "reading": "かいそちょう"
+        }
+      ],
+      "difficultyFit": "ナマコの内臓を塩漬けにした珍味。「海鼠」を動物名の普通の形のまま読んでも正解にならず、この食品に固有の語形を知る必要がある。",
+      "directionAndCandidateRationale": "なまこちょう＝「海鼠」を独立した動物名「なまこ」と捉え、「小腸」のような部位を表す「ちょう」を足す。かいそちょう＝「海獣」の「海（かい）」と「窮鼠」などの「鼠（そ）」を独立に拾い、末字も「腸（ちょう）」と音でつなぐ。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "朧月",
+        "reading": "おぼろづき",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A7%E6%9C%88-454363"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "おぼろげつ"
+        },
+        {
+          "reading": "ろうづき"
+        }
+      ],
+      "difficultyFit": "春の季語としても使う。字形の珍しい「朧」の音訓に加え、月を濁って続ける語形を表記から識別する必要がある。",
+      "directionAndCandidateRationale": "おぼろげつ＝「朧」の訓「おぼろ」に、「満月（まんげつ）」などで用いる「月」の音「げつ」を付ける。ろうづき＝「朧」に「朦朧（もうろう）」の「ろう」を当て、月の部分は「三日月」などと同じ「づき」として読む。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "御櫃",
+        "reading": "おひつ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "おびつ"
+        },
+        {
+          "reading": "ごひつ"
+        }
+      ],
+      "difficultyFit": "炊いた飯を移す器の名。器具自体が知られていても、「御」の読み分けと、日常では字で見かけにくい「櫃」の訓を合わせる必要がある。",
+      "directionAndCandidateRationale": "おびつ＝「御」を「お」と読み、「飯櫃（めしびつ）」のように「櫃」を濁らせる。地名・姓の「小櫃（おびつ）」からも同じ音が浮かぶ。ごひつ＝「御飯（ごはん）」や「御膳」のような食事の語と同じ「御（ご）」を当て、容器名の「櫃（ひつ）」に続ける。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 46,
+    "3": 4
+  },
+  "wrongChoicePairs": 58,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "revisionResponse": {
+    "005": {
+      "before": "噤む",
+      "after": "噤む",
+      "oldOptions": [
+        "かむ",
+        "つつしむ"
+      ],
+      "newOptions": [
+        "かむ",
+        "いさむ"
+      ],
+      "reason": "かむ＝「噛む」と口偏・右に細かな画が集まる字形・可視の「む」が重なり、口に関わる動詞として見違える。いさむ＝右側に現れる「禁」そのものを見て、「禁める（いさめる）」の「いさ」を可視の「む」につなぐ。『字通』が引く『名義抄』にも「禁」の訓「イサム」がある（https://kotobank.jp/word/%E7%A6%81-480698）。"
+    },
+    "028": {
+      "before": "紺青",
+      "after": "紺青",
+      "oldOptions": [
+        "こんせい",
+        "こんぺき"
+      ],
+      "newOptions": [
+        "こんせい",
+        "かんじょう",
+        "こんしょう"
+      ],
+      "reason": "こんせい＝「青色」「青銅」のように「青」を「せい」と読み、「紺（こん）」に続ける。かんじょう＝「紺」の旁をなす「甘」の音「かん」に引かれ、「群青」と同じ「じょう」を続ける。『字通』にも「紺」の字音「カン」がある（https://kotobank.jp/word/%E7%B4%BA-505765）。こんしょう＝「紺」は通常の「こん」を保ち、「青蓮（しょうれん）」にある「青（しょう）」を濁らせずに読む（https://kotobank.jp/word/%E9%9D%92%E8%93%AE-533749）。"
+    },
+    "050": {
+      "before": "御櫃",
+      "after": "御櫃",
+      "oldOptions": [
+        "おはこ",
+        "おびつ"
+      ],
+      "newOptions": [
+        "おびつ",
+        "ごひつ"
+      ],
+      "reason": "おびつ＝「御」を「お」と読み、「飯櫃（めしびつ）」のように「櫃」を濁らせる。地名・姓の「小櫃（おびつ）」からも同じ音が浮かぶ。ごひつ＝「御飯（ごはん）」や「御膳」のような食事の語と同じ「御（ご）」を当て、容器名の「櫃（ひつ）」に続ける。"
+    }
+  }
+}

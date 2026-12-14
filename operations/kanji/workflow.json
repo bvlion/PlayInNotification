@@ -1072,6 +1072,26 @@
         "revision": 4,
         "record": null
       }
+    },
+    {
+      "batchId": "lv2-reading-051-100",
+      "difficulty": 2,
+      "direction": "reading_to_written_form",
+      "range": [
+        51,
+        100
+      ],
+      "revision": 2,
+      "snapshotPath": "operations/kanji/batches/lv2-reading-051-100/revisions/2",
+      "snapshotSha256": "00f025018303338e4e81193d0dd1a041e617f5c0ac5c9788bd4a62778f8b5231",
+      "status": "needs_user_decision",
+      "findingsPath": "operations/kanji/batches/lv2-reading-051-100/findings-2.json",
+      "reviewPath": "operations/kanji/batches/lv2-reading-051-100/review.md",
+      "userApproval": {
+        "status": "pending",
+        "revision": 2,
+        "record": null
+      }
     }
   ],
   "managerExecutionCheck": {
@@ -3478,7 +3498,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3493,7 +3513,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "3問を版5へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3520,53 +3540,50 @@
           "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ],
-      "revision": 4,
-      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/4",
-      "snapshotSha256": "1fd0d377cb76222ea72cba816f9e46a5238457b7486299eef04b2f30a900e5c7",
+      "revision": 5,
+      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/5",
+      "snapshotSha256": "bf22f1d44f8a1b85b2752583b7d12f73246f08fe7de84a9fab5940a7972587cf",
       "userApproval": {
         "status": "pending",
-        "revision": 4,
+        "revision": 5,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/manager_check/correct_lv4_written_001_r4",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/manager_check/format_lv4_written_001_r4",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/manager_check/quality_lv4_written_001_r4",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
       "referenceMaterialVerification": {
@@ -3731,6 +3748,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/manager_check/correct_lv4_written_001_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/manager_check/format_lv4_written_001_r4",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/manager_check/quality_lv4_written_001_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-4.json",
@@ -3740,7 +3796,7 @@
           "questionId": "005",
           "choice": "つつしむ",
           "reason": "Lv4適合。表記→読みの成立は可。かむは噛むとの口偏・送りの一致から選び得る。つつしむは可視のむを保つが、噤の禁から自制の意味を経て慎むへ語を取り替える発想に依存し、口の文脈が出ない同組では字形に根拠のあるかむより弱い。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3752,7 +3808,7 @@
           "questionId": "028",
           "choice": "こんぺき",
           "reason": "Lv4適合。表記→読みの成立は可。こんせいは青色・青銅と同じ可視字の音で競う。こんぺきは紺を保持するが、青から碧のぺきを選ばせる字形・音の手掛かりが薄く、同組では似た色名への語の置換に偏る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3764,7 +3820,7 @@
           "questionId": "050",
           "choice": "おはこ",
           "reason": "Lv4適合。表記→読みの成立は可。おびつは小櫃の読みと可視の櫃で競う。おはこは御を保つが、櫃と箱の全体構成は明瞭に違い、同組では収納具という意味で別語に置き換える経路に偏る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3779,10 +3835,12 @@
         "requestedEffort": "high",
         "taskRevision": 5,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-5.json",
+        "recoveryNote": "利用上限の発生後、必須3問の全行を専用パスから回収し、固定版と照合して版5に保存。"
       },
       "revisionAssignmentHistory": [
         {
@@ -4457,7 +4515,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "needs_user_decision",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -4503,10 +4561,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-051-100/audits/2/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -4528,76 +4587,16 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-reading-051-100/audits/2/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
-      "findingsPath": "operations/kanji/batches/lv2-reading-051-100/findings-1.json",
-      "unresolvedFindings": [
-        {
-          "id": "JQ1-055",
-          "questionId": "055",
-          "choice": "油脂・融通",
-          "reason": "柚子自体はLv2相当。地図は一拍違いで強い。油脂「ゆし」は「ゆ」だけ一致し、「し／ず」は母音も異なる。融通の通常読みは「ゆうずう」で、資料の「ゆずう」は補助的な読みを知っている場合にしか近くならない。特に油脂＋融通の組は弱い。根拠文にも「融通は辞書に載る『ゆずう』は」の助詞重複。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/ゆず-12739",
-            "https://kotobank.jp/word/地図-96154",
-            "https://kotobank.jp/word/油脂-145073",
-            "https://kotobank.jp/word/融通-650828"
-          ]
-        },
-        {
-          "id": "JQ1-071",
-          "questionId": "071",
-          "choice": "境界・系統",
-          "reason": "境内自体は中学生向け。形態は「だ／た」の清濁だけで強い。境界は「境」を共有するが「きょうかい／けいだい」は末尾の「い」以外の拍が異なり、土地の範囲という語義による補助が主。系統も「けい」の後が「とう／だい」で母音・長音が異なり根拠は主に前半。境界＋系統の組は修正が必要。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/境内-488994",
-            "https://kotobank.jp/word/形態-488987",
-            "https://kotobank.jp/word/境界-52452",
-            "https://kotobank.jp/word/系統-489097"
-          ]
-        },
-        {
-          "id": "JQ1-083",
-          "questionId": "083",
-          "choice": "序盤・円盤",
-          "reason": "算盤自体は適切な熟字訓。碁盤は同じ道具の型・「盤」とオ段で補える。序盤は「じょ／そろ」で拍数と子音が異なり、前半はオ段のみ。円盤の「えん／そろ」は音の対応がなく、末字共有と四拍が根拠。特に序盤＋円盤では「盤＝ばん」の外に自然な紛れが乏しい。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/算盤-514622",
-            "https://kotobank.jp/word/碁盤-503799",
-            "https://kotobank.jp/word/序盤-535076",
-            "https://kotobank.jp/word/円盤-448115"
-          ]
-        },
-        {
-          "id": "JQ1-086",
-          "questionId": "086",
-          "choice": "日傘",
-          "reason": "氷雨は描写語としてLv2相当。小雨は「雨＝さめ」と後半、悲惨は前半「ひさ」が一致する。日傘は「ひさめ／ひがさ」で同位置の一致が「ひ」だけ、「さ」も2拍目と3拍目にずれ、末尾は異なる。晴天の道具であり天候関連だけでは弱い。日傘入り2組ではこの候補を見直す必要がある。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/氷雨-609754",
-            "https://kotobank.jp/word/小雨-493514",
-            "https://kotobank.jp/word/日傘-608644",
-            "https://kotobank.jp/word/悲惨-609765"
-          ]
-        }
-      ],
+      "nextAction": "本人の精査対象として保存。連続作業承認に基づいて残範囲へ進む。",
+      "findingsPath": "operations/kanji/batches/lv2-reading-051-100/findings-2.json",
+      "unresolvedFindings": [],
       "revisionAssignment": {
         "role": "kanji_creator",
         "path": "/root/creator_lv2_reading_051_r2",
@@ -4651,7 +4650,8 @@
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv2-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
         }
-      ]
+      ],
+      "reviewPath": "operations/kanji/batches/lv2-reading-051-100/review.md"
     },
     {
       "batchId": "lv2-written-051-100",
