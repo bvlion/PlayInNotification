@@ -4555,12 +4555,12 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv2_reading_051_r2",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4740,11 +4740,12 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "resumeNote": "指定管理役から利用上限で中断した独立正誤担当を再開。"
+          "resumeNote": "指定管理役から利用上限で中断した独立正誤担当を再開。",
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/1/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -4761,18 +4762,18 @@
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": null,
+          "path": "/root/manager_check/quality_lv2_written_051",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
         }
       ],
-      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
+      "nextAction": "版1の形式・正誤を保存。日本語品質監査を受領後に統合する。"
     },
     {
       "batchId": "lv3-written-051-100",
@@ -4832,15 +4833,16 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv3_written_051",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-written-051-100/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4855,7 +4857,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
     },
     {
       "batchId": "lv3-reading-051-100",
@@ -4915,15 +4917,16 @@
         },
         {
           "role": "kanji_format_auditor",
-          "path": null,
+          "path": "/root/manager_check/format_lv3_reading_051",
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 1,
-          "status": "pending",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-051-100/audits/1/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4938,7 +4941,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+      "nextAction": "版1の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。"
     }
   ]
 }
