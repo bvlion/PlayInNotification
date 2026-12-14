@@ -4807,10 +4807,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_format_auditor.json"
         },
         {
           "role": "kanji_japanese_quality_auditor",
@@ -4825,7 +4826,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
+      "nextAction": "版3の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
       "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-2.json",
       "unresolvedFindings": [
         {
@@ -5219,7 +5220,15 @@
           "measuredEffort": null,
           "note": "指定モデル・推論の既存作成担当に次の範囲を割り当てた。"
         }
-      ]
+      ],
+      "creationCheckpoint": {
+        "path": "operations/kanji/batches/lv5-reading-051-100/creator-draft.tsv",
+        "sha256": "7741086f1af86ba25074ed9a90cc069a8d64ba73218e6310d6a0cd2a5b4c6938",
+        "questionCount": 20,
+        "status": "draft_unverified",
+        "assignment": "/root/creator_lv5_reading_001_resume",
+        "nextAction": "利用上限解除後、残り30問と全50問の最終照合を再開。"
+      }
     }
   ]
 }
