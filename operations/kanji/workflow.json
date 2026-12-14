@@ -3178,7 +3178,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3235,13 +3235,14 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版4の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "1問を版5へ修正し、50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3393,42 +3394,26 @@
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-3.json",
+      "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-4.json",
       "unresolvedFindings": [
         {
-          "id": "COR3-002",
-          "questionId": "002",
-          "choice": "諫める・戒める",
-          "reason": "諫める・戒めるが「いましめる」を共有。夢野久作『ドグラ・マグラ』の諫《いまし》めてもと、佐藤垢石『酒渇記』の連用形由来の名詞「貴殿の諫《いまし》め」が独立して同じ読みを示す。字通「諫」は『名義抄』の「イマシム」を引く。逆方向の戒《いさ》めは豊島与志雄訳『レ・ミゼラブル』の単例。窘めるは提示読みともこの他候補とも異なる。類語欄の「とがめる」は窘めるの異読として扱わない。",
-          "status": "revised_pending_reaudit",
+          "id": "COR4-025",
+          "questionId": "025",
+          "choice": "繕う・償う",
+          "reason": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
+          "status": "open",
           "sourceRole": "kanji_correctness_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
-            "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
-            "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
-            "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+            "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+            "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+            "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+            "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
             "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46784_ruby_26290/46784_ruby_26290.txt",
-            "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001094/files/42600_ruby_25027/42600_ruby_25027.txt",
-            "https://kotobank.jp/word/%E8%AB%AB-469092"
-          ]
-        },
-        {
-          "id": "JQ3-018",
-          "questionId": "018",
-          "choice": "戸惑う・彷徨う・揺蕩う",
-          "reason": "躊躇うの表記はLv3相当。戸惑う「とまどう」と彷徨う「さまよう」を同時に出すと、音はほぼ「う」しか共通せず、意味で迷う語を並べる形になる。揺蕩う「たゆたう」も「た・う」以外は離れる。見える「う」は全て合うため字形上の一意化ではなく、読みから競う候補の不足。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
-            "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
-            "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
-            "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
+            "https://github.com/aozorahack/aozorabunko_text",
+            "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343#w-571355",
+            "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt#L103",
+            "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000082/files/476_ruby_33083/476_ruby_33083.txt#L409"
           ]
         }
       ],
@@ -3437,14 +3422,12 @@
         "path": "/root/creator_lv3_reading_001_r3_resume",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 4,
+        "taskRevision": 5,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
-        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-4.json"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -3486,6 +3469,20 @@
           "measuredModel": null,
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-3.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv3_reading_001_r3_resume",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 4,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
+          "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-4.json"
         }
       ]
     },
