@@ -1,0 +1,26 @@
+{
+  "revision": 4,
+  "snapshotSha256": "79c27da9edefa6e0e8ecd169f6925ec6faa4dc4eed587ef94fcda0aa7901d6eb",
+  "status": "awaiting_user_approval",
+  "independentAuditsCompleted": true,
+  "priorFindingDisposition": [
+    {
+      "id": "JQ3-078-LV",
+      "questionId": "078",
+      "choice": "錆びる",
+      "status": "resolved",
+      "reason": "現象は身近だが児童が錆の書き方に接する機会が限られる。帯びるを含む二組で字面が難しい選択肢が重なり、Lv1入口の負担が高くなる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/錆びる-511721",
+        "https://kotobank.jp/word/帯びる-454091"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/3/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 4
+    }
+  ],
+  "findings": [],
+  "reviewNotes": [
+    "境界は行別の所見として記録。明確な要修正は0。"
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "35afc6af2499e70318f75de2737582eb322f8a716fe671cb5fb804ed919356bf",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54,
+    "verifiedSourceUrls": 147
+  },
+  "inputVerification": "固定3ファイル全文、各SHAとsnapshot再計算一致。TSVと根拠の全50行・候補順対応。",
+  "summary": "JMdictで正答50・候補99、未収載の大座敷・山坂・麦穂は国語辞典で照合。147出典の本文見出しで152出現を確認。提示読みと同じ候補・別表記混入0。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/大座敷-2014804",
+    "https://kotobank.jp/word/山坂-649257",
+    "https://kotobank.jp/word/麦穂-600281"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "201",
+      "correct": "足早",
+      "reading": "あしばや",
+      "status": "pass"
+    },
+    {
+      "questionId": "202",
+      "correct": "近道",
+      "reading": "ちかみち",
+      "status": "pass"
+    },
+    {
+      "questionId": "203",
+      "correct": "日差し",
+      "reading": "ひざし",
+      "status": "pass"
+    },
+    {
+      "questionId": "204",
+      "correct": "集まり",
+      "reading": "あつまり",
+      "status": "pass"
+    },
+    {
+      "questionId": "205",
+      "correct": "友達",
+      "reading": "ともだち",
+      "status": "pass"
+    },
+    {
+      "questionId": "206",
+      "correct": "生け花",
+      "reading": "いけばな",
+      "status": "pass"
+    },
+    {
+      "questionId": "207",
+      "correct": "一人前",
+      "reading": "いちにんまえ",
+      "status": "pass"
+    },
+    {
+      "questionId": "208",
+      "correct": "居眠り",
+      "reading": "いねむり",
+      "status": "pass"
+    },
+    {
+      "questionId": "209",
+      "correct": "色合い",
+      "reading": "いろあい",
+      "status": "pass"
+    },
+    {
+      "questionId": "210",
+      "correct": "受け皿",
+      "reading": "うけざら",
+      "status": "pass"
+    },
+    {
+      "questionId": "211",
+      "correct": "後ろ姿",
+      "reading": "うしろすがた",
+      "status": "pass"
+    },
+    {
+      "questionId": "212",
+      "correct": "大広間",
+      "reading": "おおひろま",
+      "status": "pass"
+    },
+    {
+      "questionId": "213",
+      "correct": "布団",
+      "reading": "ふとん",
+      "status": "pass"
+    },
+    {
+      "questionId": "214",
+      "correct": "海原",
+      "reading": "うなばら",
+      "status": "pass"
+    },
+    {
+      "questionId": "215",
+      "correct": "河口",
+      "reading": "かこう",
+      "status": "pass"
+    },
+    {
+      "questionId": "216",
+      "correct": "頑張る",
+      "reading": "がんばる",
+      "status": "pass"
+    },
+    {
+      "questionId": "217",
+      "correct": "景気",
+      "reading": "けいき",
+      "status": "pass"
+    },
+    {
+      "questionId": "218",
+      "correct": "米粒",
+      "reading": "こめつぶ",
+      "status": "pass"
+    },
+    {
+      "questionId": "219",
+      "correct": "雨上がり",
+      "reading": "あめあがり",
+      "status": "pass"
+    },
+    {
+      "questionId": "220",
+      "correct": "曇り",
+      "reading": "くもり",
+      "status": "pass"
+    },
+    {
+      "questionId": "221",
+      "correct": "正月",
+      "reading": "しょうがつ",
+      "status": "pass"
+    },
+    {
+      "questionId": "222",
+      "correct": "仕草",
+      "reading": "しぐさ",
+      "status": "pass"
+    },
+    {
+      "questionId": "223",
+      "correct": "芝生",
+      "reading": "しばふ",
+      "status": "pass"
+    },
+    {
+      "questionId": "224",
+      "correct": "隅々",
+      "reading": "すみずみ",
+      "status": "pass"
+    },
+    {
+      "questionId": "225",
+      "correct": "竹林",
+      "reading": "ちくりん",
+      "status": "pass"
+    },
+    {
+      "questionId": "226",
+      "correct": "飛び石",
+      "reading": "とびいし",
+      "status": "pass"
+    },
+    {
+      "questionId": "227",
+      "correct": "豪雨",
+      "reading": "ごうう",
+      "status": "pass"
+    },
+    {
+      "questionId": "228",
+      "correct": "日暮れ",
+      "reading": "ひぐれ",
+      "status": "pass"
+    },
+    {
+      "questionId": "229",
+      "correct": "夕焼け",
+      "reading": "ゆうやけ",
+      "status": "pass"
+    },
+    {
+      "questionId": "230",
+      "correct": "元日",
+      "reading": "がんじつ",
+      "status": "pass"
+    },
+    {
+      "questionId": "231",
+      "correct": "春雨",
+      "reading": "はるさめ",
+      "status": "pass"
+    },
+    {
+      "questionId": "232",
+      "correct": "夕空",
+      "reading": "ゆうぞら",
+      "status": "pass"
+    },
+    {
+      "questionId": "233",
+      "correct": "雪雲",
+      "reading": "ゆきぐも",
+      "status": "pass"
+    },
+    {
+      "questionId": "234",
+      "correct": "新緑",
+      "reading": "しんりょく",
+      "status": "pass"
+    },
+    {
+      "questionId": "235",
+      "correct": "真冬",
+      "reading": "まふゆ",
+      "status": "pass"
+    },
+    {
+      "questionId": "236",
+      "correct": "山道",
+      "reading": "やまみち",
+      "status": "pass"
+    },
+    {
+      "questionId": "237",
+      "correct": "谷川",
+      "reading": "たにがわ",
+      "status": "pass"
+    },
+    {
+      "questionId": "238",
+      "correct": "川下",
+      "reading": "かわしも",
+      "status": "pass"
+    },
+    {
+      "questionId": "239",
+      "correct": "沼地",
+      "reading": "ぬまち",
+      "status": "pass"
+    },
+    {
+      "questionId": "240",
+      "correct": "海面",
+      "reading": "かいめん",
+      "status": "pass"
+    },
+    {
+      "questionId": "241",
+      "correct": "砂浜",
+      "reading": "すなはま",
+      "status": "pass"
+    },
+    {
+      "questionId": "242",
+      "correct": "岩山",
+      "reading": "いわやま",
+      "status": "pass"
+    },
+    {
+      "questionId": "243",
+      "correct": "平野",
+      "reading": "へいや",
+      "status": "pass"
+    },
+    {
+      "questionId": "244",
+      "correct": "稲穂",
+      "reading": "いなほ",
+      "status": "pass"
+    },
+    {
+      "questionId": "245",
+      "correct": "毛布",
+      "reading": "もうふ",
+      "status": "pass"
+    },
+    {
+      "questionId": "246",
+      "correct": "御飯",
+      "reading": "ごはん",
+      "status": "pass"
+    },
+    {
+      "questionId": "247",
+      "correct": "胡椒",
+      "reading": "こしょう",
+      "status": "pass"
+    },
+    {
+      "questionId": "248",
+      "correct": "路地",
+      "reading": "ろじ",
+      "status": "pass"
+    },
+    {
+      "questionId": "249",
+      "correct": "夕闇",
+      "reading": "ゆうやみ",
+      "status": "pass"
+    },
+    {
+      "questionId": "250",
+      "correct": "湯呑み",
+      "reading": "ゆのみ",
+      "status": "pass"
+    }
+  ],
+  "receivedAt": "2026-12-11T06:11:51.833444+00:00"
+}

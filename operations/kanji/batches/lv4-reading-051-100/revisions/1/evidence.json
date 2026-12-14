@@ -1,0 +1,1291 @@
+{
+  "revision": 1,
+  "batchId": "lv4-reading-051-100",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "Lv4同方向固定素材と正答50件一致、位置44件。別位置採用は081樒=素材101、085槐=102、087楝=103、089棗=109、095轆轤=200、097虎耳草=127。先行版から正答表記・読みの重複なし。辞書見出し・本文、JMdict、青空17,436テキストの分割／全語ルビ、全候補組を作成担当が照合。",
+  "questions": [
+    {
+      "id": "051",
+      "correct": {
+        "writtenForm": "噎せる",
+        "reading": "むせる",
+        "sourceUrl": "https://kotobank.jp/word/%E5%99%8E%E3%81%9B%E3%82%8B-641806"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "伏せる",
+          "reading": "ふせる",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BC%8F%E3%81%9B%E3%82%8B-618579"
+        },
+        {
+          "writtenForm": "痩せる",
+          "reading": "やせる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%97%A9%E3%81%9B%E3%82%8B-648447"
+        },
+        {
+          "writtenForm": "褪せる",
+          "reading": "あせる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A4%AA%E3%81%9B%E3%82%8B-425061"
+        }
+      ],
+      "difficultyFit": "飲食や咳の場面で耳にする和語を、口へんの「噎」を用いた慣用表記に結びつける必要がある。",
+      "directionAndCandidateRationale": "伏せるは体を下げる動作で、同じ三拍の「せる」終わり。痩せるも身体の変化を表し、頭の一字に「せる」が付く。褪せるは姿や色の変化を表し、同じ語尾とまれな一字を用いる。"
+    },
+    {
+      "id": "052",
+      "correct": {
+        "writtenForm": "咽ぶ",
+        "reading": "むせぶ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%99%8E%E3%81%B6-641805"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "叫ぶ",
+          "reading": "さけぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%AB%E3%81%B6-455159"
+        },
+        {
+          "writtenForm": "忍ぶ",
+          "reading": "しのぶ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%8D%E3%81%B6-522706"
+        }
+      ],
+      "difficultyFit": "泣いたり息が詰まったりする状態を表す文学的な和語を、「咽」の訓に結びつける。",
+      "directionAndCandidateRationale": "叫ぶは声が漏れ出る場面に現れ、口へんの一字に「ぶ」が付く。忍ぶは悲しみや声をこらえる文脈で用い、一字と同じ送り仮名から成る。"
+    },
+    {
+      "id": "053",
+      "correct": {
+        "writtenForm": "捩る",
+        "reading": "ねじる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8D%A9%E3%82%8B-541696"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "抉る",
+          "reading": "えぐる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8A%89%E3%82%8B-444356"
+        },
+        {
+          "writtenForm": "擽る",
+          "reading": "くすぐる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+        }
+      ],
+      "difficultyFit": "手でひねる和語に対し、いずれも手へんを含む動作の字の中から「捩」を選ぶ知識が要る。",
+      "directionAndCandidateRationale": "抉るは手先で力をかけてえぐり取る動作。擽るは手で軽く触れる動作で、手へんと「る」の字面が似る。"
+    },
+    {
+      "id": "054",
+      "correct": {
+        "writtenForm": "忸怩",
+        "reading": "じくじ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%B8%E6%80%A9-518214"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "熟字",
+          "reading": "じゅくじ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%86%9F%E5%AD%97-528178"
+        },
+        {
+          "writtenForm": "慚愧",
+          "reading": "ざんぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%85%9A%E6%84%A7-1541180"
+        },
+        {
+          "writtenForm": "憤懣",
+          "reading": "ふんまん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%86%A4%E6%87%A3-623579"
+        }
+      ],
+      "difficultyFit": "文章で深い恥を表す二字熟語を、耳にした「じくじ」から復元する際に、両字の音を知る必要がある。",
+      "directionAndCandidateRationale": "熟字は「じゅくじ」と近い音の並びを持つ。慚愧は恥じる心の語で、難しいりっしんべんの字が連なる。憤懣も強い感情の二字熟語で、りっしんべんや心を含む字面が近い。"
+    },
+    {
+      "id": "055",
+      "correct": {
+        "writtenForm": "貪る",
+        "reading": "むさぼる",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B2%AA%E3%82%8B-641386"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "漁る",
+          "reading": "あさる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BC%81%E3%82%8B-424279"
+        },
+        {
+          "writtenForm": "縋る",
+          "reading": "すがる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B8%8B%E3%82%8B-540901"
+        },
+        {
+          "writtenForm": "嬲る",
+          "reading": "なぶる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AC%B2%E3%82%8B-589438"
+        }
+      ],
+      "difficultyFit": "欲のままに食べたり求めたりする和語を、「貪」の訓と同じ送り仮名の動詞に対応させる。",
+      "directionAndCandidateRationale": "漁るは何かを探し求める動作で、一字に「る」が付く。縋るは強く頼り求める文脈で使われ、慣用的な訓を持つ。嬲るは欲望や悪意に関わる文に現れ、「なぶる」の音と同じ「る」の表記が似る。"
+    },
+    {
+      "id": "056",
+      "correct": {
+        "writtenForm": "慈しむ",
+        "reading": "いつくしむ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%88%E3%81%97%E3%82%80-434051"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "楽しむ",
+          "reading": "たのしむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A5%BD%E3%81%97%E3%82%80-562111"
+        },
+        {
+          "writtenForm": "親しむ",
+          "reading": "したしむ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A6%AA%E3%81%97%E3%82%80-520480"
+        },
+        {
+          "writtenForm": "惜しむ",
+          "reading": "おしむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%83%9C%E3%81%97%E3%82%80-452482"
+        }
+      ],
+      "difficultyFit": "人や物を大切に思う「いつくしむ」の表記を、似た和語の中から選ぶ。「慈」に三拍を当てる語彙知識が要る。",
+      "directionAndCandidateRationale": "楽しむは好ましい気持ちを表し、一字に「しむ」が付く。親しむは相手への好意を表し、語末の「しむ」を共有する。惜しむも大切なものに向ける気持ちを表し、同じ送り仮名をもつ。"
+    },
+    {
+      "id": "057",
+      "correct": {
+        "writtenForm": "宥める",
+        "reading": "なだめる",
+        "sourceUrl": "https://kotobank.jp/word/%E5%AE%A5%E3%82%81%E3%82%8B-588864"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "窘める",
+          "reading": "たしなめる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403"
+        },
+        {
+          "writtenForm": "定める",
+          "reading": "さだめる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AE%9A%E3%82%81%E3%82%8B-510861"
+        },
+        {
+          "writtenForm": "鎮める",
+          "reading": "しずめる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8E%AE%E3%82%81%E3%82%8B-3137802"
+        }
+      ],
+      "difficultyFit": "日常的な「なだめる」に、出会う機会の少ない「宥」を当てる。送り仮名を共有する働きかけの動詞を区別する。",
+      "directionAndCandidateRationale": "窘めるは相手の言動を抑える動作で「なめる」の音が近い。定めるは「さだめる」と頭の一拍だけが異なり、同じ送り仮名を使う。鎮めるは騒ぎや気持ちを静める動詞で、一字と「める」の構成を共有する。"
+    },
+    {
+      "id": "058",
+      "correct": {
+        "writtenForm": "老獪",
+        "reading": "ろうかい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%80%81%E7%8D%AA-662497"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "狼藉",
+          "reading": "ろうぜき",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%BC%E8%97%89-662635"
+        },
+        {
+          "writtenForm": "明快",
+          "reading": "めいかい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%8E%E5%BF%AB-642887"
+        }
+      ],
+      "difficultyFit": "策略にたけた様子を表す文章語で、「ろうかい」に対してけものへんの「獪」を選ぶ必要がある。",
+      "directionAndCandidateRationale": "狼藉は悪事や乱暴を表す文章語で「ろう」に始まり、けものへんの字も含む。明快は様子を表す熟語で、末尾に「かい」と読む字を置いた構成が似る。"
+    },
+    {
+      "id": "059",
+      "correct": {
+        "writtenForm": "頑迷",
+        "reading": "がんめい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A0%91%E8%BF%B7-471573"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "昏迷",
+          "reading": "こんめい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%8F%E8%BF%B7-67621"
+        },
+        {
+          "writtenForm": "頑愚",
+          "reading": "がんぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A0%91%E6%84%9A-469565"
+        }
+      ],
+      "difficultyFit": "考えを改めようとしない様子を表す文章語で、「がんめい」に「頑」と「迷」の組を当てる知識を問う。",
+      "directionAndCandidateRationale": "昏迷は「迷」と「めい」を共有し、道理を見失う文脈でも使う。頑愚も「頑」と「がん」を共有し、かたくなで道理に暗い様子を指す。"
+    },
+    {
+      "id": "060",
+      "correct": {
+        "writtenForm": "茫洋",
+        "reading": "ぼうよう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8C%AB%E6%B4%8B-628642"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "茫然",
+          "reading": "ぼうぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8C%AB%E7%84%B6-628073"
+        },
+        {
+          "writtenForm": "汪洋",
+          "reading": "おうよう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B1%AA%E6%B4%8B-449378"
+        }
+      ],
+      "difficultyFit": "とらえどころのない様子などを表す文章語で、「ぼうよう」を草かんむりとさんずいの二字に結びつける。",
+      "directionAndCandidateRationale": "茫然は「茫」と「ぼう」を共有し、気の抜けたような状態を表す。汪洋は広大な様子の二字熟語で「洋」を共有し、「おうよう」と頭の一拍だけが異なる。"
+    },
+    {
+      "id": "061",
+      "correct": {
+        "writtenForm": "蹂躙",
+        "reading": "じゅうりん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B9%82%E8%BA%99-527867"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "輪廻",
+          "reading": "りんね",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BC%AA%E5%BB%BB-150461"
+        },
+        {
+          "writtenForm": "侵凌",
+          "reading": "しんりょう",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BE%B5%E5%87%8C-2834781"
+        },
+        {
+          "writtenForm": "君臨",
+          "reading": "くんりん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%9B%E8%87%A8-487953"
+        }
+      ],
+      "difficultyFit": "踏みにじることを表す文章語で、「じゅうりん」の両音に対し、日常では出会いにくい二字を組み合わせる知識を問う。",
+      "directionAndCandidateRationale": "輪廻は「りん」を含む難読熟語で「廻」の字面も複雑。侵凌は他を侵ししのぐことを表し、意味と「りょう」の響きが近い。君臨は他を従える場面で使い、末音「りん」を共有する。"
+    },
+    {
+      "id": "062",
+      "correct": {
+        "writtenForm": "跋扈",
+        "reading": "ばっこ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B7%8B%E6%89%88-602516"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "抜擢",
+          "reading": "ばってき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8A%9C%E6%93%A2-602765"
+        },
+        {
+          "writtenForm": "跋渉",
+          "reading": "ばっしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B7%8B%E6%B8%89-602646"
+        },
+        {
+          "writtenForm": "溌剌",
+          "reading": "はつらつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BA%8C%E5%89%8C-603079"
+        }
+      ],
+      "difficultyFit": "勝手に勢力を振るう様子を表す二字熟語で、「ばっこ」の「ばっ」と「こ」に対応する珍しい二字を特定する。",
+      "directionAndCandidateRationale": "抜擢は「ばっ」で始まる二字熟語、跋渉は野山や川を踏み越える語で同じ「跋」と「ばっ」を用いる。溌剌は「はつらつ」という音で、勢いを表す難読の二字が候補になる。"
+    },
+    {
+      "id": "063",
+      "correct": {
+        "writtenForm": "収斂",
+        "reading": "しゅうれん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8E%E6%96%82-77516"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "終焉",
+          "reading": "しゅうえん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B5%82%E7%84%89-526307"
+        },
+        {
+          "writtenForm": "収攬",
+          "reading": "しゅうらん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8E%E6%94%AC-527808"
+        },
+        {
+          "writtenForm": "収縮",
+          "reading": "しゅうしゅく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8E%E7%B8%AE-526901"
+        }
+      ],
+      "difficultyFit": "物事や数値が一つにまとまることを表す語で、「収」に続く「斂」の音と字を結びつける必要がある。",
+      "directionAndCandidateRationale": "終焉は「しゅう」で始まり末尾も撥音で終わる。収攬は一つに集める語で「収」を共有し、後ろの字は「攬」。収縮も「収」を共有し、範囲が小さくなる場面で使われる。"
+    },
+    {
+      "id": "064",
+      "correct": {
+        "writtenForm": "躑躅",
+        "reading": "つつじ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BA%91%E8%BA%85-571920"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "木槿",
+          "reading": "むくげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E6%A7%BF-641153"
+        },
+        {
+          "writtenForm": "石楠花",
+          "reading": "しゃくなげ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%B3%E6%A5%A0%E8%8A%B1-1765477"
+        },
+        {
+          "writtenForm": "馬酔木",
+          "reading": "あせび",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A6%AC%E9%85%94%E6%9C%A8-25325"
+        }
+      ],
+      "difficultyFit": "公園や園芸で聞く花の和名を、普通の訓から導きにくい足へんの二字に結びつける。",
+      "directionAndCandidateRationale": "木槿は園芸でなじみのある花で、慣用の二字表記を用いる。石楠花と馬酔木はどちらもツツジ科の花木で、字の普通の音訓だけでは和名を決めにくい。"
+    },
+    {
+      "id": "065",
+      "correct": {
+        "writtenForm": "屹立",
+        "reading": "きつりつ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%B9%E7%AB%8B-474860"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "林立",
+          "reading": "りんりつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9E%97%E7%AB%8B-660238"
+        },
+        {
+          "writtenForm": "直立",
+          "reading": "ちょくりつ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9B%B4%E7%AB%8B-569392"
+        },
+        {
+          "writtenForm": "屹然",
+          "reading": "きつぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B9%E7%84%B6-474756"
+        }
+      ],
+      "difficultyFit": "高くそびえることを表す文章語で、「きつ」に対応する第一字「屹」まで選び出す必要がある。",
+      "directionAndCandidateRationale": "林立は「立」と「りつ」の音を共有し、建物などが並んで立つことを表す。直立も立つ様子を表し、同じく「りつ」で終わる。屹然は「屹」と「きつ」をともに使い、高くそびえる様子を表す。"
+    },
+    {
+      "id": "066",
+      "correct": {
+        "writtenForm": "嗜む",
+        "reading": "たしなむ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%97%9C%E3%82%80-560402"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "慎む",
+          "reading": "つつしむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%85%8E%E3%82%80-571925"
+        },
+        {
+          "writtenForm": "励む",
+          "reading": "はげむ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8A%B1%E3%82%80-600680"
+        }
+      ],
+      "difficultyFit": "趣味や教養について用いる和語を、口へんの一字に対応づける。本来の味覚と、好んで身につける意味の両方を持つ語。",
+      "directionAndCandidateRationale": "慎むは身の振る舞いに関わり、音の一部と「む」の語尾が似る。励むは稽古などに取り組む動作で、趣味や習い事の場面に出やすく、一字に「む」が付く。"
+    },
+    {
+      "id": "067",
+      "correct": {
+        "writtenForm": "朧月",
+        "reading": "おぼろづき",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A7%E6%9C%88-454363"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "眉月",
+          "reading": "まゆづき",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9C%89%E6%9C%88-609454"
+        },
+        {
+          "writtenForm": "望月",
+          "reading": "もちづき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%9B%E6%9C%88-142458"
+        },
+        {
+          "writtenForm": "霜月",
+          "reading": "しもつき",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%9C%E6%9C%88-524204"
+        }
+      ],
+      "difficultyFit": "春の霞にぼんやり見える月を指す季語を、「朧」の訓と「月」の連濁を合わせて表す知識を問う。",
+      "directionAndCandidateRationale": "眉月は月の形を身体の部分に見立てた二字で「づき」と読む。望月は満月を表し、二字で「づき」と終わる。霜月は自然の様子を示す「霜」に「月」を添え、同じ「つき」の音を含む詩歌の語。"
+    },
+    {
+      "id": "068",
+      "correct": {
+        "writtenForm": "蔑む",
+        "reading": "さげすむ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%94%91%E3%82%80-509969"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "疎む",
+          "reading": "うとむ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%8E%E3%82%80-441037"
+        },
+        {
+          "writtenForm": "妬む",
+          "reading": "ねたむ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A6%AC%E3%82%80-595083"
+        },
+        {
+          "writtenForm": "憎む",
+          "reading": "にくむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%86%8E%E3%82%80-591357"
+        }
+      ],
+      "difficultyFit": "相手を見下す和語を、文章で使われる「蔑」の慣用訓に結びつける。感情を表す同じ語尾の動詞を区別する。",
+      "directionAndCandidateRationale": "疎むは相手を遠ざけたく思う動詞で、一字に「む」が付く。妬むは相手に否定的な感情を抱く動詞で「む」が共通する。憎むも他者への感情を表し、一字と「む」の組合せが似る。"
+    },
+    {
+      "id": "069",
+      "correct": {
+        "writtenForm": "漁火",
+        "reading": "いさりび",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BC%81%E7%81%AB-479215"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "松明",
+          "reading": "たいまつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9D%BE%E6%98%8E-92037"
+        },
+        {
+          "writtenForm": "狐火",
+          "reading": "きつねび",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%90%E7%81%AB-51118"
+        },
+        {
+          "writtenForm": "海蛍",
+          "reading": "うみほたる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%9B%8D-441555"
+        }
+      ],
+      "difficultyFit": "夜の漁船の明かりを指す和語を、慣用的な「漁」と「火」の音に結びつける必要がある。",
+      "directionAndCandidateRationale": "松明は夜の明かりを取る道具で、用途が近く、普通の音訓から出しにくい二字表記。狐火も夜に見える火の呼称で、「火」の連濁を共有する。海蛍は海で光る小動物の名で、海辺に見える光を表す二字として候補になる。"
+    },
+    {
+      "id": "070",
+      "correct": {
+        "writtenForm": "不知火",
+        "reading": "しらぬい",
+        "sourceUrl": "https://kotobank.jp/word/%E4%B8%8D%E7%9F%A5%E7%81%AB-80867"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蜃気楼",
+          "reading": "しんきろう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%83%E6%B0%97%E6%A5%BC-81497"
+        },
+        {
+          "writtenForm": "陽炎",
+          "reading": "かげろう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%99%BD%E7%82%8E-43952"
+        },
+        {
+          "writtenForm": "鬼火",
+          "reading": "おにび",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AC%BC%E7%81%AB-40864"
+        }
+      ],
+      "difficultyFit": "海上に見える光の呼び名を、慣用される三字全体に対応させる。字ごとの一般的な音訓では結びつけにくい。",
+      "directionAndCandidateRationale": "蜃気楼は海などで見える光学現象を三字で表す。陽炎も空気の状態によって揺らいで見える現象の難読表記。鬼火は夜間に見える怪火を表し「火」を末尾に置く。"
+    },
+    {
+      "id": "071",
+      "correct": {
+        "writtenForm": "嘲る",
+        "reading": "あざける",
+        "sourceUrl": "https://kotobank.jp/word/%E5%98%B2%E3%82%8B-424070"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "嬲る",
+          "reading": "なぶる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AC%B2%E3%82%8B-589438"
+        },
+        {
+          "writtenForm": "詰る",
+          "reading": "なじる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A9%B0%E3%82%8B-572465"
+        },
+        {
+          "writtenForm": "罵る",
+          "reading": "ののしる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BD%B5%E3%82%8B-597154"
+        }
+      ],
+      "difficultyFit": "相手をばかにする行為を表す和語で、音読みを使う熟語より見かけにくい「嘲る」の訓を選ぶ。",
+      "directionAndCandidateRationale": "嬲るは人をからかい苦しめる動作で「る」の語形が近い。詰るは言葉で相手を責める動詞で一字に「る」が付く。罵るはひどい言葉を浴びせる動詞で、和語を同じ語尾で表す。"
+    },
+    {
+      "id": "072",
+      "correct": {
+        "writtenForm": "竦む",
+        "reading": "すくむ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "怯む",
+          "reading": "ひるむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240"
+        },
+        {
+          "writtenForm": "悴む",
+          "reading": "かじかむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%B4%E3%82%80-461987"
+        },
+        {
+          "writtenForm": "噤む",
+          "reading": "つぐむ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+        }
+      ],
+      "difficultyFit": "恐怖や緊張で身体が動かなくなる和語を、「竦」の慣用訓に結びつける必要がある。",
+      "directionAndCandidateRationale": "怯むは恐怖で気後れする動詞で、同じ三拍で「む」が付く。悴むは寒さで手足が固まる動詞で、身体の動きが止まる意味が近い。噤むは口を閉じる動作で、緊張して発話を控える場面に現れる同型の表記。"
+    },
+    {
+      "id": "073",
+      "correct": {
+        "writtenForm": "足枷",
+        "reading": "あしかせ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B6%B3%E6%9E%B7-424436"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "手鎖",
+          "reading": "てぐさり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E9%8E%96-100934"
+        },
+        {
+          "writtenForm": "首枷",
+          "reading": "くびかせ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A6%96%E6%9E%B7-484737"
+        },
+        {
+          "writtenForm": "足袋",
+          "reading": "たび",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B6%B3%E8%A2%8B-94080"
+        }
+      ],
+      "difficultyFit": "束縛の比喩でも使う「足かせ」を、器具を表す「枷」の字まで含めて選ぶ。",
+      "directionAndCandidateRationale": "手鎖は手を拘束する金具で、身体部位と器具の二字から成る。首枷は別の部位に用いる同種の器具で「枷」と「かせ」を共有する。足袋は足に身につけるものを「足」に続く一字で表した和語。"
+    },
+    {
+      "id": "074",
+      "correct": {
+        "writtenForm": "颪",
+        "reading": "おろし",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A2%AA-455559"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "嵐",
+          "reading": "あらし",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B5%90-27744"
+        },
+        {
+          "writtenForm": "凪",
+          "reading": "なぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%87%AA-588275"
+        },
+        {
+          "writtenForm": "霙",
+          "reading": "みぞれ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%99-638334"
+        }
+      ],
+      "difficultyFit": "山から吹き下ろす風の三拍の和名を、風を含む一字の慣用表記に結びつける。",
+      "directionAndCandidateRationale": "嵐は強い風を表し、「風」を含む一字で「らし」の音が近い。凪は風が止むことを表す一字で、風に関する和語の訓を使う。霙は冷たい時期の気象を表す三拍の和語で、一字表記が候補に見える。"
+    },
+    {
+      "id": "075",
+      "correct": {
+        "writtenForm": "野分",
+        "reading": "のわき",
+        "sourceUrl": "https://kotobank.jp/word/%E9%87%8E%E5%88%86-859894"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "烈風",
+          "reading": "れっぷう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%83%88%E9%A2%A8-661809"
+        },
+        {
+          "writtenForm": "霖雨",
+          "reading": "りんう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%96%E9%9B%A8-659882"
+        },
+        {
+          "writtenForm": "疾風",
+          "reading": "はやて",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%BE%E9%A2%A8-178001"
+        }
+      ],
+      "difficultyFit": "秋の暴風を指す季語を、和語全体に慣用された二字に対応させる知識が要る。",
+      "directionAndCandidateRationale": "烈風は強く吹く風を表す二字で、荒天という語の領域が重なる。霖雨は季節の長雨を表す難読の二字で、時期の雨風を記す文章に現れる。疾風は激しく吹く風を表し、二字を「はやて」と慣用的に読む。"
+    },
+    {
+      "id": "076",
+      "correct": {
+        "writtenForm": "旋風",
+        "reading": "つむじかぜ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%97%8B%E9%A2%A8-88901"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "土煙",
+          "reading": "つちけむり",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%9F%E7%85%99-571780"
+        },
+        {
+          "writtenForm": "渦潮",
+          "reading": "うずしお",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B8%A6%E6%BD%AE-439841"
+        }
+      ],
+      "difficultyFit": "渦を巻く風を表す和語を、音読みでも使われる「旋風」の二字に結びつける知識を問う。",
+      "directionAndCandidateRationale": "土煙は強い風などで巻き上がった土を表す二字で、「つち」の発音が「つむじ」に近い。渦潮は流れが渦を巻く現象を表し、動きの印象が似る。"
+    },
+    {
+      "id": "077",
+      "correct": {
+        "writtenForm": "東風",
+        "reading": "こち",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9D%B1%E9%A2%A8-171118"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "南風",
+          "reading": "はえ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8D%97%E9%A2%A8-599648"
+        },
+        {
+          "writtenForm": "春風",
+          "reading": "しゅんぷう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%A5%E9%A2%A8-530114"
+        },
+        {
+          "writtenForm": "疾風",
+          "reading": "はやて",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%BE%E9%A2%A8-178001"
+        }
+      ],
+      "difficultyFit": "早春の風の和名として詩歌にも現れる二拍の「こち」に、方向を表す二字を当てる慣用知識が必要。",
+      "directionAndCandidateRationale": "南風は同じ方角の「風」で接尾字を共有し、「はえ」という短い慣用訓もある。春風は季節の風を表し、用いる季節や場面が近い。疾風も二字を「はやて」と読む慣用訓があり、末字を共有する。"
+    },
+    {
+      "id": "078",
+      "correct": {
+        "writtenForm": "南風",
+        "reading": "はえ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8D%97%E9%A2%A8-599648"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "北風",
+          "reading": "きたかぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8C%97%E9%A2%A8-474333"
+        },
+        {
+          "writtenForm": "秋風",
+          "reading": "あきかぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A7%8B%E9%A2%A8-423014"
+        },
+        {
+          "writtenForm": "潮風",
+          "reading": "しおかぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BD%AE%E9%A2%A8-516809"
+        }
+      ],
+      "difficultyFit": "古くからの和語「はえ」を方角の名と「風」の二字に対応させる。字面の通常の音訓から導くのは難しい。",
+      "directionAndCandidateRationale": "北風は方角に「風」を添える二字構成が同型。秋風は季節を示す一字と「風」で、時期によって変わる風を表す。潮風は海辺で吹く風の名で、海上の風にも使う「はえ」と関係する。"
+    },
+    {
+      "id": "079",
+      "correct": {
+        "writtenForm": "山背",
+        "reading": "やませ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E8%83%8C-649340"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "山嵐",
+          "reading": "やまあらし",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E5%B5%90-649071"
+        },
+        {
+          "writtenForm": "春疾風",
+          "reading": "はるはやて",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%A5%E7%96%BE%E9%A2%A8-605667"
+        }
+      ],
+      "difficultyFit": "北日本の太平洋側で吹く冷たい風の和名を、地形を表す二字に結びつける知識が要る。",
+      "directionAndCandidateRationale": "山嵐は山に吹く激しい風にも用い、同じく「山」と「やま」で始まる。春疾風は春に吹く強風を指し、風に付いた和名を慣用的な漢字の組合せで表す。"
+    },
+    {
+      "id": "080",
+      "correct": {
+        "writtenForm": "薫風",
+        "reading": "くんぷう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%AB%E9%A2%A8-487895"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "春風",
+          "reading": "しゅんぷう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%A5%E9%A2%A8-530114"
+        },
+        {
+          "writtenForm": "涼風",
+          "reading": "りょうふう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B6%BC%E9%A2%A8-541727"
+        },
+        {
+          "writtenForm": "微風",
+          "reading": "びふう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%AE%E9%A2%A8-555370"
+        }
+      ],
+      "difficultyFit": "初夏のさわやかな風を示す季語で、「くん」を香りに関わる「薫」に対応させ、同じ風の二字から選ぶ。",
+      "directionAndCandidateRationale": "春風は「しゅんぷう」と頭の一拍だけが異なる季節の風。涼風は「りょうふう」と読むさわやかな風で「風」を共有する。微風も穏やかな風を表し、風の感じを示す一字に「風」を添える。"
+    },
+    {
+      "id": "081",
+      "correct": {
+        "writtenForm": "樒",
+        "reading": "しきみ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A8%92-517871"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "榊",
+          "reading": "さかき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%8A-508938"
+        },
+        {
+          "writtenForm": "柊",
+          "reading": "ひいらぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9F%8A-608337"
+        },
+        {
+          "writtenForm": "槙",
+          "reading": "まき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A7%99-536567"
+        }
+      ],
+      "difficultyFit": "供花などで耳にする「しきみ」を、木へんの一字の中から識別する。普段は仮名でも見る植物名。",
+      "directionAndCandidateRationale": "榊は祭祀に用いる常緑の木で、儀礼との関わりと一字の字面が似る。柊は節分などに使う常緑樹で、木へん一字に三拍の和名を当てる。槙も常緑樹の名で、木へんの一字を慣用訓で読む。"
+    },
+    {
+      "id": "082",
+      "correct": {
+        "writtenForm": "手枷",
+        "reading": "てかせ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E6%9E%B7-575146"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "首枷",
+          "reading": "くびかせ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A6%96%E6%9E%B7-484737"
+        },
+        {
+          "writtenForm": "手錠",
+          "reading": "てじょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E9%8C%A0-575861"
+        },
+        {
+          "writtenForm": "轡",
+          "reading": "くつわ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BD%A1-55605"
+        }
+      ],
+      "difficultyFit": "歴史小説などに出る拘束具の和名を、手の「手」と用具の「枷」に結びつける。",
+      "directionAndCandidateRationale": "首枷は別の部位に用いる同種の器具で「枷」と「かせ」を共有する。手錠は手を拘束する器具で「手」と「て」を共有する。轡は馬の動きを制する用具で、用途を知らないと和名と字面を結びつけにくい。"
+    },
+    {
+      "id": "083",
+      "correct": {
+        "writtenForm": "恭しい",
+        "reading": "うやうやしい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%81%AD%E3%81%97%E3%81%84-441683"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "訝しい",
+          "reading": "いぶかしい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%9D%E3%81%97%E3%81%84-435604"
+        },
+        {
+          "writtenForm": "麗しい",
+          "reading": "うるわしい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BA%97%E3%81%97%E3%81%84-442256"
+        },
+        {
+          "writtenForm": "厳しい",
+          "reading": "きびしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8E%B3%E3%81%97%E3%81%84-475410"
+        }
+      ],
+      "difficultyFit": "礼を尽くす様子を表す和語を、音読みの熟語からは想像しにくい「恭」の訓に結びつける。",
+      "directionAndCandidateRationale": "訝しいは態度や心の状態を示し、同じ送り仮名を伴う。麗しいは好ましく立派な様子を表して「う」で始まる。厳しいは格式や態度の厳格さを述べる形容詞として出現し、同じ「しい」で終わる。"
+    },
+    {
+      "id": "084",
+      "correct": {
+        "writtenForm": "轍",
+        "reading": "わだち",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BD%8D-576026"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "溝",
+          "reading": "みぞ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BA%9D-441088"
+        },
+        {
+          "writtenForm": "蹄",
+          "reading": "ひづめ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B9%84-120225"
+        }
+      ],
+      "difficultyFit": "乗り物の通った跡を指す三拍の和語を、「車」を含む特有の一字で表す知識が要る。",
+      "directionAndCandidateRationale": "溝は地面に続く細長いくぼみを表し、進路に沿う跡の形が近い。蹄は馬などが路面に付ける跡に関係し、三拍の和語を一字で表す。"
+    },
+    {
+      "id": "085",
+      "correct": {
+        "writtenForm": "槐",
+        "reading": "えんじゅ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A7%90-447693"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "楡",
+          "reading": "にれ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A5%A1-593518"
+        },
+        {
+          "writtenForm": "榎",
+          "reading": "えのき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%8E-442807"
+        },
+        {
+          "writtenForm": "榛",
+          "reading": "はんのき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%9B-536566"
+        }
+      ],
+      "difficultyFit": "街路樹などの和名を、いずれも木へんを含む慣用の一字から選ぶ。",
+      "directionAndCandidateRationale": "楡は公園や街路にも見られる木で、木へんの一字。榎は街道などで見られる落葉高木で、同じ木へんに「え」で始まる訓を当てる。榛も木へんをもつ落葉樹の一字表記。"
+    },
+    {
+      "id": "086",
+      "correct": {
+        "writtenForm": "居丈高",
+        "reading": "いたけだか",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%85%E4%B8%88%E9%AB%98-432929"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "傍若無人",
+          "reading": "ぼうじゃくぶじん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%82%8D%E8%8B%A5%E7%84%A1%E4%BA%BA-627701"
+        },
+        {
+          "writtenForm": "横柄",
+          "reading": "おうへい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A8%AA%E6%9F%84-449287"
+        },
+        {
+          "writtenForm": "尊大",
+          "reading": "そんだい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%8A%E5%A4%A7-555926"
+        }
+      ],
+      "difficultyFit": "威圧的な態度を表す四拍の和語を、送り仮名を介さず漢字三字で表す慣用形を問う。",
+      "directionAndCandidateRationale": "傍若無人は他人の目を気にせず振る舞う様子を表し、人物を評する文章に出る。横柄は相手への態度が威圧的な様子で、表す性質が近い。尊大は自分を偉く見せる態度を表し、圧力の強い振る舞いと結びつく。"
+    },
+    {
+      "id": "087",
+      "correct": {
+        "writtenForm": "楝",
+        "reading": "おうち",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A5%9D-426510"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "樟",
+          "reading": "くすのき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A8%9F-483488"
+        },
+        {
+          "writtenForm": "椋",
+          "reading": "むく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A4%8B-641142"
+        },
+        {
+          "writtenForm": "楓",
+          "reading": "かえで",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A5%93-458933"
+        }
+      ],
+      "difficultyFit": "古い文章にも現れる「おうち」という木の和名を、木へんの一字から選ぶ。慣用訓と樹木名の知識を要する。",
+      "directionAndCandidateRationale": "樟は暖地で見られる高木で、木へんの慣用訓を持つ。椋は大きくなる落葉樹で、同じ木へんの一字。楓も一字を三拍で読んで木の名を表す。"
+    },
+    {
+      "id": "088",
+      "correct": {
+        "writtenForm": "偏に",
+        "reading": "ひとえに",
+        "sourceUrl": "https://kotobank.jp/word/%E5%81%8F%E3%81%AB-611286"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夙に",
+          "reading": "つとに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%99%E3%81%AB-572038"
+        },
+        {
+          "writtenForm": "徒に",
+          "reading": "いたずらに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%92%E3%81%AB-2006442"
+        },
+        {
+          "writtenForm": "頓に",
+          "reading": "とみに",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A0%93%E3%81%AB-584345"
+        }
+      ],
+      "difficultyFit": "原因や思いの一方に寄せる副詞を、「偏」の難しい訓と同じ送り仮名を手がかりに区別する。",
+      "directionAndCandidateRationale": "夙には早い時期からを意味し、一字で副詞の語幹を表す。徒にはむやみな行動や空しい結果に関わり、同じ「に」の副詞。頓には物事が急に進むときの副詞で、見慣れない一字に「に」が付く。"
+    },
+    {
+      "id": "089",
+      "correct": {
+        "writtenForm": "棗",
+        "reading": "なつめ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%A3%97-108240"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "榧",
+          "reading": "かや",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%A7-467011"
+        },
+        {
+          "writtenForm": "梨",
+          "reading": "なし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A2%A8-588657"
+        }
+      ],
+      "difficultyFit": "果実や茶道具の名で耳にする三拍の語を、珍しい一字の慣用訓に結びつける必要がある。",
+      "directionAndCandidateRationale": "榧は実を食べる樹木で、果実を付ける木を一字で表す。梨は果実の名を一字に当て、頭の「な」を共有する。"
+    },
+    {
+      "id": "090",
+      "correct": {
+        "writtenForm": "御櫃",
+        "reading": "おひつ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "御重",
+          "reading": "おじゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E9%87%8D-452531"
+        },
+        {
+          "writtenForm": "御膳",
+          "reading": "おぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E8%86%B3-452670"
+        },
+        {
+          "writtenForm": "御釜",
+          "reading": "おかま",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E9%87%9C-451332"
+        }
+      ],
+      "difficultyFit": "炊いた飯を保存する器の和名に対し、同じ「御」で始まる食事の道具から「櫃」の訓を結びつける。",
+      "directionAndCandidateRationale": "御重は食べ物を詰める器で「御」を含む二字表記。御膳は料理をのせる台にも用いる語で「お」で始まる。御釜は炊飯に使う道具で「御」と一字の器の名を組み合わせる。"
+    },
+    {
+      "id": "091",
+      "correct": {
+        "writtenForm": "稀有",
+        "reading": "けう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B8%8C%E6%9C%89-476576"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "怪訝",
+          "reading": "けげん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%80%AA%E8%A8%9D-456830"
+        },
+        {
+          "writtenForm": "稀代",
+          "reading": "きだい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A8%80%E4%BB%A3-2802956"
+        }
+      ],
+      "difficultyFit": "めったにないことを表す語で、「稀」を普段の「き」と異なる「け」にして読む知識を問う。",
+      "directionAndCandidateRationale": "怪訝は「け」で始まる文章語で、普段からは推測しにくい音を持つ。稀代は「稀」を共有し、意味の上でもめったにないことを表す。"
+    },
+    {
+      "id": "092",
+      "correct": {
+        "writtenForm": "禍々しい",
+        "reading": "まがまがしい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "仰々しい",
+          "reading": "ぎょうぎょうしい",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%B0%E4%BB%B0%E3%81%97%E3%81%84-477999"
+        },
+        {
+          "writtenForm": "荒々しい",
+          "reading": "あらあらしい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8D%92%E8%8D%92%E3%81%97%E3%81%84-427743"
+        },
+        {
+          "writtenForm": "毒々しい",
+          "reading": "どくどくしい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AF%92%E6%AF%92%E3%81%97%E3%81%84-582819"
+        }
+      ],
+      "difficultyFit": "不吉な感じを表す形容詞を、繰り返す「まが」の音から慣用の「禍」の表記に結びつける。",
+      "directionAndCandidateRationale": "仰々しいは同じ字を重ねて大げさな様子を表し、発音も冒頭が繰り返される。荒々しいも印象の強い形容詞で、反復と「しい」の表記を共有する。毒々しいは見た目の不気味さを表すことがあり、同じ形の反復表記を持つ。"
+    },
+    {
+      "id": "093",
+      "correct": {
+        "writtenForm": "夥しい",
+        "reading": "おびただしい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%A5%E3%81%97%E3%81%84-454032"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "著しい",
+          "reading": "いちじるしい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%91%97%E3%81%97%E3%81%84-433434"
+        },
+        {
+          "writtenForm": "厳しい",
+          "reading": "きびしい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8E%B3%E3%81%97%E3%81%84-475410"
+        },
+        {
+          "writtenForm": "激しい",
+          "reading": "はげしい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BF%80%E3%81%97%E3%81%84-600648"
+        }
+      ],
+      "difficultyFit": "非常に数が多いことを表す形容詞で、珍しい一字を「おびただ」の四拍で読む知識を要する。",
+      "directionAndCandidateRationale": "著しいは程度が強く目を引く様子を表し、長めの語幹に「しい」が付く。厳しいは条件などの程度の強さを表し、同じ送り仮名を使う。激しいは強い勢いを表す形容詞で、一字と「しい」の構成が共通する。"
+    },
+    {
+      "id": "094",
+      "correct": {
+        "writtenForm": "鳩尾",
+        "reading": "みぞおち",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B3%A9%E5%B0%BE-477307"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "脇腹",
+          "reading": "わきばら",
+          "sourceUrl": "https://kotobank.jp/word/%E8%84%87%E8%85%B9-664831"
+        },
+        {
+          "writtenForm": "臍下",
+          "reading": "せいか",
+          "sourceUrl": "https://kotobank.jp/word/%E8%87%8D%E4%B8%8B-544592"
+        },
+        {
+          "writtenForm": "鳩胸",
+          "reading": "はとむね",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B3%A9%E8%83%B8-603227"
+        }
+      ],
+      "difficultyFit": "上腹部の呼び名を、身体の部位を表す二字表記から特定する。普通の「鳩」「尾」の訓とは別の慣用を知る必要がある。",
+      "directionAndCandidateRationale": "脇腹は身体の近い部位の名で、二字に複数拍を当てる。臍下はへその下という腹部の呼称を二字で表す。鳩胸は「鳩」を共有し、鳩の姿を身体の形に重ねる。"
+    },
+    {
+      "id": "095",
+      "correct": {
+        "writtenForm": "轆轤",
+        "reading": "ろくろ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BD%86%E8%BD%A4-152701"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "唐箕",
+          "reading": "とうみ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%94%90%E7%AE%95-104210"
+        },
+        {
+          "writtenForm": "糸車",
+          "reading": "いとぐるま",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B3%B8%E8%BB%8A-434903"
+        }
+      ],
+      "difficultyFit": "陶芸で土を回転させる道具として聞く和語に対し、同じ車へんをもつ二字の慣用表記を見分ける。",
+      "directionAndCandidateRationale": "唐箕は手で回して風を起こす選別器具で、二字の難読表記。糸車は手で輪を回して使う道具で、回転装置に「車」を使う。"
+    },
+    {
+      "id": "096",
+      "correct": {
+        "writtenForm": "靨",
+        "reading": "えくぼ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9D%A8-444333"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "皺",
+          "reading": "しわ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9A%BA-511669"
+        },
+        {
+          "writtenForm": "痣",
+          "reading": "あざ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%97%A3-423928"
+        }
+      ],
+      "difficultyFit": "笑ったとき頬に現れるくぼみを、一字の慣用訓に結びつける。身体の表面を表す一字の中から区別する。",
+      "directionAndCandidateRationale": "皺は皮膚に現れる筋で、顔の細かい形状を表す一字。痣は皮膚に現れる色の変化で、顔にも見られる。"
+    },
+    {
+      "id": "097",
+      "correct": {
+        "writtenForm": "虎耳草",
+        "reading": "ゆきのした",
+        "sourceUrl": "https://kotobank.jp/word/%E8%99%8E%E8%80%B3%E8%8D%89-501165"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "福寿草",
+          "reading": "ふくじゅそう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A6%8F%E5%AF%BF%E8%8D%89-617313"
+        },
+        {
+          "writtenForm": "錨草",
+          "reading": "いかりそう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8C%A8%E8%8D%89-3227265"
+        }
+      ],
+      "difficultyFit": "草花として聞く「ゆきのした」を、葉を虎の耳に見立てた三字の和名表記に結びつける。",
+      "directionAndCandidateRationale": "福寿草は冬の終わりから春に見られる草花で、末字を「草」にして三字で表す。錨草は花の姿を道具に見立てた植物名で、漢字から和名を想起する必要がある。"
+    },
+    {
+      "id": "098",
+      "correct": {
+        "writtenForm": "雀斑",
+        "reading": "そばかす",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%80%E6%96%91-524950"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "痘痕",
+          "reading": "あばた",
+          "sourceUrl": "https://kotobank.jp/word/%E7%97%98%E7%97%95-426342"
+        },
+        {
+          "writtenForm": "白斑",
+          "reading": "はくはん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%99%BD%E6%96%91-113824"
+        },
+        {
+          "writtenForm": "黒子",
+          "reading": "ほくろ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BB%92%E5%AD%90-499442"
+        }
+      ],
+      "difficultyFit": "日常の「そばかす」を、雀の模様にたとえた二字に対応させる。耳では分かりやすい語を、皮膚の点や跡を表す漢字から選ぶ。",
+      "directionAndCandidateRationale": "痘痕は皮膚に残る粒状の跡を表し、同じく音訓の組合せでは和名を推測しづらい。白斑は皮膚の色に関わる語で「斑」を共有する。黒子も皮膚の点を表す二字の慣用訓。"
+    },
+    {
+      "id": "099",
+      "correct": {
+        "writtenForm": "無花果",
+        "reading": "いちじく",
+        "sourceUrl": "https://kotobank.jp/word/%E7%84%A1%E8%8A%B1%E6%9E%9C-433353"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "山査子",
+          "reading": "さんざし",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E6%9F%BB%E5%AD%90-513466"
+        },
+        {
+          "writtenForm": "木通",
+          "reading": "あけび",
+          "sourceUrl": "https://kotobank.jp/word/%E9%80%9A%E8%8D%89-423796"
+        },
+        {
+          "writtenForm": "枇杷",
+          "reading": "びわ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9E%87%E6%9D%B7-614450"
+        }
+      ],
+      "difficultyFit": "食卓や庭で身近な果実の名を、字ごとの普段の音訓から出しにくい三字に対応させる。",
+      "directionAndCandidateRationale": "山査子は小さな果実をつける木の三字名で、音だけから表記を選びにくい。木通は野山で見かける果実の和名を慣用的に二字で表す。枇杷も食用の果実を表し、発音の短さと慣用表記が候補になる。"
+    },
+    {
+      "id": "100",
+      "correct": {
+        "writtenForm": "木耳",
+        "reading": "きくらげ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E8%80%B3-473073"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "舞茸",
+          "reading": "まいたけ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%88%9E%E8%8C%B8-632990"
+        },
+        {
+          "writtenForm": "榎茸",
+          "reading": "えのきたけ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A6%8E%E8%8C%B8-445948"
+        }
+      ],
+      "difficultyFit": "食材の「きくらげ」を、木に付く耳状の形を表す二字に結びつける。食用きのこの和名と表記を区別する。",
+      "directionAndCandidateRationale": "舞茸は食用きのこで、姿の見立てを含む二字名。榎茸は木に生えることが多いきのこの和名で、「木」を含む字面が近い。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "3": 35,
+    "2": 15
+  },
+  "wrongChoicePairs": 120,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

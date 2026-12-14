@@ -1,0 +1,395 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 3,
+  "snapshotSha256": "af6ae670ff09ffe0a17602d4ed3816cd289078fdaac04b8cea2955672bc75b40",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 109,
+    "wrongChoicePairs": 68
+  },
+  "summary": "全50問・68組で表示かなの不整合、送り仮名、字種・文字数・表記構造だけから両誤答を消せる組は0。",
+  "inputVerification": "固定3ファイル照合、データ2ファイルとスナップショットの再計算が一致。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "151",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "152",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "153",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "154",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "155",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "156",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "寝顔",
+          "素顔"
+        ],
+        [
+          "寝顔",
+          "真顔"
+        ],
+        [
+          "素顔",
+          "真顔"
+        ]
+      ]
+    },
+    {
+      "questionId": "157",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "158",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "159",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "160",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "手抜き",
+          "骨抜き"
+        ],
+        [
+          "手抜き",
+          "栓抜き"
+        ],
+        [
+          "骨抜き",
+          "栓抜き"
+        ]
+      ]
+    },
+    {
+      "questionId": "161",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "162",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "広間",
+          "土間"
+        ],
+        [
+          "広間",
+          "客間"
+        ],
+        [
+          "土間",
+          "客間"
+        ]
+      ]
+    },
+    {
+      "questionId": "163",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "164",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "小声",
+          "歌声"
+        ],
+        [
+          "小声",
+          "裏声"
+        ],
+        [
+          "歌声",
+          "裏声"
+        ]
+      ]
+    },
+    {
+      "questionId": "165",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "166",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "167",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "168",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "notes": "手掛けるの「ける」はてなれるに合わないが、見慣れるの「れる」は合うため、両誤答は消えない。"
+    },
+    {
+      "questionId": "169",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "170",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "171",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "豪雨",
+          "霧雨"
+        ],
+        [
+          "豪雨",
+          "長雨"
+        ],
+        [
+          "霧雨",
+          "長雨"
+        ]
+      ]
+    },
+    {
+      "questionId": "172",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "173",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "174",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "175",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "小雪",
+          "大雪"
+        ],
+        [
+          "小雪",
+          "初雪"
+        ],
+        [
+          "大雪",
+          "初雪"
+        ]
+      ]
+    },
+    {
+      "questionId": "176",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "177",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "178",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "上がる",
+          "下がる"
+        ],
+        [
+          "上がる",
+          "転がる"
+        ],
+        [
+          "下がる",
+          "転がる"
+        ]
+      ]
+    },
+    {
+      "questionId": "179",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "180",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "181",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "182",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "183",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "184",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "185",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "上書き",
+          "手書き"
+        ],
+        [
+          "上書き",
+          "落書き"
+        ],
+        [
+          "手書き",
+          "落書き"
+        ]
+      ]
+    },
+    {
+      "questionId": "186",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "187",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "188",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "189",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "190",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "191",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "192",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "193",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "pairs": [
+        [
+          "電気",
+          "元気"
+        ],
+        [
+          "電気",
+          "天候"
+        ],
+        [
+          "元気",
+          "天候"
+        ]
+      ]
+    },
+    {
+      "questionId": "194",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "195",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "196",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "197",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "198",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "199",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "200",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "notes": "誤答2件とも明示した「け」が提示読みに合う。"
+    }
+  ],
+  "receivedAt": "2026-12-11T06:21:53.759562+00:00"
+}

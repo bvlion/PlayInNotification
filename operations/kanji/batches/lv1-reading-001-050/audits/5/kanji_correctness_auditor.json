@@ -1,0 +1,326 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 5,
+  "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 126,
+    "distinctDistractorWrittenForms": 121,
+    "verifiedDistinctKotobankUrls": 171,
+    "conflictingWithPrompt": 0
+  },
+  "inputVerification": "3固定ファイル全文とTSV・根拠対応。2ハッシュからsnapshot再計算一致。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+  ],
+  "checks": "コトバンクの171対象URLとJMdictで独立照合。板垣は精選版・大辞泉の普通名詞。別読みで候補と同音は005と042の3候補。提示読みで成立する誤答および別表記は0件。",
+  "results": [
+    {
+      "questionId": "001",
+      "reading": "あしあと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "002",
+      "reading": "あいじょう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "003",
+      "reading": "まど",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "004",
+      "reading": "そうじ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "005",
+      "reading": "みさき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "006",
+      "reading": "とけい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "007",
+      "reading": "りょうり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "008",
+      "reading": "かいしゃ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "009",
+      "reading": "うえる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "010",
+      "reading": "かわら",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "011",
+      "reading": "あいず",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "012",
+      "reading": "あいづち",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "013",
+      "reading": "さとう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "014",
+      "reading": "あいさつ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "015",
+      "reading": "よてい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "016",
+      "reading": "あしおと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "017",
+      "reading": "けしき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "018",
+      "reading": "いのり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "019",
+      "reading": "けいと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "020",
+      "reading": "すすむ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "021",
+      "reading": "きんじょ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "022",
+      "reading": "はなれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "023",
+      "reading": "ねがい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "024",
+      "reading": "あてる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "025",
+      "reading": "さかり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "026",
+      "reading": "てんじょう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "027",
+      "reading": "やさい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "028",
+      "reading": "あばれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "029",
+      "reading": "しょうが",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "030",
+      "reading": "さむい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "031",
+      "reading": "あめ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "032",
+      "reading": "なやむ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "033",
+      "reading": "りょこう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "034",
+      "reading": "あんない",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "035",
+      "reading": "あわれ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "036",
+      "reading": "こうえん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "037",
+      "reading": "いけがき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "038",
+      "reading": "ゆれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "039",
+      "reading": "はなび",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "040",
+      "reading": "にもつ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "041",
+      "reading": "しんぱい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "042",
+      "reading": "いちだん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "043",
+      "reading": "いちばん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "044",
+      "reading": "いちめん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "045",
+      "reading": "なかま",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "046",
+      "reading": "いっしん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "047",
+      "reading": "いっそう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "048",
+      "reading": "いったい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "049",
+      "reading": "いっぱい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "050",
+      "reading": "いちぶ",
+      "uniqueInChoices": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "C5-005-ALTERNATIVE",
+      "questionId": "005",
+      "choice": "岬・先",
+      "reason": "岬の別読みさきは先の通常読みと一致する。提示みさきでは一意。別読み欄に根拠未記載。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/崎-471997",
+        "https://kotobank.jp/word/先-509271"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "C5-042-ALTERNATIVE",
+      "questionId": "042",
+      "choice": "一段・一端",
+      "reason": "布帛の単位「いったん」は一段と一端が異表記として成立する。提示いちだんでは一意。別語義の異表記の根拠未記載。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一段-433472",
+        "https://kotobank.jp/word/一反-434364",
+        "https://kotobank.jp/word/一端-433588"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "C5-020-ALTERNATIVE",
+      "questionId": "020",
+      "choice": "進む",
+      "reason": "別語義のすさむの表記に進むもある。提示読みと誤答には影響しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/荒む-541607"
+      ],
+      "status": "evidence_note"
+    },
+    {
+      "id": "C5-021-ALTERNATIVE",
+      "questionId": "021",
+      "choice": "近所",
+      "reason": "キンショは歴史用例で、版4の修正対応には記載済み。現代の見出しきんじょと区別。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/近所-481265"
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C5-045-ALTERNATIVE",
+      "questionId": "045",
+      "choice": "仲間",
+      "reason": "奉公人を指すちゅうげんも仲間と書く。提示読みと誤答には影響しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/中間-97157"
+      ],
+      "status": "evidence_note"
+    }
+  ],
+  "receivedAt": "2026-12-10T14:32:18.377304+00:00"
+}

@@ -1,0 +1,106 @@
+{
+  "revision": 1,
+  "snapshotSha256": "266da2bfda0f531977668e72bec35d67ea77eee52180ed5ba80dd5c45f08f9d1",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "COR1-031",
+      "questionId": "031",
+      "choice": "表決・評決",
+      "pair": [
+        "表決",
+        "評決"
+      ],
+      "status": "open",
+      "reason": "正答剽窃の提示ひょうせつとは異なるが、同じ設問の表決と評決はどちらもひょうけつ。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/表決-121234",
+        "https://kotobank.jp/word/評決-613199"
+      ],
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "JQ1-003",
+      "questionId": "003",
+      "choice": "提示読みの説明",
+      "reason": "斟酌は難度適合。伸縮・浸食・進捗は「しん」と末尾「く」が共通し、拗音一拍が違う。表示かなとの照合なので「聞き分け」は修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
+        "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
+        "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441"
+      ]
+    },
+    {
+      "id": "JQ1-018",
+      "questionId": "018",
+      "choice": "音の共通点",
+      "reason": "躊躇うの難度と二字＋「う」は妥当。「ためらう」に「ま」はなく戸惑う・彷徨うとの共通音という説明は誤り。戸惑うは迷い、彷徨うは比喩的な迷い、揺蕩うは「た・う」と心の揺れで競合。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
+        "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
+        "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
+        "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950"
+      ]
+    },
+    {
+      "id": "JQ1-025",
+      "questionId": "025",
+      "choice": "償うの語義",
+      "reason": "拭うは表記負荷がある。掬うは手偏と母音列、繕うは「く／ぐ」と「う」、償うは「ぐ・う」が接点。償うは損害・罪の埋め合わせで、汚名の除去を語義上の競合にする説明は要修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343"
+      ]
+    },
+    {
+      "id": "JQ1-037",
+      "questionId": "037",
+      "choice": "提示読みの説明",
+      "reason": "生憎は日常語に対し字面が難しい。愛憎は「あい」と憎、皮肉は「にく」、愛嬌は「あい」だけが強い接点。愛嬌の「聞き取ったとき」は表示かなとの照合に修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
+        "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
+        "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
+        "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190"
+      ]
+    },
+    {
+      "id": "JQ1-045",
+      "questionId": "045",
+      "choice": "同音と近音の区別",
+      "reason": "懐柔は歴史・政治の語として妥当。解除は「じょ／じゅう」、改修は清濁、懐旧は懐と子音差で競合する。提示候補に同音語はなく「同音の別語」は修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
+        "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
+        "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
+        "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "031",
+      "reason": "剽窃はLv3の上限寄り。候補の読み重複を解消した版で難易度も再評価。"
+    }
+  ],
+  "auditResolution": "形式指摘0。正誤の誤答間重複1件と、日本語品質の説明5件を新版で修正。"
+}

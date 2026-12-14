@@ -1,0 +1,219 @@
+{
+  "revision": 5,
+  "snapshotSha256": "69f121e750527360a818635fc5d5c8608017a72e42c1cd18c0d4bedce9bdb664",
+  "resolvedFindings": [
+    {
+      "id": "JQ4-005-CHOICE",
+      "questionId": "005",
+      "choice": "操",
+      "reason": "一字名詞「みさお」は日常との接点が少なく、人名の知識等に依存。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/操-27614"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-007-CHOICE",
+      "questionId": "007",
+      "choice": "量子",
+      "reason": "「漁師」と同音で、専門語を加える児童向けの理由が弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/量子-149972"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-012-CHOICE",
+      "questionId": "012",
+      "choice": "合口",
+      "reason": "相性や脇差しに限られる用法で、相槌から選び得る手掛かりが弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/合口-421214"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-014-CHOICE",
+      "questionId": "014",
+      "choice": "開札",
+      "reason": "入札手続で使われる語。身近な改札と同音のため競合が増えにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/開札-457393"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-029-CHOICE",
+      "questionId": "029",
+      "choice": "商家",
+      "reason": "歴史的な語彙で、日常との接点がある消化・消火と同音。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/商家-530720"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-033-CHOICE",
+      "questionId": "033",
+      "choice": "履行",
+      "reason": "義務などを実行する固い語で、身近な利口と同音。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/履行-148609"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-036-CHOICE",
+      "questionId": "036",
+      "choice": "抗原",
+      "reason": "免疫の専門語で、身近な高原・光源に次ぐ同音候補。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/抗原-61966"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-044-CHOICE",
+      "questionId": "044",
+      "choice": "一見",
+      "reason": "一拍差とする説明は一見さんの「いちげん」に依存。日常の「いっけん」では差が増える。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一見-433281"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    },
+    {
+      "id": "JQ4-046-CHOICE",
+      "questionId": "046",
+      "choice": "一任",
+      "reason": "委任等で使う固い語で、「いちにん」と提示の「いっしん」は二拍違う。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一任-433515"
+      ],
+      "status": "resolved",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "confirmedInRevision": 5
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ5-028-CHOICE",
+      "questionId": "028",
+      "choice": "破れる・敗れる",
+      "status": "open",
+      "reason": "候補が二つで、どちらもやぶれる。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/破れる-649020",
+        "https://kotobank.jp/word/破れる-649020"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ5-032-CHOICE",
+      "questionId": "032",
+      "choice": "病む・止む",
+      "status": "open",
+      "reason": "候補が二つで、どちらもやむ。唯一の組で比較が同じ音になるため、候補一つの差し替えを提案。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/病む-649745",
+        "https://kotobank.jp/word/止む-584241"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "C5-005-ALTERNATIVE",
+      "questionId": "005",
+      "choice": "岬・先",
+      "reason": "岬の別読みさきは先の通常読みと一致する。提示みさきでは一意。別読み欄に根拠未記載。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/崎-471997",
+        "https://kotobank.jp/word/先-509271"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "C5-042-ALTERNATIVE",
+      "questionId": "042",
+      "choice": "一段・一端",
+      "reason": "布帛の単位「いったん」は一段と一端が異表記として成立する。提示いちだんでは一意。別語義の異表記の根拠未記載。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一段-433472",
+        "https://kotobank.jp/word/一反-434364",
+        "https://kotobank.jp/word/一端-433588"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "C5-020-ALTERNATIVE",
+      "questionId": "020",
+      "choice": "進む",
+      "reason": "別語義のすさむの表記に進むもある。提示読みと誤答には影響しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/荒む-541607"
+      ],
+      "status": "evidence_note",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "C5-021-ALTERNATIVE",
+      "questionId": "021",
+      "choice": "近所",
+      "reason": "キンショは歴史用例で、版4の修正対応には記載済み。現代の見出しきんじょと区別。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/近所-481265"
+      ],
+      "status": "documented",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "C5-045-ALTERNATIVE",
+      "questionId": "045",
+      "choice": "仲間",
+      "reason": "奉公人を指すちゅうげんも仲間と書く。提示読みと誤答には影響しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/中間-97157"
+      ],
+      "status": "evidence_note",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/audits/5/kanji_correctness_auditor.json"
+    }
+  ],
+  "status": "revision_required",
+  "reviewNotes": [
+    "誤答同士の同音だけで一律除外しない。028・032は唯一の組の比較が重複するため、具体的に候補差し替えを検討する。",
+    "005・042は提示読みでは一意。別の語義・読みの記録と、候補差し替えの妥当性を確認する。"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "revision": 5,
+  "snapshotSha256": "fb65fde1a41c3dd2a21affc450a69e6471882c37a6431034483c1de0d06d62d5",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ5-159",
+      "questionId": "159",
+      "choice": "一段・一層",
+      "reason": "一際は物語の「ひときわ目立つ」で読みに入口があるが、一段・一層は程度の類義と字面の一だけで、両候補は語頭がいち・いっで、きわに当たる部分もなく、提示読みからは選びにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一際-611347#w-611347",
+        "https://kotobank.jp/word/一段-433472#w-433472",
+        "https://kotobank.jp/word/一層-434342#w-434342"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ4-158",
+      "questionId": "158",
+      "choice": "偽り",
+      "reason": "Lv1は答え合わせの誤りとして理解しやすい。訛りは言偏とまりが競合する。偽りは語尾りと拍数しか音形の接点がなく、虚偽と間違いの意味の接点を根拠にするだけでは競合が弱い。",
+      "status": "resolved_in_revision_5",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/誤り-427659#w-427659",
+        "https://kotobank.jp/word/偽り-434710#w-434710",
+        "https://kotobank.jp/word/訛り-589717#w-589717"
+      ]
+    },
+    {
+      "id": "JQ4-167",
+      "questionId": "167",
+      "choice": "表向きの出題根拠",
+      "reason": "Lv1はカードの使い方なら具体的。提示辞書は「うわべ・表ざた」等を載せ、札を表にする意味の根拠を示さない。外向き・内向きは物理的な向きを表し向き／むきを共有するため、正答にも同じ意味での用例を補う必要がある。",
+      "status": "resolved_in_revision_5",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/表向き-454888#w-454888",
+        "https://kotobank.jp/word/外向き-554893#w-554893",
+        "https://kotobank.jp/word/内向き-440603#w-440603"
+      ]
+    },
+    {
+      "id": "JQ4-168",
+      "questionId": "168",
+      "choice": "手掛ける",
+      "reason": "Lv1は慣れた作業を想起できる。見慣れるは慣れる／なれるが共通して競合するが、手掛けるは語頭てと作業の意味が近くても、表示末尾けるを見れば漢字を読まずに消せる。",
+      "status": "resolved_in_revision_5",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/手慣れる-576523#w-576523",
+        "https://kotobank.jp/word/手掛ける-575141#w-575141",
+        "https://kotobank.jp/word/見慣れる-639246#w-639246"
+      ]
+    },
+    {
+      "id": "JQ4-189",
+      "questionId": "189",
+      "choice": "夕焼け",
+      "reason": "Lv1は帰宅時などの夕暮れを想起しやすい。日暮れは自然な類義で暮れ／ぐれを共有する。夕焼けは夕／ゆうを共有するが、末尾けが提示のれと合わず漢字を読まずに消せる。",
+      "status": "resolved_in_revision_5",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/夕暮れ-650550#w-650550",
+        "https://kotobank.jp/word/日暮れ-609400#w-609400",
+        "https://kotobank.jp/word/夕焼け-144900#w-651241"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "167",
+      "reason": "表向きはおもてで表を選べるが、根拠の「表向きの理由」は名目と本音を区別する抽象語。外向き・内向きは向き／むきで十分競合する一方、対社会への志向と名目の場面は弱いつながり。低学年での語全体の親しみは判断に幅。"
+    }
+  ],
+  "auditResolution": "正誤・形式指摘0件。159は両誤答の読みの競合不足として版6で対処。167は語全体の難度と用法理解を後日の精査に記録。"
+}

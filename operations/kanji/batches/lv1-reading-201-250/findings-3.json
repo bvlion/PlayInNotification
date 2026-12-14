@@ -1,0 +1,168 @@
+{
+  "revision": 3,
+  "snapshotSha256": "43b3cdba307d097174e1400f7fa12f7453209ec2f275c7fb32f4992bdb3a8cc1",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "FMT3-219",
+      "questionId": "219",
+      "choice": "雨降り・雨宿り",
+      "pair": [
+        "雨降り",
+        "雨宿り"
+      ],
+      "reason": "正答雨上がりの表示「がり」だけが提示あめあがりの末尾と長く一致する。両誤答に見えるかなは「り」。湯上がりを含む組ではこの差がない。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-228",
+      "questionId": "228",
+      "choice": "時雨・黄昏",
+      "pair": [
+        "時雨",
+        "黄昏"
+      ],
+      "reason": "正答の日暮れだけに「れ」が表示され、提示ひぐれの末尾と一致する。両誤答は漢字のみで、字数と字種差も重なる。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "JQ3-241",
+      "questionId": "241",
+      "choice": "浜辺の語義",
+      "reason": "砂浜・砂場・浜辺は身近。「砂・すな」「浜・はま」が競合する。「浜辺は波打ち際」は意味を狭めるため「海や湖のほとり」などに説明を修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/砂浜-542805",
+        "https://kotobank.jp/word/砂場-542802",
+        "https://kotobank.jp/word/浜辺-604433"
+      ]
+    },
+    {
+      "id": "JQ3-242",
+      "questionId": "242",
+      "choice": "山肌の語義",
+      "reason": "岩山は景色が具体的。岩場は「岩・いわ」、山肌は「山・やま」が別位置にある。「山肌は岩の見える山の表面」は岩の露出を語義に加えているため「山の表面」に修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/岩山-437056",
+        "https://kotobank.jp/word/岩場-437011",
+        "https://kotobank.jp/word/山肌-649554"
+      ]
+    },
+    {
+      "id": "JQ3-248",
+      "questionId": "248",
+      "choice": "路上の語義",
+      "reason": "路地は街で具体的。路上は路・ろと「じょう／じ」の近さ、小路は「路・じ」と細道の意味で競合。「路上は道で起きたことの語」は「道路の上、その場所を表す語」などに修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/露地-152764",
+        "https://kotobank.jp/word/路上-663631",
+        "https://kotobank.jp/word/小路-495370"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ2-203",
+      "questionId": "203",
+      "choice": "日照り",
+      "reason": "Lvは外遊びの日差しで身近。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「し」で外れる。水差しは共通の「差し」と「さし／ざし」が競合する。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日照り-611137"
+      ]
+    },
+    {
+      "id": "JQ2-205",
+      "questionId": "205",
+      "choice": "仲違い",
+      "reason": "Lvは友達との仲直りで身近。仲間入りは仲・なかと末尾の「り」が競合する。仲違いは意味が対照的でも表示末尾「い」で外れる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/仲違い-587844"
+      ]
+    },
+    {
+      "id": "JQ2-206",
+      "questionId": "206",
+      "choice": "押し花",
+      "reason": "Lvは花を飾る場面で具体的。生け垣は「生け・いけ」が競合する。押し花は花・ばなが一致しても、表示の「し」が提示読み「いけばな」と食い違う。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/押花-452445"
+      ]
+    },
+    {
+      "id": "JQ2-210",
+      "questionId": "210",
+      "choice": "取り皿",
+      "reason": "Lvは鉢の下で使う皿として具体的。受け口は「受け・うけ」が競合する。取り皿は皿・ざらが共通でも、表示の「り」が提示読み「うけざら」と食い違う。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/取皿-585823"
+      ]
+    },
+    {
+      "id": "JQ2-226",
+      "questionId": "226",
+      "choice": "踏み石",
+      "reason": "Lvは庭で踏む飛び石を想像できる。飛び火は「飛び・とび」が競合する。踏み石は用途と石・いしが近くても表示「み」が提示読み「とびいし」と食い違う。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/踏石-620272"
+      ]
+    },
+    {
+      "id": "JQ2-228",
+      "questionId": "228",
+      "choice": "日照り",
+      "reason": "Lvは帰り道に日が暮れる場面で具体的。夕暮れは「暮れ・ぐれ」が強く競合する。日照りは日・ひを共有しても表示末尾は「り」、提示読みの末尾は「れ」で外れる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日照り-611137"
+      ]
+    },
+    {
+      "id": "JQ2-229",
+      "questionId": "229",
+      "choice": "夕映え",
+      "reason": "Lvは赤い空で具体的。朝焼けは「焼け・やけ」が競合する。夕映えは夕方の光と夕・ゆうを共有しても表示末尾「え」で外れる。",
+      "status": "resolved_in_revision_3",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/夕映え-651087"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "247",
+      "reason": "調味料は身近だが「こしょう」に胡・椒を結び付ける漢字表記の負荷が大きい。胡麻は胡とこ／ご、山椒は「椒・しょう」で競合するため、語全体の親しみやすさと表記の負荷をどう取るか判断が要る。"
+    }
+  ],
+  "auditResolution": "228は品質でも手掛かりとして確認。形式の219・228と説明の事実誤り3問を新版で修正する。繰り返し構成の所見は持ち越す。"
+}

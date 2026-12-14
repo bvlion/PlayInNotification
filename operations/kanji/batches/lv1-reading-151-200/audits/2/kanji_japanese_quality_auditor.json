@@ -1,0 +1,322 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 2,
+  "snapshotSha256": "81c7203552d2b85f36c56d001162b654805827731d8da20f128dfec4fc018262",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "inputVerification": "固定3ファイルを照合し、両データのSHA-256とスナップショットSHA-256を再計算して一致。",
+  "summary": "全50問で要修正6、本人精査8、許容境界15、適合21。",
+  "findings": [
+    {
+      "id": "JQ2-156",
+      "questionId": "156",
+      "choice": "粗筋",
+      "reason": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-158",
+      "questionId": "158",
+      "choice": "根拠の「偽りは言偏」",
+      "reason": "根拠中の「偽りは言偏」は誤り。偽は人偏。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-161",
+      "questionId": "161",
+      "choice": "心覚え",
+      "reason": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-175",
+      "questionId": "175",
+      "choice": "細雪",
+      "reason": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-190",
+      "questionId": "190",
+      "choice": "湯葉",
+      "reason": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ2-193",
+      "questionId": "193",
+      "choice": "曇天",
+      "reason": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/2/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "151",
+      "judgment": "適合",
+      "rationale": "朝霧・朝風と朝／あさと二字四拍が共通。"
+    },
+    {
+      "questionId": "152",
+      "judgment": "許容境界",
+      "rationale": "初氷の接点は限られるが初霜と共に初／はつと季節最初の現象を共有。"
+    },
+    {
+      "questionId": "153",
+      "judgment": "許容境界",
+      "rationale": "山際・山裾はやや難しいが山／やまと二字四拍が共通。"
+    },
+    {
+      "questionId": "154",
+      "judgment": "許容境界",
+      "rationale": "浜手は見慣れにくいが浜／はまが一致し磯辺は辺／べが一致。"
+    },
+    {
+      "questionId": "155",
+      "judgment": "許容境界",
+      "rationale": "霜解けは解け／どけを共有。雪焼けは雪／ゆきと末尾けを共有。"
+    },
+    {
+      "questionId": "156",
+      "judgment": "要修正",
+      "rationale": "「あらすじ」は身近でも粗筋の漢字表記は入口では見慣れにくい。"
+    },
+    {
+      "questionId": "157",
+      "judgment": "適合",
+      "rationale": "雨漏りは雨／あまと末尾りを共有。雨降りも同じ表記の骨格。"
+    },
+    {
+      "questionId": "158",
+      "judgment": "要修正",
+      "rationale": "根拠中の「偽りは言偏」は誤り。偽は人偏。"
+    },
+    {
+      "questionId": "159",
+      "judgment": "本人精査",
+      "rationale": "描写で触れやすいが一際の漢字表記と際／きわの負荷がある。"
+    },
+    {
+      "questionId": "160",
+      "judgment": "本人精査",
+      "rationale": "息／いきは全択に共通するが末尾のきだけでも選べる。"
+    },
+    {
+      "questionId": "161",
+      "judgment": "要修正",
+      "rationale": "心覚えはこころと末尾えが一致するものの語全体の使用場面が限られる。"
+    },
+    {
+      "questionId": "162",
+      "judgment": "適合",
+      "rationale": "広間・土間・客間はいずれも屋内空間の間／まを共有する。"
+    },
+    {
+      "questionId": "163",
+      "judgment": "適合",
+      "rationale": "外／内／裏を替えた二字四拍の実用語で側／がわを固定。"
+    },
+    {
+      "questionId": "164",
+      "judgment": "本人精査",
+      "rationale": "意味が近いが末尾がて・ぎ・ぎに分かれかなだけで決まる。"
+    },
+    {
+      "questionId": "165",
+      "judgment": "適合",
+      "rationale": "三択とも日常の盛り方。盛り／もりと四拍が共通。"
+    },
+    {
+      "questionId": "166",
+      "judgment": "許容境界",
+      "rationale": "多勢は接点が少ないが勢／ぜいで競合。大群は集団と大を共有。"
+    },
+    {
+      "questionId": "167",
+      "judgment": "本人精査",
+      "rationale": "向き／むきが共通。入口の根拠が物の面の意味に偏り公表上の意味と違う。"
+    },
+    {
+      "questionId": "168",
+      "judgment": "許容境界",
+      "rationale": "「手慣れた」で触れやすい。手掛けるは手／てとれる、見慣れるは慣れる／なれるを共有。"
+    },
+    {
+      "questionId": "169",
+      "judgment": "適合",
+      "rationale": "海・川・道を入れ替えた語で沿い／ぞいと四拍が共通。"
+    },
+    {
+      "questionId": "170",
+      "judgment": "適合",
+      "rationale": "空や天気を描写する語で模様／もようと三字五拍を共有。"
+    },
+    {
+      "questionId": "171",
+      "judgment": "許容境界",
+      "rationale": "霧雨は雨／さめまで一致。豪雨・長雨は雨の字と意味を共有するが読みは異なる。"
+    },
+    {
+      "questionId": "172",
+      "judgment": "適合",
+      "rationale": "細道・横道と道／みちを共有し身近な二字語。"
+    },
+    {
+      "questionId": "173",
+      "judgment": "本人精査",
+      "rationale": "出来／できは三択で一致するが出来高・出来物は入口として距離がある。"
+    },
+    {
+      "questionId": "174",
+      "judgment": "適合",
+      "rationale": "横向き・前向きと向き／むきと四拍を共有。"
+    },
+    {
+      "questionId": "175",
+      "judgment": "要修正",
+      "rationale": "小雪は雪／ゆきと語頭こまで近いが細雪の語形と表記は入口で見慣れにくい。"
+    },
+    {
+      "questionId": "176",
+      "judgment": "適合",
+      "rationale": "木の実・木の芽は別読みこのみ／このめもあり木の／このを共有。"
+    },
+    {
+      "questionId": "177",
+      "judgment": "許容境界",
+      "rationale": "桃・梅と花をつける木の意味、木偏の一字の形が共通。"
+    },
+    {
+      "questionId": "178",
+      "judgment": "本人精査",
+      "rationale": "叫ぶ・喚くは行動が近い。ぐ・ぶ・くのみで決まり喚くの表記も負荷がある。"
+    },
+    {
+      "questionId": "179",
+      "judgment": "適合",
+      "rationale": "海風・浜風と海辺で吹く風の場面、風／かぜを共有。"
+    },
+    {
+      "questionId": "180",
+      "judgment": "許容境界",
+      "rationale": "しらがの読みには特徴があるが表記は定着。髪色で髪を共有。"
+    },
+    {
+      "questionId": "181",
+      "judgment": "適合",
+      "rationale": "三択とも砂のある場所で砂／すなが共通。"
+    },
+    {
+      "questionId": "182",
+      "judgment": "適合",
+      "rationale": "送風機と風機、換気扇と扇を共有。"
+    },
+    {
+      "questionId": "183",
+      "judgment": "許容境界",
+      "rationale": "緩むと糸偏とむ、凹むと形の変化とむを共有。"
+    },
+    {
+      "questionId": "184",
+      "judgment": "適合",
+      "rationale": "帰り道・回り道とり道／りみちを共有する身近な五拍。"
+    },
+    {
+      "questionId": "185",
+      "judgment": "本人精査",
+      "rationale": "年越し・年の瀬は年／としを共有するが表示かなだけで選べる。"
+    },
+    {
+      "questionId": "186",
+      "judgment": "適合",
+      "rationale": "豆まきで定着。春分・秋分と分／ぶんを共有。"
+    },
+    {
+      "questionId": "187",
+      "judgment": "適合",
+      "rationale": "夜空・夕空と実景が近く空／ぞらを共有。"
+    },
+    {
+      "questionId": "188",
+      "judgment": "本人精査",
+      "rationale": "水面・海面との競合は強い。湖の水面の景色と湖面／こめんの語全体への接触は別に見る余地。"
+    },
+    {
+      "questionId": "189",
+      "judgment": "適合",
+      "rationale": "日暮れと暮れ／ぐれ、夕焼けと夕／ゆうを共有。"
+    },
+    {
+      "questionId": "190",
+      "judgment": "要修正",
+      "rationale": "湯葉は大豆加工の接点だけで読みや表記に具体的な競合がない。"
+    },
+    {
+      "questionId": "191",
+      "judgment": "許容境界",
+      "rationale": "交通表示で接触。工賃の語彙負荷はあるが家賃と賃／ちんが一致。"
+    },
+    {
+      "questionId": "192",
+      "judgment": "適合",
+      "rationale": "乗り物の表示・図鑑に出て車体・車輪と車／しゃが一致。"
+    },
+    {
+      "questionId": "193",
+      "judgment": "要修正",
+      "rationale": "「曇り」は身近だが「曇天／どんてん」全体には同程度の接点がない。"
+    },
+    {
+      "questionId": "194",
+      "judgment": "適合",
+      "rationale": "木陰は陰／かげ、日向は日／ひが共通。日差しの場面が具体的。"
+    },
+    {
+      "questionId": "195",
+      "judgment": "適合",
+      "rationale": "家庭や売り場で接する表記。煮物・干物と物／ものを共有。"
+    },
+    {
+      "questionId": "196",
+      "judgment": "許容境界",
+      "rationale": "暦とゆず湯で接触。夏至は対で至を共有し冬季と冬／とうを共有。"
+    },
+    {
+      "questionId": "197",
+      "judgment": "適合",
+      "rationale": "図鑑・物語に出る。野原と原、草地と草を共有し景色も近い。"
+    },
+    {
+      "questionId": "198",
+      "judgment": "許容境界",
+      "rationale": "積雲は気象用語寄りだが暗雲と雲／うんと四拍を共有。「暗い色の雲」が正確。"
+    },
+    {
+      "questionId": "199",
+      "judgment": "許容境界",
+      "rationale": "夏風は接点が少ないが秋風と風／かぜと二字四拍を共有。"
+    },
+    {
+      "questionId": "200",
+      "judgment": "許容境界",
+      "rationale": "朝明けは低頻度だが明け／あけを共有。夜更けと夜／よと末尾けを共有。"
+    }
+  ],
+  "receivedAt": "2026-12-11T06:15:02.901638+00:00"
+}

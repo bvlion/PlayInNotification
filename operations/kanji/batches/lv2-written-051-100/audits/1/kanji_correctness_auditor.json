@@ -1,0 +1,748 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "2eb8c91195da85f93659f5687571191b4637d1b76fa7caa5e4fbf0cc8ff42447",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 111,
+    "wrongChoicePairs": 72
+  },
+  "reportSha256": "9e4e3713d3f698ca6fdd49010b76649d90940215f548f6875d5459bbc2cbb5b6",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "全50問・誤答111件・72組を辞書と青空文庫17,436本文で照合。要修正0。074のどんくりは複合語の本文・辞書引用にあるため本人判断。",
+  "findings": [],
+  "boundaryNotes": [
+    {
+      "questionId": "074",
+      "judgment": "本人判断",
+      "reason": "候補「どんくり」。火野葦平『花と龍』の複合語「団栗眼《どんくりめ》」が1例（同作の《どんぐりめ》は6例）。日国「団栗目」の室町末〜近世初の引用「目がどんくり目での」にも清音が出る。複合語で時代の異なる例があるが、単独の「団栗」の通常読みとしては未確認。JMnedictの人名「だんくり」も候補外。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/団栗-586655",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/001488/card56224.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001488/files/56224_ruby_63512/56224_ruby_63512.txt",
+        "https://kotobank.jp/word/団栗目-344816",
+        "https://kotobank.jp/word/団栗眼-586657",
+        "https://www.aozora.gr.jp/cards/000037/card1418.html"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "051",
+      "prompt": "木枯らし",
+      "answerEvidence": "こがらし。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1593140 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "きからし|もくがらし|きがらし",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "送り仮名「らし」を含む表記で全3候補を照合。青空で「こがらし」と確認できる。",
+      "sources": [
+        "https://kotobank.jp/word/木枯らし-498760",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000290/card24377.html"
+      ]
+    },
+    {
+      "questionId": "052",
+      "prompt": "道標",
+      "answerEvidence": "みちしるべ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 2730880 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "どうしるべ|みちひょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「どうひょう」「みちじるし」も辞書掲載。候補「どうしるべ」「みちひょう」はそのいずれとも一致しない。青空の「しめ」は該当文の訓。",
+      "sources": [
+        "https://kotobank.jp/word/道標-104071",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000096/card45628.html"
+      ]
+    },
+    {
+      "questionId": "053",
+      "prompt": "駱駝",
+      "answerEvidence": "らくだ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1574540 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "らくじゃ|かくだ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "動物名の本文は「らくだ」。カタカナの「ラクダ」も同じ読みで、候補の清濁・音の違いを支持しない。",
+      "sources": [
+        "https://kotobank.jp/word/駱駝-655904",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000012/card2.html"
+      ]
+    },
+    {
+      "questionId": "054",
+      "prompt": "狡猾",
+      "answerEvidence": "こうかつ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1569260 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "こうこつ|こうがつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「ずる」「わるかしこ」「カンニング」等は個別の文脈で意味を示すルビ。旧表記「かうくわつ」も候補に当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/狡猾-494433",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card1700.html"
+      ]
+    },
+    {
+      "questionId": "055",
+      "prompt": "踏襲",
+      "answerEvidence": "とうしゅう。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1619900 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "とうしゅ|とうじゅう|ふみしゅう",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "青空の「たふしふ」「たうしふ」は旧仮名。「模擬踏襲《もぎとうしゅう》」の後半は「とうしゅう」で、候補「とうしゅ」と末尾が異なる。",
+      "sources": [
+        "https://kotobank.jp/word/踏襲-580492",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000148/card2370.html",
+        "https://www.aozora.gr.jp/cards/000076/card1279.html"
+      ]
+    },
+    {
+      "questionId": "056",
+      "prompt": "逼迫",
+      "answerEvidence": "ひっぱく。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1487940 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ひつはく|ふくはく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「ひつぱく」は促音を大書した形で、後半は半濁音。候補「ひつはく」は清音になっており一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/逼迫-611002",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000050/card1183.html",
+        "https://www.aozora.gr.jp/cards/000027/card2428.html"
+      ]
+    },
+    {
+      "questionId": "057",
+      "prompt": "錯綜",
+      "answerEvidence": "さくそう。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1298440 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "さっそう|さくぞう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「ジグザグ」「いりまじ」は文脈で意味を示すルビ。辞書の音「さくそう」に対し、候補の促音化・濁音化を支える読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/錯綜-509661",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000042/card2338.html"
+      ]
+    },
+    {
+      "questionId": "058",
+      "prompt": "早瀬",
+      "answerEvidence": "はやせ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1400270 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "そうせ|はやぜ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "河川の語義で「はやせ」。JMnedictの「はせや」「はやせ」は固有名の読みに属し、どちらも候補にない。",
+      "sources": [
+        "https://kotobank.jp/word/早瀬-116441",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000050/card1187.html"
+      ]
+    },
+    {
+      "questionId": "059",
+      "prompt": "淀み",
+      "answerEvidence": "よどみ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 2027960 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ていみ|とどみ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "送り仮名「み」を含む「淀み」で照合。青空には「おどみ」のルビもあるが、「ていみ」「とどみ」とは一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/淀み-654661",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000019/card4376.html"
+      ]
+    },
+    {
+      "questionId": "060",
+      "prompt": "蓮根",
+      "answerEvidence": "れんこん。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1559220 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "れんね|はすこん",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「はすね」も両辞書に掲載。動植物名よみかた辞典の「はすのね」「はちすのね」も含め、候補「れんね」「はすこん」と区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/蓮根-152106",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000040/card545.html"
+      ]
+    },
+    {
+      "questionId": "061",
+      "prompt": "枇杷",
+      "answerEvidence": "びわ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1486240 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ひは|びば|ひわ",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "大辞泉の歴史的仮名遣い「びは」は青空にも出る。「ひは」は語頭が清音、「びば」は語末が濁音、「ひわ」は語頭が清音で、いずれも別形。",
+      "sources": [
+        "https://kotobank.jp/word/枇杷-614450",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000040/card452.html"
+      ]
+    },
+    {
+      "questionId": "062",
+      "prompt": "沢庵",
+      "answerEvidence": "たくあん。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1415860 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "さわあん|たくいおり",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "漬物の略として「たくあん」、その音変化として「たくわん」。禅僧の道号「沢庵」も「たくあん」で、候補の読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/沢庵-92912",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000025/card216.html"
+      ]
+    },
+    {
+      "questionId": "063",
+      "prompt": "無闇",
+      "answerEvidence": "むやみ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1673310 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "むあん|ぶやみ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "同義表記「無暗」も「むやみ」。同じ意味の語の書き分けと候補「むあん」「ぶやみ」は対応しない。",
+      "sources": [
+        "https://kotobank.jp/word/無闇-642333",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000035/card1576.html"
+      ]
+    },
+    {
+      "questionId": "064",
+      "prompt": "法被",
+      "answerEvidence": "はっぴ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1600830 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ほうひ|ほっぴ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書語源説の「はふひ」は要注意。橋本進吉『国語音韻の変遷』では法被《ハフヒ》を入声・促音化の例として発音 fappi と明記。「ほうひ」の独立した現代語の用例は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/法被-115236",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000061/card377.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000061/files/377_ruby_2753/377_ruby_2753.txt",
+        "https://www.aozora.gr.jp/cards/000023/card1701.html"
+      ]
+    },
+    {
+      "questionId": "065",
+      "prompt": "羽織",
+      "answerEvidence": "はおり。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1171770 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "はねおり|うおり",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書本文の衣服名は「はおり」。青空の活用形ルビ「はお」「はおっ」、複合語中の「ばおり」、意味を示す「ジヤムパア」は候補と一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/羽織-113428",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000025/card202.html"
+      ]
+    },
+    {
+      "questionId": "066",
+      "prompt": "行李",
+      "answerEvidence": "こうり。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1282210 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ぎょうり|こうき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国に唐宋音の「あんり」が立つ。青空に「こり」「ごうり」もあるが、どの候補とも一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/行李-63341",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html"
+      ]
+    },
+    {
+      "questionId": "067",
+      "prompt": "葛籠",
+      "answerEvidence": "つづら。日本大百科全書「つづら」と改訂新版 世界大百科事典「葛籠」の本文と、JMdict 1778850 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "くずかご|かつろう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「つづらこ」も両辞書に掲載。「くずかご」は廃物を入れる「屑籠」の辞書見出しであり、ここでいう衣服用の葛籠の読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/葛籠-572007",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://kotobank.jp/word/つづら-1564676",
+        "https://kotobank.jp/word/屑籠-483514",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html"
+      ]
+    },
+    {
+      "questionId": "068",
+      "prompt": "雪駄",
+      "answerEvidence": "せった。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1596110 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "せったい|ゆきだ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書・JMdictには「せちだ」、JMdictには「せきだ」もある。候補「せったい」「ゆきだ」とは別。青空の「せつた」は促音の大書。",
+      "sources": [
+        "https://kotobank.jp/word/雪駄-87312",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card1701.html"
+      ]
+    },
+    {
+      "questionId": "069",
+      "prompt": "岩魚",
+      "answerEvidence": "いわな。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1839090 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "いわうお|いわざかな",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "JMnedictの「がんぎょ」は固有名。青空の「いはな」は歴史的仮名遣いで、候補「いわうお」「いわざかな」とは別。",
+      "sources": [
+        "https://kotobank.jp/word/岩魚-436997",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card50188.html"
+      ]
+    },
+    {
+      "questionId": "070",
+      "prompt": "雉鳩",
+      "answerEvidence": "きじばと。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1957190 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "きじはと|ちきゅう|きじきゅう",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "鳥名として「きじばと」。青空にも同じルビがあり、「きじはと」等の3候補に一致する読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/雉鳩-473553",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/001093/card42593.html"
+      ]
+    },
+    {
+      "questionId": "071",
+      "prompt": "川獺",
+      "answerEvidence": "かわうそ。デジタル大辞泉の本文と、JMdict 1390120 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "せんだつ|かわだつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「かはうそ」は歴史的仮名遣い。大辞泉の別名「かわおそ」「おそ」「うそ」も、提示形の候補2件とは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/川獺-468557",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000082/card1307.html"
+      ]
+    },
+    {
+      "questionId": "072",
+      "prompt": "針鼠",
+      "answerEvidence": "はりねずみ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1601130 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しんそ|はりそ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・日国と動植物名よみかた辞典の動物名は「はりねずみ」。青空の全語・分割ルビにも候補「しんそ」「はりそ」の確認例なし。",
+      "sources": [
+        "https://kotobank.jp/word/針鼠-605365",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000148/card761.html"
+      ]
+    },
+    {
+      "questionId": "073",
+      "prompt": "洗熊",
+      "answerEvidence": "あらいぐま。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1586750 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "あらいくま|せんゆう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「洗熊」の表記は大辞泉・日国・動植物名よみかた辞典・JMdictで「あらいぐま」。青空の対象資料で同表記のルビは確認できず、辞書本文で候補を照合。",
+      "sources": [
+        "https://kotobank.jp/word/洗熊-427760",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+      ]
+    },
+    {
+      "questionId": "074",
+      "prompt": "団栗",
+      "answerEvidence": "どんぐり。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1419200 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "だんぐり|どんくり|だんりつ",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "候補「どんくり」。火野葦平『花と龍』の複合語「団栗眼《どんくりめ》」が1例（同作の《どんぐりめ》は6例）。日国「団栗目」の室町末〜近世初の引用「目がどんくり目での」にも清音が出る。複合語で時代の異なる例があるが、単独の「団栗」の通常読みとしては未確認。JMnedictの人名「だんくり」も候補外。",
+      "sources": [
+        "https://kotobank.jp/word/団栗-586655",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/001488/card56224.html",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001488/files/56224_ruby_63512/56224_ruby_63512.txt",
+        "https://kotobank.jp/word/団栗目-344816",
+        "https://kotobank.jp/word/団栗眼-586657",
+        "https://www.aozora.gr.jp/cards/000037/card1418.html"
+      ]
+    },
+    {
+      "questionId": "075",
+      "prompt": "撫子",
+      "answerEvidence": "なでしこ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1673800 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "なでこ|ぶし",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「カーネーション」「とこなつ」は文脈で花の名を示すルビ。JMnedictの人名「なつこ」は候補にない。「なでこ」「ぶし」は確認例なし。",
+      "sources": [
+        "https://kotobank.jp/word/撫子-589083",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000027/card221.html"
+      ]
+    },
+    {
+      "questionId": "076",
+      "prompt": "読経",
+      "answerEvidence": "どきょう。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1456390 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "どくけい|とうきょう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国・大辞泉は「どっきょう」も立てる。「どくきゃう」は日国でその前段階とされ、青空にも「どくきやう」。候補「どくけい」「とうきょう」とは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/読経-582346",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/001930/card58400.html",
+        "https://www.aozora.gr.jp/cards/000042/card42258.html"
+      ]
+    },
+    {
+      "questionId": "077",
+      "prompt": "螺子",
+      "answerEvidence": "ねじ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1585010 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "らす|らじ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "両辞書に「らし」も載る。青空の「ねぢ」は歴史的仮名遣い。「タンバックル」は文脈で器具名を示すルビ。候補「らす」「らじ」の裏づけは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/螺子-594892",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000160/card43589.html"
+      ]
+    },
+    {
+      "questionId": "078",
+      "prompt": "漏斗",
+      "answerEvidence": "じょうご。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1560910 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ろうど|ろうます",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "器具名「ろうと」も両辞書に載る。青空にも「ろうと」のほか「じょうろ」の文脈ルビがある。候補「ろうど」「ろうます」と区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/漏斗-152429",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000027/card2429.html"
+      ]
+    },
+    {
+      "questionId": "079",
+      "prompt": "擂鉢",
+      "answerEvidence": "すりばち。改訂新版 世界大百科事典「擂鉢」の本文と、JMdict 1595880 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "らいはち|すりはち|らいばち",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "世界大百科事典の「擂盆（らいばん）」は同じ器具の別表記。提示形「擂鉢」では「すりばち」のルビを確認し、候補の音を支持する典拠は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/擂鉢-1178459",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html"
+      ]
+    },
+    {
+      "questionId": "080",
+      "prompt": "手水",
+      "answerEvidence": "ちょうず。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1649630 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しゅすい|しゅみず|てすい",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "日国・大辞泉・JMdictに「てみず」も載る。歴史的仮名遣い「てうづ」および候補「しゅすい」「しゅみず」「てすい」を区別した。",
+      "sources": [
+        "https://kotobank.jp/word/手水-568633",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000042/card24394.html"
+      ]
+    },
+    {
+      "questionId": "081",
+      "prompt": "屏風",
+      "answerEvidence": "びょうぶ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1566400 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "びょうふう|へいぶ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国の別読みは「へいふう」。引用の「ひゃうふ」や青空の底本訂正「ひょうぶ→びょうぶ」も候補とは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/屏風-121394",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000290/card45670.html",
+        "https://www.aozora.gr.jp/cards/000023/card1701.html"
+      ]
+    },
+    {
+      "questionId": "082",
+      "prompt": "稲光",
+      "answerEvidence": "いなびかり。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1167850 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "いなひかり|いねびかり|いねひかり",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "「いなびかり」は雷光の語義。JMnedictの姓「いなみつ」「いねみつ」は別種の読みで、候補に一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/稲光-435177",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000019/card42382.html"
+      ]
+    },
+    {
+      "questionId": "083",
+      "prompt": "母屋",
+      "answerEvidence": "おもや。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1589420 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ははや|ぼおく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・日国・JMdictに「もや」が、日国・JMdictに「むや」が載る。「ぼおく」「ははや」はこれらとも異なる。",
+      "sources": [
+        "https://kotobank.jp/word/母屋-41294",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000006/card3310.html"
+      ]
+    },
+    {
+      "questionId": "084",
+      "prompt": "鴨居",
+      "answerEvidence": "かもい。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1209270 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "おうきょ|かもきょ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「かもゐ」は歴史的仮名遣い。建築用語とJMnedictの姓は「かもい」で、候補「おうきょ」「かもきょ」と別。",
+      "sources": [
+        "https://kotobank.jp/word/鴨居-466903",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html"
+      ]
+    },
+    {
+      "questionId": "085",
+      "prompt": "入梅",
+      "answerEvidence": "にゅうばい。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1466690 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "にゅうまい|いりばい",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "別読「ついり」は大辞泉・JMdictにあり、「つゆいり」もJMdict掲載。「いりうめ」はJMnedictの固有名。候補の「いりばい」とは区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/入梅-110462",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000081/card1943.html"
+      ]
+    },
+    {
+      "questionId": "086",
+      "prompt": "剽軽",
+      "answerEvidence": "ひょうきん。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1564750 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ひょうがる|ひょうかる",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「ひょうけい」も大辞泉・日国に見出し。青空の旧仮名「へうけい」や文脈の「ひょうげ」は候補に当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/剽軽-613178",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html"
+      ]
+    },
+    {
+      "questionId": "087",
+      "prompt": "師走",
+      "answerEvidence": "しわす。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1579500 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しそう|しばしり|しはしり",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "「しはす」は辞書掲載の古形。青空の「呪師走《スシハシリ》」は「呪師＋走」の芸能名で、独立した「師走」の「しはしり」の例には当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/師走-522848",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000933/card47700.html",
+        "https://kotobank.jp/word/呪師走-2049139",
+        "https://www.aozora.gr.jp/cards/000035/card1577.html"
+      ]
+    },
+    {
+      "questionId": "088",
+      "prompt": "文月",
+      "answerEvidence": "ふみづき。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1505320 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "もんげつ|ふみげつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「ふづき」「ふんづき」も辞書掲載。「ぶんげつ」はJMnedictの人名で「もんげつ」と別。候補「ふみげつ」の読みも確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/文月-619093",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000111/card564.html"
+      ]
+    },
+    {
+      "questionId": "089",
+      "prompt": "朔日",
+      "answerEvidence": "ついたち。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 2225040 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "さくび|さくひ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「さくじつ」も両辞書に掲載され、青空でも確認。語末の異なる候補「さくび」「さくひ」の読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/朔日-509615",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000129/card45209.html",
+        "https://www.aozora.gr.jp/cards/000020/card2574.html"
+      ]
+    },
+    {
+      "questionId": "090",
+      "prompt": "畦道",
+      "answerEvidence": "あぜみち。デジタル大辞泉の本文と、JMdict 1481660 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "けいみち|あぜどう",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「畔道」も「あぜみち」の別表記。青空の部分ルビ「あぜ道」を区別し、候補の読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/畦道-425053",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000025/card1143.html"
+      ]
+    },
+    {
+      "questionId": "091",
+      "prompt": "虚仮",
+      "answerEvidence": "こけ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1776150 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "きょけ|こか",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国・字通に「きょか」もあり、日国は「こけ」を両字の呉音と説明。候補「きょけ」「こか」は確認したどの読みにも当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/虚仮-500122",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000035/card301.html"
+      ]
+    },
+    {
+      "questionId": "092",
+      "prompt": "瀑布",
+      "answerEvidence": "ばくふ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1568850 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ぼうふ|ばくぶ|ばくほ",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "青空の「たき」「カスカタ」は意味を示す文脈上のルビ。辞書・JMdictの「ばくふ」と候補3件は区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/瀑布-600469",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000042/card2492.html"
+      ]
+    },
+    {
+      "questionId": "093",
+      "prompt": "手筈",
+      "answerEvidence": "てはず。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1328290 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しゅはず|てばず",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空に全語ルビ「はず」と、「筈」だけに歴史的仮名遣い「はづ」をあてた例がある。提示表記全体の「てばず」「しゅはず」を裏づける用例は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/手筈-576623",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000009/card43028.html"
+      ]
+    },
+    {
+      "questionId": "094",
+      "prompt": "確執",
+      "answerEvidence": "かくしつ。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1205820 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "かくじつ|かっしつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「かくしゅう」も両辞書に掲載。青空の「なかたがひ」は意味を示すルビ。候補「かくじつ」「かっしつ」の読みは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/確執-460271",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000153/card814.html"
+      ]
+    },
+    {
+      "questionId": "095",
+      "prompt": "脆弱",
+      "answerEvidence": "ぜいじゃく。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1918240 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "きじゃく|ぜいにゃく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「かよわ」「ひよわ」「もろ」等は意味の近い文脈ルビ。「せいじやく」の記録も両候補には該当しない。",
+      "sources": [
+        "https://kotobank.jp/word/脆弱-545322",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000025/card202.html"
+      ]
+    },
+    {
+      "questionId": "096",
+      "prompt": "精緻",
+      "answerEvidence": "せいち。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1380270 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "せいじ|せいし|しょうち",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "青空の「せいみつ」は文脈で意味を示すルビ。三つの候補に一致する辞書見出し・ルビは確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/精緻-545831",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000035/card294.html"
+      ]
+    },
+    {
+      "questionId": "097",
+      "prompt": "辟易",
+      "answerEvidence": "へきえき。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1573590 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "へきい|ひえき",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "青空の「たじろ」「しりごみ」「ひるん」は文脈で意味を示すルビ。候補「へきい」「ひえき」と読んだ例は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/辟易-624606",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000023/card1699.html"
+      ]
+    },
+    {
+      "questionId": "098",
+      "prompt": "進捗",
+      "answerEvidence": "しんちょく。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1366140 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しんぽ|しんじょく",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国には旧見出し「しんしょう」もあり、青空に文脈の「はかど」も出る。「しんぽ」（進歩の読み）、「しんじょく」とは別。",
+      "sources": [
+        "https://kotobank.jp/word/進捗-538441",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000025/card210.html"
+      ]
+    },
+    {
+      "questionId": "099",
+      "prompt": "相殺",
+      "answerEvidence": "そうさい。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1400950 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "しょうさい|そうせつ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「そうさつ」も両辞書にあり、相互に殺す意味でも使う。候補「しょうさい」「そうせつ」はいずれの読みとも一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/相殺-89348",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000042/card339.html"
+      ]
+    },
+    {
+      "questionId": "100",
+      "prompt": "所以",
+      "answerEvidence": "ゆえん。デジタル大辞泉・精選版 日本国語大辞典の本文と、JMdict 1343130 の表記・かな対応で確認。",
+      "wrongAnswerEvidence": "ところゆえ|しょゆえ",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国には「そえ」、字通には「しよい」（しょい）もあり、青空の「わけ」「ゆゑ」のルビは文脈上の読み。候補「ところゆえ」「しょゆえ」の根拠は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/所以-651383",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://www.aozora.gr.jp/cards/000006/card3310.html"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-14T02:13:51.306341+00:00"
+}

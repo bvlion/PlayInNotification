@@ -1,0 +1,50 @@
+{
+  "revision": 6,
+  "snapshotSha256": "c82501198fca3aa9edbfa4988a949577483a161d8f6ade03c89c79d839b16be5",
+  "status": "ai_audits_completed",
+  "findings": [],
+  "previousFindings": [
+    {
+      "id": "JQ5-159",
+      "questionId": "159",
+      "choice": "一段・一層",
+      "reason": "一際は物語の「ひときわ目立つ」で読みに入口があるが、一段・一層は程度の類義と字面の一だけで、両候補は語頭がいち・いっで、きわに当たる部分もなく、提示読みからは選びにくい。",
+      "status": "resolved_in_revision_6",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一際-611347#w-611347",
+        "https://kotobank.jp/word/一段-433472#w-433472",
+        "https://kotobank.jp/word/一層-434342#w-434342"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "167",
+      "reason": "表向きの「公に示す名目」は抽象的。外向き・内向きは「向き／むき」と表面上の「き」をそろえ、対外・対内という場面で競合。日常語を中心にしたLv1での位置づけは要判断。"
+    },
+    {
+      "questionId": "177",
+      "reason": "桜は花見で身近。桃・梅は春の花木で木偏の一字語だが、どちらも「さくら」への音の接点がなく、競合は字形と意味に限られる。一字の字形識別として採るかを判断。"
+    },
+    {
+      "questionId": "188",
+      "reason": "水面・海面は水域の表面を表す同形の二字語で「面／めん」が一致。湖面は具体的な景色と結び付くが、語全体は描写寄りで、身近さの根拠は湖を想起できることにとどまる。"
+    },
+    {
+      "questionId": "198",
+      "reason": "暗雲・積雲は「雲／うん」と二字四拍を共有。雷雲は雷を伴う雲として具体的だが気象語寄りで、積雲も学習語。天気予報で接触できる程度をLv1の入口とするか要判断。"
+    }
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 111,
+    "wrongChoicePairs": 72
+  },
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv1-reading-151-200/audits/6/kanji_japanese_quality_auditor.json"
+  }
+}

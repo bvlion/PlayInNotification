@@ -1,0 +1,389 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "3固定ファイル全文読取、TSVと根拠のハッシュ・snapshot再計算一致。",
+  "results": [
+    {
+      "questionId": "101",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "川遊び。水辺の語で「あさ」「せ」が競合するが、候補の接点には幅がある。"
+    },
+    {
+      "questionId": "102",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "毛糸の工作。編み目・編み針は同じ作業。"
+    },
+    {
+      "questionId": "103",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "物語の表現。荒れ・哀れは同じ送り仮名、特に哀れは一拍短い。"
+    },
+    {
+      "questionId": "104",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "食卓。厚揚げは食材として近く、素揚げ・唐揚げは油での調理語。"
+    },
+    {
+      "questionId": "105",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "休憩の会話。ひとで始まる四拍を比較する。"
+    },
+    {
+      "questionId": "106",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "雷。稲光は同じ現象、稲穂は語頭と字が共通。"
+    },
+    {
+      "questionId": "107",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "会話。今頃・今時は拍数と字面が揃う時間表現。"
+    },
+    {
+      "questionId": "108",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "自然の地形。全候補が場所の語、語尾または岩の読みが競合。"
+    },
+    {
+      "questionId": "109",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "要修正",
+      "rationale": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。"
+    },
+    {
+      "questionId": "110",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "水遊び。水に浮く候補として自然だが、両方とも長く、水遊びの語として距離がある。"
+    },
+    {
+      "questionId": "111",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "建物。裏道・裏庭は場所、間口は建物と語尾がつながる。"
+    },
+    {
+      "questionId": "112",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "記録の比較。下回るが自然な対語。出回るは比較から離れるが音は競合。"
+    },
+    {
+      "questionId": "113",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "街や通学路。裏通り・表通りと大回りが前後から競合。"
+    },
+    {
+      "questionId": "114",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "学校の遊び。折り目は工作で自然、折り箱は語頭以外の近さが薄い。"
+    },
+    {
+      "questionId": "115",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "会話の語。接客・失格・性格は一拍差。"
+    },
+    {
+      "questionId": "116",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "国語。訓読みは対語、棒読みも読み方の語。"
+    },
+    {
+      "questionId": "117",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "家庭や店。食い物はくだけた語調だが全候補の形が揃う。"
+    },
+    {
+      "questionId": "118",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "通学や移動。回り道・寄り道・通り道は身近。"
+    },
+    {
+      "questionId": "119",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "表情。腰付きは低頻度でも、目付き・手付きと身体描写で揃う。"
+    },
+    {
+      "questionId": "120",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "要修正",
+      "rationale": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。"
+    },
+    {
+      "questionId": "121",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "自然観察。川岸は同じ場所に近く、海辺・浜辺も形と場面が近い。"
+    },
+    {
+      "questionId": "122",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "外遊び。日陰・物陰・葉陰は陰の意味が共通し、葉陰は場面も近い。"
+    },
+    {
+      "questionId": "123",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "学校のルール。締まり・止まり・詰まりは末尾を保った一拍差。"
+    },
+    {
+      "questionId": "124",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "体の位置。足元・耳元・目元は身近で語の構成が揃う。"
+    },
+    {
+      "questionId": "125",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "空模様。先行きは比喩に接点。奥行きはゆきの一致が中心。"
+    },
+    {
+      "questionId": "126",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "動物。小鳩は低頻度でも鳥同士。小鹿・小熊は絵本で身近。"
+    },
+    {
+      "questionId": "127",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "買い物。品数は店の場面、生物と建物はものと拍数を共有。"
+    },
+    {
+      "questionId": "128",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "提出・掲示。貸切・踏切は身近な掲示語で同形。"
+    },
+    {
+      "questionId": "129",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "色名。朱の読みは上限寄りだが候補の色名は身近で組が自然。"
+    },
+    {
+      "questionId": "130",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "野菜。大豆は食材、代金・台本は前半と末拍が近い。"
+    },
+    {
+      "questionId": "131",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "持ち物や物語。宝箱・宝船は宝の話題でまとまる。"
+    },
+    {
+      "questionId": "132",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "植物栽培。植木・若木は身近な成長の語で、木の清濁も比較。"
+    },
+    {
+      "questionId": "133",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "遊び。手近は低頻度だがてぢ・てじが近く、手順も語頭を共有。"
+    },
+    {
+      "questionId": "134",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "道案内。手間は一拍欠け、出前は清濁、名前は後半一致。"
+    },
+    {
+      "questionId": "135",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "外出。見掛ける・仕掛けるは同形同拍数、一拍差。"
+    },
+    {
+      "questionId": "136",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "冬の服装。紙袋は物として近く、胃袋は同じ四拍。"
+    },
+    {
+      "questionId": "137",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "移動中。土中は清濁差、中途は語順、空中は語尾。"
+    },
+    {
+      "questionId": "138",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "空の観察。夕焼けは対語、日焼け・霜焼けも同じ構成。"
+    },
+    {
+      "questionId": "139",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "冬の自然。夕空は文語寄りだが夜空・星空は身近。"
+    },
+    {
+      "questionId": "140",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "天気。朝雲は低頻度でも一拍差、雨具は一拍欠け、雪雲は気象語。"
+    },
+    {
+      "questionId": "141",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "寺社や街。階段・一段は段、石垣は石と場所を共有。"
+    },
+    {
+      "questionId": "142",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "食卓。黒豆・空豆とも食材で拍数が揃う。"
+    },
+    {
+      "questionId": "143",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "春の自然。双葉・青葉は身近。落葉は落ち葉とも書き、字面は固め。"
+    },
+    {
+      "questionId": "144",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "家具。書棚・神棚の接触は本棚より少ないが同じ棚の種類。"
+    },
+    {
+      "questionId": "145",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "境界",
+      "rationale": "食器。茶瓶は低頻度でも器の関係がある。茶番は一拍差。"
+    },
+    {
+      "questionId": "146",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "台所。膨張は難しめだが一拍差、校長は学校で身近。"
+    },
+    {
+      "questionId": "147",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "食卓。熱湯・納得は別々の位置の一拍差。"
+    },
+    {
+      "questionId": "148",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "駅。全候補が一拍差。改作は低頻度、解説・解散は身近。"
+    },
+    {
+      "questionId": "149",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "絵本や乗り物。貨車・馬車は一拍差、客車は鉄道の意味も近い。"
+    },
+    {
+      "questionId": "150",
+      "levelFit": "適",
+      "directionFit": "適",
+      "candidatePairQuality": "適",
+      "rationale": "冬の観察。火柱・茶柱・水柱は形の語。水柱は同じ五拍。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ1-109-OPTIONS",
+      "questionId": "109",
+      "choice": "受け身・受け口",
+      "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/受け身-897996",
+        "https://kotobank.jp/word/受け口-819485"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-120-OPTIONS",
+      "questionId": "120",
+      "choice": "後付け・釘付け",
+      "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/後付-425911",
+        "https://kotobank.jp/word/釘付け-482826"
+      ],
+      "status": "open"
+    }
+  ],
+  "receivedAt": "2026-12-10T14:36:49.018784+00:00"
+}

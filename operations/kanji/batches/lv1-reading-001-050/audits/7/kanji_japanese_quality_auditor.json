@@ -1,0 +1,346 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 7,
+  "snapshotSha256": "2eb4e98399ac6aba67dcd61fb0c0c63be90f2b4081aaffccaf1c6927a421f837",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 123,
+    "wrongChoicePairs": 96
+  },
+  "inputVerification": "固定3ファイルを読み、個別SHAとmanifestのsnapshotを照合。",
+  "summary": "記録の読みでは全50問で一意。8組で誤答同士に同音があり、うち027と048は改善を検討。",
+  "findings": [],
+  "observations": [
+    {
+      "id": "JQ7-027-OPTIONS",
+      "questionId": "027",
+      "status": "review_recommended",
+      "reason": "多彩・多才は読みと先頭字に加えて意味も近い。候補の一方を差し替える優先度が高い。"
+    },
+    {
+      "id": "JQ7-048-OPTIONS",
+      "questionId": "048",
+      "status": "review_recommended",
+      "reason": "一端は語彙負荷が高く、同音の一旦と組にする競合の幅が小さい。"
+    },
+    {
+      "id": "JQ7-LV-BORDERLINES",
+      "questionIds": [
+        "010",
+        "012",
+        "025",
+        "029",
+        "035",
+        "037",
+        "046",
+        "047"
+      ],
+      "status": "borderline",
+      "reason": "Lv1入口として語義や表記の負荷が上がりやすい。各理由はID別記録。"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "足音・足元は第三拍差で身近さと語形が揃う。"
+    },
+    {
+      "questionId": "002",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "愛称・相性は同音だが字と用例が異なる。愛想も競合。"
+    },
+    {
+      "questionId": "003",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "的・孫・角は一字名詞で一拍差。訓を直接照合できる。"
+    },
+    {
+      "questionId": "004",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "工事は初拍、装置は末拍の差。進行中の生活に接点。"
+    },
+    {
+      "questionId": "005",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "幹は拍を一つ除いた近さ。港は冒頭と海辺の地形で競合。"
+    },
+    {
+      "questionId": "006",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "統計は長音差と計、都会は中央母音が異なる。"
+    },
+    {
+      "questionId": "007",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "全候補が末拍差。良否は低頻度だが両手・漁師が身近。"
+    },
+    {
+      "questionId": "008",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "感謝・代謝は一拍差。代謝は専門寄り。"
+    },
+    {
+      "questionId": "009",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "送り仮名が揃う初拍差。据えるはやや語彙負荷がある。"
+    },
+    {
+      "questionId": "010",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "河原は身近。瓦屋は低頻度、川面はかわづらの読みで強い音の競合。"
+    },
+    {
+      "questionId": "011",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "合間・愛護は末拍差。合間は字、愛護は動物愛護等の接点。"
+    },
+    {
+      "questionId": "012",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "行為は身近で相づち表記にも接する。槌は難しめ。合図は一拍差、相棒は後半二拍の差。"
+    },
+    {
+      "questionId": "013",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "作動・茶道はさどうだが字と用例が異なり、茶道はちゃどうとも読む。"
+    },
+    {
+      "questionId": "014",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "日常語の表記が難しめ。全候補は初拍差。改札と警察に馴染みがある。"
+    },
+    {
+      "questionId": "015",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "どの候補も一拍差。女帝・予鈴は用例が限られ、余計は身近。"
+    },
+    {
+      "questionId": "016",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "足跡・足元は第三拍差で場面も類似。001と相互に競合。"
+    },
+    {
+      "questionId": "017",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "形式は長音、見識は撥音で競う。見識は抽象語で負荷がある。"
+    },
+    {
+      "questionId": "018",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "実り・怒りは一拍差で形も揃い、祈りは物語や日常の語。"
+    },
+    {
+      "questionId": "019",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "系統・生徒・経度は長音・初拍・清濁。経度は学習時期で馴染みに差。"
+    },
+    {
+      "questionId": "020",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "済む・住むは同音でも完了と居住で字と用例が異なる。涼むは清濁。"
+    },
+    {
+      "questionId": "021",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "金魚は身近な末拍差。近著は低頻度でも字と音を共有。緊張は末拍・長音で競合。"
+    },
+    {
+      "questionId": "022",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "晴れる・腫れるは同音だが天候と体で字・用例が別。慣れるは別位置の一拍差。"
+    },
+    {
+      "questionId": "023",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "狙い・苦い・長いは一拍差。品詞差はあっても長さ・日常性が揃う。"
+    },
+    {
+      "questionId": "024",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "三候補とも一拍差の日常動詞。同音別表記は候補外。"
+    },
+    {
+      "questionId": "025",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "盛りはもりも自然、さかりは真っ盛り等で接点。怒りは一拍差、飾りは二拍差。"
+    },
+    {
+      "questionId": "026",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "戦場・洗浄は同音でも字と用例が別。店長もあり、洗浄は硬め。"
+    },
+    {
+      "questionId": "027",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "多彩・多才は同音・先頭字同じで意味も近い抽象語。火災は強い候補。片方の変更を優先検討。"
+    },
+    {
+      "questionId": "028",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "荒れるは一拍差と乱暴さの意味。破れるは前半二拍差で弱め。"
+    },
+    {
+      "questionId": "029",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "食材は身近で生姜の表記負荷が高い。消化は清濁、正月は追加一拍。"
+    },
+    {
+      "questionId": "030",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "眠いと煙いは初拍差。煙いの馴染みには差がある。"
+    },
+    {
+      "questionId": "031",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "飴は身近な食品。網・姉・亀は各一拍差の具体語、雨は候補外。"
+    },
+    {
+      "questionId": "032",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "和むは一拍差で心情の関連。止むは初拍を除いた読み。"
+    },
+    {
+      "questionId": "033",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "漁港・利口は初拍差。流行は長音も違うが行・こうが共通。"
+    },
+    {
+      "questionId": "034",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "案外・館内は各一字を共有する一拍差。学校や施設で聞ける。"
+    },
+    {
+      "questionId": "035",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "哀れの語義に文脈負荷。荒れ・割れは一拍削除で明快。"
+    },
+    {
+      "questionId": "036",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "高原・応援は異なる位置の一拍差で用例が生活や学習にある。"
+    },
+    {
+      "questionId": "037",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "生け垣表記も身近で生垣は表記負荷。候補競合は強いが板垣・竹垣は低頻度。"
+    },
+    {
+      "questionId": "038",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "いずれも初拍子音が異なる自然な動詞。"
+    },
+    {
+      "questionId": "039",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "花見・鼻血は冒頭二拍が共通で末拍差。花と鼻の字も比較。"
+    },
+    {
+      "questionId": "040",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "煮物は物と末拍差。二月は中間一拍差。"
+    },
+    {
+      "questionId": "041",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "失敗・先輩・乾杯の身近な同形一拍差。"
+    },
+    {
+      "questionId": "042",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一万・一覧は第三拍差、算数や学校掲示で身近。"
+    },
+    {
+      "questionId": "043",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一般は促音と半濁音で競合。二番は番と順位が共通。"
+    },
+    {
+      "questionId": "044",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一年・一円は第三拍差の基本語。正答は具体的な面の意味でも導入できる。"
+    },
+    {
+      "questionId": "045",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "中身・仲居は末拍差。仲居は職名で接点が少なめ。"
+    },
+    {
+      "questionId": "046",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "文脈に依存する語。一瞬が強い近音、一睡・一生は後半二拍差。"
+    },
+    {
+      "questionId": "047",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "書き言葉寄りの程度の語。一生・一等は字と第三拍以外が共通。"
+    },
+    {
+      "questionId": "048",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一旦・一端は同音でも用途が異なる。一端は語彙負荷に見合う競合が小さい。"
+    },
+    {
+      "questionId": "049",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一派・一発は末尾差が中心。一倍は二拍差でやや弱め。"
+    },
+    {
+      "questionId": "050",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一字・一時は同音でも文字数・時刻で用例が別。一味は異なる末拍。"
+    }
+  ],
+  "receivedAt": "2026-12-10T19:57:04.762085+00:00"
+}

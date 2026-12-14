@@ -1,0 +1,413 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "9529b9f54a239af9a154859eae49fd294f3dd14f136ace24fab3ca5316ee2de9",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "summary": "適合20、許容境界16、本人精査2、要修正12。提示字から誤読に至る具体性を点検。",
+  "notes": null,
+  "inputVerification": "固定データの照合とスナップショットの再計算が一致。全50行を受領してSHAを照合。",
+  "findings": [
+    {
+      "id": "JQ1-001",
+      "questionId": "001",
+      "choice": "いさめる",
+      "reason": "Lv4・方向適合。なだめるは字の上部、きわめるは穴冠が手掛かり。いさめるは「諫める」の字が似ず、提示文脈のない出題で同義と「める」に依存。3組のうちいさめるを含む2組が弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403"
+      ]
+    },
+    {
+      "id": "JQ1-003",
+      "questionId": "003",
+      "choice": "ののしる",
+      "reason": "Lv4・方向適合。なじる・たばかるは言偏と送りに頼れる。ののしるは「罵る」と字形が離れ、意味の近さと仮名の語末に依存。「たばかる」は意味が異なり、謀との視認上の取り違えを具体化するとよい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+      ]
+    },
+    {
+      "id": "JQ1-007",
+      "questionId": "007",
+      "choice": "しゅうけつ",
+      "reason": "Lv4・方向適合。しゅうけんは「斂」に見える「僉」から成立。しゅうけつは「集結」と初音・語義の連想に寄り、「斂」から「けつ」を選ぶ形・音の橋渡しが薄い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%8F%8E%E6%96%82-77516"
+      ]
+    },
+    {
+      "id": "JQ1-010",
+      "questionId": "010",
+      "choice": "きゃばん",
+      "reason": "Lv4・方向適合。きゃくはんは「脚」の通常音の保持。きゃばんは「看板」の「ばん」だけでは「絆」の清音を濁らせる根拠が不足し、組として片方が浮く。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%84%9A%E7%B5%86-51807"
+      ]
+    },
+    {
+      "id": "JQ1-014",
+      "questionId": "014",
+      "choice": "てっこう",
+      "reason": "Lv4・方向適合。てっこんは「鉄骨」などの促音類推で強い。てっこうは「鉄鋼」の先取りに依存し、「紺」と「鋼」は偏も旁も異なり、説明の字形の近さは汎用的すぎる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%89%84%E7%B4%BA-192878"
+      ]
+    },
+    {
+      "id": "JQ1-016",
+      "questionId": "016",
+      "choice": "たよる",
+      "reason": "Lv4・方向適合。つづるは「綴る」と糸偏が一致。たよるは「頼る」との意味・語形以外に字固有の手掛かりがなく、組の競合性に差がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B8%8B%E3%82%8B-540901"
+      ]
+    },
+    {
+      "id": "JQ1-018",
+      "questionId": "018",
+      "choice": "えぐる・こじる",
+      "reason": "Lv4・方向適合。えぐる・こじるはいずれも「抉る」との動作連想に依存し、「穿」の穴冠と「抉」の手偏に視覚上の橋渡しがない。「こじる」の「じる」一致は送りの「る」以上の表記根拠にならない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%A9%BF%E3%82%8B-629892"
+      ]
+    },
+    {
+      "id": "JQ1-032",
+      "questionId": "032",
+      "choice": "うつす",
+      "reason": "Lv4・方向適合。そらすは「身」を含む字形と回避の場面が助けになる。うつすは「朶」と「多」の視覚的な一致が弱く、「移す」と身体動作を結び付ける説明も抽象的。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%BA%B1%E3%81%99-468676"
+      ]
+    },
+    {
+      "id": "JQ1-038",
+      "questionId": "038",
+      "choice": "さす",
+      "reason": "Lv4・方向適合。かくすは「翳」の覆い遮る意味から選択し得る。さすは送りと場面だけで、「翳す」に掲げる手や光の文脈が表示されないため、表記固有の橋渡しが要る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%BF%B3%E3%81%99-461674"
+      ]
+    },
+    {
+      "id": "JQ1-042",
+      "questionId": "042",
+      "choice": "やぶみかん",
+      "reason": "Lv4・方向適合。やぶかんじは「柑子」の既存の読みで強い。やぶみかんは「柑子」を別語「蜜柑」に置き換え、「子」をどう読みに処理したか示せず弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%97%AA%E6%9F%91%E5%AD%90-648976"
+      ]
+    },
+    {
+      "id": "JQ1-046",
+      "questionId": "046",
+      "choice": "せんだつ",
+      "reason": "Lv4・方向適合。せんたんは「亶」の音と「先端」から自然。せんだつは「亶／達」の構造差が大きく、横画の重なりと「先達」の連想だけでは第二字を取り違えにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80-550613"
+      ]
+    },
+    {
+      "id": "JQ1-048",
+      "questionId": "048",
+      "choice": "このはらわた",
+      "reason": "Lv4・方向適合。なまこちょうは「海鼠」の通読で自然。このはらわたは正答の「この」だけ既に知る設定への依存が強い。「海鼠（こ）」から属格「の」を補って読む経路を根拠欄が示さず、「腸」の訓置換に見える。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/1/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0%E8%85%B8-503650"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。なだめるは字の上部、きわめるは穴冠が手掛かり。いさめるは「諫める」の字が似ず、提示文脈のない出題で同義と「める」に依存。3組のうちいさめるを含む2組が弱い。"
+    },
+    {
+      "questionId": "002",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。「呟く」「囁く」の口偏・発話動詞・同じ送りで両候補が競う。囁くは旁の密度も近い。異読うそむくは候補外。"
+    },
+    {
+      "questionId": "003",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。なじる・たばかるは言偏と送りに頼れる。ののしるは「罵る」と字形が離れ、意味の近さと仮名の語末に依存。「たばかる」は意味が異なり、謀との視認上の取り違えを具体化するとよい。"
+    },
+    {
+      "questionId": "004",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。「気」の既知音だけを移すきおされると、「気圧」の熟語全体を先取りするきあつされるは別経路で自然。"
+    },
+    {
+      "questionId": "005",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。かむは口偏と送り、つつしむは「禁」と「口を慎む」の連想から競い、視認と部品の意味を手掛かりにできる。"
+    },
+    {
+      "questionId": "006",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。こする・さするは手偏と触覚動作から候補になるが、ともに「擦る」への同一の見誤りに依存し、組の競合幅は狭い。"
+    },
+    {
+      "questionId": "007",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。しゅうけんは「斂」に見える「僉」から成立。しゅうけつは「集結」と初音・語義の連想に寄り、「斂」から「けつ」を選ぶ形・音の橋渡しが薄い。"
+    },
+    {
+      "questionId": "008",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。へきえきは「辟」から辟易、へきらいは雨冠と「雷」の類推。ことわざの知名度と単独表記の難度の区別も妥当。"
+    },
+    {
+      "questionId": "009",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。ちゅうじは「丑」系の音、じくには「尼」をそのまま読む競合で、互いに誤る字が異なる。"
+    },
+    {
+      "questionId": "010",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。きゃくはんは「脚」の通常音の保持。きゃばんは「看板」の「ばん」だけでは「絆」の清音を濁らせる根拠が不足し、組として片方が浮く。"
+    },
+    {
+      "questionId": "011",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。かいしょうは「掌」と共通する上部が強い。かいとうは棟の側・上下構造が異なり、「木」と園芸語というだけでは競合が弱め。"
+    },
+    {
+      "questionId": "012",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。のうどいろは「納」の通常音を移す自然な誤り。「戸色」と一単位に区切る必要は薄い。なっとういろは「納豆」の先取りにより候補になるが「戸／豆」の形差がある。"
+    },
+    {
+      "questionId": "013",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。つるいろは右の「鳥」が同位置。さぎいろは「鷺」の鳥が下にあり視覚の根拠が弱い。同じ鳥名から作る色名2つが並ぶため、字形差で正答が絞れやすい。"
+    },
+    {
+      "questionId": "014",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。てっこんは「鉄骨」などの促音類推で強い。てっこうは「鉄鋼」の先取りに依存し、「紺」と「鋼」は偏も旁も異なり、説明の字形の近さは汎用的すぎる。"
+    },
+    {
+      "questionId": "015",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。きふれるは「気が触れる」の先取りで自然。きぶれるは「き」の保持は理解できるが、「気分」等から「触れる」の語頭を濁らせる根拠は弱め。"
+    },
+    {
+      "questionId": "016",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。つづるは「綴る」と糸偏が一致。たよるは「頼る」との意味・語形以外に字固有の手掛かりがなく、組の競合性に差がある。"
+    },
+    {
+      "questionId": "017",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。なげくは「嘆く」と口偏・語形・発声場面が近い。つぶやくは「呟く」と口偏・小声の連想で読めるが、「呻」と「呟」の旁は大きく異なり弱め。"
+    },
+    {
+      "questionId": "018",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。えぐる・こじるはいずれも「抉る」との動作連想に依存し、「穿」の穴冠と「抉」の手偏に視覚上の橋渡しがない。「こじる」の「じる」一致は送りの「る」以上の表記根拠にならない。"
+    },
+    {
+      "questionId": "019",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。うばうは「奪」と「隹」を共有し、すくうは「掬」と手偏・送りが一致。各候補の動作も関連し、組に二つの入口がある。"
+    },
+    {
+      "questionId": "020",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。同じ東風から、訓を維持するあさこちと音に切り替えるあさとうふうが競い、季語の語全体を問えている。"
+    },
+    {
+      "questionId": "021",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。つきじべいは地名との分割、ついじへいは塀の清音維持。築地と塀の双方に独立の誤りがある。"
+    },
+    {
+      "questionId": "022",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。ふうりんは同じ一字目・金偏・器具、ふうやくは「譯」と共有する「睪」の音から競う。後者は旧字形を経由する分だけ弱め。"
+    },
+    {
+      "questionId": "023",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。とうはふは通常音との切替で自然。からはっぷは実在地名の「破風山」を根拠にできるが、読者一般への競合性はその地名の知識に依存する。"
+    },
+    {
+      "questionId": "024",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。しょうしょうひは踊り字の清音反復、しょうじょうあけは色名としての「緋」の訓を移す誤りで、語全体を適切に問う。"
+    },
+    {
+      "questionId": "025",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。にしききは清音の保持。にしきのきは「合歓木」などから名に助詞相当の音を補う実例があり、選択肢として競い得る。"
+    },
+    {
+      "questionId": "026",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。もっかくは「斛」の左部「角」、もっかいは同位置に角を持つ「解」に引かれる。左部は共通の手掛かりでも、音の取り方は異なる。"
+    },
+    {
+      "questionId": "027",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。「木綿」の実在する異なる読みを引き継ぐはまもめん・はまきわたが両方とも競い、植物名の固有読みを問う。"
+    },
+    {
+      "questionId": "028",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。こんせいは「青」の通常音で自然。こんぺきは一字目と色彩の近さがあるが、「青」から二字目を「ぺき」と読む形の手掛かりは薄い。"
+    },
+    {
+      "questionId": "029",
+      "judgment": "適合",
+      "rationale": "Lv4上限寄り・方向適合。「冥利」のみょうと「齢」の令、「律令」のりょうをそれぞれ転用でき、妙齢・明瞭に引かれる理由がある。"
+    },
+    {
+      "questionId": "030",
+      "judgment": "本人精査",
+      "rationale": "方向・候補は適合。「從」のじゅうと「甬」系のゆうが競う。語そのものの出現域が狭くLv4上限。「部品から推測できるため上限寄り」は因果が逆で、希少性の根拠を明示したい。"
+    },
+    {
+      "questionId": "031",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。くんふうは「春風」が自然な類推。かんぷうは「寒風」と共有する風・季節語の連想が働く一方、「薫」からかんを出す表記の手掛かりは薄い。"
+    },
+    {
+      "questionId": "032",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。そらすは「身」を含む字形と回避の場面が助けになる。うつすは「朶」と「多」の視覚的な一致が弱く、「移す」と身体動作を結び付ける説明も抽象的。"
+    },
+    {
+      "questionId": "033",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。ひんせきは「戚」の明確な転用、ひんしゅつは実際に見える「頻」から「頻出」を先取りする。組として異なる認知の誤りを拾う。"
+    },
+    {
+      "questionId": "034",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。きりつは「立」を共有する既知語への引かれ。こつりつは字に「乞」が見え、根拠の「乞食」は仏教語の特殊読み「こつじき」と明示すると正確。"
+    },
+    {
+      "questionId": "035",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。ろうそうは「會／曽」の字形の近さ、ろうがいは人物評の既知語に引かれる。後者は「獪／害」の字形が離れ、冒頭と近音への依存が大きい。"
+    },
+    {
+      "questionId": "036",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。「亡」によりもうよう、「羊」によりぼうしょうが出る。広さと人物描写の説明に無理がない。"
+    },
+    {
+      "questionId": "037",
+      "judgment": "許容境界",
+      "rationale": "方向適合。めつほうは清音を各字に保ち、めつぼうは共有する「滅」と実語「滅亡」への引かれ。日常の副詞用法と定型が知られ、Lv4下限。"
+    },
+    {
+      "questionId": "038",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。かくすは「翳」の覆い遮る意味から選択し得る。さすは送りと場面だけで、「翳す」に掲げる手や光の文脈が表示されないため、表記固有の橋渡しが要る。"
+    },
+    {
+      "questionId": "039",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。さくごには「錯誤」の語義と「吾」、しょごには「且」の音の転用がある。初語への言及より「且」の音を主根拠にできる。"
+    },
+    {
+      "questionId": "040",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。あらしは同型の「嵐」、したかぜは表示された「下＋風」の分解で当てられる。二つの独立した手掛かりがある。"
+    },
+    {
+      "questionId": "041",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。はとはいろは清音保持、はとばねいろは「赤羽」などの実在する複合型。羽の訓・連濁の二点で組が競う。"
+    },
+    {
+      "questionId": "042",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。やぶかんじは「柑子」の既存の読みで強い。やぶみかんは「柑子」を別語「蜜柑」に置き換え、「子」をどう読みに処理したか示せず弱い。"
+    },
+    {
+      "questionId": "043",
+      "judgment": "適合",
+      "rationale": "Lv4・方向適合。しゅみどうは「仏堂」と土の形、しゅみざは同じ冒頭を持つ実語「須弥座」。堂と台座を区別する設問として候補は両方成立。"
+    },
+    {
+      "questionId": "044",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。たくましいは「呈／旱」の配置と送りが手掛かり。すさましいも送り・意味が近いが、説明には「凄／悍」の形から誤読する根拠が不足し、前者より弱い。"
+    },
+    {
+      "questionId": "045",
+      "judgment": "本人精査",
+      "rationale": "方向・候補は適合。がんまいは「米／未」と「頑昧」、がんもうは同じ「頑」で始まる「頑蒙」が足掛かり。正答は普通の「がん＋めい」の素直な連接でLv4下限。"
+    },
+    {
+      "questionId": "046",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。せんたんは「亶」の音と「先端」から自然。せんだつは「亶／達」の構造差が大きく、横画の重なりと「先達」の連想だけでは第二字を取り違えにくい。"
+    },
+    {
+      "questionId": "047",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。かとうそうは通常音への明確な類推。はながしらまどは全字を訓で読む筋はあるが長さが目立ち、「花の頭をかたどる」は誤った推測としてのみ扱うのが正確。"
+    },
+    {
+      "questionId": "048",
+      "judgment": "要修正",
+      "rationale": "Lv4・方向適合。なまこちょうは「海鼠」の通読で自然。このはらわたは正答の「この」だけ既に知る設定への依存が強い。「海鼠（こ）」から属格「の」を補って読む経路を根拠欄が示さず、「腸」の訓置換に見える。"
+    },
+    {
+      "questionId": "049",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。おぼろつきは清音保持で自然。おぼろげつは実在の「月」の音を使えるが、「月影」等とは語順・読みの型が異なり、和語の後で音に切り替える根拠が弱め。"
+    },
+    {
+      "questionId": "050",
+      "judgment": "許容境界",
+      "rationale": "Lv4・方向適合。おはこは収納用具と「御」の共通があり、「箱／櫃」の形差は残る。おびつは実在する「小櫃」が手掛かりだが地名・姓の知識に依存する。"
+    }
+  ],
+  "receivedAt": "2026-12-12T20:03:46.439639+00:00"
+}

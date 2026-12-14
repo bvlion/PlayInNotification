@@ -1,0 +1,900 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 4,
+  "snapshotSha256": "a4bfc7b4e72590bd8bcc3d6cdd01b7e3d3c1bfd3d84c37f4cf291efb47a02a36",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 150,
+    "wrongChoicePairs": 157
+  },
+  "reportSha256": "4348e7c2a2bd0580f0e7e872583c258cf29de878db72eaa09ad8e64417b66105",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "辞書と青空文庫17,436本文を照合。025は誤答同士の共有読み「つぐのう」の実用例により要修正。提示読みとの衝突は0。",
+  "findings": [
+    {
+      "id": "COR4-025",
+      "questionId": "025",
+      "choice": "繕う・償う",
+      "reason": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343#w-571355",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt#L103",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000082/files/476_ruby_33083/476_ruby_33083.txt#L409"
+      ]
+    }
+  ],
+  "boundaryNotes": [],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "ずさん",
+      "answerEvidence": "杜撰［国語辞書見出しずさん／JMdict ずさん・ずざん／青空文庫の同読 全語34件］",
+      "wrongAnswerEvidence": "珠算［国語辞書見出ししゅざん（併載 たまざん）／JMdict しゅざん・たまざん／青空文庫の同読 全語2件］｜試算［国語辞書見出ししさん（併載 ためしざん）／JMdict しさん／青空文庫の同読 該当例未検出］｜図鑑［国語辞書見出しずかん／JMdict ずかん／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。杜撰「ずざん」の別読みを確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9D%9C%E6%92%B0-541610",
+        "https://kotobank.jp/word/%E7%8F%A0%E7%AE%97-528476",
+        "https://kotobank.jp/word/%E8%A9%A6%E7%AE%97-518916",
+        "https://kotobank.jp/word/%E5%9B%B3%E9%91%91-540922",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "とがめる",
+      "answerEvidence": "咎める［国語辞書見出しとがめる／JMdict とがめる／青空文庫の同読 送り仮名269件］",
+      "wrongAnswerEvidence": "諫める［国語辞書見出しいさめる／JMdict いさめる／青空文庫の同読 送り仮名28件］｜窘める［国語辞書見出したしなめる／JMdict たしなめる／青空文庫の同読 送り仮名54件］｜眺める［国語辞書見出しながめる／JMdict ながめる／青空文庫の同読 送り仮名150件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。辞書本文の「とがめる」等は類語欄。諫める・窘めるの読みとは分けて確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+        "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+        "https://kotobank.jp/word/%E7%9C%BA%E3%82%81%E3%82%8B-588159",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "しんしゃく",
+      "answerEvidence": "斟酌［国語辞書見出ししんしゃく／JMdict しんしゃく／青空文庫の同読 全語130件］",
+      "wrongAnswerEvidence": "伸縮［国語辞書見出ししんしゅく（併載 のびちぢみ）／JMdict しんしゅく／青空文庫の同読 全語1件］｜浸食［国語辞書見出ししんしょく／JMdict しんしょく／青空文庫の同読 該当例未検出］｜進捗［国語辞書見出ししんちょく（併載 しんしょう）／JMdict しんちょく／青空文庫の同読 全語65件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。日国の進捗「しんしょう」は本文で誤読と明記。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
+        "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
+        "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "ひいらぎ",
+      "answerEvidence": "柊［国語辞書見出しひいらぎ（併載 ひらぎ）／JMdict ひいらぎ・ひらぎ／青空文庫の同読 全語41件］",
+      "wrongAnswerEvidence": "檜［国語辞書見出しひのき（併載 ひ）／JMdict ひ・ひのき／青空文庫の同読 全語215件］｜欅［国語辞書見出しけやき／JMdict けやき／青空文庫の同読 全語231件］｜榊［国語辞書見出しさかき／JMdict さかき／青空文庫の同読 全語68件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9F%8A-608337",
+        "https://kotobank.jp/word/%E6%AA%9C-607552",
+        "https://kotobank.jp/word/%E6%AC%85-491082",
+        "https://kotobank.jp/word/%E6%A6%8A-508938",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "しょうすい",
+      "answerEvidence": "憔悴［国語辞書見出ししょうすい／JMdict しょうすい／青空文庫の同読 全語123件］",
+      "wrongAnswerEvidence": "昏睡［国語辞書見出しこんすい／JMdict こんすい／青空文庫の同読 全語66件］｜浄水［国語辞書見出しじょうすい／JMdict じょうすい／青空文庫の同読 全語3件］｜精粋［国語辞書見出しせいすい／JMdict せいすい／青空文庫の同読 全語2件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%86%94%E6%82%B4-532185",
+        "https://kotobank.jp/word/%E6%98%8F%E7%9D%A1-67282",
+        "https://kotobank.jp/word/%E6%B5%84%E6%B0%B4-532188",
+        "https://kotobank.jp/word/%E7%B2%BE%E7%B2%8B-545561",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "こじれる",
+      "answerEvidence": "拗れる［国語辞書見出しこじれる／JMdict こじれる・ねじれる／青空文庫の同読 送り仮名2件］",
+      "wrongAnswerEvidence": "縺れる［国語辞書見出しもつれる／JMdict もつれる／青空文庫の同読 送り仮名25件］｜捩れる［国語辞書見出しねじれる（併載 もじれる・よじれる）／JMdict ねじれる・よじれる／青空文庫の同読 送り仮名1件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。大辞泉・日国に拗れる／捩れるの「ねじれる」がある。提示「こじれる」に当たるのは拗れる。誤答2表記間の共有読みは未検出。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%97%E3%82%8C%E3%82%8B-501573",
+        "https://kotobank.jp/word/%E7%B8%BA%E3%82%8C%E3%82%8B-645923",
+        "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-594964",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001266/files/46820_ruby_29304/46820_ruby_29304.txt#L787",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/48386_ruby_60866/48386_ruby_60866.txt#L84"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "ざんき",
+      "answerEvidence": "慚愧［国語辞書見出しざんき／JMdict ざんき・ざんぎ／青空文庫の同読 全語197件］",
+      "wrongAnswerEvidence": "懺悔［国語辞書見出しざんげ（併載 さんげ・せんげ）／JMdict さんげ・ざんげ／青空文庫の同読 全語358件］｜残滓［国語辞書見出しざんし（併載 ざんさい・のこりかす）／JMdict ざんさい・ざんし／青空文庫の同読 全語17件］｜残響［国語辞書見出しざんきょう／JMdict ざんきょう／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%85%99%E6%84%A7-513113",
+        "https://kotobank.jp/word/%E6%87%BA%E6%82%94-70615",
+        "https://kotobank.jp/word/%E6%AE%8B%E6%BB%93-513447",
+        "https://kotobank.jp/word/%E6%AE%8B%E9%9F%BF-70515",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "ぜんしん",
+      "answerEvidence": "漸進［国語辞書見出しぜんしん／JMdict ぜんしん／青空文庫の同読 全語7件］",
+      "wrongAnswerEvidence": "斬新［国語辞書見出しざんしん／JMdict ざんしん／青空文庫の同読 全語31件］｜先進［国語辞書見出しせんしん／JMdict せんしん／青空文庫の同読 該当例未検出］｜先陣［国語辞書見出しせんじん（併載 さきじん）／JMdict せんじん／青空文庫の同読 全語3件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%B8%E9%80%B2-550289",
+        "https://kotobank.jp/word/%E6%96%AC%E6%96%B0-513874",
+        "https://kotobank.jp/word/%E5%85%88%E9%80%B2-550268",
+        "https://kotobank.jp/word/%E5%85%88%E9%99%A3-550276",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "いくどうおん",
+      "answerEvidence": "異口同音［国語辞書見出しいくどうおん（併載 いこうどうおん）／JMdict いくどうおん・いこうどうおん／青空文庫の同読 全語23件］",
+      "wrongAnswerEvidence": "異曲同工［国語辞書見出しいきょくどうこう／JMdict いきょくどうこう／青空文庫の同読 該当例未検出］｜一口同音［国語辞書見出しいっくどうおん／JMdict いっくどうおん／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。一口同音の本文に異口同音（いくどうおん）が意味説明として現れる。見出しは「いっくどうおん」。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%B0%E5%8F%A3%E5%90%8C%E9%9F%B3-431493",
+        "https://kotobank.jp/word/%E7%95%B0%E6%9B%B2%E5%90%8C%E5%B7%A5-431364",
+        "https://kotobank.jp/word/%E4%B8%80%E5%8F%A3%E5%90%8C%E9%9F%B3-434052",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "ののしる",
+      "answerEvidence": "罵る［国語辞書見出しののしる（併載 のる・める）／JMdict ののしる／青空文庫の同読 送り仮名206件］",
+      "wrongAnswerEvidence": "詰る［国語辞書見出しなじる（併載 つまる）／JMdict つまる・なじる／青空文庫の同読 送り仮名84件］｜誹る［国語辞書見出しそしる／JMdict そしる／青空文庫の同読 送り仮名43件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。詰るは「つまる」も確認。誹るの「そしる」と一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%BD%B5%E3%82%8B-597154",
+        "https://kotobank.jp/word/%E8%A9%B0%E3%82%8B-572465",
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "すうせい",
+      "answerEvidence": "趨勢［国語辞書見出しすうせい／JMdict すうせい／青空文庫の同読 全語77件］",
+      "wrongAnswerEvidence": "終生［国語辞書見出ししゅうせい／JMdict しゅうせい／青空文庫の同読 全語9件］｜衰勢［国語辞書見出しすいせい／JMdict すいせい／青空文庫の同読 全語1件］｜時勢［国語辞書見出しじせい／JMdict じせい／青空文庫の同読 全語19件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B6%A8%E5%8B%A2-540460",
+        "https://kotobank.jp/word/%E7%B5%82%E7%94%9F-527039",
+        "https://kotobank.jp/word/%E8%A1%B0%E5%8B%A2-539874",
+        "https://kotobank.jp/word/%E6%99%82%E5%8B%A2-519853",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "けいがい",
+      "answerEvidence": "形骸［国語辞書見出しけいがい（併載 ぎょうがい）／JMdict けいがい／青空文庫の同読 全語38件］",
+      "wrongAnswerEvidence": "圏外［国語辞書見出しけんがい／JMdict けんがい／青空文庫の同読 全語14件］｜軽快［国語辞書見出しけいかい／JMdict けいかい／青空文庫の同読 全語3件］｜形態［国語辞書見出しけいたい／JMdict けいたい／青空文庫の同読 全語5件］｜慶賀［国語辞書見出しけいが／JMdict けいが／青空文庫の同読 全語2件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。形骸・形態に別々の作品で「かたち」の意味に沿うルビがある。提示「けいがい」との衝突および誤答間の共有読みは未検出。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BD%A2%E9%AA%B8-488211",
+        "https://kotobank.jp/word/%E5%9C%8F%E5%A4%96-491498",
+        "https://kotobank.jp/word/%E8%BB%BD%E5%BF%AB-488210",
+        "https://kotobank.jp/word/%E5%BD%A2%E6%85%8B-488987",
+        "https://kotobank.jp/word/%E6%85%B6%E8%B3%80-488202",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000271/files/1556_ruby/1556_ruby.txt#L205",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000125/files/1317_ruby_22263/1317_ruby_22263.txt#L971"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "かつぼう",
+      "answerEvidence": "渇望［国語辞書見出しかつぼう／JMdict かつぼう／青空文庫の同読 全語17件］",
+      "wrongAnswerEvidence": "切望［国語辞書見出しせつぼう／JMdict せつぼう／青空文庫の同読 全語1件］｜活用［国語辞書見出しかつよう／JMdict かつよう／青空文庫の同読 該当例未検出］｜絶望［国語辞書見出しぜつぼう／JMdict ぜつぼう／青空文庫の同読 全語34件］｜願望［国語辞書見出しがんぼう（併載 がんもう）／JMdict がんぼう・がんもう／青空文庫の同読 全語2件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B8%87%E6%9C%9B-464570",
+        "https://kotobank.jp/word/%E5%88%87%E6%9C%9B-548487",
+        "https://kotobank.jp/word/%E6%B4%BB%E7%94%A8-45395",
+        "https://kotobank.jp/word/%E7%B5%B6%E6%9C%9B-87423",
+        "https://kotobank.jp/word/%E9%A1%98%E6%9C%9B-471456",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "かいらい",
+      "answerEvidence": "傀儡［国語辞書見出しかいらい（併載 くぐつ）／JMdict かいらい・くぐつ／青空文庫の同読 全語67件］",
+      "wrongAnswerEvidence": "外来［国語辞書見出しがいらい／JMdict がいらい／青空文庫の同読 全語1件］｜家来［国語辞書見出しけらい／JMdict けらい／青空文庫の同読 全語222件］｜快楽［国語辞書見出しかいらく（併載 けらく）／JMdict かいらく・けらく／青空文庫の同読 全語9件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%82%80%E5%84%A1-458644",
+        "https://kotobank.jp/word/%E5%A4%96%E6%9D%A5-458645",
+        "https://kotobank.jp/word/%E5%AE%B6%E6%9D%A5-60005",
+        "https://kotobank.jp/word/%E5%BF%AB%E6%A5%BD-458656",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "ねぎらう",
+      "answerEvidence": "労う［国語辞書見出しねぎらう／JMdict ねぎらう／青空文庫の同読 送り仮名6件］",
+      "wrongAnswerEvidence": "弔う［国語辞書見出しとむらう／JMdict とぶらう・とむらう／青空文庫の同読 送り仮名29件］｜倣う［国語辞書見出しならう／JMdict ならう／青空文庫の同読 送り仮名34件］｜敬う［国語辞書見出しうやまう／JMdict うやまう／青空文庫の同読 送り仮名9件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722",
+        "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914",
+        "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961",
+        "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "りゅうちょう",
+      "answerEvidence": "流暢［国語辞書見出しりゅうちょう／JMdict りゅうちょう／青空文庫の同読 全語97件］",
+      "wrongAnswerEvidence": "悠長［国語辞書見出しゆうちょう／JMdict ゆうちょう／青空文庫の同読 全語69件］｜流通［国語辞書見出しりゅうつう（併載 るずう・るつう）／JMdict りゅうつう／青空文庫の同読 全語1件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%81%E6%9A%A2-658844",
+        "https://kotobank.jp/word/%E6%82%A0%E9%95%B7-650985",
+        "https://kotobank.jp/word/%E6%B5%81%E9%80%9A-179061",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "じょうぜつ",
+      "answerEvidence": "饒舌［国語辞書見出しじょうぜつ（併載 にょうぜつ）／JMdict じょうぜつ・にょうぜつ／青空文庫の同読 全語223件］",
+      "wrongAnswerEvidence": "常設［国語辞書見出しじょうせつ／JMdict じょうせつ／青空文庫の同読 該当例未検出］｜弁舌［国語辞書見出しべんぜつ／JMdict べんぜつ／青空文庫の同読 全語7件］｜口舌［国語辞書見出しこうぜつ（併載 くぜ・くぜち・くぜつ・くぜり）／JMdict くぜつ・こうぜつ／青空文庫の同読 全語10件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A5%92%E8%88%8C-532299",
+        "https://kotobank.jp/word/%E5%B8%B8%E8%A8%AD-532298",
+        "https://kotobank.jp/word/%E5%BC%81%E8%88%8C-626384",
+        "https://kotobank.jp/word/%E5%8F%A3%E8%88%8C-483696",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "ちゅうちょ",
+      "answerEvidence": "躊躇［国語辞書見出しちゅうちょ／JMdict ちゅうちょ／青空文庫の同読 全語1011件］",
+      "wrongAnswerEvidence": "共著［国語辞書見出しきょうちょ／JMdict きょうちょ／青空文庫の同読 該当例未検出］｜情緒［国語辞書見出しじょうちょ（併載 じょうしょ）／JMdict じょうしょ・じょうちょ／青空文庫の同読 全語14件］｜中途［国語辞書見出しちゅうと／JMdict ちゅうと／青空文庫の同読 全語14件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87-567698",
+        "https://kotobank.jp/word/%E5%85%B1%E8%91%97-478661",
+        "https://kotobank.jp/word/%E6%83%85%E7%B7%92-79333",
+        "https://kotobank.jp/word/%E4%B8%AD%E9%80%94-567721",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "りんぎ",
+      "answerEvidence": "稟議［国語辞書見出しりんぎ（併載 ひんぎ）／JMdict ひんぎ・りんぎ／青空文庫の同読 全語1件］",
+      "wrongAnswerEvidence": "臨機［国語辞書見出しりんき／JMdict りんき／青空文庫の同読 全語5件］｜論議［国語辞書見出しろんぎ／JMdict ろんぎ／青空文庫の同読 全語6件］｜審議［国語辞書見出ししんぎ／JMdict しんぎ／青空文庫の同読 全語2件］｜倫理［国語辞書見出しりんり／JMdict りんり／青空文庫の同読 全語6件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A8%9F%E8%AD%B0-614557",
+        "https://kotobank.jp/word/%E8%87%A8%E6%A9%9F-659933",
+        "https://kotobank.jp/word/%E8%AB%96%E8%AD%B0-664017",
+        "https://kotobank.jp/word/%E5%AF%A9%E8%AD%B0-81452",
+        "https://kotobank.jp/word/%E5%80%AB%E7%90%86-660231",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "はんすう",
+      "answerEvidence": "反芻［国語辞書見出しはんすう／JMdict はんすう／青空文庫の同読 全語66件］",
+      "wrongAnswerEvidence": "搬送［国語辞書見出しはんそう／JMdict はんそう／青空文庫の同読 全語2件］｜半周［国語辞書見出しはんしゅう／JMdict はんしゅう／青空文庫の同読 全語1件］｜反訴［国語辞書見出しはんそ／JMdict はんそ／青空文庫の同読 該当例未検出］｜範疇［国語辞書見出しはんちゅう／JMdict はんちゅう／青空文庫の同読 全語56件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8D%E8%8A%BB-606667",
+        "https://kotobank.jp/word/%E6%90%AC%E9%80%81-606753",
+        "https://kotobank.jp/word/%E5%8D%8A%E5%91%A8-606527",
+        "https://kotobank.jp/word/%E5%8F%8D%E8%A8%B4-118214",
+        "https://kotobank.jp/word/%E7%AF%84%E7%96%87-118340",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "こしらえる",
+      "answerEvidence": "拵える［国語辞書見出しこしらえる（併載 こさえる・こせえる）／JMdict こさえる・こしらえる／青空文庫の同読 送り仮名173件］",
+      "wrongAnswerEvidence": "誂える［国語辞書見出しあつらえる／JMdict あつらえる／青空文庫の同読 送り仮名14件］｜設える［国語辞書見出ししつらえる／JMdict しつらえる／青空文庫の同読 該当例未検出］｜準える［国語辞書見出しなぞらえる（併載 なずらえる）／JMdict なずらえる・なぞらえる／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。泉鏡花の例に拵《あつら》える。誂えると共有する読みの実例だが、提示「こしらえる」との衝突および誤答間の共有読みは未検出。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt#L20"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "しっこく",
+      "answerEvidence": "漆黒［国語辞書見出ししっこく／JMdict しっこく／青空文庫の同読 全語60件］",
+      "wrongAnswerEvidence": "失効［国語辞書見出ししっこう／JMdict しっこう／青空文庫の同読 該当例未検出］｜失格［国語辞書見出ししっかく／JMdict しっかく／青空文庫の同読 該当例未検出］｜失脚［国語辞書見出ししっきゃく／JMdict しっきゃく／青空文庫の同読 全語2件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%86%E9%BB%92-192802",
+        "https://kotobank.jp/word/%E5%A4%B1%E5%8A%B9-521286",
+        "https://kotobank.jp/word/%E5%A4%B1%E6%A0%BC-521119",
+        "https://kotobank.jp/word/%E5%A4%B1%E8%84%9A-521161",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "させん",
+      "answerEvidence": "左遷［国語辞書見出しさせん／JMdict させん／青空文庫の同読 全語21件］",
+      "wrongAnswerEvidence": "座禅［国語辞書見出しざぜん／JMdict ざぜん／青空文庫の同読 全語4件］｜斜線［国語辞書見出ししゃせん／JMdict しゃせん／青空文庫の同読 全語1件］｜査定［国語辞書見出しさてい／JMdict さてい／青空文庫の同読 該当例未検出］｜打線［国語辞書見出しだせん／JMdict だせん／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B7%A6%E9%81%B7-510771",
+        "https://kotobank.jp/word/%E5%BA%A7%E7%A6%85-510775",
+        "https://kotobank.jp/word/%E6%96%9C%E7%B7%9A-525322",
+        "https://kotobank.jp/word/%E6%9F%BB%E5%AE%9A-511278",
+        "https://kotobank.jp/word/%E6%89%93%E7%B7%9A-560615",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "そご",
+      "answerEvidence": "齟齬［国語辞書見出しそご／JMdict そご／青空文庫の同読 全語108件］",
+      "wrongAnswerEvidence": "錯誤［国語辞書見出しさくご／JMdict さくご／青空文庫の同読 全語23件］｜素行［国語辞書見出しそこう／JMdict そこう／青空文庫の同読 全語12件］｜祖国［国語辞書見出しそこく／JMdict そこく／青空文庫の同読 全語8件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204",
+        "https://kotobank.jp/word/%E9%8C%AF%E8%AA%A4-68690",
+        "https://kotobank.jp/word/%E7%B4%A0%E8%A1%8C-554217",
+        "https://kotobank.jp/word/%E7%A5%96%E5%9B%BD-554239",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "ぬぐう",
+      "answerEvidence": "拭う［国語辞書見出しぬぐう／JMdict ぬぐう／青空文庫の同読 送り仮名63件］",
+      "wrongAnswerEvidence": "掬う［国語辞書見出しすくう／JMdict すくう／青空文庫の同読 送り仮名25件］｜繕う［国語辞書見出しつくろう（併載 つくらう・つたう）／JMdict つくろう／青空文庫の同読 送り仮名30件］｜償う［国語辞書見出しつぐなう（併載 つぐのう・まよう）／JMdict つぐなう・つぐのう／青空文庫の同読 送り仮名30件］",
+      "wrongChoicePairs": 3,
+      "judgment": "要修正（誤答間の共有読み）",
+      "rationale": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343#w-571355",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt#L103",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000082/files/476_ruby_33083/476_ruby_33083.txt#L409"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "ごい",
+      "answerEvidence": "語彙［国語辞書見出しごい／JMdict ごい／青空文庫の同読 全語62件］",
+      "wrongAnswerEvidence": "御意［国語辞書見出しぎょい／JMdict ぎょい／青空文庫の同読 全語256件］｜合意［国語辞書見出しごうい／JMdict ごうい／青空文庫の同読 全語2件］｜語義［国語辞書見出しごぎ／JMdict ごぎ／青空文庫の同読 全語1件］｜語尾［国語辞書見出しごび／JMdict ごび／青空文庫の同読 全語7件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。御意の見出しと実例は「ぎょい」。語義の本文の「語意」は意味の説明。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AA%9E%E5%BD%99-61254",
+        "https://kotobank.jp/word/%E5%BE%A1%E6%84%8F-477555",
+        "https://kotobank.jp/word/%E5%90%88%E6%84%8F-493975",
+        "https://kotobank.jp/word/%E8%AA%9E%E7%BE%A9-498845",
+        "https://kotobank.jp/word/%E8%AA%9E%E5%B0%BE-65833",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "いけい",
+      "answerEvidence": "畏敬［国語辞書見出しいけい／JMdict いけい／青空文庫の同読 全語79件］",
+      "wrongAnswerEvidence": "異見［国語辞書見出しいけん／JMdict いけん／青空文庫の同読 全語39件］｜威厳［国語辞書見出しいげん／JMdict いげん／青空文庫の同読 全語28件］｜畏怖［国語辞書見出しいふ／JMdict いふ／青空文庫の同読 全語78件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%8F%E6%95%AC-431547",
+        "https://kotobank.jp/word/%E7%95%B0%E8%A6%8B-431663",
+        "https://kotobank.jp/word/%E5%A8%81%E5%8E%B3-431668",
+        "https://kotobank.jp/word/%E7%95%8F%E6%80%96-435587",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "さわら",
+      "answerEvidence": "鰆［国語辞書見出しさわら／JMdict さわら／青空文庫の同読 全語13件］",
+      "wrongAnswerEvidence": "鯖［国語辞書見出しさば／JMdict さば／青空文庫の同読 全語68件］｜鰍［国語辞書見出しかじか／JMdict いなだ・かじか／青空文庫の同読 全語27件］｜鱈［国語辞書見出したら／JMdict たら／青空文庫の同読 全語41件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B0%86-512727",
+        "https://kotobank.jp/word/%E9%AF%96-188412",
+        "https://kotobank.jp/word/%E9%B0%8D-461979",
+        "https://kotobank.jp/word/%E9%B1%88-563171",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "さんいつ",
+      "answerEvidence": "散逸［国語辞書見出しさんいつ／JMdict さんいつ／青空文庫の同読 全語4件］",
+      "wrongAnswerEvidence": "散失［国語辞書見出しさんしつ／JMdict 表記未収録／青空文庫の同読 該当例未検出］｜算出［国語辞書見出しさんしゅつ／JMdict さんしゅつ／青空文庫の同読 該当例未検出］｜三密［国語辞書見出しさんみつ／JMdict さんみつ／青空文庫の同読 全語2件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。散失は大辞泉・日国の「さんしつ」見出しを採用。JMdictに表記一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%A3%E9%80%B8-512830",
+        "https://kotobank.jp/word/%E6%95%A3%E5%A4%B1-513587",
+        "https://kotobank.jp/word/%E7%AE%97%E5%87%BA-513724",
+        "https://kotobank.jp/word/%E4%B8%89%E5%AF%86-71523",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "くらむ",
+      "answerEvidence": "眩む［国語辞書見出しくらむ／JMdict くらむ／青空文庫の同読 送り仮名106件］",
+      "wrongAnswerEvidence": "睨む［国語辞書見出しにらむ（併載 ねむ）／JMdict にらむ／青空文庫の同読 送り仮名149件］｜絡む［国語辞書見出しからむ／JMdict からむ／青空文庫の同読 送り仮名38件］｜恨む［国語辞書見出しうらむ／JMdict うらむ／青空文庫の同読 送り仮名48件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788",
+        "https://kotobank.jp/word/%E7%9D%A8%E3%82%80-593488",
+        "https://kotobank.jp/word/%E7%B5%A1%E3%82%80-467665",
+        "https://kotobank.jp/word/%E6%81%A8%E3%82%80-441945",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "ひょうせつ",
+      "answerEvidence": "剽窃［国語辞書見出しひょうせつ／JMdict ひょうせつ／青空文庫の同読 全語32件］",
+      "wrongAnswerEvidence": "評決［国語辞書見出しひょうけつ／JMdict ひょうけつ／青空文庫の同読 該当例未検出］｜小説［国語辞書見出ししょうせつ／JMdict しょうせつ／青空文庫の同読 全語11件］｜盗窃［国語辞書見出しとうせつ／JMdict 表記未収録／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。盗窃は大辞泉・日国の「とうせつ」見出しを採用。JMdictに表記一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%89%BD%E7%AA%83-161931",
+        "https://kotobank.jp/word/%E8%A9%95%E6%B1%BA-613199",
+        "https://kotobank.jp/word/%E5%B0%8F%E8%AA%AC-79434",
+        "https://kotobank.jp/word/%E7%9B%97%E7%AA%83-580760",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "すいこう",
+      "answerEvidence": "推敲［国語辞書見出しすいこう／JMdict すいこう／青空文庫の同読 全語34件］",
+      "wrongAnswerEvidence": "施工［国語辞書見出しせこう（併載 しこう）／JMdict しこう・せこう／青空文庫の同読 該当例未検出］｜推挙［国語辞書見出しすいきょ／JMdict すいきょ／青空文庫の同読 全語5件］｜推奨［国語辞書見出しすいしょう／JMdict すいしょう／青空文庫の同読 全語4件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。施工は「せこう」「しこう」とも掲載。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8E%A8%E6%95%B2-539689",
+        "https://kotobank.jp/word/%E6%96%BD%E5%B7%A5-518525",
+        "https://kotobank.jp/word/%E6%8E%A8%E6%8C%99-539619",
+        "https://kotobank.jp/word/%E6%8E%A8%E5%A5%A8-539802",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "いきしょうちん",
+      "answerEvidence": "意気消沈［国語辞書見出しいきしょうちん／JMdict いきしょうちん／青空文庫の同読 該当例未検出］",
+      "wrongAnswerEvidence": "意気衝天［国語辞書見出しいきしょうてん／JMdict いきしょうてん／青空文庫の同読 全語1件］｜意気軒昂［国語辞書見出しいきけんこう／JMdict いきけんこう／青空文庫の同読 全語6件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E6%B6%88%E6%B2%88-431221",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%A1%9D%E5%A4%A9-431222",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%BB%92%E6%98%82-431202",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "ねつぞう",
+      "answerEvidence": "捏造［国語辞書見出しねつぞう（併載 でつぞう）／JMdict でつぞう・ねつぞう／青空文庫の同読 全語63件］",
+      "wrongAnswerEvidence": "熱情［国語辞書見出しねつじょう／JMdict ねつじょう／青空文庫の同読 全語2件］｜熱量［国語辞書見出しねつりょう／JMdict ねつりょう／青空文庫の同読 該当例未検出］｜偽造［国語辞書見出しぎぞう／JMdict ぎぞう／青空文庫の同読 全語1件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8D%8F%E9%80%A0-576232",
+        "https://kotobank.jp/word/%E7%86%B1%E6%83%85-595223",
+        "https://kotobank.jp/word/%E7%86%B1%E9%87%8F-111455",
+        "https://kotobank.jp/word/%E5%81%BD%E9%80%A0-474157",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "ほころぶ",
+      "answerEvidence": "綻ぶ［国語辞書見出しほころぶ（併載 ふくろぶ）／JMdict ほころぶ／青空文庫の同読 送り仮名4件］",
+      "wrongAnswerEvidence": "転ぶ［国語辞書見出しころぶ（併載 まるぶ・まろぶ）／JMdict ころぶ・まろぶ／青空文庫の同読 送り仮名21件］｜滅ぶ［国語辞書見出しほろぶ／JMdict ほろぶ／青空文庫の同読 送り仮名6件］｜喜ぶ［国語辞書見出しよろこぶ／JMdict よろこぶ／青空文庫の同読 送り仮名67件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B6%BB%E3%81%B6-617655",
+        "https://kotobank.jp/word/%E8%BB%A2%E3%81%B6-505622",
+        "https://kotobank.jp/word/%E6%BB%85%E3%81%B6-631852",
+        "https://kotobank.jp/word/%E5%96%9C%E3%81%B6-655266",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "かたつむり",
+      "answerEvidence": "蝸牛［国語辞書見出しかたつむり（併載 かいつむり・かぎゅう・かたつび・かたつぶり・ででむし・でんでむし・でんでんでむし・でんでんむし）／JMdict かぎゅう・かたつぶり・かたつむり・でんでんむし／青空文庫の同読 全語97件］",
+      "wrongAnswerEvidence": "蛞蝓［国語辞書見出しなめくじ（併載 かつゆ・なめくじら・なめくじり）／JMdict なめくじ／青空文庫の同読 全語61件］｜蟷螂［国語辞書見出しかまきり（併載 いもじり・とうろう）／JMdict いいぼむしり・いもじり・かまきり・とうろう／青空文庫の同読 全語64件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。蝸牛に文学ルビ「なめくじ」があり、日国の蛞蝓の語誌は両生物を区別しなかった可能性に言及。蛞蝓を提示「かたつむり」と読む表記用例は未検出。誤答間の共有読みも未検出。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9D%B8%E7%89%9B-43491",
+        "https://kotobank.jp/word/%E8%9B%9E%E8%9D%93-589878",
+        "https://kotobank.jp/word/%E8%9F%B7%E8%9E%82-436087",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/001123/files/42932_ruby_35454/42932_ruby_35454.txt#L47",
+        "https://github.com/aozorahack/aozorabunko_text/blob/master/cards/000031/files/397_ruby_21661/397_ruby_21661.txt#L37"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "あいにく",
+      "answerEvidence": "生憎［国語辞書見出しあいにく（併載 あやにく）／JMdict あいにく／青空文庫の同読 全語654件］",
+      "wrongAnswerEvidence": "愛憎［国語辞書見出しあいぞう／JMdict あいぞう／青空文庫の同読 全語14件］｜皮肉［国語辞書見出しひにく／JMdict ひにく／青空文庫の同読 全語56件］｜愛嬌［国語辞書見出しあいきょう／JMdict あいきょう・あいぎょう／青空文庫の同読 全語471件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
+        "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
+        "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
+        "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "ひるむ",
+      "answerEvidence": "怯む［国語辞書見出しひるむ／JMdict ひるむ／青空文庫の同読 送り仮名49件］",
+      "wrongAnswerEvidence": "竦む［国語辞書見出しすくむ／JMdict すくむ／青空文庫の同読 送り仮名44件］｜緩む［国語辞書見出しゆるむ／JMdict ゆるむ／青空文庫の同読 送り仮名18件］",
+      "wrongChoicePairs": 1,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240",
+        "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309",
+        "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "ちょうらく",
+      "answerEvidence": "凋落［国語辞書見出しちょうらく／JMdict ちょうらく／青空文庫の同読 全語67件］",
+      "wrongAnswerEvidence": "墜落［国語辞書見出しついらく／JMdict ついらく／青空文庫の同読 全語32件］｜集落［国語辞書見出ししゅうらく／JMdict しゅうらく／青空文庫の同読 該当例未検出］｜没落［国語辞書見出しぼつらく／JMdict ぼつらく／青空文庫の同読 全語9件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%87%8B%E8%90%BD-569158",
+        "https://kotobank.jp/word/%E5%A2%9C%E8%90%BD-570374",
+        "https://kotobank.jp/word/%E9%9B%86%E8%90%BD-77470",
+        "https://kotobank.jp/word/%E6%B2%A1%E8%90%BD-630862",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "しゅうえん",
+      "answerEvidence": "終焉［国語辞書見出ししゅうえん／JMdict しゅうえん／青空文庫の同読 全語66件］",
+      "wrongAnswerEvidence": "修練［国語辞書見出ししゅうれん（併載 しゅれん）／JMdict しゅうれん／青空文庫の同読 全語1件］｜終戦［国語辞書見出ししゅうせん／JMdict しゅうせん／青空文庫の同読 該当例未検出］｜終点［国語辞書見出ししゅうてん／JMdict しゅうてん／青空文庫の同読 全語1件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%82%E7%84%89-526307",
+        "https://kotobank.jp/word/%E4%BF%AE%E7%B7%B4-527891",
+        "https://kotobank.jp/word/%E7%B5%82%E6%88%A6-527081",
+        "https://kotobank.jp/word/%E7%B5%82%E7%82%B9-77236",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "わずらわしい",
+      "answerEvidence": "煩わしい［国語辞書見出しわずらわしい／JMdict わずらわしい／青空文庫の同読 送り仮名36件］",
+      "wrongAnswerEvidence": "紛らわしい［国語辞書見出しまぎらわしい／JMdict まぎらわしい／青空文庫の同読 送り仮名6件］｜汚らわしい［国語辞書見出しけがらわしい／JMdict けがらわしい／青空文庫の同読 送り仮名22件］｜疑わしい［国語辞書見出しうたがわしい／JMdict うたがわしい／青空文庫の同読 送り仮名1件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%85%A9%E3%82%8F%E3%81%97%E3%81%84-665125",
+        "https://kotobank.jp/word/%E7%B4%9B%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-633603",
+        "https://kotobank.jp/word/%E6%B1%9A%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-489618",
+        "https://kotobank.jp/word/%E7%96%91%E3%82%8F%E3%81%97%E3%81%84-440129",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "いんとく",
+      "answerEvidence": "隠匿［国語辞書見出しいんとく／JMdict いんとく／青空文庫の同読 全語36件］",
+      "wrongAnswerEvidence": "陰刻［国語辞書見出しいんこく／JMdict いんこく／青空文庫の同読 全語2件］｜隠遁［国語辞書見出しいんとん／JMdict いんとん／青空文庫の同読 全語39件］｜委託［国語辞書見出しいたく／JMdict いたく／青空文庫の同読 全語3件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9A%A0%E5%8C%BF-437820",
+        "https://kotobank.jp/word/%E9%99%B0%E5%88%BB-32857",
+        "https://kotobank.jp/word/%E9%9A%A0%E9%81%81-33172",
+        "https://kotobank.jp/word/%E5%A7%94%E8%A8%97-432908",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "きょうじゅ",
+      "answerEvidence": "享受［国語辞書見出しきょうじゅ／JMdict きょうじゅ／青空文庫の同読 全語8件］",
+      "wrongAnswerEvidence": "教示［国語辞書見出しきょうじ／JMdict きょうし・きょうじ／青空文庫の同読 全語1件］｜供与［国語辞書見出しきょうよ／JMdict きょうよ／青空文庫の同読 全語2件］｜饗応［国語辞書見出しきょうおう（併載 きょうよう）／JMdict きょうおう／青空文庫の同読 全語127件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。饗応「きょうよう」は日国見出し・大辞泉本文にあり、供与の「きょうよ」と区別。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%AB%E5%8F%97-478286",
+        "https://kotobank.jp/word/%E6%95%99%E7%A4%BA-52679",
+        "https://kotobank.jp/word/%E4%BE%9B%E4%B8%8E-479094",
+        "https://kotobank.jp/word/%E9%A5%97%E5%BF%9C-477784",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "ぎょうぎょうしい",
+      "answerEvidence": "仰々しい［国語辞書見出しぎょうぎょうしい／JMdict ぎょうぎょうしい／青空文庫の同読 送り仮名17件］",
+      "wrongAnswerEvidence": "禍々しい［国語辞書見出しまがまがしい／JMdict まがまがしい／青空文庫の同読 送り仮名1件］｜刺々しい［国語辞書見出しとげとげしい／JMdict とげとげしい／青空文庫の同読 送り仮名7件］｜騒々しい［国語辞書見出しそうぞうしい／JMdict そうぞうしい／青空文庫の同読 送り仮名38件］｜図々しい［国語辞書見出しずうずうしい（併載 ずずしい）／JMdict ずうずうしい・ずーずーしい／青空文庫の同読 送り仮名29件］",
+      "wrongChoicePairs": 6,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。辞書見出しの同字連続表記と踊り字の表記を照合。青空文庫でも両形を検索。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BB%B0%E4%BB%B0%E3%81%97%E3%81%84-477999",
+        "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405",
+        "https://kotobank.jp/word/%E5%88%BA%E5%88%BA%E3%81%97%E3%81%84-583081",
+        "https://kotobank.jp/word/%E9%A8%92%E9%A8%92%E3%81%97%E3%81%84-552771",
+        "https://kotobank.jp/word/%E5%9B%B3%E5%9B%B3%E3%81%97%E3%81%84-540456",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "かいじゅう",
+      "answerEvidence": "懐柔［国語辞書見出しかいじゅう／JMdict かいじゅう／青空文庫の同読 全語14件］",
+      "wrongAnswerEvidence": "解除［国語辞書見出しかいじょ（併載 げじょ）／JMdict かいじょ／青空文庫の同読 該当例未検出］｜改修［国語辞書見出しかいしゅう／JMdict かいしゅう／青空文庫の同読 該当例未検出］｜懐旧［国語辞書見出しかいきゅう／JMdict かいきゅう／青空文庫の同読 全語4件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
+        "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
+        "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
+        "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "がんちく",
+      "answerEvidence": "含蓄［国語辞書見出しがんちく／JMdict がんちく／青空文庫の同読 全語50件］",
+      "wrongAnswerEvidence": "蘊蓄［国語辞書見出しうんちく／JMdict うんちく／青空文庫の同読 全語50件］｜建築［国語辞書見出しけんちく／JMdict けんちく／青空文庫の同読 全語54件］｜貯蓄［国語辞書見出しちょちく／JMdict ちょちく／青空文庫の同読 全語7件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%90%AB%E8%93%84-470793",
+        "https://kotobank.jp/word/%E8%98%8A%E8%93%84-442642",
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AF%89-60867",
+        "https://kotobank.jp/word/%E8%B2%AF%E8%93%84-98394",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "せつじょく",
+      "answerEvidence": "雪辱［国語辞書見出しせつじょく／JMdict せつじょく／青空文庫の同読 全語8件］",
+      "wrongAnswerEvidence": "屈辱［国語辞書見出しくつじょく／JMdict くつじょく／青空文庫の同読 全語15件］｜切除［国語辞書見出しせつじょ／JMdict せつじょ／青空文庫の同読 該当例未検出］｜摂食［国語辞書見出しせっしょく／JMdict せっしょく／青空文庫の同読 該当例未検出］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9B%AA%E8%BE%B1-548195",
+        "https://kotobank.jp/word/%E5%B1%88%E8%BE%B1-484313",
+        "https://kotobank.jp/word/%E5%88%87%E9%99%A4-548166",
+        "https://kotobank.jp/word/%E6%91%82%E9%A3%9F-157590",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "けんそん",
+      "answerEvidence": "謙遜［国語辞書見出しけんそん／JMdict けんそん／青空文庫の同読 全語239件］",
+      "wrongAnswerEvidence": "欠損［国語辞書見出しけっそん／JMdict けっそん／青空文庫の同読 全語3件］｜減損［国語辞書見出しげんそん／JMdict げんそん／青空文庫の同読 該当例未検出］｜謙譲［国語辞書見出しけんじょう／JMdict けんじょう／青空文庫の同読 全語9件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AC%99%E9%81%9C-492607",
+        "https://kotobank.jp/word/%E6%AC%A0%E6%90%8D-490649",
+        "https://kotobank.jp/word/%E6%B8%9B%E6%90%8D-492610",
+        "https://kotobank.jp/word/%E8%AC%99%E8%AD%B2-492278",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "たずさえる",
+      "answerEvidence": "携える［国語辞書見出したずさえる／JMdict たずさえる／青空文庫の同読 送り仮名5件］",
+      "wrongAnswerEvidence": "蓄える［国語辞書見出したくわえる／JMdict たくわえる／青空文庫の同読 送り仮名5件］｜支える［国語辞書見出しささえる（併載 つかえる・つっかえる）／JMdict ささえる・つかえる・つっかえる／青空文庫の同読 送り仮名21件］｜湛える［国語辞書見出したたえる／JMdict たたえる／青空文庫の同読 送り仮名14件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。支えるは「ささえる」「つかえる」「つっかえる」を確認。蓄える・湛えると一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%90%BA%E3%81%88%E3%82%8B-560561",
+        "https://kotobank.jp/word/%E8%93%84%E3%81%88%E3%82%8B-559969",
+        "https://kotobank.jp/word/%E6%94%AF%E3%81%88%E3%82%8B-510111",
+        "https://kotobank.jp/word/%E6%B9%9B%E3%81%88%E3%82%8B-560678",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "ひいき",
+      "answerEvidence": "贔屓［国語辞書見出しひいき（併載 ひき）／JMdict ひいき・ひき・びいき・びし／青空文庫の同読 全語370件］",
+      "wrongAnswerEvidence": "筆記［国語辞書見出しひっき／JMdict ひっき／青空文庫の同読 全語1件］｜兵器［国語辞書見出しへいき／JMdict へいき／青空文庫の同読 全語2件］｜意気［国語辞書見出しいき／JMdict いき／青空文庫の同読 全語20件］",
+      "wrongChoicePairs": 3,
+      "judgment": "合格",
+      "rationale": "提示との衝突0。誤答間の共有読み0組。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B4%94%E5%B1%93-607919",
+        "https://kotobank.jp/word/%E7%AD%86%E8%A8%98-610704",
+        "https://kotobank.jp/word/%E5%85%B5%E5%99%A8-128826",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97-431127",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-14T07:21:25.158765+00:00"
+}

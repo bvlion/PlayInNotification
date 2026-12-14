@@ -1,0 +1,757 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 1,
+  "snapshotSha256": "0069e1113eb9bc64ee5b200ee67c6ffb32fc2b74dee551bed3f08f400f60d338",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 120,
+    "wrongChoicePairs": 90
+  },
+  "inputVerification": "指定3ファイルを読み取り、TSVと根拠のSHA-256がmanifestと一致、manifestのsnapshotが指定と一致。",
+  "findings": [
+    {
+      "id": "F1-056-MORA",
+      "questionId": "056",
+      "pair": [
+        "当てる",
+        "荒れる"
+      ],
+      "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
+      "status": "open"
+    },
+    {
+      "id": "F1-060-MORA",
+      "questionId": "060",
+      "pair": [
+        "出前",
+        "手前"
+      ],
+      "reason": "腕前だけ4拍で、出前・手前は3拍。",
+      "status": "open"
+    },
+    {
+      "id": "F1-072-MORA",
+      "questionId": "072",
+      "pair": [
+        "小雨",
+        "氷雨"
+      ],
+      "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
+      "status": "open"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "051",
+      "correct": "余り",
+      "choicePairs": [
+        [
+          "甘み",
+          "辺り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "052",
+      "correct": "後味",
+      "choicePairs": [
+        [
+          "後足",
+          "後先"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "053",
+      "correct": "後回し",
+      "choicePairs": [
+        [
+          "遠回し",
+          "手回し"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "054",
+      "correct": "危ない",
+      "choicePairs": [
+        [
+          "危うい",
+          "少ない"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "055",
+      "correct": "泡立つ",
+      "choicePairs": [
+        [
+          "逆立つ",
+          "目立つ"
+        ],
+        [
+          "逆立つ",
+          "苛立つ"
+        ],
+        [
+          "目立つ",
+          "苛立つ"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "056",
+      "correct": "慌てる",
+      "choicePairs": [
+        [
+          "当てる",
+          "荒れる"
+        ],
+        [
+          "当てる",
+          "合わせる"
+        ],
+        [
+          "荒れる",
+          "合わせる"
+        ]
+      ],
+      "status": "finding"
+    },
+    {
+      "questionId": "057",
+      "correct": "今頃",
+      "choicePairs": [
+        [
+          "今更",
+          "今時"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "058",
+      "correct": "入口",
+      "choicePairs": [
+        [
+          "出口",
+          "裏口"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "059",
+      "correct": "上着",
+      "choicePairs": [
+        [
+          "浮気",
+          "上辺"
+        ],
+        [
+          "浮気",
+          "上絵"
+        ],
+        [
+          "上辺",
+          "上絵"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "060",
+      "correct": "腕前",
+      "choicePairs": [
+        [
+          "出前",
+          "手前"
+        ],
+        [
+          "出前",
+          "腕立て"
+        ],
+        [
+          "手前",
+          "腕立て"
+        ]
+      ],
+      "status": "finding"
+    },
+    {
+      "questionId": "061",
+      "correct": "埋める",
+      "choicePairs": [
+        [
+          "詰める",
+          "込める"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "062",
+      "correct": "笑顔",
+      "choicePairs": [
+        [
+          "絵柄",
+          "似顔"
+        ],
+        [
+          "絵柄",
+          "寝顔"
+        ],
+        [
+          "似顔",
+          "寝顔"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "063",
+      "correct": "大雨",
+      "choicePairs": [
+        [
+          "大汗",
+          "長雨"
+        ],
+        [
+          "大汗",
+          "大荒れ"
+        ],
+        [
+          "長雨",
+          "大荒れ"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "064",
+      "correct": "海辺",
+      "choicePairs": [
+        [
+          "水辺",
+          "浜辺"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "065",
+      "correct": "飾り",
+      "choicePairs": [
+        [
+          "語り",
+          "香り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "066",
+      "correct": "片隅",
+      "choicePairs": [
+        [
+          "肩身",
+          "片袖"
+        ],
+        [
+          "肩身",
+          "片側"
+        ],
+        [
+          "片袖",
+          "片側"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "067",
+      "correct": "空き地",
+      "choicePairs": [
+        [
+          "空き家",
+          "空き巣"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "068",
+      "correct": "空色",
+      "choicePairs": [
+        [
+          "灰色",
+          "青色"
+        ],
+        [
+          "灰色",
+          "水色"
+        ],
+        [
+          "青色",
+          "水色"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "069",
+      "correct": "気配",
+      "choicePairs": [
+        [
+          "支配",
+          "手配"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "070",
+      "correct": "機嫌",
+      "choicePairs": [
+        [
+          "危険",
+          "加減"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "071",
+      "correct": "着物",
+      "choicePairs": [
+        [
+          "煮物",
+          "小物"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "072",
+      "correct": "霧雨",
+      "choicePairs": [
+        [
+          "春雨",
+          "小雨"
+        ],
+        [
+          "春雨",
+          "氷雨"
+        ],
+        [
+          "小雨",
+          "氷雨"
+        ]
+      ],
+      "status": "finding"
+    },
+    {
+      "questionId": "073",
+      "correct": "口笛",
+      "choicePairs": [
+        [
+          "口紅",
+          "口癖"
+        ],
+        [
+          "口紅",
+          "口振り"
+        ],
+        [
+          "口癖",
+          "口振り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "074",
+      "correct": "怪しい",
+      "choicePairs": [
+        [
+          "優しい",
+          "詳しい"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "075",
+      "correct": "山脈",
+      "choicePairs": [
+        [
+          "山岳",
+          "動脈"
+        ],
+        [
+          "山岳",
+          "静脈"
+        ],
+        [
+          "動脈",
+          "静脈"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "076",
+      "correct": "小遣い",
+      "choicePairs": [
+        [
+          "気遣い",
+          "心遣い"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "077",
+      "correct": "好み",
+      "choicePairs": [
+        [
+          "頼み",
+          "望み"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "078",
+      "correct": "錆びる",
+      "choicePairs": [
+        [
+          "伸びる",
+          "帯びる"
+        ],
+        [
+          "伸びる",
+          "浴びる"
+        ],
+        [
+          "帯びる",
+          "浴びる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "079",
+      "correct": "寂しい",
+      "choicePairs": [
+        [
+          "厳しい",
+          "眩しい"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "080",
+      "correct": "静か",
+      "choicePairs": [
+        [
+          "僅か",
+          "確か"
+        ],
+        [
+          "僅か",
+          "豊か"
+        ],
+        [
+          "確か",
+          "豊か"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "081",
+      "correct": "下向き",
+      "choicePairs": [
+        [
+          "上向き",
+          "下書き"
+        ],
+        [
+          "上向き",
+          "下敷き"
+        ],
+        [
+          "下書き",
+          "下敷き"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "082",
+      "correct": "斜め",
+      "choicePairs": [
+        [
+          "眺め",
+          "固め"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "083",
+      "correct": "白波",
+      "choicePairs": [
+        [
+          "荒波",
+          "高波"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "084",
+      "correct": "素直",
+      "choicePairs": [
+        [
+          "素顔",
+          "砂場"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "085",
+      "correct": "背中",
+      "choicePairs": [
+        [
+          "最中",
+          "夜中"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "086",
+      "correct": "空腹",
+      "choicePairs": [
+        [
+          "幸福",
+          "回復"
+        ],
+        [
+          "幸福",
+          "空白"
+        ],
+        [
+          "回復",
+          "空白"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "087",
+      "correct": "空想",
+      "choicePairs": [
+        [
+          "構想",
+          "感想"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "088",
+      "correct": "大切",
+      "choicePairs": [
+        [
+          "体積",
+          "解説"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "089",
+      "correct": "高める",
+      "choicePairs": [
+        [
+          "固める",
+          "深める"
+        ],
+        [
+          "固める",
+          "確かめる"
+        ],
+        [
+          "深める",
+          "確かめる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "090",
+      "correct": "滝",
+      "choicePairs": [
+        [
+          "竹",
+          "柿"
+        ],
+        [
+          "竹",
+          "谷"
+        ],
+        [
+          "柿",
+          "谷"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "091",
+      "correct": "土台",
+      "choicePairs": [
+        [
+          "土塁",
+          "舞台"
+        ],
+        [
+          "土塁",
+          "時代"
+        ],
+        [
+          "舞台",
+          "時代"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "092",
+      "correct": "土手",
+      "choicePairs": [
+        [
+          "土器",
+          "土間"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "093",
+      "correct": "手頃",
+      "choicePairs": [
+        [
+          "日頃",
+          "見頃"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "094",
+      "correct": "手軽",
+      "choicePairs": [
+        [
+          "気軽",
+          "身軽"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "095",
+      "correct": "手本",
+      "choicePairs": [
+        [
+          "絵本",
+          "台本"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "096",
+      "correct": "遠回り",
+      "choicePairs": [
+        [
+          "大回り",
+          "小回り"
+        ],
+        [
+          "大回り",
+          "遠回し"
+        ],
+        [
+          "小回り",
+          "遠回し"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "097",
+      "correct": "元旦",
+      "choicePairs": [
+        [
+          "元日",
+          "元年"
+        ],
+        [
+          "元日",
+          "簡単"
+        ],
+        [
+          "元年",
+          "簡単"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "098",
+      "correct": "青空",
+      "choicePairs": [
+        [
+          "大空",
+          "夕空"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "099",
+      "correct": "山頂",
+      "choicePairs": [
+        [
+          "参上",
+          "山椒"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "100",
+      "correct": "海岸",
+      "choicePairs": [
+        [
+          "階段",
+          "会館"
+        ]
+      ],
+      "status": "pass"
+    }
+  ],
+  "receivedAt": "2026-12-10T09:47:39.093169+00:00"
+}

@@ -1,0 +1,127 @@
+{
+  "revision": 5,
+  "snapshotSha256": "bf22f1d44f8a1b85b2752583b7d12f73246f08fe7de84a9fab5940a7972587cf",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ4-005",
+      "questionId": "005",
+      "choice": "つつしむ",
+      "reason": "Lv4適合。表記→読みの成立は可。かむは噛むとの口偏・送りの一致から選び得る。つつしむは可視のむを保つが、噤の禁から自制の意味を経て慎むへ語を取り替える発想に依存し、口の文脈が出ない同組では字形に根拠のあるかむより弱い。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+      ]
+    },
+    {
+      "id": "JQ4-028",
+      "questionId": "028",
+      "choice": "こんぺき",
+      "reason": "Lv4適合。表記→読みの成立は可。こんせいは青色・青銅と同じ可視字の音で競う。こんぺきは紺を保持するが、青から碧のぺきを選ばせる字形・音の手掛かりが薄く、同組では似た色名への語の置換に偏る。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776"
+      ]
+    },
+    {
+      "id": "JQ4-050",
+      "questionId": "050",
+      "choice": "おはこ",
+      "reason": "Lv4適合。表記→読みの成立は可。おびつは小櫃の読みと可視の櫃で競う。おはこは御を保つが、櫃と箱の全体構成は明瞭に違い、同組では収納具という意味で別語に置き換える経路に偏る。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ5-012",
+      "questionId": "012",
+      "choice": "なっとういろ",
+      "reason": "Lv4・表記→読み適合。伝統色名で納戸の熟語読みが焦点。のうどいろは「納入・収納」の納に引かれるため強い。なっとういろは納豆の豆に当たる戸の形・音の接点が乏しく、食べ物由来の色名という一般論では補えないため、この組ではのうどいろに競合が偏る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8%E8%89%B2-192899"
+      ]
+    },
+    {
+      "id": "JQ5-044",
+      "questionId": "044",
+      "choice": "すさましい",
+      "reason": "Lv4・表記→読み適合。悍の固有訓を問う。両候補とも可視の「ましい」を満たす。たくましいには悍の旱と逞の呈の部品配置という細い足場があるが、すさましいは悍／凄の形も音も接点に乏しく、共通の語尾と意味の近さだけでは表記→読みの組として競いにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "010",
+      "reason": "Lv4・表記→読み適合。きゃっぱんは「脚」のクを促音化してハを半濁にする類推として自然。きゃくはんも「脚本」型の有力な読みだが、「脚絆・脚半」の異読として扱われる可能性が具体的にある。固定資料では同一語の別読を除外できず、この組の正答一意性は要確認。"
+    },
+    {
+      "questionId": "020",
+      "judgment": "本人判断",
+      "reason": "「たまひびき」はJMnedict #5225372の姓に完全一致する。大辞泉・精選版日国・JMdictの一般語は「たまゆら」。大辞泉本文の万葉集の別訓は「たまかぎる」。姓の読みも文脈のない出題で許容するかは本人判断。残る二候補に衝突なし。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921",
+        "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmnedict-all-3.6.2%2B20261208010459.json.tgz"
+      ]
+    },
+    {
+      "questionId": "021",
+      "reason": "Lv4適合。表記→読みは語全体の正答一意性を要確認。つきじべいは地名の築地から自然。ついじへいは建築語の前半と塀の通常音で成立し、連濁なしが建築資料等で同じ表記の通用読となるかは固定資料で確認できない。"
+    },
+    {
+      "questionId": "028",
+      "reason": "Lv4・表記→読み適合。色・顔料名で青の慣用の読みが焦点。こんせい・かんじょうは青の通常音と紺の実在字音、こんせい・こんしょうは青のセイ／ショウ、かんじょう・こんしょうは紺側の字音と青の清濁という別経路で競う。こんせいは「紺青」全体の別読として扱われる可能性が具体的にあり、固定資料では第一・第二の組の正答一意性を確定できない。"
+    },
+    {
+      "questionId": "030",
+      "reason": "方向・候補は適合。「從」のじゅうと「甬」系のゆうが競う。語そのものの出現域が狭くLv4上限。「部品から推測できるため上限寄り」は因果が逆で、希少性の根拠を明示したい。"
+    },
+    {
+      "questionId": "032",
+      "reason": "生薬名で日常の接触が少なく、一般向けLv4の上限を超えないか精査したい。ろくじは茸の耳を拾う部分形への短絡。ろくたけは茸自体の訓だが生薬名で音訓を混ぜる足掛かりが弱く、表記を読んだ競合が薄い。正答だけ仮名五文字だが「ろくたけ」は同じ四拍。"
+    },
+    {
+      "questionId": "046",
+      "judgment": "未解決",
+      "reason": "「せんたん」は日国の別見出し「栴檀樹」に引く鎌倉中期『妙一本仮名書き法華経』の「センタンシュ」（注「せんたんノキ」）1系統のみ確認。「栴檀」単独の見出しは「せんだん」「せんだ」。単独表記で「せんたん」と読むかは未解決。「せんしょう」の根拠は確認できない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80-550613",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt",
+        "https://kotobank.jp/word/%E6%A0%B4%E6%AA%80%E6%A8%B9-2055970#w-2026245"
+      ]
+    },
+    {
+      "questionId": "047",
+      "reason": "Lv4上限寄り。表記→読みは語全体の正答一意性を要確認。かとうそうは音読みの自然な形で、火灯窓・華頭窓等の異表記を含む建築語の併読が花頭窓にも通用するか固定資料で確認できない。はながしらまどは形状名の和語読みとして競うが、前者が併読なら組全体が成立しない。"
+    },
+    {
+      "questionId": "048",
+      "reason": "Lv4は食品名に特有の読みとして適合。なまこちょうは海鼠を実際の動物名で読み、かいそちょうは三字の音を順に拾う機械的な組み立てに寄る。正答だけ仮名が二文字短く、拍では一拍差。「なまこわた」等の自然な訓の組み合わせも、別読確認を前提に比較したい。"
+    },
+    {
+      "questionId": "050",
+      "reason": "Lv4・表記→読み適合。器物名で御と櫃の読み分けが焦点。ごひつは「御飯」型、おびつは飯櫃の「びつ」の類推で、いずれも表記から自然に出る。小櫃の地名・姓そのものは同一表記の衝突ではないが、器物を指す「御櫃」でおびつが慣用・地域読として成立する範囲は固定資料から判定できず、強い候補につき精査を要する。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json"
+  }
+}

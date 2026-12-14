@@ -1,0 +1,389 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 3,
+  "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "questionsWithTwoWrongChoices": 21,
+    "questionsWithThreeWrongChoices": 29
+  },
+  "inputVerification": "指定4ファイル全文、TSVと根拠の対応・SHA-256一致、snapshot SHA-256再計算一致。",
+  "evidenceLimit": "入力に記録された辞書を参照。誤選択の見込みは接触場面・読み・字形からの定性判断。",
+  "findings": [
+    {
+      "id": "JQ143-004-LV",
+      "questionId": "004",
+      "choice": "麓・袂・本",
+      "reason": "身近な口語だが字の訓を複数知る必要がある。Lv1に合う選択肢や別問題を検討。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/麓-125786",
+        "https://kotobank.jp/word/袂-563105",
+        "https://kotobank.jp/word/本-631932"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ143-025-OPTIONS",
+      "questionId": "025",
+      "choice": "係り・計り・測り",
+      "reason": "計り・測りが同音かつ意味が重なり、係りもその表記では接触しにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/盛り-509231",
+        "https://kotobank.jp/word/係-459437",
+        "https://kotobank.jp/word/計り-599882"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ143-034-OPTIONS",
+      "questionId": "034",
+      "choice": "安泰・安寧",
+      "reason": "候補双方が抽象的で初学者が読みを比較しにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/案内-29545",
+        "https://kotobank.jp/word/安泰-429439",
+        "https://kotobank.jp/word/安寧-429657"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ143-041-LV",
+      "questionId": "041",
+      "choice": "一途・一致・一助",
+      "reason": "抽象語および途＝ずの対応が難しい。一致との音差は単純な清濁差ではなく、一助も接触が少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一途-433440",
+        "https://kotobank.jp/word/一致-434371",
+        "https://kotobank.jp/word/一助-433408"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ143-031-OPTION",
+      "questionId": "031",
+      "choice": "虻",
+      "reason": "現代の「あぶ」では末尾の子音と母音が異なる。古名「あむ」に頼らず再評価。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/飴-427402",
+        "https://kotobank.jp/word/網-427243",
+        "https://kotobank.jp/word/虻-426439"
+      ],
+      "status": "borderline"
+    },
+    {
+      "id": "JQ143-024-DIRECTION",
+      "questionId": "024",
+      "choice": "宛てる",
+      "reason": "仮名単独では当てるなどが一般に想起しやすい。提示候補内で一意だが難易度は書簡の用法の接触に依存。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/当てる・宛てる-425784"
+      ],
+      "status": "borderline"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "雪や砂に残る身近な跡。「足」に続く音が一拍違う足音・足元が競合。"
+    },
+    {
+      "questionId": "002",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "身近な気持ち。愛称・相性は清濁差。愛想の「あいそ」では競合が弱い。"
+    },
+    {
+      "questionId": "003",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "家庭や教室の具体物。一字訓で的・孫・角と選び分ける。"
+    },
+    {
+      "questionId": "004",
+      "levelFit": "要再選定",
+      "directionFit": "境界",
+      "rationale": "語は身近だが単独の麓の表記経験に強く依存。袂や本の訓の接触も必要。"
+    },
+    {
+      "questionId": "005",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "地図で触れる具体語。先は音義が近く、操は訓を知る場合に効く。"
+    },
+    {
+      "questionId": "006",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "毎日使う語。統計は計を共有し一拍増、都会は母音差。"
+    },
+    {
+      "questionId": "007",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "給食など身近。漁師は近音かつ身近で、良否・量子は接触が限られる。"
+    },
+    {
+      "questionId": "008",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "会話で聞く。感謝は一拍差、代謝は語を知る層で効く。"
+    },
+    {
+      "questionId": "009",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "栽培の具体的な動作。送り仮名がそろい、終える・増えるが身近。据えるは接触が少ない。"
+    },
+    {
+      "questionId": "010",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "川辺に結びつく。「川原」は選択肢にない。瓦屋と川面が字義や音で競合。"
+    },
+    {
+      "questionId": "011",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "遊びや授業で使う。合間・愛護が音で競合。"
+    },
+    {
+      "questionId": "012",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "会話で聞くが「相づち」から漢字二字へ一段の負荷。合図は身近、合口は語彙知識に依存。"
+    },
+    {
+      "questionId": "013",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "身近な食品。さとうとさどうを字で区別。作動・茶道は別の実在語。"
+    },
+    {
+      "questionId": "014",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "学校生活で接触。改札が強く競合。開札は入札語彙、偵察は物語等での接触。"
+    },
+    {
+      "questionId": "015",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "学校の予定表で接触。余計と予鈴が音・字で競合、女帝は読みを知る場合に効く。"
+    },
+    {
+      "questionId": "016",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "生活語。「音」で対応し、001と同じ三語の正答交替。"
+    },
+    {
+      "questionId": "017",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "遠足などの具体語。形式と見識は長音・撥音差。見識は日常性が低め。"
+    },
+    {
+      "questionId": "018",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "祈る行為に対応。実り・怒りは送り仮名が共通で一拍差。"
+    },
+    {
+      "questionId": "019",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "衣類・工作で接触。生徒が身近、系統・経度も一拍の差。"
+    },
+    {
+      "questionId": "020",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "頻用する指示語。済む・住むは「す」の数、涼むは清濁で競合。"
+    },
+    {
+      "questionId": "021",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "家の周りを指す。金魚・緊張が身近な近音、近著は難しめ。"
+    },
+    {
+      "questionId": "022",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "想像しやすい動作。慣れる・晴れる・腫れるは同じ送り仮名で一拍短い。"
+    },
+    {
+      "questionId": "023",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "願いごと等で接触。狙いは名詞、苦い・長いは一拍差の形容詞で近音。"
+    },
+    {
+      "questionId": "024",
+      "levelFit": "上限",
+      "directionFit": "境界",
+      "rationale": "書簡の「宛名・宛て」から理解可能。仮名単独では当てる等が浮かびやすい。候補は一拍差。"
+    },
+    {
+      "questionId": "025",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "花の盛りや真っ盛りで接触。計り・測りは同音で意味が重なり、係りの表記は接触しにくい。"
+    },
+    {
+      "questionId": "026",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "身近な場所の部分。店長が特に身近で戦場・洗浄も近音。"
+    },
+    {
+      "questionId": "027",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "給食・買い物の身近な語。火災は訓練等で接触、多彩・多才は別語。"
+    },
+    {
+      "questionId": "028",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "行動を想像しやすい。破れる・敗れるは自然だが同じ近音で競合の型は一つ。"
+    },
+    {
+      "questionId": "029",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "商品表示で接触する具体語。消化・消火が身近。商家は接触が限られる。"
+    },
+    {
+      "questionId": "030",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "頻用する形容詞。同形式の眠い・煙いは語頭差。煙いは読みを知る場合に効く。"
+    },
+    {
+      "questionId": "031",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "商品名で接触可能。網は身近な近音、虻の一母音差は古名「あむ」に依存。"
+    },
+    {
+      "questionId": "032",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "日常や物語で使う。病む・止むは自然だが同音。"
+    },
+    {
+      "questionId": "033",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "行事・余暇の身近な名称。漁港・利口は近音、履行の表記は接触が少ない。"
+    },
+    {
+      "questionId": "034",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "学校等で表示に接触。安泰・安寧の双方への接触機会が少なく読みを比較しにくい。"
+    },
+    {
+      "questionId": "035",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "物語で触れる書き言葉。同じ送り仮名の荒れ・割れは一拍短い。"
+    },
+    {
+      "questionId": "036",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "身近な場所。高原が身近な近音。光源・抗原は特に抗原の接触が限られる。"
+    },
+    {
+      "questionId": "037",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "街や「垣根・生け垣」から接触。石垣・竹垣は音義が近く、板垣は姓の認知が先行しやすい。"
+    },
+    {
+      "questionId": "038",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "地震や乗り物の具体動作。一拍差で同じ送り仮名の濡れる・売れる・暮れるが身近。"
+    },
+    {
+      "questionId": "039",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "身近な行事の語。花見は花を共有、鼻血も「はな」が一致。"
+    },
+    {
+      "questionId": "040",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "持ち物・届け物に結びつく。煮物は字と音が競合、二月は「に・つ」を共有。"
+    },
+    {
+      "questionId": "041",
+      "levelFit": "要再選定",
+      "directionFit": "境界",
+      "rationale": "抽象的で途＝ずの接触が限られる。一時は有効。一助は難しく、一致の近音説明に誤り。"
+    },
+    {
+      "questionId": "042",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "階段の一段などで具体的。一旦・一端は同音で競合。一念は音が近いが抽象的。"
+    },
+    {
+      "questionId": "043",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "順番の基本語。一般は近音。一環・一貫はいっかんで同音、正答とは二拍差。"
+    },
+    {
+      "questionId": "044",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "一面の雪など想像しやすい。一年が強い候補。一念は抽象的で、一見の普段の読みでは弱い。"
+    },
+    {
+      "questionId": "045",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "遊びの身近な語。中身は身近で、仲居は職名への接触に依存。"
+    },
+    {
+      "questionId": "046",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "物語で出会う。「一生」が特に身近。一睡は慣用、一任は競合がやや弱い。"
+    },
+    {
+      "questionId": "047",
+      "levelFit": "上限",
+      "directionFit": "適",
+      "rationale": "「より一層」など書き言葉で接触。一緒・一生は身近、一升は単位の知識に依存。"
+    },
+    {
+      "questionId": "048",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "「一体どうした」等を耳にする。一旦・一端は同音一拍差、一代は二拍差。"
+    },
+    {
+      "questionId": "049",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "「お腹いっぱい」など身近。一発が身近で、一派・一倍は音の差を説明できるが接触が少ない。"
+    },
+    {
+      "questionId": "050",
+      "levelFit": "適",
+      "directionFit": "適",
+      "rationale": "数量・部分を指す身近な語。一字・一時・一味は末尾一拍差。"
+    }
+  ],
+  "receivedAt": "2026-12-10T09:34:04.937703+00:00"
+}

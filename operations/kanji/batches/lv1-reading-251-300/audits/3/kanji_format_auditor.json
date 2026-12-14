@@ -1,0 +1,443 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 3,
+  "snapshotSha256": "97136291f2cdbb29fe512c328b88333d3d90ca93adf8999d9ac3609b6032e97e",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 143,
+    "wrongChoicePairs": 136
+  },
+  "summary": "全136組を確認。正答だけに見えるかなの直接一致がある3組を要修正。字数の差だけの例は推測として別記。",
+  "notes": "追補で正答だけに見える実表示かなをコードポイントで確認。276ち、285れ、290け。",
+  "inputVerification": "固定3ファイルの個別SHAとスナップショット再計算が一致。",
+  "findings": [
+    {
+      "id": "FMT3-276",
+      "questionId": "276",
+      "choice": "気分・気心",
+      "pair": [
+        "気分",
+        "気心"
+      ],
+      "reason": "気持ちだけに「ち」が見え、提示きもちの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-285",
+      "questionId": "285",
+      "choice": "納戸・戸棚",
+      "pair": [
+        "納戸",
+        "戸棚"
+      ],
+      "reason": "押入れだけに「れ」が見え、提示おしいれの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    },
+    {
+      "id": "FMT3-290",
+      "questionId": "290",
+      "choice": "年始・年末",
+      "pair": [
+        "年始",
+        "年末"
+      ],
+      "reason": "年明けだけに「け」が見え、提示としあけの末尾と一致。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/3/kanji_format_auditor.json"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "251",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "252",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "253",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "悪意",
+          "悪口"
+        ],
+        [
+          "悪意",
+          "悪知恵"
+        ],
+        [
+          "悪口",
+          "悪知恵"
+        ]
+      ],
+      "answer": "意地悪"
+    },
+    {
+      "questionId": "254",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "255",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "256",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "257",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "258",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "259",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "260",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "大事",
+          "無事"
+        ],
+        [
+          "大事",
+          "丈夫"
+        ],
+        [
+          "無事",
+          "丈夫"
+        ]
+      ],
+      "answer": "大丈夫"
+    },
+    {
+      "questionId": "261",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "262",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "263",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "264",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "265",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "居所",
+          "寝床"
+        ],
+        [
+          "居所",
+          "居間"
+        ],
+        [
+          "寝床",
+          "居間"
+        ]
+      ],
+      "answer": "居場所"
+    },
+    {
+      "questionId": "266",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "267",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "268",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "269",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "270",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "271",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "272",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "273",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "274",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "275",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "276",
+      "wrongChoicePairs": 3,
+      "judgment": "要修正",
+      "pairs": [
+        [
+          "心持ち",
+          "気分"
+        ],
+        [
+          "心持ち",
+          "気心"
+        ],
+        [
+          "気分",
+          "気心"
+        ]
+      ],
+      "answer": "気持ち"
+    },
+    {
+      "questionId": "277",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "278",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "279",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "280",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "281",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "282",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "283",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "284",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "285",
+      "wrongChoicePairs": 3,
+      "judgment": "要修正",
+      "pairs": [
+        [
+          "物入れ",
+          "納戸"
+        ],
+        [
+          "物入れ",
+          "戸棚"
+        ],
+        [
+          "納戸",
+          "戸棚"
+        ]
+      ],
+      "answer": "押入れ"
+    },
+    {
+      "questionId": "286",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "287",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "288",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "289",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "290",
+      "wrongChoicePairs": 3,
+      "judgment": "要修正",
+      "pairs": [
+        [
+          "年始",
+          "年末"
+        ],
+        [
+          "年始",
+          "夜明け"
+        ],
+        [
+          "年末",
+          "夜明け"
+        ]
+      ],
+      "answer": "年明け"
+    },
+    {
+      "questionId": "291",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "292",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "293",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "294",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "夜中",
+          "真昼"
+        ],
+        [
+          "夜中",
+          "夜半"
+        ],
+        [
+          "真昼",
+          "夜半"
+        ]
+      ],
+      "answer": "真夜中"
+    },
+    {
+      "questionId": "295",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "296",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "297",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "天丼",
+          "串揚"
+        ],
+        [
+          "天丼",
+          "揚物"
+        ],
+        [
+          "串揚",
+          "揚物"
+        ]
+      ],
+      "answer": "天麩羅"
+    },
+    {
+      "questionId": "298",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "299",
+      "wrongChoicePairs": 3,
+      "judgment": "推測の余地",
+      "pairs": [
+        [
+          "雨具",
+          "合羽"
+        ],
+        [
+          "雨具",
+          "雨傘"
+        ],
+        [
+          "合羽",
+          "雨傘"
+        ]
+      ],
+      "answer": "雨合羽"
+    },
+    {
+      "questionId": "300",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T04:22:40.853583+00:00"
+}

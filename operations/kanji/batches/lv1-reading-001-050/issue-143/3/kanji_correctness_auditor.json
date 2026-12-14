@@ -1,0 +1,689 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 3,
+  "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 129,
+    "distinctWrittenForms": 170
+  },
+  "inputVerification": "指定ファイル全文読取、TSVと根拠の対応、両SHA-256および再計算したsnapshot SHA-256一致。",
+  "readmeSha256": [
+    "2dc26ccfe6f101eed982a5521ffa47c954c00351e02599bd000be8f539f0075f",
+    "31364fe6ed65ccd0aa549c871f1aec744c1eca696926f7e8ea503f9a640931f6"
+  ],
+  "checks": [
+    "170表記の指定コトバンクページを取得し見出し・本文と照合、JMdictも照合。登録正答50問を確認し、提示読みで成立する誤答の表記は確認されなかった。",
+    "003の窗・牖は別表記で選択肢外。004の袂本文の「ふもと」は語釈。010の瓦屋・川面は別の読みがあるが提示読みとは異なる。",
+    "025測りと037板垣はJMdict非掲載だが、精選版・大辞泉の該当記載で確認した。",
+    "029の消化には「しょうけ」もある。040二月には「じげつ」「にがち」「ふたつき」もある。選択肢外の唱歌・二物は提示読みで成立する。",
+    "042一段の別読み「いったん」は候補一旦・一端と一致するが、提示読みは「いちだん」。一団は選択肢外。"
+  ],
+  "additionalFormsOutsideChoices": {
+    "001": [
+      "足あと"
+    ],
+    "003": [
+      "窗",
+      "牖"
+    ],
+    "009": [
+      "飢える"
+    ],
+    "010": [
+      "川原",
+      "瓦"
+    ],
+    "012": [
+      "相づち"
+    ],
+    "022": [
+      "放れる"
+    ],
+    "024": [
+      "当てる",
+      "充てる"
+    ],
+    "026": [
+      "添乗"
+    ],
+    "029": [
+      "唱歌"
+    ],
+    "031": [
+      "雨"
+    ],
+    "035": [
+      "憐れ"
+    ],
+    "036": [
+      "公演",
+      "講演",
+      "後援"
+    ],
+    "037": [
+      "生け垣"
+    ],
+    "040": [
+      "二物"
+    ],
+    "042": [
+      "一団"
+    ],
+    "046": [
+      "一審",
+      "一新",
+      "一身"
+    ],
+    "047": [
+      "一掃"
+    ],
+    "048": [
+      "一帯"
+    ],
+    "049": [
+      "一敗"
+    ],
+    "050": [
+      "一分"
+    ]
+  },
+  "secondaryDictionary": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+  "evidenceLimit": "辞書で未確認の方言、固有名詞、個別当て字、歴史的読みに関する網羅性は確認範囲外。",
+  "findings": [
+    {
+      "id": "COR-021-ALT-READING",
+      "questionId": "021",
+      "choice": "近所",
+      "reason": "登録正答の「きんじょ」と選択肢内の一意性を確認。根拠欄の別読み「きんしょ」は指定の大辞泉・精選版とJMdictで確認できなかった。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/近所-481265",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+      ],
+      "status": "open"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "written": "足跡",
+      "reading": "あしあと",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "足音",
+        "足元"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "002",
+      "written": "愛情",
+      "reading": "あいじょう",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "愛称",
+        "相性",
+        "愛想"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "003",
+      "written": "窓",
+      "reading": "まど",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "的",
+        "孫",
+        "角"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "004",
+      "written": "麓",
+      "reading": "ふもと",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "袂",
+        "本"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "005",
+      "written": "岬",
+      "reading": "みさき",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "先",
+        "操"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "006",
+      "written": "時計",
+      "reading": "とけい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "統計",
+        "都会"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "007",
+      "written": "料理",
+      "reading": "りょうり",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "良否",
+        "量子",
+        "漁師"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "008",
+      "written": "会社",
+      "reading": "かいしゃ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "感謝",
+        "代謝"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "009",
+      "written": "植える",
+      "reading": "うえる",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "終える",
+        "増える",
+        "据える"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "010",
+      "written": "河原",
+      "reading": "かわら",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "瓦屋",
+        "川面"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "011",
+      "written": "合図",
+      "reading": "あいず",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "合間",
+        "愛護"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "012",
+      "written": "相槌",
+      "reading": "あいづち",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "合口",
+        "合図"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "013",
+      "written": "砂糖",
+      "reading": "さとう",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "作動",
+        "茶道"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "014",
+      "written": "挨拶",
+      "reading": "あいさつ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "改札",
+        "開札",
+        "偵察"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "015",
+      "written": "予定",
+      "reading": "よてい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "余計",
+        "女帝",
+        "予鈴"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "016",
+      "written": "足音",
+      "reading": "あしおと",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "足跡",
+        "足元"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "017",
+      "written": "景色",
+      "reading": "けしき",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "形式",
+        "見識"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "018",
+      "written": "祈り",
+      "reading": "いのり",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "実り",
+        "怒り"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "019",
+      "written": "毛糸",
+      "reading": "けいと",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "系統",
+        "生徒",
+        "経度"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "020",
+      "written": "進む",
+      "reading": "すすむ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "済む",
+        "住む",
+        "涼む"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "021",
+      "written": "近所",
+      "reading": "きんじょ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "金魚",
+        "近著",
+        "緊張"
+      ],
+      "evidenceFinding": "COR-021-ALT-READING"
+    },
+    {
+      "questionId": "022",
+      "written": "離れる",
+      "reading": "はなれる",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "慣れる",
+        "晴れる",
+        "腫れる"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "023",
+      "written": "願い",
+      "reading": "ねがい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "狙い",
+        "苦い",
+        "長い"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "024",
+      "written": "宛てる",
+      "reading": "あてる",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "建てる",
+        "立てる",
+        "果てる"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "025",
+      "written": "盛り",
+      "reading": "さかり",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "係り",
+        "計り",
+        "測り"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "026",
+      "written": "天井",
+      "reading": "てんじょう",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "戦場",
+        "店長",
+        "洗浄"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "027",
+      "written": "野菜",
+      "reading": "やさい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "火災",
+        "多彩",
+        "多才"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "028",
+      "written": "暴れる",
+      "reading": "あばれる",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "破れる",
+        "敗れる"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "029",
+      "written": "生姜",
+      "reading": "しょうが",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "消化",
+        "消火",
+        "商家"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "030",
+      "written": "寒い",
+      "reading": "さむい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "眠い",
+        "煙い"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "031",
+      "written": "飴",
+      "reading": "あめ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "網",
+        "虻"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "032",
+      "written": "悩む",
+      "reading": "なやむ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "病む",
+        "止む"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "033",
+      "written": "旅行",
+      "reading": "りょこう",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "漁港",
+        "利口",
+        "履行"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "034",
+      "written": "案内",
+      "reading": "あんない",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "安泰",
+        "安寧"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "035",
+      "written": "哀れ",
+      "reading": "あわれ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "荒れ",
+        "割れ"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "036",
+      "written": "公園",
+      "reading": "こうえん",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "高原",
+        "光源",
+        "抗原"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "037",
+      "written": "生垣",
+      "reading": "いけがき",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "石垣",
+        "板垣",
+        "竹垣"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "038",
+      "written": "揺れる",
+      "reading": "ゆれる",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "濡れる",
+        "売れる",
+        "暮れる"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "039",
+      "written": "花火",
+      "reading": "はなび",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "花見",
+        "鼻血"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "040",
+      "written": "荷物",
+      "reading": "にもつ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "煮物",
+        "二月"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "041",
+      "written": "一途",
+      "reading": "いちず",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一致",
+        "一時",
+        "一助"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "042",
+      "written": "一段",
+      "reading": "いちだん",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一旦",
+        "一端",
+        "一念"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "043",
+      "written": "一番",
+      "reading": "いちばん",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一般",
+        "一環",
+        "一貫"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "044",
+      "written": "一面",
+      "reading": "いちめん",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一年",
+        "一念",
+        "一見"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "045",
+      "written": "仲間",
+      "reading": "なかま",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "中身",
+        "仲居"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "046",
+      "written": "一心",
+      "reading": "いっしん",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一任",
+        "一睡",
+        "一生"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "047",
+      "written": "一層",
+      "reading": "いっそう",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一緒",
+        "一升",
+        "一生"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "048",
+      "written": "一体",
+      "reading": "いったい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一代",
+        "一旦",
+        "一端"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "049",
+      "written": "一杯",
+      "reading": "いっぱい",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一倍",
+        "一派",
+        "一発"
+      ],
+      "evidenceFinding": null
+    },
+    {
+      "questionId": "050",
+      "written": "一部",
+      "reading": "いちぶ",
+      "uniqueInChoices": true,
+      "candidatesChecked": [
+        "一味",
+        "一字",
+        "一時"
+      ],
+      "evidenceFinding": null
+    }
+  ],
+  "receivedAt": "2026-12-10T09:36:27.301852+00:00"
+}

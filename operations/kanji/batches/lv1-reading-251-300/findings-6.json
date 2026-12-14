@@ -1,0 +1,166 @@
+{
+  "revision": 6,
+  "snapshotSha256": "747941abd6412c23aecd996d6948ced3aeea3de66c78c325509e97510be5052c",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "COR6-263",
+      "questionId": "263",
+      "choice": "終日",
+      "reason": "複数著者が一日じゅうを表す文脈で、終日に提示と同じいちにちのルビを付けている。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000096/card936.html",
+        "https://www.aozora.gr.jp/cards/000183/card45300.html",
+        "https://www.aozora.gr.jp/cards/000212/card46451.html"
+      ]
+    },
+    {
+      "id": "COR6-279",
+      "questionId": "279",
+      "choice": "言語",
+      "reason": "複数著者が言葉を表す文脈で、言語に提示と同じことばのルビを付けている。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000006/card46659.html",
+        "https://www.aozora.gr.jp/cards/000023/card1702.html",
+        "https://www.aozora.gr.jp/cards/000050/card4582.html"
+      ]
+    },
+    {
+      "id": "COR6-294",
+      "questionId": "294",
+      "choice": "夜中・夜半",
+      "reason": "誤答同士のよなかを本文で確認。夜半は複数著者・翻訳者で夜の半ばを同じように表す。提示まよなかの正答の一意性は保たれる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000012/card198.html",
+        "https://www.aozora.gr.jp/cards/000019/card44423.html",
+        "https://www.aozora.gr.jp/cards/000025/card1146.html"
+      ]
+    },
+    {
+      "id": "COR6-296",
+      "questionId": "296",
+      "choice": "友人・親友",
+      "reason": "複数著者が友人、親友を友達の意味でともだちと振る。提示読みと衝突し、誤答同士でも重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000077/card1323.html",
+        "https://www.aozora.gr.jp/cards/000150/card46615.html",
+        "https://www.aozora.gr.jp/cards/000153/card45460.html",
+        "https://www.aozora.gr.jp/cards/000207/card47129.html",
+        "https://www.aozora.gr.jp/cards/000255/card47436.html"
+      ]
+    },
+    {
+      "id": "JQ6-255",
+      "questionId": "255",
+      "choice": "柔道・剣道・拳闘",
+      "reason": "易しい競技名だが、柔道・剣道・拳闘は二字の競技名という共通性にとどまる。とくに柔道×剣道は共通の「道／どう」で二つを一度に外せ、「すもう」に対応する表記の競合が乏しい。表示かななし。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%9B%B8%E6%92%B2-85069",
+        "https://kotobank.jp/word/%E6%9F%94%E9%81%93-77257",
+        "https://kotobank.jp/word/%E5%89%A3%E9%81%93-60951",
+        "https://kotobank.jp/word/%E6%8B%B3%E9%97%98-492792"
+      ]
+    },
+    {
+      "id": "JQ6-271",
+      "questionId": "271",
+      "choice": "鳴子・張子",
+      "reason": "かかしは身近だが、張子は形を作るという接点にとどまり「かかし」への読み・字形の対応が薄い。鳴子×張子では双方が「子／こ」で同時に外れやすく、風見鶏だけが三字の競合になる。表示かななし。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%A1%88%E5%B1%B1%E5%AD%90-43374",
+        "https://kotobank.jp/word/%E9%B3%B4%E5%AD%90-108644",
+        "https://kotobank.jp/word/%E9%A2%A8%E8%A6%8B%E9%B6%8F-44144",
+        "https://kotobank.jp/word/%E5%BC%B5%E5%AD%90-605276"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ5-288",
+      "questionId": "288",
+      "choice": "唐辛子の音の説明",
+      "reason": "設問は食卓から入れ、辛子は末尾二字、胡椒・山椒は風味を加える香辛料として競合する。根拠文の「からし」と語頭「とう」の違いでは構成を説明できず、唐／とう＋辛子／がらしの連濁を示す必要がある。",
+      "status": "resolved_in_revision_6",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%94%90%E8%BE%9B%E5%AD%90-579779",
+        "https://kotobank.jp/word/%E8%8A%A5%E5%AD%90-47099",
+        "https://kotobank.jp/word/%E8%83%A1%E6%A4%92-501436",
+        "https://kotobank.jp/word/%E5%B1%B1%E6%A4%92-513744"
+      ]
+    },
+    {
+      "id": "JQ5-291",
+      "questionId": "291",
+      "choice": "手拭いの語全体の競合根拠",
+      "reason": "設問と選択肢は自然。布巾は拭く布、手洗いは手の衛生と「手…い」、手縫いは布と「てぬ…い」で競合する。根拠文の「て」と「い」の間の字が道具・動作と競合するという説明は、比較の主体を語全体に戻す必要がある。",
+      "status": "resolved_in_revision_6",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/5/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%89%8B%E6%8B%AD%E3%81%84-576554",
+        "https://kotobank.jp/word/%E5%B8%83%E5%B7%BE-617050",
+        "https://kotobank.jp/word/%E6%89%8B%E6%B4%97%E3%81%84-573268",
+        "https://kotobank.jp/word/%E6%89%8B%E7%B8%AB%E3%81%84-576550"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "259",
+      "reason": "地図や水辺から入れるが、難しめの湾口・海峡と「いりえ」の字音訓の接点が弱い。河口×湾口も「口」が共通するため、二字の水域語としての競合で十分か判断が必要。"
+    },
+    {
+      "questionId": "282",
+      "reason": "しずくは身近で露は水滴と雨冠で競合する。汗×泡は液体の場面・丸い形への連想が中心で、読み・字形は「雫」と離れる。一字の具体物の比較で十分か判断が必要。"
+    },
+    {
+      "questionId": "297",
+      "reason": "料理は身近で天丼は「天／てん」が重なる。串揚×揚物は料理の共通性が中心で、双方とも送り仮名を省く表記が料理名として自然に競合するか判断が必要。"
+    },
+    {
+      "questionId": "258",
+      "reason": "微笑にえ／ゑと振った3文献は動詞連用形。候補の単独名詞えみを示す見出し・用例は未確認。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000275/card1675.html",
+        "https://www.aozora.gr.jp/cards/000275/card4713.html",
+        "https://www.aozora.gr.jp/cards/001529/card50685.html"
+      ]
+    },
+    {
+      "questionId": "268",
+      "reason": "泉鏡花『葛飾砂子』の優《おとな》しいは同義の一例。直接競合する本文ルビの扱いを後日判断。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000050/card48390.html"
+      ]
+    },
+    {
+      "questionId": "284",
+      "reason": "雨天のしけは泣き顔を雨天に見立てた単発用例、荒天のしけは航海に関する文献。一般的な共通読みとは区別。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000264/card42773.html",
+        "https://www.aozora.gr.jp/cards/000290/card1806.html"
+      ]
+    }
+  ],
+  "auditResolution": "見出し・語釈と文献の単独付訓を区別。複数の文献で同語義の読みが確認できた4問と品質2問を新版で修正。形式指摘0。"
+}

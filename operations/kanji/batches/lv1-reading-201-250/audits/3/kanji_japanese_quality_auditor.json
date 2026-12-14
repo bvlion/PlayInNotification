@@ -1,0 +1,311 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 3,
+  "snapshotSha256": "43b3cdba307d097174e1400f7fa12f7453209ec2f275c7fb32f4992bdb3a8cc1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 109,
+    "wrongChoicePairs": 68
+  },
+  "summary": "適合36、許容境界9、本人精査2、要修正3。説明の語義を3問訂正する。",
+  "notes": "228の可視かなは独立形式でも指摘。231〜245で前後の共通字を分ける候補構成が連続。近道・布団・時雨は別問に再出現。",
+  "inputVerification": "固定データの照合とスナップショットの再計算が一致。全50行を受領してSHAを照合。",
+  "findings": [
+    {
+      "id": "JQ3-241",
+      "questionId": "241",
+      "choice": "浜辺の語義",
+      "reason": "砂浜・砂場・浜辺は身近。「砂・すな」「浜・はま」が競合する。「浜辺は波打ち際」は意味を狭めるため「海や湖のほとり」などに説明を修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/砂浜-542805",
+        "https://kotobank.jp/word/砂場-542802",
+        "https://kotobank.jp/word/浜辺-604433"
+      ]
+    },
+    {
+      "id": "JQ3-242",
+      "questionId": "242",
+      "choice": "山肌の語義",
+      "reason": "岩山は景色が具体的。岩場は「岩・いわ」、山肌は「山・やま」が別位置にある。「山肌は岩の見える山の表面」は岩の露出を語義に加えているため「山の表面」に修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/岩山-437056",
+        "https://kotobank.jp/word/岩場-437011",
+        "https://kotobank.jp/word/山肌-649554"
+      ]
+    },
+    {
+      "id": "JQ3-248",
+      "questionId": "248",
+      "choice": "路上の語義",
+      "reason": "路地は街で具体的。路上は路・ろと「じょう／じ」の近さ、小路は「路・じ」と細道の意味で競合。「路上は道で起きたことの語」は「道路の上、その場所を表す語」などに修正。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-201-250/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/露地-152764",
+        "https://kotobank.jp/word/路上-663631",
+        "https://kotobank.jp/word/小路-495370"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "201",
+      "judgment": "適合",
+      "rationale": "物語によく出る歩き方。足音は足・あしと歩行、足場は「あしば」まで重なる。"
+    },
+    {
+      "questionId": "202",
+      "judgment": "適合",
+      "rationale": "通学や散歩で身近。遠道・横道はどちらも道・みちが一致する実在の道の語。"
+    },
+    {
+      "questionId": "203",
+      "judgment": "適合",
+      "rationale": "外遊びで身近。日干しは「ひ」と末尾し、水差しは差し、東は「ひ・し」を共有し、末尾のしだけでは決まらない。"
+    },
+    {
+      "questionId": "204",
+      "judgment": "適合",
+      "rationale": "学校生活で身近。固まりと始まりはともに表示の「まり」が一致し、まとまりや行事の場面ともつながる。"
+    },
+    {
+      "questionId": "205",
+      "judgment": "適合",
+      "rationale": "友達同士で身近。仲間入りは「なか」と末尾り、長縄は「なかな／ながな」の清濁が近い。"
+    },
+    {
+      "questionId": "206",
+      "judgment": "適合",
+      "rationale": "花を飾る場面が具体的。生け垣は「生け・いけ」と表示け、草花は「花・ばな」が一致。"
+    },
+    {
+      "questionId": "207",
+      "judgment": "適合",
+      "rationale": "食事の一人前が身近。一人称は一人・いちにんまで一致し、一人旅は同じ二字を別の読みで選び分ける。"
+    },
+    {
+      "questionId": "208",
+      "judgment": "適合",
+      "rationale": "座ったままうとうとする語。居残りは「居・い」、寝返りは「ね」とり、眠りは語の後半全体が合う。"
+    },
+    {
+      "questionId": "209",
+      "judgment": "適合",
+      "rationale": "絵や服に身近。色違い・色使いとも「色・いろ」と表示いを共有し、末尾では区別できない。"
+    },
+    {
+      "questionId": "210",
+      "judgment": "適合",
+      "rationale": "カップや植木鉢で具体的。受け口は「受け・うけ」、小皿は「皿・ざら」を共有する。"
+    },
+    {
+      "questionId": "211",
+      "judgment": "適合",
+      "rationale": "写真や絵で身近。後ろ髪の「後ろ・うしろ」と寝姿の「姿・すがた」がそれぞれ競合する。"
+    },
+    {
+      "questionId": "212",
+      "judgment": "許容境界",
+      "rationale": "大広間は旅館や物語でイメージできる。大部屋・大座敷は同じ室内で「大・おお」が一致するが、大座敷は語の接触頻度が低め。"
+    },
+    {
+      "questionId": "213",
+      "judgment": "適合",
+      "rationale": "就寝時の身近な語。座布団は布団の二字と濁った響き、布巾は「布・ふ」と末尾んが重なる。"
+    },
+    {
+      "questionId": "214",
+      "judgment": "許容境界",
+      "rationale": "海原は文芸寄りで「うな」が表記から割り出しにくい。草原・野原は身近で、広がりと原・はら／ばらの手掛かりを共有する。"
+    },
+    {
+      "questionId": "215",
+      "judgment": "許容境界",
+      "rationale": "河口は学校の地理につながる。河川・河岸は川の語で河・かを共有するが、河岸の「かし」は子どもに馴染みの薄い読み。"
+    },
+    {
+      "questionId": "216",
+      "judgment": "適合",
+      "rationale": "毎日の会話で身近。欲張る・威張るとも「張る・ばる」および表示るが一致する。"
+    },
+    {
+      "questionId": "217",
+      "judgment": "適合",
+      "rationale": "景気はニュースや買い物の会話で触れる。元気はけ／げと「気・き」、天気は「気・き」と初拍母音まで重なる。"
+    },
+    {
+      "questionId": "218",
+      "judgment": "適合",
+      "rationale": "台所や食事で具体的。豆粒・飯粒とも「粒・つぶ」を共有し、豆粒は「まめ／こめ」の近さもある。"
+    },
+    {
+      "questionId": "219",
+      "judgment": "適合",
+      "rationale": "身近な天候語。雨降りは「雨・あめ」、湯上がりは「上がり・あがり」、雨宿りは「雨・あま／あめ」と表示りで競合する。"
+    },
+    {
+      "questionId": "220",
+      "judgment": "適合",
+      "rationale": "天気予報で身近。薄曇りは曇りを含み、雲は曇の構成要素と「くも」が一致する。"
+    },
+    {
+      "questionId": "221",
+      "judgment": "適合",
+      "rationale": "毎年の行事で身近。正午は「正・しょう」、新月は「月・げつ／がつ」を暦の語として照合できる。"
+    },
+    {
+      "questionId": "222",
+      "judgment": "適合",
+      "rationale": "身振りを絵にできる。仕業は「仕・し」、下草は先頭しと「草・くさ／ぐさ」、時雨は「しぐ」が競合する。"
+    },
+    {
+      "questionId": "223",
+      "judgment": "適合",
+      "rationale": "公園や運動場で具体的。芝居・芝地は同じ「芝・しば」で3拍、最後の一字を見比べる設問として成立する。"
+    },
+    {
+      "questionId": "224",
+      "judgment": "適合",
+      "rationale": "部屋の掃除や片付けと結び付く。所々は表記・音の反復、四隅は角の意味と「隅・すみ」が競合する。"
+    },
+    {
+      "questionId": "225",
+      "judgment": "適合",
+      "rationale": "風景を想像できる語。森林・山林は「林・りん」、竹藪は竹の字と茂みを共有し、ちく／たけを区別できる。"
+    },
+    {
+      "questionId": "226",
+      "judgment": "適合",
+      "rationale": "庭を渡る石という具体語。跳び箱は「とび」と表示び、敷石は「石・いし」を共有する。"
+    },
+    {
+      "questionId": "227",
+      "judgment": "許容境界",
+      "rationale": "豪雨は天気予報で聞くが漢字の認識負荷はやや高い。雷雨は雨・うと語末を共有し、大雨は近義で雨の音訓が異なる。"
+    },
+    {
+      "questionId": "228",
+      "judgment": "本人精査",
+      "rationale": "日暮れは身近で、時雨は「ぐれ」、黄昏は暮れ方と「がれ／ぐれ」が競合。末尾「れ」を表示する選択肢が正答だけで、漢字を読まずに拾う手掛かりになる。時雨は222でも使用。"
+    },
+    {
+      "questionId": "229",
+      "judgment": "適合",
+      "rationale": "夕方の身近な景色。色焼けは「焼け・やけ」と表示け、夜景は「やけ」の音と夕方の後の景色がつながる。"
+    },
+    {
+      "questionId": "230",
+      "judgment": "適合",
+      "rationale": "暦や正月行事で身近。元旦は同日で「元・がん」、祝日は「日・じつ」を共有。元旦は正月の朝を指す語義もある。"
+    },
+    {
+      "questionId": "231",
+      "judgment": "適合",
+      "rationale": "天候と食品のどちらでも触れる語。春風は「春・はる」、小雨は「雨・さめ」が一致する。"
+    },
+    {
+      "questionId": "232",
+      "judgment": "適合",
+      "rationale": "見上げる空を描く語。夜空は「空・ぞら」、夕日は「夕・ゆう」を共有する。"
+    },
+    {
+      "questionId": "233",
+      "judgment": "適合",
+      "rationale": "雪の場面を描く語。雨雲は「雲・ぐも」、雪空は「雪・ゆき」。232と近い語構成・主題が続く。"
+    },
+    {
+      "questionId": "234",
+      "judgment": "許容境界",
+      "rationale": "春の若葉が具体的。新芽は「新・しん」が一致。緑色は字・色のつながりと別読み「りょくしょく」があるが、通常読み「みどりいろ」では音が離れる。"
+    },
+    {
+      "questionId": "235",
+      "judgment": "適合",
+      "rationale": "季節の会話で身近。真夏は「真・ま」と対の意味、冬場は「冬・ふゆ」が入れ替わる。"
+    },
+    {
+      "questionId": "236",
+      "judgment": "適合",
+      "rationale": "遠足や山歩きの語。山坂は「山・やま」、近道は「道・みち」。近道は202の正答でもある。"
+    },
+    {
+      "questionId": "237",
+      "judgment": "適合",
+      "rationale": "地図や風景で具体的。谷間は「谷・たに」、小川は「川・がわ」を共有する。"
+    },
+    {
+      "questionId": "238",
+      "judgment": "適合",
+      "rationale": "川遊びや地図に接点。川上・川辺は「川・かわ」、風下は方向の概念と「下・しも」で競合する。"
+    },
+    {
+      "questionId": "239",
+      "judgment": "適合",
+      "rationale": "泥や水のある地面を想像できる。湿地は「地・ち」、泥沼は「沼・ぬま」を別の位置に持つ。"
+    },
+    {
+      "questionId": "240",
+      "judgment": "適合",
+      "rationale": "波や海面上昇の場面で理解できる。水面は「面・めん」、海岸は「海・かい」が一致する。"
+    },
+    {
+      "questionId": "241",
+      "judgment": "要修正",
+      "rationale": "砂浜・砂場・浜辺は身近。「砂・すな」「浜・はま」が競合する。「浜辺は波打ち際」は意味を狭めるため「海や湖のほとり」などに説明を修正。"
+    },
+    {
+      "questionId": "242",
+      "judgment": "要修正",
+      "rationale": "岩山は景色が具体的。岩場は「岩・いわ」、山肌は「山・やま」が別位置にある。「山肌は岩の見える山の表面」は岩の露出を語義に加えているため「山の表面」に修正。"
+    },
+    {
+      "questionId": "243",
+      "judgment": "適合",
+      "rationale": "地図や地理に出る語。平地は「平・へい」、荒野は「野・や」、平屋は平の音訓と野／屋の同音が手掛かりになる。"
+    },
+    {
+      "questionId": "244",
+      "judgment": "許容境界",
+      "rationale": "稲穂は田や米につながる。稲作は「稲・いな」、麦穂は「穂・ほ」が競合するが、麦穂は子どもが普段目にする語では少なめ。"
+    },
+    {
+      "questionId": "245",
+      "judgment": "適合",
+      "rationale": "寒い日の身近な寝具。布団と羽毛は寝具の場面で「布・ふ」「毛・もう」を別位置に持つ。布団は213の正答でもある。"
+    },
+    {
+      "questionId": "246",
+      "judgment": "許容境界",
+      "rationale": "ごはんは毎日使う語で、赤飯・炊飯・夕飯はいずれも食卓に関わり「飯・はん」が一致。正答の「御」は子どもが見慣れた「ご飯」より負荷が高い。"
+    },
+    {
+      "questionId": "247",
+      "judgment": "本人精査",
+      "rationale": "調味料は身近だが「こしょう」に胡・椒を結び付ける漢字表記の負荷が大きい。胡麻は胡とこ／ご、山椒は「椒・しょう」で競合するため、語全体の親しみやすさと表記の負荷をどう取るか判断が要る。"
+    },
+    {
+      "questionId": "248",
+      "judgment": "要修正",
+      "rationale": "路地は街で具体的。路上は路・ろと「じょう／じ」の近さ、小路は「路・じ」と細道の意味で競合。「路上は道で起きたことの語」は「道路の上、その場所を表す語」などに修正。"
+    },
+    {
+      "questionId": "249",
+      "judgment": "許容境界",
+      "rationale": "夕闇・宵闇は物語寄りだが暗くなる情景を想像でき、暗闇・宵闇はいずれも「闇・やみ」が一致する。"
+    },
+    {
+      "questionId": "250",
+      "judgment": "許容境界",
+      "rationale": "器は身近。丸呑みは「呑み・のみ」、水飲みは「飲み・のみ」、湯浴みは「湯・ゆ」と表示み。全候補に「み」があり表記差で競合するが、呑と湯浴みは見慣れにくい。"
+    }
+  ],
+  "receivedAt": "2026-12-12T03:37:00.379047+00:00"
+}

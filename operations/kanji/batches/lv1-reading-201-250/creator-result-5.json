@@ -1,0 +1,15 @@
+{
+  "role": "kanji_creator",
+  "revision": 5,
+  "snapshotSha256": "96dc4a5c6bfddd7ee0a0fc588059c097834ec9c12339d9e601005d9b8fd314cb",
+  "status": "completed",
+  "changedQuestionIds": [
+    "241"
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 112,
+    "wrongChoicePairs": 76
+  },
+  "receivedAt": "2026-12-12T04:22:48.787895+00:00"
+}

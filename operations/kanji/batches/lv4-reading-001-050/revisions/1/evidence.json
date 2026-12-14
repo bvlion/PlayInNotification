@@ -1,0 +1,1246 @@
+{
+  "revision": 1,
+  "batchId": "lv4-reading-001-050",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "固定素材Lv4同方向50問。正答50件一致、うち位置48件一致。036雪洞は素材081、037泡沫は素材265から選定し、後続で重複させない。候補表記・読み159組、辞書158ページ、青空文庫本文ルビ17,436テキスト等を作成担当が照合。衝突を確認した021・032・034・036・043で候補を差替え・除外。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "松毬",
+        "reading": "まつぼっくり",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9D%BE%E6%AF%AC-635082"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "毬栗",
+          "reading": "いがぐり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AF%AC%E6%A0%97-430904"
+        },
+        {
+          "writtenForm": "松脂",
+          "reading": "まつやに",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9D%BE%E8%84%82-136778"
+        }
+      ],
+      "difficultyFit": "身近な物の名に対し、鱗片のある球形を「毬」で表す「松毬」全体を慣用訓に結びつける知識が要る。",
+      "directionAndCandidateRationale": "毬栗は熟字訓で同じ「毬」をもち、鱗片と毬のある木の実を取り違えやすい。松脂は同じ「松」で始まる松に由来する物の名で、後半の慣用表記の区別が必要。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "啄木鳥",
+        "reading": "きつつき",
+        "sourceUrl": "https://kotobank.jp/word/%E5%95%84%E6%9C%A8%E9%B3%A5-474789"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "四十雀",
+          "reading": "しじゅうから",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9B%9B%E5%8D%81%E9%9B%80-519252"
+        },
+        {
+          "writtenForm": "山雀",
+          "reading": "やまがら",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E9%9B%80-649184"
+        },
+        {
+          "writtenForm": "駒鳥",
+          "reading": "こまどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A7%92%E9%B3%A5-504452"
+        }
+      ],
+      "difficultyFit": "鳥名はよく知られるが、三字の漢語風の表記を四拍の和名に当てる知識が要る。",
+      "directionAndCandidateRationale": "四十雀は三字全体で日本の鳥の名を表し、字ごとの音から和名を決めにくい。山雀は木立で見かける日本の鳥で、「雀」に当たる読みも字面どおりにはならない。駒鳥は同じ「鳥」で終わる鳥名で、和語の表記を区別する。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "馴鹿",
+        "reading": "となかい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A6%B4%E9%B9%BF-530211"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "羚羊",
+          "reading": "かもしか",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%9A%E7%BE%8A-661243"
+        },
+        {
+          "writtenForm": "駱駝",
+          "reading": "らくだ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A7%B1%E9%A7%9D-655904"
+        }
+      ],
+      "difficultyFit": "一般に知られる動物の和名を、定型の音訓で復元しにくい漢字二字の表記に結びつける設問。",
+      "directionAndCandidateRationale": "羚羊は同じく角のある哺乳類を漢字二字で表す熟字訓。駱駝も家畜として知られる大型の有蹄類の和名表記で、畜類に使われる偏を含む二字が目に入る。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "戦く",
+        "reading": "おののく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%88%A6%E3%81%8F-453829"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蠢く",
+          "reading": "うごめく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A0%A2%E3%81%8F-439435"
+        },
+        {
+          "writtenForm": "呻く",
+          "reading": "うめく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%91%BB%E3%81%8F-441604"
+        },
+        {
+          "writtenForm": "疼く",
+          "reading": "うずく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%BC%E3%81%8F-439813"
+        }
+      ],
+      "difficultyFit": "小説などで目にする動作の訓。「戦」を戦闘の字として知る段階から、おそれや寒さの震えを表す和語へ切り替える必要がある。",
+      "directionAndCandidateRationale": "蠢くは身体が小刻みに動く外見が重なる。呻くは苦しみやおそれの際にも生じる身体の反応。疼くは痛みによる身体の反応で、三語とも字の後に同じ「く」が続く。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "徐に",
+        "reading": "おもむろに",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BE%90%E3%81%AB-454935"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夙に",
+          "reading": "つとに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%99%E3%81%AB-572038"
+        },
+        {
+          "writtenForm": "偏に",
+          "reading": "ひとえに",
+          "sourceUrl": "https://kotobank.jp/word/%E5%81%8F%E3%81%AB-611286"
+        }
+      ],
+      "difficultyFit": "副詞は一般の文章に現れ、和語全体を簡潔な「徐」に対応づける語彙知識が要る。",
+      "directionAndCandidateRationale": "夙には物事が早い時期からそうであることを述べる副詞で、同じ「に」を伴う時間に関する副詞表記が競う。偏には同じ「に」の副詞で、一字に複数拍の語幹を当てる表記が似る。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "仙人掌",
+        "reading": "さぼてん",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BB%99%E4%BA%BA%E6%8E%8C-511887"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "竜舌蘭",
+          "reading": "りゅうぜつらん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AB%9C%E8%88%8C%E8%98%AD-658797"
+        },
+        {
+          "writtenForm": "蘆薈",
+          "reading": "ろかい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%86%E8%96%88-663237"
+        }
+      ],
+      "difficultyFit": "植物自体の知名度に対し、三字の比喩的な表記を和名へ結びつける必要がある。",
+      "directionAndCandidateRationale": "竜舌蘭はとがった葉をもつ乾燥に強い植物で、身体の部位を含む比喩的な名が競う。蘆薈はアロエを指す漢字表記で、肉厚の葉と乾燥地に育つ特徴から近い植物の漢字名を取り違え得る。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "玉蜀黍",
+        "reading": "とうもろこし",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8E%89%E8%9C%80%E9%BB%8D-581530"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "高粱",
+          "reading": "こうりょう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AB%98%E7%B2%B1-497900"
+        },
+        {
+          "writtenForm": "甘蔗",
+          "reading": "かんしょ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%98%E8%94%97-470032"
+        }
+      ],
+      "difficultyFit": "食物として身近でも、三字で作る「玉蜀黍」の表記知識が必要。草本作物を表す漢字名を区別する。",
+      "directionAndCandidateRationale": "高粱はトウモロコシに近い外観をもつイネ科の栽培作物で、穀物を示す字を含む。甘蔗は同じく丈の高いイネ科の栽培作物で、音から表記を直ちに復元しづらい。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "鸚鵡",
+        "reading": "おうむ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B8%9A%E9%B5%A1-449340"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鸚哥",
+          "reading": "いんこ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B8%9A%E5%93%A5-437288"
+        },
+        {
+          "writtenForm": "九官鳥",
+          "reading": "きゅうかんちょう",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B9%9D%E5%AE%98%E9%B3%A5-476686"
+        }
+      ],
+      "difficultyFit": "一般によく知られる鳥で、両字に鳥を含む「鸚鵡」の音の組合せを知る必要がある。",
+      "directionAndCandidateRationale": "鸚哥は第一字を共有し飼い鳥としても混同されるインコ。九官鳥は人の言葉をまねる飼い鳥として鸚鵡と結びつきやすく、難読の鳥名を区別する。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "水黽",
+        "reading": "あめんぼ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%B4%E9%BB%BD-427542"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "水蠆",
+          "reading": "やご",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%B4%E8%A0%86-648137"
+        },
+        {
+          "writtenForm": "田鼈",
+          "reading": "たがめ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%B0%E9%BC%88-559482"
+        },
+        {
+          "writtenForm": "水蟷螂",
+          "reading": "みずかまきり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%B4%E8%9F%B7%E8%9E%82-637840"
+        }
+      ],
+      "difficultyFit": "身近な水辺の虫の名を、「水」と「黽」の組合せに当てる熟字訓。和名の観察知識と表記が結びつく難しさ。",
+      "directionAndCandidateRationale": "水蠆は水生の昆虫を指し「水」を共有する。田鼈は田の水面などに出る水生のカメムシ目。水蟷螂は「水」を共有する水辺のカメムシ目で、いずれも和名まで字面から決めにくい。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "悍ましい",
+        "reading": "おぞましい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "疎ましい",
+          "reading": "うとましい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%8E%E3%81%BE%E3%81%97%E3%81%84-441036"
+        },
+        {
+          "writtenForm": "悩ましい",
+          "reading": "なやましい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%A9%E3%81%BE%E3%81%97%E3%81%84-589918"
+        }
+      ],
+      "difficultyFit": "日常の文章にも現れる感情語で、同じ語尾の形容詞から「悍」と「おぞ」を対応づける必要がある。",
+      "directionAndCandidateRationale": "疎ましいは嫌悪を表す語で感情の向きと「ましい」が共通。悩ましいは心が穏やかでない状態を表し、「悍」と同じりっしんべんの字に「ましい」が続く。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "石楠花",
+        "reading": "しゃくなげ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9F%B3%E6%A5%A0%E8%8A%B1-1765477"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "馬酔木",
+          "reading": "あせび",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A6%AC%E9%85%94%E6%9C%A8-25325"
+        },
+        {
+          "writtenForm": "満天星",
+          "reading": "どうだんつつじ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BA%80%E5%A4%A9%E6%98%9F-636744#w-1775233"
+        }
+      ],
+      "difficultyFit": "園芸や散策で知られる花名を、三字の慣用表記に当てる必要がある。",
+      "directionAndCandidateRationale": "馬酔木は同じツツジ科の常緑低木で、三字からできた難読の和名表記。満天星はツツジ科のドウダンツツジを三字で表す表記で、花の名の字面が固定的である点でも競う。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "木槿",
+        "reading": "むくげ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E6%A7%BF-641153"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "芙蓉",
+          "reading": "ふよう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8A%99%E8%93%89-620537"
+        },
+        {
+          "writtenForm": "黄槿",
+          "reading": "はまぼう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BB%84%E6%A7%BF-604436"
+        }
+      ],
+      "difficultyFit": "園芸や季語で出会う花名で、似たアオイ科の字面の中から「木槿」を識別する。",
+      "directionAndCandidateRationale": "芙蓉は近縁の観賞植物で花の外観も近く、二字の漢字名からは和名を取り違え得る。黄槿は「槿」を共有する同属の植物で、同じ字を使った和名の表記が競う。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "百日紅",
+        "reading": "さるすべり",
+        "sourceUrl": "https://kotobank.jp/word/%E7%99%BE%E6%97%A5%E7%B4%85-612679#w-1773523"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "千日紅",
+          "reading": "せんにちこう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8D%83%E6%97%A5%E7%B4%85-550959"
+        },
+        {
+          "writtenForm": "百日草",
+          "reading": "ひゃくにちそう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%99%BE%E6%97%A5%E8%8D%89-612749"
+        }
+      ],
+      "difficultyFit": "花名は一般に通じる一方、「百」「日」「紅」の三字に、樹皮の特徴に由来する「さるすべり」という和名全体を結びつける知識が要る。",
+      "directionAndCandidateRationale": "千日紅は「日紅」を共有し、花期の長さを表す植物の字面がよく似る。百日草は「百日」を共有し、長く花を楽しめる観賞植物の名として競う。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "合歓木",
+        "reading": "ねむのき",
+        "sourceUrl": "https://kotobank.jp/word/%E5%90%88%E6%AD%93%E6%9C%A8-494516"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "含羞草",
+          "reading": "おじぎそう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%AB%E7%BE%9E%E8%8D%89-237182#w-1754363"
+        },
+        {
+          "writtenForm": "無患子",
+          "reading": "むくろじ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%84%A1%E6%82%A3%E5%AD%90-641143"
+        }
+      ],
+      "difficultyFit": "公園などで知られる樹木の名で、合歓と木をつなげて和名の「ねむのき」に対応させる必要がある。",
+      "directionAndCandidateRationale": "含羞草は刺激や日周期で葉を閉じる特徴が連想を誘い、三字で表す難読植物名。無患子は漢語風の三字を使う木の和名で、葉や果実の特徴に引かれて字面で選び違え得る。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "翻車魚",
+        "reading": "まんぼう",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BF%BB%E8%BB%8A%E9%AD%9A-636841"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "箱河豚",
+          "reading": "はこふぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AE%B1%E6%B2%B3%E8%B1%9A-600802"
+        },
+        {
+          "writtenForm": "針千本",
+          "reading": "はりせんぼん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%9D%E5%8D%83%E6%9C%AC-605316"
+        }
+      ],
+      "difficultyFit": "水族館などで知られる魚の、三字から和名を取り出す難しさを問う。",
+      "directionAndCandidateRationale": "箱河豚は体形に特徴をもつ同じフグ目の魚で、漢字三字の和名表記。針千本も同じフグ目で形態に由来する三字名を使い、字面と魚名の対応が競う。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "女郎花",
+        "reading": "おみなえし",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A5%B3%E9%83%8E%E8%8A%B1-454452"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "男郎花",
+          "reading": "おとこえし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%B7%E9%83%8E%E8%8A%B1-453325"
+        },
+        {
+          "writtenForm": "姫女苑",
+          "reading": "ひめじょおん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A7%AB%E5%A5%B3%E8%8B%91-1754669"
+        }
+      ],
+      "difficultyFit": "秋の七草として知られる花で、性別を示す字を含む三字と「おみなえし」のまとまりを対応づける必要がある。",
+      "directionAndCandidateRationale": "男郎花は同属で「郎花」を共有し、読みも「えし」が一致する。姫女苑は同じ「女」を含む三字の草花名で、性別や姿を示す漢字を含む字面が近い。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "海胆",
+        "reading": "うに",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%83%86-441101"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "海鞘",
+          "reading": "ほや",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376"
+        },
+        {
+          "writtenForm": "海鼠",
+          "reading": "なまこ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0-457817"
+        },
+        {
+          "writtenForm": "水母",
+          "reading": "くらげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%B4%E6%AF%8D-171775"
+        }
+      ],
+      "difficultyFit": "食材の和名は身近でも、「海胆」の二字を和名の二拍に対応させるには表記の記憶が要る。",
+      "directionAndCandidateRationale": "海鞘は同じ海産の食材で「海」に意味を連想させる一字が続く。海鼠も漢字二字の海産食材で字の訓から魚介名を導けない。水母も水の生物を漢字二字で表す熟字訓で、普通の音訓でどの海産動物を指すかを判断しづらい。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "馬酔木",
+        "reading": "あせび",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A6%AC%E9%85%94%E6%9C%A8-25325"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "石楠花",
+          "reading": "しゃくなげ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%B3%E6%A5%A0%E8%8A%B1-1765477"
+        },
+        {
+          "writtenForm": "沈丁花",
+          "reading": "じんちょうげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%88%E4%B8%81%E8%8A%B1-538435"
+        }
+      ],
+      "difficultyFit": "公園や庭で目にする木で、「馬」「酔」「木」の字面を和名に結びつける語彙知識が必要。",
+      "directionAndCandidateRationale": "石楠花は同じツツジ科の低木で、和名と三字の対応が必要。沈丁花も早春に花が目立つ常緑の庭木で、三字の植物名を和名に結びつける知識が競う。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "薺",
+        "reading": "なずな",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%BA-588764"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "芹",
+          "reading": "せり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8A%B9-480709"
+        },
+        {
+          "writtenForm": "菘",
+          "reading": "すずな",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8F%98-541820"
+        },
+        {
+          "writtenForm": "繁縷",
+          "reading": "はこべ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B9%81%E7%B8%B7-600804"
+        }
+      ],
+      "difficultyFit": "春の七草の和名から、一般の文章ではかな書きされやすい一字を識別させる。",
+      "directionAndCandidateRationale": "芹も春の七草で草かんむり一字。菘は同じ七草で「すずな」と音の順序や響きが近い。繁縷は同じ七草に属する草名の難読表記。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "独活",
+        "reading": "うど",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8B%AC%E6%B4%BB-441016"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "虎杖",
+          "reading": "いたどり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%99%8E%E6%9D%96-433033"
+        },
+        {
+          "writtenForm": "土筆",
+          "reading": "つくし",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%9F%E7%AD%86-571307"
+        }
+      ],
+      "difficultyFit": "山菜として知られる和名から、普通の音訓で復元しにくい二字の組を特定する。",
+      "directionAndCandidateRationale": "虎杖も茎を食用にする山野の植物で、二字全体を慣用的に読む。土筆も摘み取る山菜を形の比喩から二字で表し、見た目から食材名に至る点が競う。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "薇",
+        "reading": "ぜんまい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%87-551296"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蕗",
+          "reading": "ふき",
+          "sourceUrl": "https://kotobank.jp/word/%E8%95%97-616852"
+        },
+        {
+          "writtenForm": "羊歯",
+          "reading": "しだ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%8A%E6%AD%AF-520258"
+        },
+        {
+          "writtenForm": "薊",
+          "reading": "あざみ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%96%8A-424247"
+        }
+      ],
+      "difficultyFit": "食用の山菜として知られる語を、かなや片仮名で見慣れた状態から草かんむりの一字に対応させる問題。",
+      "directionAndCandidateRationale": "蕗は若い葉柄などを食べる山菜で、同じく草かんむり一字で和名を表す。羊歯はゼンマイを含む植物群の名で、二字の慣用訓にもなじみがないと表記を取り違え得る。薊も若葉などを山菜にし、草かんむりの一字を当てる。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "鴛鴦",
+        "reading": "おしどり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B4%9B%E9%B4%A6-447323"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鶺鴒",
+          "reading": "せきれい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%BA%E9%B4%92-547530"
+        },
+        {
+          "writtenForm": "鸚鵡",
+          "reading": "おうむ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B8%9A%E9%B5%A1-449340"
+        }
+      ],
+      "difficultyFit": "慣用句にも現れる鳥名を、鳥を含む二字全体の熟字訓として識別する。",
+      "directionAndCandidateRationale": "鶺鴒は水辺でよく見かける鳥で、鳥を含む二字の形が重なる。鸚鵡は同じく鳥を含む難読の二字が連続し、鳥名の漢字表記を知るかが競う。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "翡翠",
+        "reading": "かわせみ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BF%A1%E7%BF%A0-119804"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "河烏",
+          "reading": "かわがらす",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%B3%E7%83%8F-235690"
+        },
+        {
+          "writtenForm": "青鷺",
+          "reading": "あおさぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9D%92%E9%B7%BA-422258"
+        },
+        {
+          "writtenForm": "鶺鴒",
+          "reading": "せきれい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%BA%E9%B4%92-547530"
+        }
+      ],
+      "difficultyFit": "宝石の音読みもある表記を、川辺の鳥を表す別の訓に対応づけるのが難しい。",
+      "directionAndCandidateRationale": "河烏は渓流にすむ鳥で「かわ」で始まる和名が近い。青鷺は水辺で魚をとる鳥で、体色を示す漢字が鳥名に現れる。鶺鴒も川辺で見かける鳥で、漢字二字と鳥名の結びつきに知識が要る。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "海鼠",
+        "reading": "なまこ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%BC%A0-457817"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "海鞘",
+          "reading": "ほや",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376"
+        },
+        {
+          "writtenForm": "海牛",
+          "reading": "うみうし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E7%89%9B-441469"
+        }
+      ],
+      "difficultyFit": "魚介の名前はなじみがあっても、二字を「なまこ」と読むことは字の一般的な音訓から導きにくい。",
+      "directionAndCandidateRationale": "海鞘は海の岩に着く無脊椎の食材で「海」を共有する。海牛は海底をはい回る無脊椎動物で、陸の動物名の一字を添えた同型の漢字名が競う。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "顰蹙",
+        "reading": "ひんしゅく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A1%B0%E8%B9%99-614634"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "頻出",
+          "reading": "ひんしゅつ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A0%BB%E5%87%BA-614637"
+        },
+        {
+          "writtenForm": "緊縮",
+          "reading": "きんしゅく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B7%8A%E7%B8%AE-481257"
+        },
+        {
+          "writtenForm": "収縮",
+          "reading": "しゅうしゅく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8E%E7%B8%AE-526901"
+        }
+      ],
+      "difficultyFit": "一般の記事にも現れる熟語で、耳から「顰」と「蹙」の難しい音と字の組合せを選ぶ。",
+      "directionAndCandidateRationale": "頻出は「頻」と「顰」が似ており音が「ひんしゅつ」まで接近する。緊縮は「きんしゅく」で初頭一拍以外の音が重なる。収縮も末尾「しゅく」を共有し、寄せ縮める意味の字が表記の連想を誘う。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "鶉",
+        "reading": "うずら",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B6%89-439975"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鷽",
+          "reading": "うそ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B7%BD-440030"
+        },
+        {
+          "writtenForm": "鶫",
+          "reading": "つぐみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%AB-571390"
+        }
+      ],
+      "difficultyFit": "食材や鳥としてなじみのある三拍の和名を、「鳥」を含む難読の一字に結びつける必要がある。",
+      "directionAndCandidateRationale": "鷽は「う」で始まる野鳥の一字表記で、形の密度が近い。鶫は同じく身近な野鳥を表す三拍の和名で、鳥を含む一字の区別が競う。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "鵯",
+        "reading": "ひよどり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B5%AF-608442"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "椋鳥",
+          "reading": "むくどり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A4%8B%E9%B3%A5-641162"
+        },
+        {
+          "writtenForm": "雲雀",
+          "reading": "ひばり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%B2%E9%9B%80-612171"
+        },
+        {
+          "writtenForm": "山雀",
+          "reading": "やまがら",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E9%9B%80-649184"
+        }
+      ],
+      "difficultyFit": "庭や公園で見かける鳥名を、一字の慣用表記から識別する必要がある。",
+      "directionAndCandidateRationale": "椋鳥は並んで見かける身近な鳥で、読みの「どり」が一致する。雲雀は「ひ」で始まる身近な鳥の難読表記。山雀も樹木を利用する身近な鳥で、木立の鳥の和名と漢字表記が競う。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "齟齬",
+        "reading": "そご",
+        "sourceUrl": "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "疎隔",
+          "reading": "そかく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%8E%E9%9A%94-553647"
+        },
+        {
+          "writtenForm": "咀嚼",
+          "reading": "そしゃく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%92%80%E5%9A%BC-14230"
+        },
+        {
+          "writtenForm": "疎外",
+          "reading": "そがい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%8E%E5%A4%96-89801"
+        }
+      ],
+      "difficultyFit": "報道や説明文でも使う語だが、読みに対して「齟」「齬」の両字の組を知っている必要がある。",
+      "directionAndCandidateRationale": "疎隔は人や物事の隔たりを表し「そか」の音が近い。咀嚼は「齟」と似た「咀」が同じ「そ」音で、かみ合わせの意味からも競う。疎外は「そが」の音と、うまくかみ合わず隔たる文脈が近い。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "柳葉魚",
+        "reading": "ししゃも",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9F%B3%E8%91%89%E9%AD%9A-519203"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "公魚",
+          "reading": "わかさぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%AC%E9%AD%9A-664551"
+        },
+        {
+          "writtenForm": "胡瓜魚",
+          "reading": "きゅうりうお",
+          "sourceUrl": "https://kotobank.jp/word/%E8%83%A1%E7%93%9C%E9%AD%9A-477445"
+        }
+      ],
+      "difficultyFit": "食卓で聞く和名を、比喩を含む魚名表記に対応させる必要がある。",
+      "directionAndCandidateRationale": "公魚は同じキュウリウオ科の食用魚で、一般の音訓で和名を読み出しづらい。胡瓜魚も同科の魚で、植物の字を前に置き「魚」で終わる三字名が競う。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "鮟鱇",
+        "reading": "あんこう",
+        "sourceUrl": "https://kotobank.jp/word/%E9%AE%9F%E9%B1%87-429162"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "虎魚",
+          "reading": "おこぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%99%8E%E9%AD%9A-1757714"
+        },
+        {
+          "writtenForm": "河豚",
+          "reading": "ふぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B2%B3%E8%B1%9A-617088"
+        },
+        {
+          "writtenForm": "鰍",
+          "reading": "かじか",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B0%8D-461979"
+        }
+      ],
+      "difficultyFit": "鍋料理でよく知られる魚の和名に対し、定着した二字を特定するところに難しさがある。",
+      "directionAndCandidateRationale": "虎魚は海底近くにいる食用魚で、異様な頭の形もアンコウと連想が重なる。河豚は冬の鍋料理に使う魚で、二字の難読表記が競う。鰍は大きな頭をもつ底生の魚を魚へんの一字で表し、どの魚へんの表記に対応するかを迷い得る。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "鰊",
+        "reading": "にしん",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B0%8A-464798"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鰯",
+          "reading": "いわし",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B0%AF-436925"
+        },
+        {
+          "writtenForm": "鰶",
+          "reading": "このしろ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B0%B6-503570"
+        }
+      ],
+      "difficultyFit": "魚名は一般的でも、片仮名で見慣れた名を魚へんの一字に結びつける知識が要る。",
+      "directionAndCandidateRationale": "鰯はマイワシなどを含む食用魚の一字表記で、魚へんどうしが紛らわしい。鰶も同じニシン科の食用魚を一字で表し、和名を知らないと魚へんの一字からどの魚を指すか判断しづらい。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "海獺",
+        "reading": "らっこ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E7%8D%BA-441470#w-1753650"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "海狸",
+          "reading": "うみだぬき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E7%8B%B8-441510"
+        },
+        {
+          "writtenForm": "海象",
+          "reading": "せいうち",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%B1%A1-457576#w-2019104"
+        },
+        {
+          "writtenForm": "海豹",
+          "reading": "あざらし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%B1%B9-424273"
+        }
+      ],
+      "difficultyFit": "動物の和名は身近でも、「海獺」を三拍の和名で認識する難しさがある。",
+      "directionAndCandidateRationale": "海狸はビーバーの異名で「海」にけものへんの字が続き、水辺の哺乳類という特徴が重なる。海象は海にすむ食肉目の哺乳類で、「海」と陸の獣名に使う字を組み合わせる。海豹も海で暮らす食肉目で、同じく「海」と陸の獣を表す字を組み合わせる。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "翳す",
+        "reading": "かざす",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BF%B3%E3%81%99-461674"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "躱す",
+          "reading": "かわす",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BA%B1%E3%81%99-468676"
+        },
+        {
+          "writtenForm": "賺す",
+          "reading": "すかす",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B3%BA%E3%81%99-540803"
+        },
+        {
+          "writtenForm": "隠す",
+          "reading": "かくす",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9A%A0%E3%81%99-460406"
+        }
+      ],
+      "difficultyFit": "手や物を掲げて光に当てたり光を遮ったりする和語を、「翳」というふだん目にしにくい一字に結びつける知識が要る。",
+      "directionAndCandidateRationale": "躱すは身体を使う動作で「か」で始まり「す」で終わる。賺すは同じ三拍で「か」と「す」を含み、まれな一字に同じ送り仮名を添える。隠すは物を見えないように覆う動作で光を遮る意味と近く、読みも「か」で始まり「す」で終わる。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "貂",
+        "reading": "てん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B2%82-577413"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鼬",
+          "reading": "いたち",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BC%AC-432995"
+        },
+        {
+          "writtenForm": "獺",
+          "reading": "かわうそ",
+          "sourceUrl": "https://kotobank.jp/word/%E3%81%8B%E3%82%8F%E3%81%86%E3%81%9D-3148115"
+        },
+        {
+          "writtenForm": "羆",
+          "reading": "ひぐま",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%86-518254"
+        }
+      ],
+      "difficultyFit": "動物の名は図鑑や物語で聞く一方、一字の慣用訓を覚えていないと仲間の表記から選びにくい。",
+      "directionAndCandidateRationale": "鼬はテンと同じイタチ科の一字表記。獺もイタチ科で、一字を数拍の動物名に当てる。羆は同じ食肉目で山野にすむ動物を一字で書き、字ごとの一般的な訓から和名を決めにくい。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "豪猪",
+        "reading": "やまあらし",
+        "sourceUrl": "https://kotobank.jp/word/%E8%B1%AA%E7%8C%AA-1758946"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "土豚",
+          "reading": "つちぶた",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%9F%E8%B1%9A-571814"
+        },
+        {
+          "writtenForm": "針鼠",
+          "reading": "はりねずみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%9D%E9%BC%A0-605365"
+        }
+      ],
+      "difficultyFit": "動物園などで知る和名を、字ごとの音訓からは推測しにくい「豪猪」の二字に結びつける必要がある。",
+      "directionAndCandidateRationale": "土豚は別種の哺乳類で、見た目から猪や豚に当たる字を末尾に使った二字が似る。針鼠は背中のとげと外見がよく似ており、針を連想させる別種の字面を選び違え得る。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "雪洞",
+        "reading": "ぼんぼり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%AA%E6%B4%9E-548390"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "提灯",
+          "reading": "ちょうちん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8F%90%E7%81%AF-568857"
+        },
+        {
+          "writtenForm": "龕灯",
+          "reading": "がんどう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BE%95%E7%81%AF-470965"
+        },
+        {
+          "writtenForm": "燭台",
+          "reading": "しょくだい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%87%AD%E5%8F%B0-80157"
+        }
+      ],
+      "difficultyFit": "祭りや文学で耳にする灯具の呼び名を、「雪」と「洞」の二字で表す慣用訓に結びつける知識が要る。",
+      "directionAndCandidateRationale": "提灯は祭りで見る紙張りの照明具で、雪洞と形や用途が近い。龕灯は伝統的な携帯照明を表す二字で、灯具の漢字に慣れていないと迷う。燭台は蝋燭を立てる台で、雪洞にも柄と台座を付けたものがあり、いずれも二字の伝統的な灯具。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "泡沫",
+        "reading": "うたかた",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B3%A1%E6%B2%AB-132450"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "泡影",
+          "reading": "ほうえい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B3%A1%E5%BD%B1-627052"
+        },
+        {
+          "writtenForm": "気泡",
+          "reading": "きほう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E6%B3%A1-475585"
+        }
+      ],
+      "difficultyFit": "文学や歌詞などで出会う和語を、「ほうまつ」とも読む漢字二字に結びつける必要がある。",
+      "directionAndCandidateRationale": "泡影は「泡」を共有し、泡や幻にたとえて物のはかなさを表す二字。気泡は液体などにできる気体の粒を表し、「泡」を末尾に置いて目に見える泡を表す。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "羚羊",
+        "reading": "かもしか",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BE%9A%E7%BE%8A-661243"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "山羊",
+          "reading": "やぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E7%BE%8A-647641"
+        },
+        {
+          "writtenForm": "麝香鹿",
+          "reading": "じゃこうじか",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BA%9D%E9%A6%99%E9%B9%BF-525083"
+        },
+        {
+          "writtenForm": "馴鹿",
+          "reading": "となかい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A6%B4%E9%B9%BF-530211"
+        }
+      ],
+      "difficultyFit": "動物名は一般に通じるが、羊を含む表記を「かもしか」に結びつける慣用知識が要る。辞典では「れいよう」との意味上の区別もある。",
+      "directionAndCandidateRationale": "山羊は同じ「羊」を使うウシ科の有角動物。麝香鹿は山地などにすむ小型の有蹄類で、「しか」を連想させる字を含む。馴鹿は角をもつ体形と特殊な読みの動物名が競う。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "軍鶏",
+        "reading": "しゃも",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BB%8D%E9%B6%8F-487642"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "矮鶏",
+          "reading": "ちゃぼ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%AE%E9%B6%8F-566943"
+        },
+        {
+          "writtenForm": "烏骨鶏",
+          "reading": "うこっけい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%83%8F%E9%AA%A8%E9%B6%8F-439430"
+        }
+      ],
+      "difficultyFit": "料理や鶏の品種として聞く和名を、普通の音訓から復元しにくい二字に結びつける必要がある。",
+      "directionAndCandidateRationale": "矮鶏は同じ「鶏」を含む家禽の品種で、二字全体を特別な読みで表す。烏骨鶏も食用などで知られる鶏の品種で、身体の特徴をもとにした名と漢字表記が競う。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "鶫",
+        "reading": "つぐみ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B6%AB-571390"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鷽",
+          "reading": "うそ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B7%BD-440030"
+        },
+        {
+          "writtenForm": "鴲",
+          "reading": "しめ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B4%B2-523974"
+        },
+        {
+          "writtenForm": "鶸",
+          "reading": "ひわ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%B8-614449"
+        }
+      ],
+      "difficultyFit": "冬に見かける身近な鳥の和名を、鳥の一字表記の中から識別する知識が要る。",
+      "directionAndCandidateRationale": "鷽は日本で見られる野鳥を表す密度の高い一字で、和名をすぐに字に対応させにくい。鴲は同じく冬に身近な野鳥で左に独立した旁と右に「鳥」をもつ形が近い。鶸は同じく「鳥」を右に置く野鳥の難読表記。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "鵺",
+        "reading": "ぬえ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B5%BA-593963"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鴲",
+          "reading": "しめ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B4%B2-523974"
+        },
+        {
+          "writtenForm": "鷭",
+          "reading": "ばん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B7%AD-605997"
+        },
+        {
+          "writtenForm": "鵆",
+          "reading": "ちどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%86-1768877"
+        }
+      ],
+      "difficultyFit": "古典や物語の妖怪名として耳にし、トラツグミの異名でもある「ぬえ」を、鳥を含む一字の表記に当てる知識を問う。",
+      "directionAndCandidateRationale": "鴲はツグミ類と同じく林で見られる鳥で、右に「鳥」をもつ一字。鷭は水辺の鳥を表す一字で、同じく「鳥」を含み、和名を一般的な音訓から復元しにくい。鵆も和名全体に一字を当てた鳥名で、字形からどの鳥を指すかを迷い得る。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "躱す",
+        "reading": "かわす",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BA%B1%E3%81%99-468676"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "翳す",
+          "reading": "かざす",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BF%B3%E3%81%99-461674"
+        },
+        {
+          "writtenForm": "賺す",
+          "reading": "すかす",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B3%BA%E3%81%99-540803"
+        },
+        {
+          "writtenForm": "外す",
+          "reading": "はずす",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%96%E3%81%99-601408"
+        }
+      ],
+      "difficultyFit": "攻撃や質問を避ける和語は日常的だが、「か」を含む似た動詞と見比べながら、ふつう仮名で書かれる「かわす」を「躱」に当てる知識を問う。",
+      "directionAndCandidateRationale": "翳すは「か」で始まり一字に「す」が続く、手や物を動かす動詞。賺すは同じ三拍で「か」と「す」を含み、だましたりすかしたりして相手をあしらう動詞で、ふだん目にしにくい一字を使う。外すは「攻撃を外す」のように相手の動きから身をそらす意味があり、字の後に同じ「す」が続く。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "蛞蝓",
+        "reading": "なめくじ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9B%9E%E8%9D%93-589878"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蚯蚓",
+          "reading": "みみず",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9A%AF%E8%9A%93-476598"
+        },
+        {
+          "writtenForm": "蜈蚣",
+          "reading": "むかで",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%88%E8%9A%A3-1758080"
+        }
+      ],
+      "difficultyFit": "和名は身近でも、昆虫などの名と見分けながら、ふつう仮名で出会う「なめくじ」を二字に対応させる知識を問う。",
+      "directionAndCandidateRationale": "蚯蚓は湿った場所にすむ細長い小動物で、両字が虫へん。蜈蚣は地表をはう細長い小動物で、こちらも両字が虫へんで字面が近い。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "面差し",
+        "reading": "おもざし",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9D%A2%E5%B7%AE-454798"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "眼差し",
+          "reading": "まなざし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9C%BC%E5%B7%AE-635373"
+        },
+        {
+          "writtenForm": "腰差し",
+          "reading": "こしざし",
+          "sourceUrl": "https://kotobank.jp/word/%E8%85%B0%E5%B7%AE%E3%81%97-1317978"
+        },
+        {
+          "writtenForm": "物差し",
+          "reading": "ものさし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%89%A9%E5%B7%AE%E3%81%97-1601017"
+        }
+      ],
+      "difficultyFit": "小説などで人の顔つきを表す「おもざし」を、同じ「差し」で終わる語から選ぶ。「面」を「おも」と読むことと、「差し」が連濁することを知る必要がある。",
+      "directionAndCandidateRationale": "眼差しは顔に現れる表情に関わり、読みは「ざし」で終わる。腰差しは身体の部位を表す一字に「差し」が続き、読みも「ざし」で終わる。物差しは「も」と「さし」を含む四拍の和語。同じ「差し」で終わり、濁るかどうかは語ごとに決まる。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "海鞘",
+        "reading": "ほや",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "海茸",
+          "reading": "うみたけ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%8C%B8-1753573"
+        },
+        {
+          "writtenForm": "海蛍",
+          "reading": "うみほたる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%9B%8D-441555"
+        },
+        {
+          "writtenForm": "海月",
+          "reading": "くらげ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%B4%E6%AF%8D-171775#w-485485"
+        }
+      ],
+      "difficultyFit": "海辺の生物や食材として知られる二拍の和名に対して、普通の音訓から読みを出しにくい「海鞘」を選ぶ知識が要る。",
+      "directionAndCandidateRationale": "海茸は海産の食材でもある二枚貝で、「海」と体の外見を連想させる一字の組合せが近い。海蛍は海の小動物を「海」と陸の生物名で表す二字。海月も海の無脊椎動物を表す「海」で始まる熟字訓。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "鹿尾菜",
+        "reading": "ひじき",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B9%BF%E5%B0%BE%E8%8F%9C-609853"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "海蘊",
+          "reading": "もずく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%B7%E8%98%8A-1753655"
+        },
+        {
+          "writtenForm": "松藻",
+          "reading": "まつも",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9D%BE%E8%97%BB-635106"
+        },
+        {
+          "writtenForm": "岩海苔",
+          "reading": "いわのり",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B2%A9%E6%B5%B7%E8%8B%94-32715"
+        }
+      ],
+      "difficultyFit": "食卓でなじみのある和名を、鹿の尾に見立てた三字の慣用表記に対応させる知識を問う。",
+      "directionAndCandidateRationale": "海蘊は食用にする海藻の難読表記。松藻は食用にもなる海藻で、松の葉に似る外見から字を当てた名。岩海苔も食用の海藻で、海辺での姿や生え方に由来する三字の表記が候補になる。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "心太",
+        "reading": "ところてん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%83%E5%A4%AA-500727"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "外郎",
+          "reading": "ういろう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%96%E9%83%8E-438352"
+        },
+        {
+          "writtenForm": "羊羹",
+          "reading": "ようかん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%8A%E7%BE%B9-145584"
+        },
+        {
+          "writtenForm": "錦玉",
+          "reading": "きんぎょく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8C%A6%E7%8E%89-1494685"
+        }
+      ],
+      "difficultyFit": "食材名は身近だが、普通の音訓から復元しにくい二字の「心太」を、形や食感の近い食べ物の表記から区別する。",
+      "directionAndCandidateRationale": "外郎は和菓子の名を意外な二字で表し、つるりとした食感の食品を連想させる。羊羹は二字で表す和菓子の名で、種類によっては寒天を材料にして固める。錦玉は寒天を煮溶かして固める和菓子で、心太と原料が近く、こちらも珍しい二字で表す。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "所謂",
+        "reading": "いわゆる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%80%E8%AC%82-437057"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "只管",
+          "reading": "ひたすら",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%AA%E7%AE%A1-610479"
+        },
+        {
+          "writtenForm": "一入",
+          "reading": "ひとしお",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%80%E5%85%A5-611428"
+        },
+        {
+          "writtenForm": "努努",
+          "reading": "ゆめゆめ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8A%AA%E5%8A%AA-652366"
+        }
+      ],
+      "difficultyFit": "文章や会話で耳にする「いわゆる」に、漢文に由来する「所謂」の二字全体を当てる知識が要る。いずれも仮名で書くことの多い語で、二字を組み合わせた表記から選ぶ。",
+      "directionAndCandidateRationale": "只管は日常の文でも使う和語を慣用的に漢字二字で書く。一入は漢数字と「入」を慣用訓で読む程度の副詞で、「いわゆる」と同じ四拍。努努は同じ字を重ねて一般の音訓から推測しにくい四拍の副詞を表す。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "鰰",
+        "reading": "はたはた",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B0%B0-1772782"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鰊",
+          "reading": "にしん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B0%8A-464798"
+        },
+        {
+          "writtenForm": "鱚",
+          "reading": "きす",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B1%9A-473877"
+        },
+        {
+          "writtenForm": "鮗",
+          "reading": "このしろ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AE%97-1759550"
+        }
+      ],
+      "difficultyFit": "季節の魚や郷土料理で知られる四拍の和名を、魚へん一字で書く魚名の中から特定する。",
+      "directionAndCandidateRationale": "鰊は魚へんに音訓の知識が要る旁を添えた海の食用魚。鱚も日本で食用にする海魚の一字表記。鮗は魚へんに季節を表す一字が続く漢字で、「神」を右に置く鰰に近い一字の型をもつ。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "躊躇う",
+        "reading": "ためらう",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "彷徨う",
+          "reading": "さまよう",
+          "sourceUrl": "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950#w-511950"
+        },
+        {
+          "writtenForm": "見紛う",
+          "reading": "みまがう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A6%8B%E7%B4%9B%E3%81%86-639571"
+        },
+        {
+          "writtenForm": "抗う",
+          "reading": "あらがう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8A%97%E3%81%86-427818"
+        }
+      ],
+      "difficultyFit": "日常的な「ためらう」に音読みでも見かける「躊躇」の二字を当て、送り仮名「う」を共有する和語動詞から区別する知識を問う。",
+      "directionAndCandidateRationale": "彷徨うは行き先が定まらない動きを表し、二字と「う」の構成に加えて四拍の響きも近い。見紛うは「認識や判断が確かでない」という場面に出る四拍の動詞で、二字と「う」を使う。抗うは心情や行動のせめぎ合いを表す四拍で、ふつうの音読みからは動詞の読みを導きにくい。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 24,
+    "3": 26
+  },
+  "wrongChoicePairs": 102,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

@@ -1,0 +1,102 @@
+{
+  "revision": 3,
+  "snapshotSha256": "80497069ab15f112715ff938e14ae7cee388a57f412eb7734a8af997a04ec457",
+  "status": "revision_requested",
+  "findings": [
+    {
+      "id": "JQ143-004-LV",
+      "questionId": "004",
+      "choice": "麓・袂・本",
+      "reason": "身近な口語だが字の訓を複数知る必要がある。Lv1に合う選択肢や別問題を検討。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/麓-125786",
+        "https://kotobank.jp/word/袂-563105",
+        "https://kotobank.jp/word/本-631932"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ143-025-OPTIONS",
+      "questionId": "025",
+      "choice": "係り・計り・測り",
+      "reason": "計り・測りが同音かつ意味が重なり、係りもその表記では接触しにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/盛り-509231",
+        "https://kotobank.jp/word/係-459437",
+        "https://kotobank.jp/word/計り-599882"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ143-034-OPTIONS",
+      "questionId": "034",
+      "choice": "安泰・安寧",
+      "reason": "候補双方が抽象的で初学者が読みを比較しにくい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/案内-29545",
+        "https://kotobank.jp/word/安泰-429439",
+        "https://kotobank.jp/word/安寧-429657"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ143-041-LV",
+      "questionId": "041",
+      "choice": "一途・一致・一助",
+      "reason": "抽象語および途＝ずの対応が難しい。一致との音差は単純な清濁差ではなく、一助も接触が少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/一途-433440",
+        "https://kotobank.jp/word/一致-434371",
+        "https://kotobank.jp/word/一助-433408"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ143-031-OPTION",
+      "questionId": "031",
+      "choice": "虻",
+      "reason": "現代の「あぶ」では末尾の子音と母音が異なる。古名「あむ」に頼らず再評価。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/飴-427402",
+        "https://kotobank.jp/word/網-427243",
+        "https://kotobank.jp/word/虻-426439"
+      ],
+      "status": "borderline",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ143-024-DIRECTION",
+      "questionId": "024",
+      "choice": "宛てる",
+      "reason": "仮名単独では当てるなどが一般に想起しやすい。提示候補内で一意だが難易度は書簡の用法の接触に依存。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/当てる・宛てる-425784"
+      ],
+      "status": "borderline",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "COR-021-ALT-READING",
+      "questionId": "021",
+      "choice": "近所",
+      "reason": "登録正答の「きんじょ」と選択肢内の一意性を確認。根拠欄の別読み「きんしょ」は指定の大辞泉・精選版とJMdictで確認できなかった。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/近所-481265",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-001-050/issue-143/3/kanji_correctness_auditor.json"
+    }
+  ]
+}

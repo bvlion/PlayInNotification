@@ -1,0 +1,812 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 3,
+  "snapshotSha256": "8d3e6f29b35b3a9994a535c559dcffdc93873a4ff41ba36269c510ae1466b873",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイル全文と個別SHA、manifestのsnapshotを確認。",
+  "summary": "全111組で正答と候補2件の字数・文字種・送り仮名の位置が一致。表示形式だけで正答を特定できる組0。",
+  "sources": [],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "101",
+      "correct": "浅瀬",
+      "choicePairs": [
+        [
+          "浅場",
+          "早瀬"
+        ],
+        [
+          "浅場",
+          "川瀬"
+        ],
+        [
+          "早瀬",
+          "川瀬"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "102",
+      "correct": "編み物",
+      "choicePairs": [
+        [
+          "編み目",
+          "編み針"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "103",
+      "correct": "現れ",
+      "choicePairs": [
+        [
+          "荒れ",
+          "哀れ"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "104",
+      "correct": "油揚げ",
+      "choicePairs": [
+        [
+          "素揚げ",
+          "厚揚げ"
+        ],
+        [
+          "素揚げ",
+          "唐揚げ"
+        ],
+        [
+          "厚揚げ",
+          "唐揚げ"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "105",
+      "correct": "一息",
+      "choicePairs": [
+        [
+          "一時",
+          "一言"
+        ],
+        [
+          "一時",
+          "一声"
+        ],
+        [
+          "一言",
+          "一声"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "106",
+      "correct": "稲妻",
+      "choicePairs": [
+        [
+          "稲穂",
+          "稲光"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "107",
+      "correct": "今更",
+      "choicePairs": [
+        [
+          "今頃",
+          "今時"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "108",
+      "correct": "岩場",
+      "choicePairs": [
+        [
+          "砂場",
+          "水場"
+        ],
+        [
+          "砂場",
+          "岩間"
+        ],
+        [
+          "水場",
+          "岩間"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "109",
+      "correct": "大皿",
+      "choicePairs": [
+        [
+          "小皿",
+          "平皿"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "110",
+      "correct": "浮き輪",
+      "choicePairs": [
+        [
+          "浮き草",
+          "浮き袋"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "111",
+      "correct": "裏口",
+      "choicePairs": [
+        [
+          "裏道",
+          "裏庭"
+        ],
+        [
+          "裏道",
+          "間口"
+        ],
+        [
+          "裏庭",
+          "間口"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "112",
+      "correct": "上回る",
+      "choicePairs": [
+        [
+          "下回る",
+          "出回る"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "113",
+      "correct": "大通り",
+      "choicePairs": [
+        [
+          "裏通り",
+          "表通り"
+        ],
+        [
+          "裏通り",
+          "大回り"
+        ],
+        [
+          "表通り",
+          "大回り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "114",
+      "correct": "折り紙",
+      "choicePairs": [
+        [
+          "折り目",
+          "折り箱"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "115",
+      "correct": "寝坊",
+      "choicePairs": [
+        [
+          "寝相",
+          "寝言"
+        ],
+        [
+          "寝相",
+          "寝床"
+        ],
+        [
+          "寝言",
+          "寝床"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "116",
+      "correct": "音読み",
+      "choicePairs": [
+        [
+          "訓読み",
+          "棒読み"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "117",
+      "correct": "買い物",
+      "choicePairs": [
+        [
+          "洗い物",
+          "縫い物"
+        ],
+        [
+          "洗い物",
+          "食い物"
+        ],
+        [
+          "縫い物",
+          "食い物"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "118",
+      "correct": "帰り道",
+      "choicePairs": [
+        [
+          "回り道",
+          "寄り道"
+        ],
+        [
+          "回り道",
+          "通り道"
+        ],
+        [
+          "寄り道",
+          "通り道"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "119",
+      "correct": "顔付き",
+      "choicePairs": [
+        [
+          "目付き",
+          "手付き"
+        ],
+        [
+          "目付き",
+          "腰付き"
+        ],
+        [
+          "手付き",
+          "腰付き"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "120",
+      "correct": "水筒",
+      "choicePairs": [
+        [
+          "水道",
+          "水槽"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "121",
+      "correct": "川辺",
+      "choicePairs": [
+        [
+          "海辺",
+          "浜辺"
+        ],
+        [
+          "海辺",
+          "川岸"
+        ],
+        [
+          "浜辺",
+          "川岸"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "122",
+      "correct": "木陰",
+      "choicePairs": [
+        [
+          "日陰",
+          "物陰"
+        ],
+        [
+          "日陰",
+          "葉陰"
+        ],
+        [
+          "物陰",
+          "葉陰"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "123",
+      "correct": "決まり",
+      "choicePairs": [
+        [
+          "締まり",
+          "止まり"
+        ],
+        [
+          "締まり",
+          "詰まり"
+        ],
+        [
+          "止まり",
+          "詰まり"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "124",
+      "correct": "口元",
+      "choicePairs": [
+        [
+          "足元",
+          "耳元"
+        ],
+        [
+          "足元",
+          "目元"
+        ],
+        [
+          "耳元",
+          "目元"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "125",
+      "correct": "雲行き",
+      "choicePairs": [
+        [
+          "先行き",
+          "奥行き"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "126",
+      "correct": "小鳥",
+      "choicePairs": [
+        [
+          "小鳩",
+          "小鹿"
+        ],
+        [
+          "小鳩",
+          "小熊"
+        ],
+        [
+          "小鹿",
+          "小熊"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "127",
+      "correct": "品物",
+      "choicePairs": [
+        [
+          "品数",
+          "果物"
+        ],
+        [
+          "品数",
+          "建物"
+        ],
+        [
+          "果物",
+          "建物"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "128",
+      "correct": "締切",
+      "choicePairs": [
+        [
+          "貸切",
+          "踏切"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "129",
+      "correct": "朱色",
+      "choicePairs": [
+        [
+          "茶色",
+          "黄色"
+        ],
+        [
+          "茶色",
+          "桃色"
+        ],
+        [
+          "黄色",
+          "桃色"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "130",
+      "correct": "大根",
+      "choicePairs": [
+        [
+          "大豆",
+          "代金"
+        ],
+        [
+          "大豆",
+          "台本"
+        ],
+        [
+          "代金",
+          "台本"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "131",
+      "correct": "宝物",
+      "choicePairs": [
+        [
+          "宝箱",
+          "宝船"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "132",
+      "correct": "苗木",
+      "choicePairs": [
+        [
+          "植木",
+          "若木"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "133",
+      "correct": "手品",
+      "choicePairs": [
+        [
+          "手順",
+          "手近"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "134",
+      "correct": "手前",
+      "choicePairs": [
+        [
+          "手間",
+          "出前"
+        ],
+        [
+          "手間",
+          "名前"
+        ],
+        [
+          "出前",
+          "名前"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "135",
+      "correct": "出掛ける",
+      "choicePairs": [
+        [
+          "見掛ける",
+          "仕掛ける"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "136",
+      "correct": "手袋",
+      "choicePairs": [
+        [
+          "紙袋",
+          "胃袋"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "137",
+      "correct": "途中",
+      "choicePairs": [
+        [
+          "土中",
+          "中途"
+        ],
+        [
+          "土中",
+          "空中"
+        ],
+        [
+          "中途",
+          "空中"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "138",
+      "correct": "朝焼け",
+      "choicePairs": [
+        [
+          "夕焼け",
+          "日焼け"
+        ],
+        [
+          "夕焼け",
+          "霜焼け"
+        ],
+        [
+          "日焼け",
+          "霜焼け"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "139",
+      "correct": "冬空",
+      "choicePairs": [
+        [
+          "夕空",
+          "夜空"
+        ],
+        [
+          "夕空",
+          "星空"
+        ],
+        [
+          "夜空",
+          "星空"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "140",
+      "correct": "雨雲",
+      "choicePairs": [
+        [
+          "雨具",
+          "雪雲"
+        ],
+        [
+          "雨具",
+          "朝雲"
+        ],
+        [
+          "雪雲",
+          "朝雲"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "141",
+      "correct": "石段",
+      "choicePairs": [
+        [
+          "階段",
+          "一段"
+        ],
+        [
+          "階段",
+          "石垣"
+        ],
+        [
+          "一段",
+          "石垣"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "142",
+      "correct": "枝豆",
+      "choicePairs": [
+        [
+          "黒豆",
+          "空豆"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "143",
+      "correct": "若葉",
+      "choicePairs": [
+        [
+          "双葉",
+          "青葉"
+        ],
+        [
+          "双葉",
+          "落葉"
+        ],
+        [
+          "青葉",
+          "落葉"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "144",
+      "correct": "戸棚",
+      "choicePairs": [
+        [
+          "本棚",
+          "書棚"
+        ],
+        [
+          "本棚",
+          "神棚"
+        ],
+        [
+          "書棚",
+          "神棚"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "145",
+      "correct": "茶碗",
+      "choicePairs": [
+        [
+          "茶番",
+          "茶瓶"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "146",
+      "correct": "包丁",
+      "choicePairs": [
+        [
+          "校長",
+          "膨張"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "147",
+      "correct": "納豆",
+      "choicePairs": [
+        [
+          "熱湯",
+          "納得"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "148",
+      "correct": "改札",
+      "choicePairs": [
+        [
+          "改作",
+          "開発"
+        ],
+        [
+          "改作",
+          "解説"
+        ],
+        [
+          "改作",
+          "解散"
+        ],
+        [
+          "開発",
+          "解説"
+        ],
+        [
+          "開発",
+          "解散"
+        ],
+        [
+          "解説",
+          "解散"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "149",
+      "correct": "汽車",
+      "choicePairs": [
+        [
+          "貨車",
+          "客車"
+        ],
+        [
+          "貨車",
+          "馬車"
+        ],
+        [
+          "客車",
+          "馬車"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "150",
+      "correct": "霜柱",
+      "choicePairs": [
+        [
+          "火柱",
+          "茶柱"
+        ],
+        [
+          "火柱",
+          "水柱"
+        ],
+        [
+          "茶柱",
+          "水柱"
+        ]
+      ],
+      "status": "pass"
+    }
+  ],
+  "receivedAt": "2026-12-11T00:56:30.191400+00:00"
+}

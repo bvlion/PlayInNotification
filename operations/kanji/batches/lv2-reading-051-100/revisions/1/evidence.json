@@ -1,0 +1,1296 @@
+{
+  "revision": 1,
+  "batchId": "lv2-reading-051-100",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "固定素材Lv2同方向の正答50件を採用。先行001〜050と表記・読みの重複なし。作成担当がコトバンク見出し・辞書本文と青空文庫17,436本文のルビで候補を照合。50問提出後、055の根拠文に助詞の重複を修正する旨の報告があり、利用上限後に作成済み最終ファイルを回収。最終SHAは668d521643856936d4947ec68af1df0019d5dd64354a2d1114e7479cc36605d2。",
+  "questions": [
+    {
+      "id": "051",
+      "correct": {
+        "writtenForm": "木枯らし",
+        "reading": "こがらし",
+        "sourceUrl": "https://kotobank.jp/word/木枯らし-498760"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "気晴らし",
+          "reading": "きばらし",
+          "sourceUrl": "https://kotobank.jp/word/気晴らし-51410"
+        },
+        {
+          "writtenForm": "見晴らし",
+          "reading": "みはらし",
+          "sourceUrl": "https://kotobank.jp/word/見晴し-639484"
+        }
+      ],
+      "difficultyFit": "季節の描写で聞く「こがらし」を、木を枯らす風という成り立ちと漢字表記に結び付ける。",
+      "directionAndCandidateRationale": "気晴らしは「らし」が一致し、「が／ば」はア段の濁音。見晴らしは後半の「らし」が一致し、三語とも「らし」の前に二拍ある。"
+    },
+    {
+      "id": "052",
+      "correct": {
+        "writtenForm": "暖簾",
+        "reading": "のれん",
+        "sourceUrl": "https://kotobank.jp/word/暖簾-22945"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "可憐",
+          "reading": "かれん",
+          "sourceUrl": "https://kotobank.jp/word/可憐-468432"
+        },
+        {
+          "writtenForm": "未練",
+          "reading": "みれん",
+          "sourceUrl": "https://kotobank.jp/word/未練-640494"
+        },
+        {
+          "writtenForm": "悲恋",
+          "reading": "ひれん",
+          "sourceUrl": "https://kotobank.jp/word/悲恋-614295"
+        }
+      ],
+      "difficultyFit": "店先で見かける布の名と、「暖」を通常の「だん」で取れない読みを対応させる。",
+      "directionAndCandidateRationale": "可憐は「れん」が一致して初めの一拍だけ異なる。未練は「れん」が一致し、語頭はともに鼻音で始まる。悲恋は「れん」が一致する三拍の語で、「憐」「練」とも異なる字を使う。"
+    },
+    {
+      "id": "053",
+      "correct": {
+        "writtenForm": "海豚",
+        "reading": "いるか",
+        "sourceUrl": "https://kotobank.jp/word/海豚-436539"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "五日",
+          "reading": "いつか",
+          "sourceUrl": "https://kotobank.jp/word/五日-433924"
+        },
+        {
+          "writtenForm": "田舎",
+          "reading": "いなか",
+          "sourceUrl": "https://kotobank.jp/word/田舎-435068"
+        }
+      ],
+      "difficultyFit": "水族館でもおなじみの名を、個々の字の音訓から作れない二字の表記に対応させる。",
+      "directionAndCandidateRationale": "五日は「い」で始まり「か」で終わり、中央の一拍が異なる。田舎は初めの「い」と最後の「か」が一致する三拍語で、間の一拍が異なる。"
+    },
+    {
+      "id": "054",
+      "correct": {
+        "writtenForm": "海月",
+        "reading": "くらげ",
+        "sourceUrl": "https://kotobank.jp/word/水母-171775"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "木陰",
+          "reading": "こかげ",
+          "sourceUrl": "https://kotobank.jp/word/木陰-498655"
+        },
+        {
+          "writtenForm": "暗闇",
+          "reading": "くらやみ",
+          "sourceUrl": "https://kotobank.jp/word/暗闇-485821"
+        }
+      ],
+      "difficultyFit": "水辺の生き物として名は身近で、「くらげ」を海と月の組合せに結び付ける。",
+      "directionAndCandidateRationale": "木陰は「こ／く」は同じカ行で、末尾の「げ」が一致する。暗闇は「くら」で始まり、語頭二拍を手掛かりに選びやすい。"
+    },
+    {
+      "id": "055",
+      "correct": {
+        "writtenForm": "柚子",
+        "reading": "ゆず",
+        "sourceUrl": "https://kotobank.jp/word/ゆず-12739"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "地図",
+          "reading": "ちず",
+          "sourceUrl": "https://kotobank.jp/word/地図-96154"
+        },
+        {
+          "writtenForm": "油脂",
+          "reading": "ゆし",
+          "sourceUrl": "https://kotobank.jp/word/油脂-145073"
+        },
+        {
+          "writtenForm": "融通",
+          "reading": "ゆずう",
+          "sourceUrl": "https://kotobank.jp/word/融通-650828"
+        }
+      ],
+      "difficultyFit": "果物や香りの名を知っていても、「ゆず」の「ず」を「子」に対応させる語の知識が要る。",
+      "directionAndCandidateRationale": "地図は後ろの「ず」が一致する二拍語。油脂は初めの「ゆ」が一致し、末尾はサ行とザ行の違い。融通は辞書に載る「ゆずう」は、「ゆず」の末尾に一拍加わった読み。"
+    },
+    {
+      "id": "056",
+      "correct": {
+        "writtenForm": "艶やか",
+        "reading": "あでやか",
+        "sourceUrl": "https://kotobank.jp/word/艶やか-425780"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鮮やか",
+          "reading": "あざやか",
+          "sourceUrl": "https://kotobank.jp/word/鮮やか-424265"
+        },
+        {
+          "writtenForm": "淑やか",
+          "reading": "しとやか",
+          "sourceUrl": "https://kotobank.jp/word/淑やか-522225"
+        },
+        {
+          "writtenForm": "穏やか",
+          "reading": "おだやか",
+          "sourceUrl": "https://kotobank.jp/word/穏やか-452865"
+        }
+      ],
+      "difficultyFit": "華やかさを表す「あでやか」と「艶」の対応を、同じ送りの形容動詞と見分ける。",
+      "directionAndCandidateRationale": "鮮やかは語頭の「あ」から「やか」までの間の一拍だけが異なり、色の描写にも使う。淑やかは「やか」が一致し、人の上品な様子を表す語として近い。穏やかは中ほどが同じダ行で、末尾の「やか」が一致する。"
+    },
+    {
+      "id": "057",
+      "correct": {
+        "writtenForm": "清々しい",
+        "reading": "すがすがしい",
+        "sourceUrl": "https://kotobank.jp/word/清清しい-540807"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "瑞々しい",
+          "reading": "みずみずしい",
+          "sourceUrl": "https://kotobank.jp/word/瑞瑞しい-638141"
+        },
+        {
+          "writtenForm": "若々しい",
+          "reading": "わかわかしい",
+          "sourceUrl": "https://kotobank.jp/word/若若しい-664732"
+        },
+        {
+          "writtenForm": "図々しい",
+          "reading": "ずうずうしい",
+          "sourceUrl": "https://kotobank.jp/word/図図しい-540456"
+        }
+      ],
+      "difficultyFit": "気分や空気の描写で聞く「すがすがしい」を、清の反復が作る専用の読みに対応させる。",
+      "directionAndCandidateRationale": "瑞々しいは二拍の反復に「しい」が続き、反復部には「す／ず」の清濁がある。若々しいは二拍繰り返しと「しい」が一致し、反復部の後半が「か／が」。図々しいは「ずう」を繰り返して「しい」が付き、「ず／す」の清濁で紛らわしい。"
+    },
+    {
+      "id": "058",
+      "correct": {
+        "writtenForm": "躓く",
+        "reading": "つまずく",
+        "sourceUrl": "https://kotobank.jp/word/躓く-572416"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "呟く",
+          "reading": "つぶやく",
+          "sourceUrl": "https://kotobank.jp/word/呟く-572263"
+        },
+        {
+          "writtenForm": "続く",
+          "reading": "つづく",
+          "sourceUrl": "https://kotobank.jp/word/続く-571897"
+        },
+        {
+          "writtenForm": "跪く",
+          "reading": "ひざまずく",
+          "sourceUrl": "https://kotobank.jp/word/跪く-609747"
+        }
+      ],
+      "difficultyFit": "普段使う「つまずく」の送り仮名と、「つまず」を一字で受ける表記の対応を問う。",
+      "directionAndCandidateRationale": "呟くは「つ」と末尾の「く」が一致する四拍の動詞で、中央に濁音が入る。続くは最初の「つ」と送り仮名の「く」が一致し、「つづ／つまず」の「づ／ず」が同じ音。跪くは「ひざ」に続く部分が「まずく」で一致し、足の動きを表す。"
+    },
+    {
+      "id": "059",
+      "correct": {
+        "writtenForm": "疎い",
+        "reading": "うとい",
+        "sourceUrl": "https://kotobank.jp/word/疎い-441018"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "薄い",
+          "reading": "うすい",
+          "sourceUrl": "https://kotobank.jp/word/薄い-439773"
+        },
+        {
+          "writtenForm": "太い",
+          "reading": "ふとい",
+          "sourceUrl": "https://kotobank.jp/word/太い-619658"
+        },
+        {
+          "writtenForm": "尊い",
+          "reading": "とうとい",
+          "sourceUrl": "https://kotobank.jp/word/尊い-561386"
+        }
+      ],
+      "difficultyFit": "「よく知らない」という会話でも使う意味を、日常では多くない「疎」の訓読みに結び付ける。",
+      "directionAndCandidateRationale": "薄いは「う」と送り仮名の「い」が共通し、間の一拍だけ異なる。太いは後ろの「とい」が一致し、先頭の「う／ふ」は母音が同じ。尊いは「うとい」を含み、前に「と」を足した形で、送り仮名が一致する。"
+    },
+    {
+      "id": "060",
+      "correct": {
+        "writtenForm": "滅多",
+        "reading": "めった",
+        "sourceUrl": "https://kotobank.jp/word/滅多-644027"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "滅茶",
+          "reading": "めっちゃ",
+          "sourceUrl": "https://kotobank.jp/word/滅茶-643954"
+        },
+        {
+          "writtenForm": "目下",
+          "reading": "めした",
+          "sourceUrl": "https://kotobank.jp/word/目下-643739"
+        }
+      ],
+      "difficultyFit": "「めったに」の形で聞く語を、促音を含む「滅多」として認識する。",
+      "directionAndCandidateRationale": "滅茶は「滅」と「めっ」が共通し、終わりだけ「た／ちゃ」と異なる。目下は「め」と末尾の「た」が一致し、中央の一拍が異なる。"
+    },
+    {
+      "id": "061",
+      "correct": {
+        "writtenForm": "蚊帳",
+        "reading": "かや",
+        "sourceUrl": "https://kotobank.jp/word/蚊帳-46961"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "火薬",
+          "reading": "かやく",
+          "sourceUrl": "https://kotobank.jp/word/火薬-467022"
+        },
+        {
+          "writtenForm": "酒屋",
+          "reading": "さかや",
+          "sourceUrl": "https://kotobank.jp/word/酒屋-68576"
+        },
+        {
+          "writtenForm": "貸家",
+          "reading": "かしや",
+          "sourceUrl": "https://kotobank.jp/word/貸家-461957"
+        }
+      ],
+      "difficultyFit": "夏の生活や物語で聞く「かや」から、蚊を防ぐ布という用途を思い浮かべて二字を選ぶ。",
+      "directionAndCandidateRationale": "火薬は冒頭が「かや」と一致し、末尾に「く」を足した読み。酒屋は最後の二拍が「かや」と一致する。貸家は「か」と「や」に挟まる「し」が一拍増える。"
+    },
+    {
+      "id": "062",
+      "correct": {
+        "writtenForm": "饅頭",
+        "reading": "まんじゅう",
+        "sourceUrl": "https://kotobank.jp/word/饅頭-137951"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "満場",
+          "reading": "まんじょう",
+          "sourceUrl": "https://kotobank.jp/word/満場-636654"
+        },
+        {
+          "writtenForm": "三十",
+          "reading": "さんじゅう",
+          "sourceUrl": "https://kotobank.jp/word/三十-513657"
+        },
+        {
+          "writtenForm": "先住",
+          "reading": "せんじゅう",
+          "sourceUrl": "https://kotobank.jp/word/先住-550122"
+        }
+      ],
+      "difficultyFit": "身近な菓子の名を、「頭」が「じゅう」に当たる二字の表記と結び付ける。",
+      "directionAndCandidateRationale": "満場は「まん」と長音の拍が一致し、「じゅ／じょ」の違いが小さい。三十は「んじゅう」が一致し、語頭の一拍だけ異なる。先住は「んじゅう」が一致し、前の一拍が異なる。"
+    },
+    {
+      "id": "063",
+      "correct": {
+        "writtenForm": "竹輪",
+        "reading": "ちくわ",
+        "sourceUrl": "https://kotobank.jp/word/竹輪-565672"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "竹林",
+          "reading": "ちくりん",
+          "sourceUrl": "https://kotobank.jp/word/竹林-560144"
+        },
+        {
+          "writtenForm": "内輪",
+          "reading": "うちわ",
+          "sourceUrl": "https://kotobank.jp/word/内輪-440701"
+        },
+        {
+          "writtenForm": "乳首",
+          "reading": "ちくび",
+          "sourceUrl": "https://kotobank.jp/word/乳首-565632"
+        }
+      ],
+      "difficultyFit": "食品の「ちくわ」を、「竹」と輪の「わ」の両方を使う表記に対応させる。",
+      "directionAndCandidateRationale": "竹林は「竹」と「ちく」まで一致し、後ろの字に目を向けないと迷いやすい。内輪は「輪」の字と最後の「わ」が共通し、同じ三拍で「ち」の位置が一拍ずれる。乳首は「ちく」まで一致し、同じ三拍の語で末尾が異なる。"
+    },
+    {
+      "id": "064",
+      "correct": {
+        "writtenForm": "雑炊",
+        "reading": "ぞうすい",
+        "sourceUrl": "https://kotobank.jp/word/雑炊-89482"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "総帥",
+          "reading": "そうすい",
+          "sourceUrl": "https://kotobank.jp/word/総帥-552648"
+        },
+        {
+          "writtenForm": "香水",
+          "reading": "こうすい",
+          "sourceUrl": "https://kotobank.jp/word/香水-62394"
+        }
+      ],
+      "difficultyFit": "料理の名から、「雑」と、炊くことを表す「炊」の組み合わせを選ぶ。",
+      "directionAndCandidateRationale": "総帥は最初の「ぞ／そ」が清濁の違いで、後ろの「うすい」が一致する。香水は末尾の「うすい」が一致し、先頭の一拍だけ異なる。"
+    },
+    {
+      "id": "065",
+      "correct": {
+        "writtenForm": "味醂",
+        "reading": "みりん",
+        "sourceUrl": "https://kotobank.jp/word/味醂-139901"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "未練",
+          "reading": "みれん",
+          "sourceUrl": "https://kotobank.jp/word/未練-640494"
+        },
+        {
+          "writtenForm": "微塵",
+          "reading": "みじん",
+          "sourceUrl": "https://kotobank.jp/word/微塵-610134"
+        },
+        {
+          "writtenForm": "密林",
+          "reading": "みつりん",
+          "sourceUrl": "https://kotobank.jp/word/密林-638846"
+        }
+      ],
+      "difficultyFit": "家庭科や料理で聞く調味料の名を、仮名でもよく見かける表記から二字の漢字に対応させる。",
+      "directionAndCandidateRationale": "未練は「み」と「ん」が一致し、「り／れ」はラ行の母音違い。微塵は「み」と「ん」が一致し、間の一拍だけ異なる。密林は語頭の「み」と末尾の「りん」が一致し、中央に一拍加わる。"
+    },
+    {
+      "id": "066",
+      "correct": {
+        "writtenForm": "巫女",
+        "reading": "みこ",
+        "sourceUrl": "https://kotobank.jp/word/巫女-124556"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "神輿",
+          "reading": "みこし",
+          "sourceUrl": "https://kotobank.jp/word/神輿-138437"
+        },
+        {
+          "writtenForm": "未婚",
+          "reading": "みこん",
+          "sourceUrl": "https://kotobank.jp/word/未婚-637564"
+        }
+      ],
+      "difficultyFit": "正月や神社など身近な場面で聞く人の呼び名を、「巫」を含む表記と結び付ける。",
+      "directionAndCandidateRationale": "神輿は語頭の「みこ」が一致し、同じ祭礼の場面で見聞きする。未婚は「みこ」に「ん」を添えた読みで、二字の形も揃う。"
+    },
+    {
+      "id": "067",
+      "correct": {
+        "writtenForm": "岩魚",
+        "reading": "いわな",
+        "sourceUrl": "https://kotobank.jp/word/岩魚-436997"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "岩屋",
+          "reading": "いわや",
+          "sourceUrl": "https://kotobank.jp/word/岩屋-32746"
+        },
+        {
+          "writtenForm": "岩間",
+          "reading": "いわま",
+          "sourceUrl": "https://kotobank.jp/word/岩間-32727"
+        },
+        {
+          "writtenForm": "岩場",
+          "reading": "いわば",
+          "sourceUrl": "https://kotobank.jp/word/岩場-437011"
+        }
+      ],
+      "difficultyFit": "渓流で見聞きする魚の名を、岩と魚の二字から「いわな」となる対応で選ぶ。",
+      "directionAndCandidateRationale": "岩屋は「岩」と「いわ」が共通し、末尾の一拍だけ異なる。岩間は「岩」と「いわ」が共通し、「な／ま」は同じア段の鼻音。岩場は「岩」と「いわ」が共通する三拍語で、川の様子を表す場面でも見かける。"
+    },
+    {
+      "id": "068",
+      "correct": {
+        "writtenForm": "鵞鳥",
+        "reading": "がちょう",
+        "sourceUrl": "https://kotobank.jp/word/鵞鳥-1753386"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "野鳥",
+          "reading": "やちょう",
+          "sourceUrl": "https://kotobank.jp/word/野鳥-143783"
+        },
+        {
+          "writtenForm": "課長",
+          "reading": "かちょう",
+          "sourceUrl": "https://kotobank.jp/word/課長-464003"
+        },
+        {
+          "writtenForm": "学長",
+          "reading": "がくちょう",
+          "sourceUrl": "https://kotobank.jp/word/学長-460515"
+        }
+      ],
+      "difficultyFit": "鳥の名として知り得る「がちょう」から、鳥の字と「鵞」を組み合わせた表記を選ぶ。",
+      "directionAndCandidateRationale": "野鳥は末字の「鳥」と「ちょう」が一致し、先頭の一拍だけ異なる。課長は「が／か」が清濁の違いで、「ちょう」が一致する。学長は「が」に続く「く」が一拍増える。"
+    },
+    {
+      "id": "069",
+      "correct": {
+        "writtenForm": "雉子",
+        "reading": "きじ",
+        "sourceUrl": "https://kotobank.jp/word/雉-472682"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "棋士",
+          "reading": "きし",
+          "sourceUrl": "https://kotobank.jp/word/棋士-473443"
+        },
+        {
+          "writtenForm": "議事",
+          "reading": "ぎじ",
+          "sourceUrl": "https://kotobank.jp/word/議事-50343"
+        },
+        {
+          "writtenForm": "技師",
+          "reading": "ぎし",
+          "sourceUrl": "https://kotobank.jp/word/技師-473467"
+        }
+      ],
+      "difficultyFit": "昔話や野鳥の名で聞く「きじ」を、「子」まで含む表記と結び付ける。",
+      "directionAndCandidateRationale": "棋士は最初の「き」が一致し、「じ／し」の清濁が異なる。議事は末尾の「じ」が一致し、「き／ぎ」が清濁の違い。技師は「き／ぎ」と「じ／し」の清濁がそれぞれ逆になる。"
+    },
+    {
+      "id": "070",
+      "correct": {
+        "writtenForm": "宮司",
+        "reading": "ぐうじ",
+        "sourceUrl": "https://kotobank.jp/word/宮司-54875"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "軍事",
+          "reading": "ぐんじ",
+          "sourceUrl": "https://kotobank.jp/word/軍事-487691"
+        },
+        {
+          "writtenForm": "行司",
+          "reading": "ぎょうじ",
+          "sourceUrl": "https://kotobank.jp/word/行司-52680"
+        },
+        {
+          "writtenForm": "公示",
+          "reading": "こうじ",
+          "sourceUrl": "https://kotobank.jp/word/公示-159358"
+        }
+      ],
+      "difficultyFit": "神社で耳にする役職名を、「宮」を「ぐう」と読む二字の表記に対応させる。",
+      "directionAndCandidateRationale": "軍事は「ぐ」と末尾の「じ」が共通し、間の「う／ん」が異なる。行司は末字「司」と長音に続く「じ」が共通し、人の役目を表す二字語でもある。公示は「うじ」が共通し、語頭の一拍が異なる。"
+    },
+    {
+      "id": "071",
+      "correct": {
+        "writtenForm": "境内",
+        "reading": "けいだい",
+        "sourceUrl": "https://kotobank.jp/word/境内-488994"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "形態",
+          "reading": "けいたい",
+          "sourceUrl": "https://kotobank.jp/word/形態-488987"
+        },
+        {
+          "writtenForm": "境界",
+          "reading": "きょうかい",
+          "sourceUrl": "https://kotobank.jp/word/境界-52452"
+        },
+        {
+          "writtenForm": "系統",
+          "reading": "けいとう",
+          "sourceUrl": "https://kotobank.jp/word/系統-489097"
+        }
+      ],
+      "difficultyFit": "神社や寺の案内で目にする語で、「境」を「けい」と読む表記と敷地の意味を結び付ける。",
+      "directionAndCandidateRationale": "形態は後半の「だ／た」の清濁が異なり、他の拍が一致する。境界は「境」が一致して末尾が「い」で、どちらも土地の範囲に関わる。系統は初めの「けい」が一致し、二字で四拍という長さが同じ。"
+    },
+    {
+      "id": "072",
+      "correct": {
+        "writtenForm": "蝙蝠",
+        "reading": "こうもり",
+        "sourceUrl": "https://kotobank.jp/word/蝙蝠-468842"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "子守",
+          "reading": "こもり",
+          "sourceUrl": "https://kotobank.jp/word/子守-66311"
+        },
+        {
+          "writtenForm": "校門",
+          "reading": "こうもん",
+          "sourceUrl": "https://kotobank.jp/word/校門-497634"
+        },
+        {
+          "writtenForm": "小売",
+          "reading": "こうり",
+          "sourceUrl": "https://kotobank.jp/word/小売-178972"
+        }
+      ],
+      "difficultyFit": "生き物の名は身近で、二字とも虫偏の表記を「こうもり」として覚える必要がある。",
+      "directionAndCandidateRationale": "子守は最初の「こ」のあとに長音の一拍を足すと「こうもり」になる。校門は最初の「こうも」が一致し、末尾の一拍だけ異なる。小売は「こう」と「り」が一致し、間の「も」が一拍抜ける。"
+    },
+    {
+      "id": "073",
+      "correct": {
+        "writtenForm": "神楽",
+        "reading": "かぐら",
+        "sourceUrl": "https://kotobank.jp/word/神楽-43842"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "家具",
+          "reading": "かぐ",
+          "sourceUrl": "https://kotobank.jp/word/家具-43520"
+        },
+        {
+          "writtenForm": "胡坐",
+          "reading": "あぐら",
+          "sourceUrl": "https://kotobank.jp/word/胡床-423614"
+        },
+        {
+          "writtenForm": "川原",
+          "reading": "かわら",
+          "sourceUrl": "https://kotobank.jp/word/河原-48339"
+        }
+      ],
+      "difficultyFit": "祭りの音楽や舞として知り得る語を、「神」と「楽」を組み合わせた固有の読みへ結び付ける。",
+      "directionAndCandidateRationale": "家具は「かぐ」が一致し、末尾に「ら」を加えると提示読みになる。胡坐は「ぐら」が一致し、語頭の「か／あ」が異なる。川原は初めの「か」と最後の「ら」が一致し、中の一拍が異なる。"
+    },
+    {
+      "id": "074",
+      "correct": {
+        "writtenForm": "琥珀",
+        "reading": "こはく",
+        "sourceUrl": "https://kotobank.jp/word/琥珀-65771"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "告白",
+          "reading": "こくはく",
+          "sourceUrl": "https://kotobank.jp/word/告白-64168"
+        },
+        {
+          "writtenForm": "紅白",
+          "reading": "こうはく",
+          "sourceUrl": "https://kotobank.jp/word/紅白-497128"
+        }
+      ],
+      "difficultyFit": "宝石や色の名として見聞きする「こはく」に、意味と読みが語全体で定まる二字を対応させる。",
+      "directionAndCandidateRationale": "告白は「こ」と「はく」の間に「く」が一拍入る。紅白は語頭の「こ」に長音の一拍が加わり、残りが一致する。"
+    },
+    {
+      "id": "075",
+      "correct": {
+        "writtenForm": "珊瑚",
+        "reading": "さんご",
+        "sourceUrl": "https://kotobank.jp/word/珊瑚-513328"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "最後",
+          "reading": "さいご",
+          "sourceUrl": "https://kotobank.jp/word/最後-507492"
+        },
+        {
+          "writtenForm": "三度",
+          "reading": "さんど",
+          "sourceUrl": "https://kotobank.jp/word/三度-514353"
+        },
+        {
+          "writtenForm": "錯誤",
+          "reading": "さくご",
+          "sourceUrl": "https://kotobank.jp/word/錯誤-68690"
+        }
+      ],
+      "difficultyFit": "理科や海の話題で聞く名を、同じ王偏を持つ二字の表記に結び付ける。",
+      "directionAndCandidateRationale": "最後は「さ」と「ご」が共通し、間の一拍が異なる。三度は「さん」まで一致し、末尾はどちらもオ段の濁音。錯誤は初めの「さ」と終わりの「ご」が一致し、間の一拍が異なる。"
+    },
+    {
+      "id": "076",
+      "correct": {
+        "writtenForm": "読経",
+        "reading": "どきょう",
+        "sourceUrl": "https://kotobank.jp/word/読経-582346"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "同郷",
+          "reading": "どうきょう",
+          "sourceUrl": "https://kotobank.jp/word/同郷-579907"
+        },
+        {
+          "writtenForm": "土俵",
+          "reading": "どひょう",
+          "sourceUrl": "https://kotobank.jp/word/土俵-176975"
+        }
+      ],
+      "difficultyFit": "葬儀や寺の話題で聞く語を、「読む」「経」という組み合わせの慣用の読みに対応させる。",
+      "directionAndCandidateRationale": "同郷は初めに長音の一拍を足した読みで、「きょう」は一致する。土俵は初めの「ど」と後ろの拗音の母音・長音が一致し、拗音の子音が異なる。"
+    },
+    {
+      "id": "077",
+      "correct": {
+        "writtenForm": "蝋燭",
+        "reading": "ろうそく",
+        "sourceUrl": "https://kotobank.jp/word/蝋燭-662729"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "労作",
+          "reading": "ろうさく",
+          "sourceUrl": "https://kotobank.jp/word/労作-662600"
+        },
+        {
+          "writtenForm": "朗読",
+          "reading": "ろうどく",
+          "sourceUrl": "https://kotobank.jp/word/朗読-662823"
+        },
+        {
+          "writtenForm": "拘束",
+          "reading": "こうそく",
+          "sourceUrl": "https://kotobank.jp/word/拘束-496305"
+        }
+      ],
+      "difficultyFit": "灯りの道具の名から、仮名で見ることも多い「ろうそく」の二字表記を選ぶ。",
+      "directionAndCandidateRationale": "労作は初めの「ろう」と語尾の「く」が一致し、「そ／さ」はサ行の母音違い。朗読は初めの「ろう」と終わりの「く」が一致し、間の一拍が異なる。拘束は後ろの「うそく」が一致し、語頭が一拍違い。"
+    },
+    {
+      "id": "078",
+      "correct": {
+        "writtenForm": "金槌",
+        "reading": "かなづち",
+        "sourceUrl": "https://kotobank.jp/word/金槌-465118"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "金具",
+          "reading": "かなぐ",
+          "sourceUrl": "https://kotobank.jp/word/金具-465052"
+        },
+        {
+          "writtenForm": "相槌",
+          "reading": "あいづち",
+          "sourceUrl": "https://kotobank.jp/word/相槌-421558"
+        }
+      ],
+      "difficultyFit": "工作で身近な道具の名を、「金」と、打つ道具を表す「槌」の組み合わせに対応させる。",
+      "directionAndCandidateRationale": "金具は「金」と「かな」まで一致し、金属の道具に関係する。相槌は「槌」と末尾の「づち」が共通し、最初の二拍が異なる。"
+    },
+    {
+      "id": "079",
+      "correct": {
+        "writtenForm": "雑巾",
+        "reading": "ぞうきん",
+        "sourceUrl": "https://kotobank.jp/word/雑巾-552074"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "雑菌",
+          "reading": "ざっきん",
+          "sourceUrl": "https://kotobank.jp/word/雑菌-510996"
+        },
+        {
+          "writtenForm": "送金",
+          "reading": "そうきん",
+          "sourceUrl": "https://kotobank.jp/word/送金-552071"
+        },
+        {
+          "writtenForm": "増員",
+          "reading": "ぞういん",
+          "sourceUrl": "https://kotobank.jp/word/増員-551807"
+        }
+      ],
+      "difficultyFit": "学校でも使う道具の名を、日常的な読みと「巾」を使う二字の表記に対応させる。",
+      "directionAndCandidateRationale": "雑菌は「雑」の字と「きん」が共通し、「ぞう／ざっ」の部分を混同しやすい。送金は先頭の「ぞ／そ」が清濁の違いで、残りが一致する。増員は「ぞう」と末尾の「ん」が共通し、間の一拍が異なる。"
+    },
+    {
+      "id": "080",
+      "correct": {
+        "writtenForm": "漏斗",
+        "reading": "じょうご",
+        "sourceUrl": "https://kotobank.jp/word/漏斗-152429"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "正午",
+          "reading": "しょうご",
+          "sourceUrl": "https://kotobank.jp/word/正午-79141"
+        },
+        {
+          "writtenForm": "十五",
+          "reading": "じゅうご",
+          "sourceUrl": "https://kotobank.jp/word/十五-2048536"
+        }
+      ],
+      "difficultyFit": "理科の実験で使う道具の名を、「ろうと」という音読みもある表記に結び付ける。",
+      "directionAndCandidateRationale": "正午は「じょ／しょ」の清濁だけが異なり、後ろが一致する。十五は末尾の「ご」が一致し、初めの拗音「じょ／じゅ」の母音だけが異なる。"
+    },
+    {
+      "id": "081",
+      "correct": {
+        "writtenForm": "徳利",
+        "reading": "とっくり",
+        "sourceUrl": "https://kotobank.jp/word/徳利-105356"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "特訓",
+          "reading": "とっくん",
+          "sourceUrl": "https://kotobank.jp/word/特訓-583939"
+        },
+        {
+          "writtenForm": "吃驚",
+          "reading": "びっくり",
+          "sourceUrl": "https://kotobank.jp/word/吃驚-610765"
+        }
+      ],
+      "difficultyFit": "食卓や物語でも見かける器の名を、「徳」と「利」の組合せで促音を含む読みと結び付ける。",
+      "directionAndCandidateRationale": "特訓は「とっく」まで一致し、最後の一拍だけ異なる。吃驚は後半の「っくり」が一致し、最初の一拍だけ異なる。"
+    },
+    {
+      "id": "082",
+      "correct": {
+        "writtenForm": "急須",
+        "reading": "きゅうす",
+        "sourceUrl": "https://kotobank.jp/word/急須-52096"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "急務",
+          "reading": "きゅうむ",
+          "sourceUrl": "https://kotobank.jp/word/急務-477382"
+        },
+        {
+          "writtenForm": "休止",
+          "reading": "きゅうし",
+          "sourceUrl": "https://kotobank.jp/word/休止-476866"
+        }
+      ],
+      "difficultyFit": "お茶をいれる道具の名から、日常で書く機会の少ない「須」を末字に置く二字を選ぶ。",
+      "directionAndCandidateRationale": "急務は「急」と「きゅう」が一致し、末尾が同じウ段。休止は「きゅう」が一致し、「す／し」がサ行の母音違い。"
+    },
+    {
+      "id": "083",
+      "correct": {
+        "writtenForm": "算盤",
+        "reading": "そろばん",
+        "sourceUrl": "https://kotobank.jp/word/算盤-514622"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "碁盤",
+          "reading": "ごばん",
+          "sourceUrl": "https://kotobank.jp/word/碁盤-503799"
+        },
+        {
+          "writtenForm": "序盤",
+          "reading": "じょばん",
+          "sourceUrl": "https://kotobank.jp/word/序盤-535076"
+        },
+        {
+          "writtenForm": "円盤",
+          "reading": "えんばん",
+          "sourceUrl": "https://kotobank.jp/word/円盤-448115"
+        }
+      ],
+      "difficultyFit": "算数の道具の名を、「算」が「そろ」に当たる語全体の表記と結び付ける。",
+      "directionAndCandidateRationale": "碁盤は「盤」と「ばん」が一致し、机上で使う道具の名としても迷いやすい。序盤は「盤」と「ばん」が共通し、最初の拗音がオ段。円盤は「盤」と「ばん」が共通し、読みがともに四拍。"
+    },
+    {
+      "id": "084",
+      "correct": {
+        "writtenForm": "眩暈",
+        "reading": "めまい",
+        "sourceUrl": "https://kotobank.jp/word/目眩-644283"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "見舞",
+          "reading": "みまい",
+          "sourceUrl": "https://kotobank.jp/word/見舞-639566"
+        },
+        {
+          "writtenForm": "姉妹",
+          "reading": "しまい",
+          "sourceUrl": "https://kotobank.jp/word/姉妹-523592"
+        },
+        {
+          "writtenForm": "二枚",
+          "reading": "にまい",
+          "sourceUrl": "https://kotobank.jp/word/二枚-592899"
+        }
+      ],
+      "difficultyFit": "身近な体調の語「めまい」を、普段は仮名でも書く二字の表記と対応させる。",
+      "directionAndCandidateRationale": "見舞は「まい」が一致し、語頭の「め／み」はマ行の母音違い。姉妹は後ろの「まい」が同じで語頭の一拍だけ異なる。二枚は後ろの「まい」が共通する同じ三拍の語。"
+    },
+    {
+      "id": "085",
+      "correct": {
+        "writtenForm": "山車",
+        "reading": "だし",
+        "sourceUrl": "https://kotobank.jp/word/山車-93227"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大師",
+          "reading": "だいし",
+          "sourceUrl": "https://kotobank.jp/word/大師-91211"
+        },
+        {
+          "writtenForm": "打診",
+          "reading": "だしん",
+          "sourceUrl": "https://kotobank.jp/word/打診-93320"
+        },
+        {
+          "writtenForm": "裸足",
+          "reading": "はだし",
+          "sourceUrl": "https://kotobank.jp/word/跣-549261"
+        }
+      ],
+      "difficultyFit": "祭りの出し物として耳にする「だし」を、「山」「車」を個々に読んでも出ない表記に結び付ける。",
+      "directionAndCandidateRationale": "大師は「だ」と「し」の間に「い」が一拍入る。打診は読みの冒頭が「だし」で、最後に「ん」が一拍加わる。裸足は「は」を除くと「だし」になり、二字でまとまった訓の語としても紛らわしい。"
+    },
+    {
+      "id": "086",
+      "correct": {
+        "writtenForm": "氷雨",
+        "reading": "ひさめ",
+        "sourceUrl": "https://kotobank.jp/word/氷雨-609754"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "小雨",
+          "reading": "こさめ",
+          "sourceUrl": "https://kotobank.jp/word/小雨-493514"
+        },
+        {
+          "writtenForm": "日傘",
+          "reading": "ひがさ",
+          "sourceUrl": "https://kotobank.jp/word/日傘-608644"
+        },
+        {
+          "writtenForm": "悲惨",
+          "reading": "ひさん",
+          "sourceUrl": "https://kotobank.jp/word/悲惨-609765"
+        }
+      ],
+      "difficultyFit": "天候の描写で聞く「ひさめ」を、「氷」と「雨」を組み合わせた表記に対応させる。",
+      "directionAndCandidateRationale": "小雨は末字の「雨」と「さめ」が一致し、語頭の一拍だけ異なる。日傘は初めの「ひ」が一致し、「さ」の拍もあり、天気に関わる場面で使う。悲惨は「ひさ」が一致し、最後の一拍だけ異なる。"
+    },
+    {
+      "id": "087",
+      "correct": {
+        "writtenForm": "白夜",
+        "reading": "びゃくや",
+        "sourceUrl": "https://kotobank.jp/word/白夜-20384"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "白衣",
+          "reading": "びゃくえ",
+          "sourceUrl": "https://kotobank.jp/word/白衣-536229"
+        },
+        {
+          "writtenForm": "借家",
+          "reading": "しゃくや",
+          "sourceUrl": "https://kotobank.jp/word/借家-467765"
+        },
+        {
+          "writtenForm": "昨夜",
+          "reading": "さくや",
+          "sourceUrl": "https://kotobank.jp/word/昨夜-509767"
+        }
+      ],
+      "difficultyFit": "地理で聞く現象名を、「白」が「びゃく」に当たる二字の表記に対応させる。",
+      "directionAndCandidateRationale": "白衣は「白」と「びゃく」が一致し、末尾の一拍が異なる。借家は後ろの「くや」が一致し、語頭の拗音「びゃ／しゃ」は母音が同じ。昨夜は末字の「夜」と「くや」が一致し、初めの一拍だけ異なる。"
+    },
+    {
+      "id": "088",
+      "correct": {
+        "writtenForm": "屏風",
+        "reading": "びょうぶ",
+        "sourceUrl": "https://kotobank.jp/word/屏風-121394"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "丈夫",
+          "reading": "じょうぶ",
+          "sourceUrl": "https://kotobank.jp/word/丈夫-533120"
+        },
+        {
+          "writtenForm": "病理",
+          "reading": "びょうり",
+          "sourceUrl": "https://kotobank.jp/word/病理-613609"
+        },
+        {
+          "writtenForm": "勝負",
+          "reading": "しょうぶ",
+          "sourceUrl": "https://kotobank.jp/word/勝負-533116"
+        }
+      ],
+      "difficultyFit": "日本の美術や暮らしで見聞きする「びょうぶ」を、普段は書くことの少ない「屏」を含む表記に結び付ける。",
+      "directionAndCandidateRationale": "丈夫は最初の拗音の子音が異なり、その後の「うぶ」が一致する。病理は初めの「びょう」が共通し、末尾の一拍だけ異なる。勝負は最初の拗音の子音が異なり、その後の「うぶ」が一致する。"
+    },
+    {
+      "id": "089",
+      "correct": {
+        "writtenForm": "納戸",
+        "reading": "なんど",
+        "sourceUrl": "https://kotobank.jp/word/納戸-590642"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "南部",
+          "reading": "なんぶ",
+          "sourceUrl": "https://kotobank.jp/word/南部-108942"
+        },
+        {
+          "writtenForm": "三度",
+          "reading": "さんど",
+          "sourceUrl": "https://kotobank.jp/word/三度-514353"
+        },
+        {
+          "writtenForm": "今度",
+          "reading": "こんど",
+          "sourceUrl": "https://kotobank.jp/word/今度-506427"
+        }
+      ],
+      "difficultyFit": "家の間取りでも見かける収納場所の名を、「納」と「戸」を合わせた読みと結び付ける。",
+      "directionAndCandidateRationale": "南部は「なん」まで一致し、末尾も同じ濁音で始まる。三度は「んど」が一致して語頭の一拍が異なる。今度は「んど」が一致して語頭の一拍が異なる。"
+    },
+    {
+      "id": "090",
+      "correct": {
+        "writtenForm": "友禅",
+        "reading": "ゆうぜん",
+        "sourceUrl": "https://kotobank.jp/word/友禅-144782"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "友人",
+          "reading": "ゆうじん",
+          "sourceUrl": "https://kotobank.jp/word/友人-650808"
+        },
+        {
+          "writtenForm": "優先",
+          "reading": "ゆうせん",
+          "sourceUrl": "https://kotobank.jp/word/優先-650895"
+        },
+        {
+          "writtenForm": "夕飯",
+          "reading": "ゆうはん",
+          "sourceUrl": "https://kotobank.jp/word/夕飯-651104"
+        }
+      ],
+      "difficultyFit": "伝統工芸の名として見聞きする「ゆうぜん」を、染め方を指す二字の表記に結び付ける。",
+      "directionAndCandidateRationale": "友人は「友」と「ゆう」が一致し、後半は濁音と「ん」で終わる。優先は「ぜ／せ」の清濁だけが異なる。夕飯は「ゆう」と最後の「ん」が共通し、途中の一拍が異なる。"
+    },
+    {
+      "id": "091",
+      "correct": {
+        "writtenForm": "生粋",
+        "reading": "きっすい",
+        "sourceUrl": "https://kotobank.jp/word/生粋-474750"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "抜粋",
+          "reading": "ばっすい",
+          "sourceUrl": "https://kotobank.jp/word/抜粋-602681"
+        },
+        {
+          "writtenForm": "渇水",
+          "reading": "かっすい",
+          "sourceUrl": "https://kotobank.jp/word/渇水-464360"
+        },
+        {
+          "writtenForm": "脱水",
+          "reading": "だっすい",
+          "sourceUrl": "https://kotobank.jp/word/脱水-14236"
+        }
+      ],
+      "difficultyFit": "「きっすいの」という人物描写を、まじりけのなさを表す二字の表記に対応させる。",
+      "directionAndCandidateRationale": "抜粋は末字の「粋」と「っすい」が共通し、最初の一拍だけ異なる。渇水は「っすい」が共通し、「き／か」はカ行の母音違い。脱水は「っすい」が共通し、語頭の一拍だけ異なる。"
+    },
+    {
+      "id": "092",
+      "correct": {
+        "writtenForm": "愛嬌",
+        "reading": "あいきょう",
+        "sourceUrl": "https://kotobank.jp/word/愛嬌-421190"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "愛情",
+          "reading": "あいじょう",
+          "sourceUrl": "https://kotobank.jp/word/愛情-421371"
+        },
+        {
+          "writtenForm": "愛称",
+          "reading": "あいしょう",
+          "sourceUrl": "https://kotobank.jp/word/愛称-421367"
+        },
+        {
+          "writtenForm": "影響",
+          "reading": "えいきょう",
+          "sourceUrl": "https://kotobank.jp/word/影響-443036"
+        }
+      ],
+      "difficultyFit": "人柄を描く身近な語の「きょう」に、日常では見慣れにくい「嬌」を結び付ける。",
+      "directionAndCandidateRationale": "愛情は「愛」と「あい」が共通し、後半の拗音の子音が異なる。愛称は「愛」と「あい」が共通し、同様に後半の拗音の子音が異なる。影響は「いきょう」が共通し、最初の母音だけ変わる。"
+    },
+    {
+      "id": "093",
+      "correct": {
+        "writtenForm": "日和",
+        "reading": "ひより",
+        "sourceUrl": "https://kotobank.jp/word/日和-613687"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "日取",
+          "reading": "ひどり",
+          "sourceUrl": "https://kotobank.jp/word/日取-2078003"
+        },
+        {
+          "writtenForm": "一人",
+          "reading": "ひとり",
+          "sourceUrl": "https://kotobank.jp/word/一人-433437"
+        },
+        {
+          "writtenForm": "最寄",
+          "reading": "もより",
+          "sourceUrl": "https://kotobank.jp/word/最寄-2088439"
+        }
+      ],
+      "difficultyFit": "天気や外出の話で聞く「ひより」のうち、日の後ろの「より」を「和」に当てる慣用の表記を選ぶ。",
+      "directionAndCandidateRationale": "日取は「日」「ひ」と末尾の「り」が一致し、予定を立てる場面にも出る。一人は「ひ」と最後の「り」が共通し、「よ／と」はどちらもオ段。最寄は後半の「より」が一致し、初めの一拍だけ異なる。"
+    },
+    {
+      "id": "094",
+      "correct": {
+        "writtenForm": "敷居",
+        "reading": "しきい",
+        "sourceUrl": "https://kotobank.jp/word/敷居-517592"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "芝居",
+          "reading": "しばい",
+          "sourceUrl": "https://kotobank.jp/word/芝居-74675"
+        },
+        {
+          "writtenForm": "敷地",
+          "reading": "しきち",
+          "sourceUrl": "https://kotobank.jp/word/敷地-72651"
+        }
+      ],
+      "difficultyFit": "家の入口や慣用句で出る「しきい」を、「敷」と「居」の組み合わせに結び付ける。",
+      "directionAndCandidateRationale": "芝居は二字目「居」と語頭の「し」、末尾の「い」が共通し、中央の一拍が異なる。敷地は「敷」と「しき」が共通し、末尾の「い／ち」が近い。"
+    },
+    {
+      "id": "095",
+      "correct": {
+        "writtenForm": "干潟",
+        "reading": "ひがた",
+        "sourceUrl": "https://kotobank.jp/word/干潟-119188"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "日向",
+          "reading": "ひなた",
+          "sourceUrl": "https://kotobank.jp/word/日向-109238"
+        },
+        {
+          "writtenForm": "日傘",
+          "reading": "ひがさ",
+          "sourceUrl": "https://kotobank.jp/word/日傘-608644"
+        },
+        {
+          "writtenForm": "小型",
+          "reading": "こがた",
+          "sourceUrl": "https://kotobank.jp/word/小形-498678"
+        }
+      ],
+      "difficultyFit": "地理・理科の授業で知り得る地形の名から、潮が引いた場所を指す漢字表記を選ぶ。",
+      "directionAndCandidateRationale": "日向は「ひ」と最後の「た」が一致し、間の一拍が異なる。日傘は最初の「ひが」が一致し、最後の一拍だけ異なる。小型は末尾の「がた」が共通し、最初の一拍だけ異なる。"
+    },
+    {
+      "id": "096",
+      "correct": {
+        "writtenForm": "手筈",
+        "reading": "てはず",
+        "sourceUrl": "https://kotobank.jp/word/手筈-576623"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "手数",
+          "reading": "てかず",
+          "sourceUrl": "https://kotobank.jp/word/手数-176926"
+        },
+        {
+          "writtenForm": "手配",
+          "reading": "てはい",
+          "sourceUrl": "https://kotobank.jp/word/手配-576605"
+        }
+      ],
+      "difficultyFit": "準備や段取りを表す語として知り得る「てはず」を、普段少ない「筈」の表記に対応させる。",
+      "directionAndCandidateRationale": "手数は「手」と最初の「て」、末尾の「ず」が共通して中ほどの一拍が異なる。手配は「手」と冒頭の「ては」が一致し、準備に関わる語としても近い。"
+    },
+    {
+      "id": "097",
+      "correct": {
+        "writtenForm": "葛藤",
+        "reading": "かっとう",
+        "sourceUrl": "https://kotobank.jp/word/葛藤-45327"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "下等",
+          "reading": "かとう",
+          "sourceUrl": "https://kotobank.jp/word/下等-464816"
+        },
+        {
+          "writtenForm": "回答",
+          "reading": "かいとう",
+          "sourceUrl": "https://kotobank.jp/word/回答-458121"
+        },
+        {
+          "writtenForm": "格好",
+          "reading": "かっこう",
+          "sourceUrl": "https://kotobank.jp/word/格好-464224"
+        }
+      ],
+      "difficultyFit": "物語で人物の迷いを描写する語から、からみ合うつるに由来する二字の表記を選ぶ。",
+      "directionAndCandidateRationale": "下等は促音「っ」を除くと「かとう」になる。回答は語頭の「か」と後半の「とう」が一致し、間の一拍が異なる。格好は前半が「かっ」で一致して、後半の長音の子音が異なる。"
+    },
+    {
+      "id": "098",
+      "correct": {
+        "writtenForm": "会釈",
+        "reading": "えしゃく",
+        "sourceUrl": "https://kotobank.jp/word/会釈-178718"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "解釈",
+          "reading": "かいしゃく",
+          "sourceUrl": "https://kotobank.jp/word/解釈-42466"
+        },
+        {
+          "writtenForm": "磁石",
+          "reading": "じしゃく",
+          "sourceUrl": "https://kotobank.jp/word/磁石-73268"
+        },
+        {
+          "writtenForm": "保釈",
+          "reading": "ほしゃく",
+          "sourceUrl": "https://kotobank.jp/word/保釈-133029"
+        }
+      ],
+      "difficultyFit": "目礼や軽いお辞儀を描く文で出る「えしゃく」を、会を「え」と読む二字表記から選ぶ。",
+      "directionAndCandidateRationale": "解釈は末字「釈」と「しゃく」が共通し、初めの音のかたまりが異なる。磁石は「しゃく」が一致し、初めの一拍だけが異なる。保釈は「釈」「しゃく」が共通して、初めの一拍だけが異なる。"
+    },
+    {
+      "id": "099",
+      "correct": {
+        "writtenForm": "賽銭",
+        "reading": "さいせん",
+        "sourceUrl": "https://kotobank.jp/word/賽銭-68019"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "最善",
+          "reading": "さいぜん",
+          "sourceUrl": "https://kotobank.jp/word/最善-507946"
+        },
+        {
+          "writtenForm": "債券",
+          "reading": "さいけん",
+          "sourceUrl": "https://kotobank.jp/word/債券-67829"
+        },
+        {
+          "writtenForm": "作戦",
+          "reading": "さくせん",
+          "sourceUrl": "https://kotobank.jp/word/作戦-68713"
+        }
+      ],
+      "difficultyFit": "神社などで聞く「さいせん」を、貨幣の「銭」と、礼に関わる「賽」の組合せに結び付ける。",
+      "directionAndCandidateRationale": "最善は「せ／ぜ」の清濁が異なり、残りの拍が一致する。債券は最初の「さい」と最後の「ん」が一致して、中の一拍が異なる。作戦は最初の「さ」と後ろの「せん」が一致し、間の一拍が異なる。"
+    },
+    {
+      "id": "100",
+      "correct": {
+        "writtenForm": "凡例",
+        "reading": "はんれい",
+        "sourceUrl": "https://kotobank.jp/word/凡例-118735"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "慣例",
+          "reading": "かんれい",
+          "sourceUrl": "https://kotobank.jp/word/慣例-170103"
+        },
+        {
+          "writtenForm": "前例",
+          "reading": "ぜんれい",
+          "sourceUrl": "https://kotobank.jp/word/前例-551534"
+        },
+        {
+          "writtenForm": "半径",
+          "reading": "はんけい",
+          "sourceUrl": "https://kotobank.jp/word/半径-606289"
+        }
+      ],
+      "difficultyFit": "地図や資料で目にする「はんれい」を、記号などの説明を表す二字に対応させる。",
+      "directionAndCandidateRationale": "慣例は「例」と「んれい」が一致し、最初の一拍だけが異なる。前例は「例」と「んれい」が一致して初めの一拍が異なる。半径は初めの「はん」と最後の「い」が共通し、中の一拍が異なる。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 14,
+    "3": 36
+  },
+  "wrongChoicePairs": 122,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

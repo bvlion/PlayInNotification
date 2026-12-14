@@ -1,0 +1,13 @@
+{
+  "role": "kanji_creator",
+  "revision": 1,
+  "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "summary": "正答表記と提示読みは既出2範囲の現行版と重複なし。",
+  "receivedAt": "2026-12-10T14:31:37.462801+00:00"
+}

@@ -1,0 +1,328 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 3,
+  "snapshotSha256": "fdca19c20a183739929ec79793a295da55affa9b13555e847f8c6a6f37f77c83",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 118,
+    "wrongChoicePairs": 86
+  },
+  "inputVerification": "固定3ファイル全文、TSVと根拠のSHA照合、snapshot再計算一致。",
+  "findings": [
+    {
+      "id": "JQ3-078-LV",
+      "questionId": "078",
+      "choice": "錆びる",
+      "status": "open",
+      "reason": "現象は身近だが児童が錆の書き方に接する機会が限られる。帯びるを含む二組で字面が難しい選択肢が重なり、Lv1入口の負担が高くなる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/錆びる-511721",
+        "https://kotobank.jp/word/帯びる-454091"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "051",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "割り算で身近。甘みは冒頭、辺りは初拍と末拍が同じ。"
+    },
+    {
+      "questionId": "052",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "食べ物の感想。後足は濁点差、後先は後とあとを共有。"
+    },
+    {
+      "questionId": "053",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "宿題などの日常語。遠回し・手回しは回しとまわしを共有。"
+    },
+    {
+      "questionId": "054",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "安全の声かけ。危ういは字と語頭、少ないはないを共有。"
+    },
+    {
+      "questionId": "055",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "石けん等で具体的。全組で立つが共通。逆立つ・苛立つの組は用例や表記が難しめ。"
+    },
+    {
+      "questionId": "056",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常動作。異なる競合が各組にある。当てるはわの有無、育てるはてる、合わせるは音と語頭。"
+    },
+    {
+      "questionId": "057",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "時刻の会話。今頃・今更・今時は字といまが共通。"
+    },
+    {
+      "questionId": "058",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "建物で見る。出口・裏口は口とぐちを共有。"
+    },
+    {
+      "questionId": "059",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な衣服。薄着は初拍と末拍、厚着は防寒の場面と着・ぎを共有。"
+    },
+    {
+      "questionId": "060",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "上手さの比喩。出前はうの有無、人前は前・まえ、片腕は腕・うでの位置が違う。"
+    },
+    {
+      "questionId": "061",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "具体動作。詰める・込めるは同形の初拍差。"
+    },
+    {
+      "questionId": "062",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な表情。絵柄は末拍差、真顔・寝顔は初拍差の同形三拍語。"
+    },
+    {
+      "questionId": "063",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な天気。大汗・大荒れは末拍差、長雨は末尾の字と音を共有。二字語が各組にある。"
+    },
+    {
+      "questionId": "064",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "水辺の具体的な場所。辺・べを共有する浜辺と水辺。"
+    },
+    {
+      "questionId": "065",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "行事・工作。語りと香りはか・りを共有する中央一拍差。"
+    },
+    {
+      "questionId": "066",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "部屋の位置。肩身は拍の有無で慣用句寄り、片袖と片側は片・かたを共有。"
+    },
+    {
+      "questionId": "067",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "通学路で見る。空き家・空き巣は空きを共有する末拍差。"
+    },
+    {
+      "questionId": "068",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "図画に接点。灰色・青色・水色と同形四拍で色が共通。"
+    },
+    {
+      "questionId": "069",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "物語で想像可能。支配・手配は初拍差で配を共有するが年長寄り。"
+    },
+    {
+      "questionId": "070",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常会話。危険と清濁差、加減と初拍差。"
+    },
+    {
+      "questionId": "071",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "行事・昔話。煮物と小物は初拍差で物が同じ。"
+    },
+    {
+      "questionId": "072",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "雨の情景。春雨・秋雨が四拍、小雨は三拍で実際の情景が近い。"
+    },
+    {
+      "questionId": "073",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "身近な遊び。口紅・口癖は同型、口振りは読みが近いが表記難しめ。"
+    },
+    {
+      "questionId": "074",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常語。優しい・詳しいと字形、しいを共有。"
+    },
+    {
+      "questionId": "075",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "高学年の地理。山岳・山林は山、動脈は脈が共通し全候補四拍。"
+    },
+    {
+      "questionId": "076",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常の買い物。気遣いは一拍差、心遣いも遣いと読みが共通。"
+    },
+    {
+      "questionId": "077",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な会話。頼みは初拍差、望みはの・みが共通。"
+    },
+    {
+      "questionId": "078",
+      "directionFit": "適",
+      "qualityStatus": "要修正",
+      "rationale": "現象は身近だが錆の字への接触が少ない。帯びるを含む二組では見慣れにくい表記が二つ並ぶ。"
+    },
+    {
+      "questionId": "079",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "身近な感情。厳しいは初拍差、眩しいはしいと近音が競うが字が難しめ。"
+    },
+    {
+      "questionId": "080",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "教室の語。僅かは字が難しいがずかが共通、確かは同形三拍。"
+    },
+    {
+      "questionId": "081",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "方向の語。上向きは対語、下書き・下敷きは前後が近い。四拍。"
+    },
+    {
+      "questionId": "082",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "向きの基本語。眺めは一拍差、慰めは四拍で字や意味が難しめでもな・めを共有。"
+    },
+    {
+      "questionId": "083",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "海の情景。荒波は初拍、高波は語の後半と情景で競う。"
+    },
+    {
+      "questionId": "084",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "性格の日常語。素顔は中拍、砂場は末拍差。"
+    },
+    {
+      "questionId": "085",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "体の部位。夜中は語頭差。最中はさなか以外の読みが児童に身近な場合もある。"
+    },
+    {
+      "questionId": "086",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身体状態。幸福は初拍、回復はふく、空白は第三拍が競合。"
+    },
+    {
+      "questionId": "087",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "作文・物語の語。構想は年長寄りでも近音、感想は身近で想が共通。"
+    },
+    {
+      "questionId": "088",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常語。体積は算数で末拍差、解説は初拍差。"
+    },
+    {
+      "questionId": "089",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "日常用法。固めるは二拍入替、深めるは初拍差、確かめるは一拍挿入。"
+    },
+    {
+      "questionId": "090",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "具体的な地形。一字二拍の竹・柿・谷は全て一拍差。"
+    },
+    {
+      "questionId": "091",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "工作で具体的。土塁は専門寄りでも土と末拍が同じ。舞台、時代が身近。"
+    },
+    {
+      "questionId": "092",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "具体的な場所。土器は授業語、土間は住居語。土を共有し末拍差。"
+    },
+    {
+      "questionId": "093",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な説明。日頃・見頃は同形で語頭一拍差。"
+    },
+    {
+      "questionId": "094",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "行動の日常語。気軽・身軽は初拍差、軽とがるが共通。"
+    },
+    {
+      "questionId": "095",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "書写・工作の語。絵本は一拍差、台本は語頭の音の長さが違う。"
+    },
+    {
+      "questionId": "096",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "帰り道の語。大回りは初拍、小回りは前半、遠回しは末拍で競う。"
+    },
+    {
+      "questionId": "097",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "正月の語。元日・元年は前半、簡単は清濁が競合。"
+    },
+    {
+      "questionId": "098",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な天気。大空は初拍差、夕空は空と情景で競う。"
+    },
+    {
+      "questionId": "099",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "登山・地理の語。参上・山椒は拗音一拍差。山椒の字は難しめだが山を共有。"
+    },
+    {
+      "questionId": "100",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "外出・地図で身近。階段・会館は同形四拍で第三拍差。"
+    }
+  ],
+  "receivedAt": "2026-12-10T19:53:44.134896+00:00"
+}

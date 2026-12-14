@@ -1,0 +1,398 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 2,
+  "snapshotSha256": "0666185431e93185cd8962f57acd63fb4d77c7c3b1e9395202a9bf8e9b87915f",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 120,
+    "wrongChoicePairs": 90
+  },
+  "inputVerification": "3固定ファイル全文、各ハッシュとsnapshot再計算一致。",
+  "findings": [
+    {
+      "id": "JQ2-059-OPTIONS",
+      "questionId": "059",
+      "choice": "上絵",
+      "reason": "陶磁器などに用いる専門寄りの単独語で、上辺と組にしたとき児童にとって自然な競合が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/上絵-442351"
+      ]
+    },
+    {
+      "id": "JQ2-062-OPTIONS",
+      "questionId": "062",
+      "choice": "似顔",
+      "reason": "正しい辞書語だが、単独の表記は「似顔絵」と比べると日常での接触が少なく候補が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/似顔-591088"
+      ]
+    },
+    {
+      "id": "JQ2-080-OPTIONS",
+      "questionId": "080",
+      "choice": "僅か・微か",
+      "reason": "ひらがな表記で目にすることの多い語が一組に重なり、静かだけが読みやすく目立つ。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/僅か-602241",
+        "https://kotobank.jp/word/幽か-462540"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "051",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "分配の基本語。甘み・辺りは同形の近音語。"
+    },
+    {
+      "questionId": "052",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "食べ物の感想。後先は近く、後足には「うしろあし」も身近な読み。"
+    },
+    {
+      "questionId": "053",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "宿題・片付けの会話。まわしの前を比較する自然な同形語。"
+    },
+    {
+      "questionId": "054",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "安全の声かけ。危ういは字、少ないは送り仮名を共有。"
+    },
+    {
+      "questionId": "055",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "石けん等の具体語。目立つと逆立つは日常語、苛立つは難表記の境界。"
+    },
+    {
+      "questionId": "056",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "急ぐときの会話。当てるは一拍の有無、育てるはてる、合わせるはあわ・るで競合。"
+    },
+    {
+      "questionId": "057",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "時刻の会話。今更・今時と同じ初字と二拍で、後半を比較。"
+    },
+    {
+      "questionId": "058",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "標識で身近。出口・裏口は建物の出入りで自然に競合。"
+    },
+    {
+      "questionId": "059",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "要修正",
+      "rationale": "身近な衣服。浮気は清濁、上辺は抽象寄り、上絵の単独の親しみが不足。"
+    },
+    {
+      "questionId": "060",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "工作や遊びの上手さ。出前は初拍の有無、人前と片腕は同拍数で前後が競合。"
+    },
+    {
+      "questionId": "061",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "具体的な動作。詰める、込めるは一拍違いで意味も一部近い。"
+    },
+    {
+      "questionId": "062",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "要修正",
+      "rationale": "基本的な表情。絵柄・寝顔は自然。似顔は読みは正しいが単独形が弱い。"
+    },
+    {
+      "questionId": "063",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "天気の基本語。大汗は末拍差、長雨は雨、大荒れは天気と一拍差で競合。"
+    },
+    {
+      "questionId": "064",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "身近な場所。水辺と浜辺は意味範囲も重なる自然な語。"
+    },
+    {
+      "questionId": "065",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "工作・行事。語り・香りと同形で中央一拍差。"
+    },
+    {
+      "questionId": "066",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "部屋の隅など具体的。肩身は拍の有無、片袖・片側とは前半を共有。"
+    },
+    {
+      "questionId": "067",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "通学路の場所。空き家・空き巣とは末字・末拍が違う。"
+    },
+    {
+      "questionId": "068",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "図画や色鉛筆。全部同形で日常の色名。青色・水色は意味も近い。"
+    },
+    {
+      "questionId": "069",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "物語で状況を想像。配と後半を共有し一拍差。"
+    },
+    {
+      "questionId": "070",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "日常会話。危険は清濁、加減は初拍差。"
+    },
+    {
+      "questionId": "071",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "行事の衣服。煮物と小物は語頭一拍差の具体物。"
+    },
+    {
+      "questionId": "072",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "雨の現象は身近、霧の字は上限寄り。春雨・秋雨は同形四拍、小雨は意味も近い。"
+    },
+    {
+      "questionId": "073",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "身近な音と動作。口紅・口癖は身近で、口振りは近音だが送り仮名表記の境界。"
+    },
+    {
+      "questionId": "074",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "身近な形容詞。優しい・詳しいと四拍・しいを共有。"
+    },
+    {
+      "questionId": "075",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "地理の具体語で上限寄り。山岳・山林は前半、動脈は脈の読みが競合。"
+    },
+    {
+      "questionId": "076",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "家庭で身近。気遣いは一拍差、心遣いとは遣いと末尾を共有。"
+    },
+    {
+      "questionId": "077",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "日常の話題。頼みはのみ、望みはのとみが近い同形語。"
+    },
+    {
+      "questionId": "078",
+      "levelFit": "上限寄り",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "現象は身近で字は上限寄り。伸びる・浴びるは日常、帯びるは抽象寄りの近音。"
+    },
+    {
+      "questionId": "079",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "身近な感情。厳しいは一拍差、眩しいは字が難しいが同形で候補に成立。"
+    },
+    {
+      "questionId": "080",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "要修正",
+      "rationale": "日常の形容動詞。確かは身近だが僅か・微かの組で難表記が重なる。"
+    },
+    {
+      "questionId": "081",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "物の方向。上向きは対語、下書き・下敷きは学校語で読みを共有。"
+    },
+    {
+      "questionId": "082",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "基本的な線の方向。眺めは一拍差、慰めは同形の自然な名詞で初拍と末拍が共通。"
+    },
+    {
+      "questionId": "083",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "海の具体的情景。荒波は初拍差、高波は同じ情景の四拍語。"
+    },
+    {
+      "questionId": "084",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "性格や返事の語。素顔・砂場は異なる位置の一拍差。"
+    },
+    {
+      "questionId": "085",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "体の基本語。夜中は日常語。最中には他の身近な読みもある境界。"
+    },
+    {
+      "questionId": "086",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "体感で身近。幸福は一字差、回復はふく、空白は空と一拍差。"
+    },
+    {
+      "questionId": "087",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "物語や作文の語。感想は日常の学校語。構想は抽象的だが強い近音。"
+    },
+    {
+      "questionId": "088",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "日常語。体積・解説は自然な二字語で異なる端の一拍差。"
+    },
+    {
+      "questionId": "089",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "運動や学校で接触。固めるは入替、深めるは語頭一拍、確かめるは挿入で競合。"
+    },
+    {
+      "questionId": "090",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "具体的な地形。竹・柿・谷が身近な一拍差。"
+    },
+    {
+      "questionId": "091",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "工作や建物に結びつく。舞台・時代は近さがあり、土塁は専門寄りの境界。"
+    },
+    {
+      "questionId": "092",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "川沿いなど具体語。土器は授業など、土間は経験による境界。どちらも末拍差。"
+    },
+    {
+      "questionId": "093",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "大きさや値段の説明。日頃と見頃は一拍差の自然な語。"
+    },
+    {
+      "questionId": "094",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "作業や買い物の日常語。気軽・身軽は一拍差で意味も関連。"
+    },
+    {
+      "questionId": "095",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "工作や書写で身近。絵本は一拍差、台本は学校の劇等で触れる。"
+    },
+    {
+      "questionId": "096",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "帰り道の語。大回り・小回りは語形、遠回しは末尾一拍が競合。"
+    },
+    {
+      "questionId": "097",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "正月の身近な語。元日・元年は同字・同音部分、簡単は清濁差。"
+    },
+    {
+      "questionId": "098",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "天気の日常語。空・ぞらが共通し情景も近い。"
+    },
+    {
+      "questionId": "099",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "山登りや地理の語。参上・山椒は拗音差。椒の字の親しみは差がある。"
+    },
+    {
+      "questionId": "100",
+      "levelFit": "適合",
+      "directionFit": "適合",
+      "candidatePairQuality": "適合または境界",
+      "rationale": "地図や外出で身近。階段・会館は各一拍差の施設に関する語。"
+    }
+  ],
+  "receivedAt": "2026-12-10T14:34:14.528771+00:00"
+}

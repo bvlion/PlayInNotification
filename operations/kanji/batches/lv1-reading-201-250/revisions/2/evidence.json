@@ -1,0 +1,1320 @@
+{
+  "revision": 2,
+  "batchId": "lv1-reading-201-250",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "作成担当が辞書見出しの表記と読みを照合。先行200問の現行版と照合し、10件の重複およびLv1の品質再確認3件を差し替えた。",
+  "questions": [
+    {
+      "id": "201",
+      "correct": {
+        "writtenForm": "足早",
+        "reading": "あしばや",
+        "sourceUrl": "https://kotobank.jp/word/足早-424616"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "足音",
+          "reading": "あしおと",
+          "sourceUrl": "https://kotobank.jp/word/足音-424390"
+        },
+        {
+          "writtenForm": "足場",
+          "reading": "あしば",
+          "sourceUrl": "https://kotobank.jp/word/足場-25318"
+        }
+      ],
+      "difficultyFit": "歩き方を物語で目にし、動きが想像できる。",
+      "directionAndCandidateRationale": "足音は歩行の場面と足・あしを共有。足場は足を置く場所で先頭三拍が同じ。"
+    },
+    {
+      "id": "202",
+      "correct": {
+        "writtenForm": "近道",
+        "reading": "ちかみち",
+        "sourceUrl": "https://kotobank.jp/word/近道-565316"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "遠道",
+          "reading": "とおみち",
+          "sourceUrl": "https://kotobank.jp/word/遠道-581960"
+        },
+        {
+          "writtenForm": "横道",
+          "reading": "よこみち",
+          "sourceUrl": "https://kotobank.jp/word/横道-449213"
+        }
+      ],
+      "difficultyFit": "通学や散歩の身近な語。",
+      "directionAndCandidateRationale": "遠道は長い道のり、横道は本道から外れた道。目的地への道を選ぶ場面と道・みちが共通。"
+    },
+    {
+      "id": "203",
+      "correct": {
+        "writtenForm": "日差し",
+        "reading": "ひざし",
+        "sourceUrl": "https://kotobank.jp/word/日差し-2077181"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "日照り",
+          "reading": "ひでり",
+          "sourceUrl": "https://kotobank.jp/word/日照り-611137"
+        },
+        {
+          "writtenForm": "水差し",
+          "reading": "みずさし",
+          "sourceUrl": "https://kotobank.jp/word/水差し-808263"
+        }
+      ],
+      "difficultyFit": "外遊びや天気で耳にする。",
+      "directionAndCandidateRationale": "日照りは日が照る天気で日・ひを共有。水差しは器で差しと音のざし・さしが近い。"
+    },
+    {
+      "id": "204",
+      "correct": {
+        "writtenForm": "集まり",
+        "reading": "あつまり",
+        "sourceUrl": "https://kotobank.jp/word/集まり-425647"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "固まり",
+          "reading": "かたまり",
+          "sourceUrl": "https://kotobank.jp/word/固まり-463693"
+        },
+        {
+          "writtenForm": "始まり",
+          "reading": "はじまり",
+          "sourceUrl": "https://kotobank.jp/word/始まり-601118"
+        }
+      ],
+      "difficultyFit": "学校や地域で人が集まる。",
+      "directionAndCandidateRationale": "固まりはまとまったもの、始まりは集まりの開始。まりを共有。"
+    },
+    {
+      "id": "205",
+      "correct": {
+        "writtenForm": "仲直り",
+        "reading": "なかなおり",
+        "sourceUrl": "https://kotobank.jp/word/仲直り-587943"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "仲間入り",
+          "reading": "なかまいり",
+          "sourceUrl": "https://kotobank.jp/word/仲間入り-588082"
+        },
+        {
+          "writtenForm": "仲違い",
+          "reading": "なかたがい",
+          "sourceUrl": "https://kotobank.jp/word/仲違い-587844"
+        }
+      ],
+      "difficultyFit": "友達とけんかしたあとに関係を戻す日常語。学校や物語の場面から思い浮かべやすく、「なか」「なおり」と字を結び付けられる。",
+      "directionAndCandidateRationale": "仲間入りは友達の輪に入る語で、先頭の仲・なかと末尾のりが重なる。仲違いは友達との関係が悪くなる語で、先頭の仲・なかを共有する。"
+    },
+    {
+      "id": "206",
+      "correct": {
+        "writtenForm": "生け花",
+        "reading": "いけばな",
+        "sourceUrl": "https://kotobank.jp/word/生け花-30316"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "生け垣",
+          "reading": "いけがき",
+          "sourceUrl": "https://kotobank.jp/word/生け垣-795975"
+        },
+        {
+          "writtenForm": "押し花",
+          "reading": "おしばな",
+          "sourceUrl": "https://kotobank.jp/word/押花-452445"
+        }
+      ],
+      "difficultyFit": "花を飾る身近な場面。",
+      "directionAndCandidateRationale": "生け垣も草木を使い、いけが一致。押し花は工作でばなを共有。"
+    },
+    {
+      "id": "207",
+      "correct": {
+        "writtenForm": "一人前",
+        "reading": "いちにんまえ",
+        "sourceUrl": "https://kotobank.jp/word/一人前-31335"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "一人称",
+          "reading": "いちにんしょう",
+          "sourceUrl": "https://kotobank.jp/word/一人称-433518"
+        },
+        {
+          "writtenForm": "一人旅",
+          "reading": "ひとりたび",
+          "sourceUrl": "https://kotobank.jp/word/一人旅-611800"
+        }
+      ],
+      "difficultyFit": "食事の量や自立を言うときに聞く。",
+      "directionAndCandidateRationale": "一人称は先頭二字といちにんが一致。一人旅も一人で行うことを表し字が共通。"
+    },
+    {
+      "id": "208",
+      "correct": {
+        "writtenForm": "居眠り",
+        "reading": "いねむり",
+        "sourceUrl": "https://kotobank.jp/word/居眠り-435380"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "居残り",
+          "reading": "いのこり",
+          "sourceUrl": "https://kotobank.jp/word/居残り-435436"
+        },
+        {
+          "writtenForm": "寝返り",
+          "reading": "ねがえり",
+          "sourceUrl": "https://kotobank.jp/word/寝返り-594662"
+        },
+        {
+          "writtenForm": "眠り",
+          "reading": "ねむり",
+          "sourceUrl": "https://kotobank.jp/word/眠り-595563"
+        }
+      ],
+      "difficultyFit": "座ったままうとうとする身近な語。読みの後半「ねむり」を眠りの字に結び付けやすい。",
+      "directionAndCandidateRationale": "居残りは同じ場所に残ることで、居・いと末尾のりを共有する。寝返りは眠っているときの動きで、正答の第2拍と同じねを先頭に持ち、りで終わる。眠りは眠った状態で、正答の後半の眠り・ねむりを共有する。"
+    },
+    {
+      "id": "209",
+      "correct": {
+        "writtenForm": "色合い",
+        "reading": "いろあい",
+        "sourceUrl": "https://kotobank.jp/word/色合-436660"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "色違い",
+          "reading": "いろちがい",
+          "sourceUrl": "https://kotobank.jp/word/色違い-436742"
+        },
+        {
+          "writtenForm": "色使い",
+          "reading": "いろづかい",
+          "sourceUrl": "https://kotobank.jp/word/色遣い-436745"
+        }
+      ],
+      "difficultyFit": "絵や服の色を見る。",
+      "directionAndCandidateRationale": "色違いは服・道具、色使いは絵の配色。いろと末尾いが同じ。"
+    },
+    {
+      "id": "210",
+      "correct": {
+        "writtenForm": "受け皿",
+        "reading": "うけざら",
+        "sourceUrl": "https://kotobank.jp/word/受皿-439335"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "取り皿",
+          "reading": "とりざら",
+          "sourceUrl": "https://kotobank.jp/word/取皿-585823"
+        },
+        {
+          "writtenForm": "受け口",
+          "reading": "うけぐち",
+          "sourceUrl": "https://kotobank.jp/word/受口-439327"
+        }
+      ],
+      "difficultyFit": "植木鉢やカップの下の皿。",
+      "directionAndCandidateRationale": "取り皿は食卓の皿でざら、受け口は物を受け入れる口でうけが共通。"
+    },
+    {
+      "id": "211",
+      "correct": {
+        "writtenForm": "後ろ姿",
+        "reading": "うしろすがた",
+        "sourceUrl": "https://kotobank.jp/word/後ろ姿-439718"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "後ろ髪",
+          "reading": "うしろがみ",
+          "sourceUrl": "https://kotobank.jp/word/後ろ髪-439706"
+        },
+        {
+          "writtenForm": "寝姿",
+          "reading": "ねすがた",
+          "sourceUrl": "https://kotobank.jp/word/寝姿-594976"
+        }
+      ],
+      "difficultyFit": "人を後ろから見たときの姿で、写真や物語の絵で想像しやすい。読みは「うしろ」「すがた」の二つに分けられる。",
+      "directionAndCandidateRationale": "後ろ髪は人を後ろから見たときに目に入る部分で、後ろ・うしろを共有する。寝姿は寝ているときの姿で、姿・すがたを共有する。両候補とも提示読みと矛盾する表示かながない。"
+    },
+    {
+      "id": "212",
+      "correct": {
+        "writtenForm": "大広間",
+        "reading": "おおひろま",
+        "sourceUrl": "https://kotobank.jp/word/大広間-450725"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大部屋",
+          "reading": "おおべや",
+          "sourceUrl": "https://kotobank.jp/word/大部屋-162198"
+        },
+        {
+          "writtenForm": "大座敷",
+          "reading": "おおざしき",
+          "sourceUrl": "https://kotobank.jp/word/大座敷-2014804"
+        }
+      ],
+      "difficultyFit": "旅館や物語の広い部屋。",
+      "directionAndCandidateRationale": "人が何人も入る部屋と大きい座敷。どちらもおおを共有し大きい室内の場面。"
+    },
+    {
+      "id": "213",
+      "correct": {
+        "writtenForm": "布団",
+        "reading": "ふとん",
+        "sourceUrl": "https://kotobank.jp/word/布団-619857"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "座布団",
+          "reading": "ざぶとん",
+          "sourceUrl": "https://kotobank.jp/word/座布団-511774"
+        },
+        {
+          "writtenForm": "布巾",
+          "reading": "ふきん",
+          "sourceUrl": "https://kotobank.jp/word/布巾-617050"
+        }
+      ],
+      "difficultyFit": "寝るときに使う身近な道具で、聞き慣れた語から布の字を手がかりにできる。",
+      "directionAndCandidateRationale": "座布団は座るときに敷くもので、布団の二字とふとん／ぶとんの響きが重なる。布巾は台所などで使う布製品で、先頭の布・ふと末尾のんを共有する。"
+    },
+    {
+      "id": "214",
+      "correct": {
+        "writtenForm": "海原",
+        "reading": "うなばら",
+        "sourceUrl": "https://kotobank.jp/word/海原-441091"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "草原",
+          "reading": "くさはら",
+          "sourceUrl": "https://kotobank.jp/word/草原-89265"
+        },
+        {
+          "writtenForm": "野原",
+          "reading": "のはら",
+          "sourceUrl": "https://kotobank.jp/word/野原-597175"
+        }
+      ],
+      "difficultyFit": "絵や物語で広がる海を想像。",
+      "directionAndCandidateRationale": "一面に草が広がる場所、見渡せる野。原のはら・ばらが近い。"
+    },
+    {
+      "id": "215",
+      "correct": {
+        "writtenForm": "河口",
+        "reading": "かこう",
+        "sourceUrl": "https://kotobank.jp/word/河口-461383"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "河川",
+          "reading": "かせん",
+          "sourceUrl": "https://kotobank.jp/word/河川-44789"
+        },
+        {
+          "writtenForm": "河岸",
+          "reading": "かし",
+          "sourceUrl": "https://kotobank.jp/word/河岸-459508"
+        }
+      ],
+      "difficultyFit": "川が海や湖へ流れ込む場所を地図で見る。",
+      "directionAndCandidateRationale": "川の総称と川のそば。河と出だしのかが同じ。"
+    },
+    {
+      "id": "216",
+      "correct": {
+        "writtenForm": "頑張る",
+        "reading": "がんばる",
+        "sourceUrl": "https://kotobank.jp/word/頑張る-471275"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "欲張る",
+          "reading": "よくばる",
+          "sourceUrl": "https://kotobank.jp/word/欲張る-653755"
+        },
+        {
+          "writtenForm": "威張る",
+          "reading": "いばる",
+          "sourceUrl": "https://kotobank.jp/word/威張る-435556"
+        }
+      ],
+      "difficultyFit": "学校や遊びでよく聞く。",
+      "directionAndCandidateRationale": "おやつの分け方や友人同士の行動で聞き、張るとばるを共有。"
+    },
+    {
+      "id": "217",
+      "correct": {
+        "writtenForm": "景気",
+        "reading": "けいき",
+        "sourceUrl": "https://kotobank.jp/word/景気-488289"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "元気",
+          "reading": "げんき",
+          "sourceUrl": "https://kotobank.jp/word/元気-491619"
+        },
+        {
+          "writtenForm": "天気",
+          "reading": "てんき",
+          "sourceUrl": "https://kotobank.jp/word/天気-102133"
+        }
+      ],
+      "difficultyFit": "ニュースや買い物で耳にする。",
+      "directionAndCandidateRationale": "いずれも「いい」の用例があり、気ときが共通。元気はけ・げ、天気は初拍の母音も近い。"
+    },
+    {
+      "id": "218",
+      "correct": {
+        "writtenForm": "米粒",
+        "reading": "こめつぶ",
+        "sourceUrl": "https://kotobank.jp/word/米粒-504764"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "豆粒",
+          "reading": "まめつぶ",
+          "sourceUrl": "https://kotobank.jp/word/豆粒-635791"
+        },
+        {
+          "writtenForm": "飯粒",
+          "reading": "めしつぶ",
+          "sourceUrl": "https://kotobank.jp/word/飯粒-430506"
+        }
+      ],
+      "difficultyFit": "米を量る・洗う場面に接点。",
+      "directionAndCandidateRationale": "食べ物の一粒と炊いたご飯の粒。つぶを共有する。"
+    },
+    {
+      "id": "219",
+      "correct": {
+        "writtenForm": "雨上がり",
+        "reading": "あめあがり",
+        "sourceUrl": "https://kotobank.jp/word/雨上り-426868"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "雨降り",
+          "reading": "あめふり",
+          "sourceUrl": "https://kotobank.jp/word/雨降り-427465"
+        },
+        {
+          "writtenForm": "湯上がり",
+          "reading": "ゆあがり",
+          "sourceUrl": "https://kotobank.jp/word/湯上り-650056"
+        },
+        {
+          "writtenForm": "雨宿り",
+          "reading": "あまやどり",
+          "sourceUrl": "https://kotobank.jp/word/雨宿り-427199"
+        }
+      ],
+      "difficultyFit": "雨がやんだ直後を表す身近な語。帰り道や遊びの場面が浮かび、「あめ」と「あがり」で字を照合できる。",
+      "directionAndCandidateRationale": "雨降りは雨が降ることで、雨・あめと末尾のりを共有する。湯上がりは入浴直後で、直前の状態が終わった場面を表し、上がり・あがりが一致する。雨宿りは雨を避けてやむのを待つことで、雨・あま／あめと末尾のりが重なる。"
+    },
+    {
+      "id": "220",
+      "correct": {
+        "writtenForm": "曇り",
+        "reading": "くもり",
+        "sourceUrl": "https://kotobank.jp/word/曇-485258"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "薄曇り",
+          "reading": "うすぐもり",
+          "sourceUrl": "https://kotobank.jp/word/薄曇-34581"
+        },
+        {
+          "writtenForm": "雲",
+          "reading": "くも",
+          "sourceUrl": "https://kotobank.jp/word/雲-56087"
+        }
+      ],
+      "difficultyFit": "天気予報でよく耳にする語。読みの「くも」と曇の字に含まれる雲を結び付けやすい。",
+      "directionAndCandidateRationale": "薄曇りは雲がかかって日差しが弱い天気で、曇りの表記とくもり／ぐもりの響きが重なる。雲は空で見えるもので、曇の構成部分と最初の二拍くもを共有する。"
+    },
+    {
+      "id": "221",
+      "correct": {
+        "writtenForm": "正月",
+        "reading": "しょうがつ",
+        "sourceUrl": "https://kotobank.jp/word/正月-530880"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "正午",
+          "reading": "しょうご",
+          "sourceUrl": "https://kotobank.jp/word/正午-79141"
+        },
+        {
+          "writtenForm": "新月",
+          "reading": "しんげつ",
+          "sourceUrl": "https://kotobank.jp/word/新月-81624"
+        }
+      ],
+      "difficultyFit": "毎年の休みや行事の話で聞く。",
+      "directionAndCandidateRationale": "正午は時刻で正・しょう、新月は暦の語で月とがつ・げつが近い。"
+    },
+    {
+      "id": "222",
+      "correct": {
+        "writtenForm": "仕草",
+        "reading": "しぐさ",
+        "sourceUrl": "https://kotobank.jp/word/仕種-518206"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "仕業",
+          "reading": "しわざ",
+          "sourceUrl": "https://kotobank.jp/word/仕業-518007"
+        },
+        {
+          "writtenForm": "下草",
+          "reading": "したくさ",
+          "sourceUrl": "https://kotobank.jp/word/下草-520422"
+        },
+        {
+          "writtenForm": "時雨",
+          "reading": "しぐれ",
+          "sourceUrl": "https://kotobank.jp/word/時雨-516265"
+        }
+      ],
+      "difficultyFit": "人のちょっとした身振りを表す語。絵本の場面で想像しやすく、「し」「ぐさ」を字に対応させて選べる。",
+      "directionAndCandidateRationale": "仕業は人のした行いで、先頭の仕・しを共有する。下草は木の下などに生える草で、先頭のしと末尾の草・くさ／ぐさの響きが重なる。時雨はさっと降ってやむ雨で、二漢字・三拍の形と冒頭二拍しぐが一致する。"
+    },
+    {
+      "id": "223",
+      "correct": {
+        "writtenForm": "芝生",
+        "reading": "しばふ",
+        "sourceUrl": "https://kotobank.jp/word/芝生-522911"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "芝居",
+          "reading": "しばい",
+          "sourceUrl": "https://kotobank.jp/word/芝居-74675"
+        },
+        {
+          "writtenForm": "芝地",
+          "reading": "しばち",
+          "sourceUrl": "https://kotobank.jp/word/芝地-522874"
+        }
+      ],
+      "difficultyFit": "公園や運動場の草地。",
+      "directionAndCandidateRationale": "芝居は学校の発表、芝地は芝の地面。芝としばを共有。"
+    },
+    {
+      "id": "224",
+      "correct": {
+        "writtenForm": "隅々",
+        "reading": "すみずみ",
+        "sourceUrl": "https://kotobank.jp/word/隅々-2053883"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "所々",
+          "reading": "ところどころ",
+          "sourceUrl": "https://kotobank.jp/word/所々-295844"
+        },
+        {
+          "writtenForm": "四隅",
+          "reading": "よすみ",
+          "sourceUrl": "https://kotobank.jp/word/四隅-518190"
+        }
+      ],
+      "difficultyFit": "部屋の掃除や片付けで使う身近な語。繰り返す「すみ／ずみ」を々と対応させて選べる。",
+      "directionAndCandidateRationale": "所々はあちこちの地点を表し、場所に関する語で、々と二度目の冒頭が濁る繰り返し方を共有する。四隅は四つの角を表し、隅・すみと部屋などの角という場面を共有する。"
+    },
+    {
+      "id": "225",
+      "correct": {
+        "writtenForm": "竹林",
+        "reading": "ちくりん",
+        "sourceUrl": "https://kotobank.jp/word/竹林-560144"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "森林",
+          "reading": "しんりん",
+          "sourceUrl": "https://kotobank.jp/word/森林-82748"
+        },
+        {
+          "writtenForm": "竹藪",
+          "reading": "たけやぶ",
+          "sourceUrl": "https://kotobank.jp/word/竹藪-560180"
+        },
+        {
+          "writtenForm": "山林",
+          "reading": "さんりん",
+          "sourceUrl": "https://kotobank.jp/word/山林-71614"
+        }
+      ],
+      "difficultyFit": "竹がまとまって生える景色を想像。",
+      "directionAndCandidateRationale": "森林と山林は林・りんを共有。竹藪は同じ竹の茂み・字が共通。"
+    },
+    {
+      "id": "226",
+      "correct": {
+        "writtenForm": "飛び石",
+        "reading": "とびいし",
+        "sourceUrl": "https://kotobank.jp/word/飛び石-105620"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "飛び火",
+          "reading": "とびひ",
+          "sourceUrl": "https://kotobank.jp/word/飛火-119005"
+        },
+        {
+          "writtenForm": "踏み石",
+          "reading": "ふみいし",
+          "sourceUrl": "https://kotobank.jp/word/踏石-620272"
+        }
+      ],
+      "difficultyFit": "庭の石に足を置く具体的な場面。",
+      "directionAndCandidateRationale": "飛び火はとび、踏み石は石を踏む用途といしを共有。"
+    },
+    {
+      "id": "227",
+      "correct": {
+        "writtenForm": "豪雨",
+        "reading": "ごうう",
+        "sourceUrl": "https://kotobank.jp/word/豪雨-494040"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "雷雨",
+          "reading": "らいう",
+          "sourceUrl": "https://kotobank.jp/word/雷雨-146677"
+        },
+        {
+          "writtenForm": "大雨",
+          "reading": "おおあめ",
+          "sourceUrl": "https://kotobank.jp/word/大雨-449481"
+        }
+      ],
+      "difficultyFit": "天気予報の語。",
+      "directionAndCandidateRationale": "雷雨は激しい雨の場面で末尾うが同じ。大雨は雨と天候が共通。"
+    },
+    {
+      "id": "228",
+      "correct": {
+        "writtenForm": "日暮れ",
+        "reading": "ひぐれ",
+        "sourceUrl": "https://kotobank.jp/word/日暮れ-609400"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夕暮れ",
+          "reading": "ゆうぐれ",
+          "sourceUrl": "https://kotobank.jp/word/夕暮れ-650550"
+        },
+        {
+          "writtenForm": "日照り",
+          "reading": "ひでり",
+          "sourceUrl": "https://kotobank.jp/word/日照り-611137"
+        }
+      ],
+      "difficultyFit": "帰り道に日が沈む様子。",
+      "directionAndCandidateRationale": "夕暮れは同じ時間帯で暮れ・ぐれを共有。日照りは日が照る天気で日・ひが同じ。"
+    },
+    {
+      "id": "229",
+      "correct": {
+        "writtenForm": "夕焼け",
+        "reading": "ゆうやけ",
+        "sourceUrl": "https://kotobank.jp/word/夕焼け-144900"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "朝焼け",
+          "reading": "あさやけ",
+          "sourceUrl": "https://kotobank.jp/word/朝焼け-25121"
+        },
+        {
+          "writtenForm": "夕映え",
+          "reading": "ゆうばえ",
+          "sourceUrl": "https://kotobank.jp/word/夕映え-651087"
+        }
+      ],
+      "difficultyFit": "夕方の赤い空。",
+      "directionAndCandidateRationale": "朝焼けはやけ、夕映えはゆうと夕方の光が共通。"
+    },
+    {
+      "id": "230",
+      "correct": {
+        "writtenForm": "元日",
+        "reading": "がんじつ",
+        "sourceUrl": "https://kotobank.jp/word/元日-48851"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "元旦",
+          "reading": "がんたん",
+          "sourceUrl": "https://kotobank.jp/word/元旦-470768"
+        },
+        {
+          "writtenForm": "祝日",
+          "reading": "しゅくじつ",
+          "sourceUrl": "https://kotobank.jp/word/祝日-436851"
+        }
+      ],
+      "difficultyFit": "カレンダーや正月行事で見る。",
+      "directionAndCandidateRationale": "元旦は正月の同じ日でがんを共有、祝日はじつと日が一致。"
+    },
+    {
+      "id": "231",
+      "correct": {
+        "writtenForm": "春雨",
+        "reading": "はるさめ",
+        "sourceUrl": "https://kotobank.jp/word/春雨-117186"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "春風",
+          "reading": "はるかぜ",
+          "sourceUrl": "https://kotobank.jp/word/春風-530114"
+        },
+        {
+          "writtenForm": "小雨",
+          "reading": "こさめ",
+          "sourceUrl": "https://kotobank.jp/word/小雨-493514"
+        }
+      ],
+      "difficultyFit": "春の雨と食品の身近な語。",
+      "directionAndCandidateRationale": "春風は春の天気ではるが共通、小雨は雨の強さを表しさめが同じ。"
+    },
+    {
+      "id": "232",
+      "correct": {
+        "writtenForm": "夕空",
+        "reading": "ゆうぞら",
+        "sourceUrl": "https://kotobank.jp/word/夕空-673962"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "夜空",
+          "reading": "よぞら",
+          "sourceUrl": "https://kotobank.jp/word/夜空-654465"
+        },
+        {
+          "writtenForm": "夕日",
+          "reading": "ゆうひ",
+          "sourceUrl": "https://kotobank.jp/word/夕日-547135"
+        }
+      ],
+      "difficultyFit": "夕方に見上げる空。",
+      "directionAndCandidateRationale": "夜空は日暮れ後の空でぞら、夕日は同じ時間帯のゆうを共有。"
+    },
+    {
+      "id": "233",
+      "correct": {
+        "writtenForm": "雪雲",
+        "reading": "ゆきぐも",
+        "sourceUrl": "https://kotobank.jp/word/雪雲-155645"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "雨雲",
+          "reading": "あまぐも",
+          "sourceUrl": "https://kotobank.jp/word/雨雲-27139"
+        },
+        {
+          "writtenForm": "雪空",
+          "reading": "ゆきぞら",
+          "sourceUrl": "https://kotobank.jp/word/雪空-651576"
+        }
+      ],
+      "difficultyFit": "雪が降りそうな空と結び付く語。",
+      "directionAndCandidateRationale": "雨雲は雨を降らせる雲でぐも、雪空は雪の降りそうな空でゆきが共通。"
+    },
+    {
+      "id": "234",
+      "correct": {
+        "writtenForm": "新緑",
+        "reading": "しんりょく",
+        "sourceUrl": "https://kotobank.jp/word/新緑-539300"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "新芽",
+          "reading": "しんめ",
+          "sourceUrl": "https://kotobank.jp/word/新芽-539082"
+        },
+        {
+          "writtenForm": "緑色",
+          "reading": "みどりいろ",
+          "sourceUrl": "https://kotobank.jp/word/緑色-659681"
+        }
+      ],
+      "difficultyFit": "公園や校庭で春に若葉が増える景色。",
+      "directionAndCandidateRationale": "新芽は春の芽で新・しんを共有。緑色は若葉の色で緑が第1字にある。りょくしょくの読みもある。"
+    },
+    {
+      "id": "235",
+      "correct": {
+        "writtenForm": "真冬",
+        "reading": "まふゆ",
+        "sourceUrl": "https://kotobank.jp/word/真冬-635622"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "真夏",
+          "reading": "まなつ",
+          "sourceUrl": "https://kotobank.jp/word/真夏-635382"
+        },
+        {
+          "writtenForm": "冬場",
+          "reading": "ふゆば",
+          "sourceUrl": "https://kotobank.jp/word/冬場-620515"
+        }
+      ],
+      "difficultyFit": "最も寒い冬の時期を言う。",
+      "directionAndCandidateRationale": "真夏は対語でま、冬場は別位置にふゆがある。"
+    },
+    {
+      "id": "236",
+      "correct": {
+        "writtenForm": "山道",
+        "reading": "やまみち",
+        "sourceUrl": "https://kotobank.jp/word/山道-514383"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "山坂",
+          "reading": "やまさか",
+          "sourceUrl": "https://kotobank.jp/word/山坂-649257"
+        },
+        {
+          "writtenForm": "近道",
+          "reading": "ちかみち",
+          "sourceUrl": "https://kotobank.jp/word/近道-565316"
+        }
+      ],
+      "difficultyFit": "遠足や山歩きの語。",
+      "directionAndCandidateRationale": "山坂は上下する地形でやま、近道は歩く経路でみちが共通。"
+    },
+    {
+      "id": "237",
+      "correct": {
+        "writtenForm": "谷川",
+        "reading": "たにがわ",
+        "sourceUrl": "https://kotobank.jp/word/谷川-561936"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "谷間",
+          "reading": "たにま",
+          "sourceUrl": "https://kotobank.jp/word/谷間-561924"
+        },
+        {
+          "writtenForm": "小川",
+          "reading": "おがわ",
+          "sourceUrl": "https://kotobank.jp/word/小川-39841"
+        }
+      ],
+      "difficultyFit": "山の谷を流れる川の具体語。",
+      "directionAndCandidateRationale": "谷間は川も流れる低所でたに、小川は地図にも出る川でがわが同じ。"
+    },
+    {
+      "id": "238",
+      "correct": {
+        "writtenForm": "川下",
+        "reading": "かわしも",
+        "sourceUrl": "https://kotobank.jp/word/川下-468666"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "川上",
+          "reading": "かわかみ",
+          "sourceUrl": "https://kotobank.jp/word/川上-48173"
+        },
+        {
+          "writtenForm": "風下",
+          "reading": "かざしも",
+          "sourceUrl": "https://kotobank.jp/word/風下-461664"
+        },
+        {
+          "writtenForm": "川辺",
+          "reading": "かわべ",
+          "sourceUrl": "https://kotobank.jp/word/川辺-48315"
+        }
+      ],
+      "difficultyFit": "川が流れていく方向を表す語。地図や川遊びの場面から想像でき、「かわ」と「しも」を字に対応させやすい。",
+      "directionAndCandidateRationale": "川上は川の流れをさかのぼる側で、先頭の川・かわを共有する。風下は風が吹いていく側で、向きを表し、冒頭のかと末尾の下・しもを共有する。川辺は川のほとりを表し、同じ川の風景と先頭の川・かわが重なる。"
+    },
+    {
+      "id": "239",
+      "correct": {
+        "writtenForm": "沼地",
+        "reading": "ぬまち",
+        "sourceUrl": "https://kotobank.jp/word/沼地-594289"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "湿地",
+          "reading": "しっち",
+          "sourceUrl": "https://kotobank.jp/word/湿地-521547"
+        },
+        {
+          "writtenForm": "泥沼",
+          "reading": "どろぬま",
+          "sourceUrl": "https://kotobank.jp/word/泥沼-574318"
+        }
+      ],
+      "difficultyFit": "池や泥のある地面を想像。",
+      "directionAndCandidateRationale": "湿地は水分の多い土地でち、泥沼はぬかるむ場所でぬまを共有。"
+    },
+    {
+      "id": "240",
+      "correct": {
+        "writtenForm": "海面",
+        "reading": "かいめん",
+        "sourceUrl": "https://kotobank.jp/word/海面-441518"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "水面",
+          "reading": "すいめん",
+          "sourceUrl": "https://kotobank.jp/word/水面-540254"
+        },
+        {
+          "writtenForm": "海岸",
+          "reading": "かいがん",
+          "sourceUrl": "https://kotobank.jp/word/海岸-174796"
+        }
+      ],
+      "difficultyFit": "波や海の高さで使う語。",
+      "directionAndCandidateRationale": "水面は海を含む水の表面でめん、海岸は海のかいが共通。"
+    },
+    {
+      "id": "241",
+      "correct": {
+        "writtenForm": "砂浜",
+        "reading": "すなはま",
+        "sourceUrl": "https://kotobank.jp/word/砂浜-542805"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "砂場",
+          "reading": "すなば",
+          "sourceUrl": "https://kotobank.jp/word/砂場-542802"
+        },
+        {
+          "writtenForm": "浜辺",
+          "reading": "はまべ",
+          "sourceUrl": "https://kotobank.jp/word/浜辺-604433"
+        }
+      ],
+      "difficultyFit": "海水浴や絵本の具体的な場所。",
+      "directionAndCandidateRationale": "砂場は身近な遊び場ですな、浜辺は波打ち際ではまが別位置。"
+    },
+    {
+      "id": "242",
+      "correct": {
+        "writtenForm": "岩山",
+        "reading": "いわやま",
+        "sourceUrl": "https://kotobank.jp/word/岩山-437056"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "岩場",
+          "reading": "いわば",
+          "sourceUrl": "https://kotobank.jp/word/岩場-437011"
+        },
+        {
+          "writtenForm": "山肌",
+          "reading": "やまはだ",
+          "sourceUrl": "https://kotobank.jp/word/山肌-649554"
+        }
+      ],
+      "difficultyFit": "岩の多い山を写真で見られる。",
+      "directionAndCandidateRationale": "岩場はいわを共有、山肌は岩の見える山の表面でやまが別位置。"
+    },
+    {
+      "id": "243",
+      "correct": {
+        "writtenForm": "平野",
+        "reading": "へいや",
+        "sourceUrl": "https://kotobank.jp/word/平野-129058"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "平地",
+          "reading": "へいち",
+          "sourceUrl": "https://kotobank.jp/word/平地-613825"
+        },
+        {
+          "writtenForm": "荒野",
+          "reading": "こうや",
+          "sourceUrl": "https://kotobank.jp/word/荒野-428003"
+        },
+        {
+          "writtenForm": "平屋",
+          "reading": "ひらや",
+          "sourceUrl": "https://kotobank.jp/word/平屋-613990"
+        }
+      ],
+      "difficultyFit": "小学校の地図や地理で出会う、広く平らな土地を表す語。二字を「へい」「や」と読めば選べる。",
+      "directionAndCandidateRationale": "平地は平らな土地で、平・へいが一致する。荒野は荒れた広い土地で、野・やと地形の場面を共有する。平屋は一階だけの建物で、先頭の平と末尾のやが重なり、平の音訓と同音の野・屋の区別が必要になる。"
+    },
+    {
+      "id": "244",
+      "correct": {
+        "writtenForm": "稲穂",
+        "reading": "いなほ",
+        "sourceUrl": "https://kotobank.jp/word/稲穂-435185"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "稲作",
+          "reading": "いなさく",
+          "sourceUrl": "https://kotobank.jp/word/稲作-435127"
+        },
+        {
+          "writtenForm": "麦穂",
+          "reading": "むぎほ",
+          "sourceUrl": "https://kotobank.jp/word/麦穂-600281"
+        }
+      ],
+      "difficultyFit": "田や米の話題で触れる。",
+      "directionAndCandidateRationale": "稲作は田の学習語でいな、麦穂は穀物の実と穂・ほが共通。"
+    },
+    {
+      "id": "245",
+      "correct": {
+        "writtenForm": "毛布",
+        "reading": "もうふ",
+        "sourceUrl": "https://kotobank.jp/word/毛布-142127"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "布団",
+          "reading": "ふとん",
+          "sourceUrl": "https://kotobank.jp/word/布団-619857"
+        },
+        {
+          "writtenForm": "羽毛",
+          "reading": "うもう",
+          "sourceUrl": "https://kotobank.jp/word/羽毛-35254"
+        }
+      ],
+      "difficultyFit": "寒いときに体に掛ける身近な寝具で、「もう」「ふ」と日常で見聞きする字を結び付けられる。",
+      "directionAndCandidateRationale": "布団は同じ寝具で、布・ふを異なる位置に共有する。羽毛は鳥の柔らかい毛で、寝具の詰め物にもなり、毛・もうを異なる位置に共有する。"
+    },
+    {
+      "id": "246",
+      "correct": {
+        "writtenForm": "御飯",
+        "reading": "ごはん",
+        "sourceUrl": "https://kotobank.jp/word/御飯-454420"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "赤飯",
+          "reading": "せきはん",
+          "sourceUrl": "https://kotobank.jp/word/赤飯-86919"
+        },
+        {
+          "writtenForm": "炊飯",
+          "reading": "すいはん",
+          "sourceUrl": "https://kotobank.jp/word/炊飯-540122"
+        },
+        {
+          "writtenForm": "夕飯",
+          "reading": "ゆうはん",
+          "sourceUrl": "https://kotobank.jp/word/夕飯-651104"
+        }
+      ],
+      "difficultyFit": "食卓で毎日使う語。",
+      "directionAndCandidateRationale": "祝いの飯、飯を炊くこと、夕方の食事。いずれも食卓や台所ではんを共有。"
+    },
+    {
+      "id": "247",
+      "correct": {
+        "writtenForm": "胡椒",
+        "reading": "こしょう",
+        "sourceUrl": "https://kotobank.jp/word/胡椒-501436"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "胡麻",
+          "reading": "ごま",
+          "sourceUrl": "https://kotobank.jp/word/胡麻-439432"
+        },
+        {
+          "writtenForm": "山椒",
+          "reading": "さんしょう",
+          "sourceUrl": "https://kotobank.jp/word/山椒-513744"
+        }
+      ],
+      "difficultyFit": "食卓で耳にする調味料。",
+      "directionAndCandidateRationale": "胡麻は胡とこ・ご、山椒は香辛料で椒としょうが共通。"
+    },
+    {
+      "id": "248",
+      "correct": {
+        "writtenForm": "路地",
+        "reading": "ろじ",
+        "sourceUrl": "https://kotobank.jp/word/露地-152764"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "路上",
+          "reading": "ろじょう",
+          "sourceUrl": "https://kotobank.jp/word/路上-663631"
+        },
+        {
+          "writtenForm": "小路",
+          "reading": "こうじ",
+          "sourceUrl": "https://kotobank.jp/word/小路-495370"
+        }
+      ],
+      "difficultyFit": "街の細い道は地図や物語に出る。",
+      "directionAndCandidateRationale": "路上は道で起きたことの語でろじょうが近い。小路も細い道でじと路が共通。"
+    },
+    {
+      "id": "249",
+      "correct": {
+        "writtenForm": "夕闇",
+        "reading": "ゆうやみ",
+        "sourceUrl": "https://kotobank.jp/word/夕闇-651247"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "暗闇",
+          "reading": "くらやみ",
+          "sourceUrl": "https://kotobank.jp/word/暗闇-485821"
+        },
+        {
+          "writtenForm": "宵闇",
+          "reading": "よいやみ",
+          "sourceUrl": "https://kotobank.jp/word/宵闇-652653"
+        }
+      ],
+      "difficultyFit": "日が落ちる物語の情景。",
+      "directionAndCandidateRationale": "暗い場所や日没後の暗さ。どちらも闇とやみが共通。"
+    },
+    {
+      "id": "250",
+      "correct": {
+        "writtenForm": "湯呑み",
+        "reading": "ゆのみ",
+        "sourceUrl": "https://kotobank.jp/word/湯呑み-652130"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "丸呑み",
+          "reading": "まるのみ",
+          "sourceUrl": "https://kotobank.jp/word/丸呑み-636315"
+        },
+        {
+          "writtenForm": "湯浴み",
+          "reading": "ゆあみ",
+          "sourceUrl": "https://kotobank.jp/word/湯浴み-650064"
+        },
+        {
+          "writtenForm": "水飲み",
+          "reading": "みずのみ",
+          "sourceUrl": "https://kotobank.jp/word/水飲み-638061"
+        }
+      ],
+      "difficultyFit": "お茶を飲む身近な器。先頭の湯と末尾の「み」が読みの手がかりになり、「呑」は字形に口を含む。",
+      "directionAndCandidateRationale": "丸呑みはかまずに飲み込むことで、呑み・のみが一致する。湯浴みは湯に入ったり湯を浴びたりすることで、湯・ゆと末尾の「み」が共通する。水飲みは水を飲むことや水を飲む器を表す語で、のみの響きと飲む場面を共有する。「飲み」の表記を持つ誤答は水飲みだけで、誤答二件の表記が「飲み」でそろう組は生じない。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 42,
+    "3": 8
+  },
+  "wrongChoicePairs": 66,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "revisionResponse": {
+    "205": {
+      "before": "友達",
+      "after": "仲直り",
+      "oldOptions": [
+        "友人",
+        "親友"
+      ],
+      "newOptions": [
+        "仲間入り",
+        "仲違い"
+      ],
+      "reason": "仲間入りは友達の輪に入る語で、先頭の仲・なかと末尾のりが重なる。仲違いは友達との関係が悪くなる語で、先頭の仲・なかを共有する。"
+    },
+    "208": {
+      "before": "居眠り",
+      "after": "居眠り",
+      "oldOptions": [
+        "寝返り",
+        "寝起き"
+      ],
+      "newOptions": [
+        "居残り",
+        "寝返り",
+        "眠り"
+      ],
+      "reason": "居残りは同じ場所に残ることで、居・いと末尾のりを共有する。寝返りは眠っているときの動きで、正答の第2拍と同じねを先頭に持ち、りで終わる。眠りは眠った状態で、正答の後半の眠り・ねむりを共有する。"
+    },
+    "211": {
+      "before": "後ろ姿",
+      "after": "後ろ姿",
+      "oldOptions": [
+        "立ち姿",
+        "晴れ姿"
+      ],
+      "newOptions": [
+        "後ろ髪",
+        "寝姿"
+      ],
+      "reason": "後ろ髪は人を後ろから見たときに目に入る部分で、後ろ・うしろを共有する。寝姿は寝ているときの姿で、姿・すがたを共有する。両候補とも提示読みと矛盾する表示かながない。"
+    },
+    "213": {
+      "before": "布団",
+      "after": "布団",
+      "oldOptions": [
+        "毛布",
+        "布地"
+      ],
+      "newOptions": [
+        "座布団",
+        "布巾"
+      ],
+      "reason": "座布団は座るときに敷くもので、布団の二字とふとん／ぶとんの響きが重なる。布巾は台所などで使う布製品で、先頭の布・ふと末尾のんを共有する。"
+    },
+    "219": {
+      "before": "雨上がり",
+      "after": "雨上がり",
+      "oldOptions": [
+        "雨降り",
+        "水溜まり"
+      ],
+      "newOptions": [
+        "雨降り",
+        "湯上がり",
+        "雨宿り"
+      ],
+      "reason": "雨降りは雨が降ることで、雨・あめと末尾のりを共有する。湯上がりは入浴直後で、直前の状態が終わった場面を表し、上がり・あがりが一致する。雨宿りは雨を避けてやむのを待つことで、雨・あま／あめと末尾のりが重なる。"
+    },
+    "220": {
+      "before": "曇り",
+      "after": "曇り",
+      "oldOptions": [
+        "陰り",
+        "濁り"
+      ],
+      "newOptions": [
+        "薄曇り",
+        "雲"
+      ],
+      "reason": "薄曇りは雲がかかって日差しが弱い天気で、曇りの表記とくもり／ぐもりの響きが重なる。雲は空で見えるもので、曇の構成部分と最初の二拍くもを共有する。"
+    },
+    "222": {
+      "before": "仕草",
+      "after": "仕草",
+      "oldOptions": [
+        "仕業",
+        "動作"
+      ],
+      "newOptions": [
+        "仕業",
+        "下草",
+        "時雨"
+      ],
+      "reason": "仕業は人のした行いで、先頭の仕・しを共有する。下草は木の下などに生える草で、先頭のしと末尾の草・くさ／ぐさの響きが重なる。時雨はさっと降ってやむ雨で、二漢字・三拍の形と冒頭二拍しぐが一致する。"
+    },
+    "224": {
+      "before": "隅々",
+      "after": "隅々",
+      "oldOptions": [
+        "所々",
+        "家々"
+      ],
+      "newOptions": [
+        "所々",
+        "四隅"
+      ],
+      "reason": "所々はあちこちの地点を表し、場所に関する語で、々と二度目の冒頭が濁る繰り返し方を共有する。四隅は四つの角を表し、隅・すみと部屋などの角という場面を共有する。"
+    },
+    "238": {
+      "before": "川下",
+      "after": "川下",
+      "oldOptions": [
+        "川上",
+        "風下"
+      ],
+      "newOptions": [
+        "川上",
+        "風下",
+        "川辺"
+      ],
+      "reason": "川上は川の流れをさかのぼる側で、先頭の川・かわを共有する。風下は風が吹いていく側で、向きを表し、冒頭のかと末尾の下・しもを共有する。川辺は川のほとりを表し、同じ川の風景と先頭の川・かわが重なる。"
+    },
+    "243": {
+      "before": "平野",
+      "after": "平野",
+      "oldOptions": [
+        "平地",
+        "野原"
+      ],
+      "newOptions": [
+        "平地",
+        "荒野",
+        "平屋"
+      ],
+      "reason": "平地は平らな土地で、平・へいが一致する。荒野は荒れた広い土地で、野・やと地形の場面を共有する。平屋は一階だけの建物で、先頭の平と末尾のやが重なり、平の音訓と同音の野・屋の区別が必要になる。"
+    },
+    "245": {
+      "before": "毛布",
+      "after": "毛布",
+      "oldOptions": [
+        "布団",
+        "毛糸"
+      ],
+      "newOptions": [
+        "布団",
+        "羽毛"
+      ],
+      "reason": "布団は同じ寝具で、布・ふを異なる位置に共有する。羽毛は鳥の柔らかい毛で、寝具の詰め物にもなり、毛・もうを異なる位置に共有する。"
+    },
+    "250": {
+      "before": "湯呑み",
+      "after": "湯呑み",
+      "oldOptions": [
+        "水飲み",
+        "茶飲み"
+      ],
+      "newOptions": [
+        "丸呑み",
+        "湯浴み",
+        "水飲み"
+      ],
+      "reason": "丸呑みはかまずに飲み込むことで、呑み・のみが一致する。湯浴みは湯に入ったり湯を浴びたりすることで、湯・ゆと末尾の「み」が共通する。水飲みは水を飲むことや水を飲む器を表す語で、のみの響きと飲む場面を共有する。「飲み」の表記を持つ誤答は水飲みだけで、誤答二件の表記が「飲み」でそろう組は生じない。"
+    }
+  }
+}

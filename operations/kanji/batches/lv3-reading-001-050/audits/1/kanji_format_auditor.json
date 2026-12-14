@@ -1,0 +1,271 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 1,
+  "snapshotSha256": "266da2bfda0f531977668e72bec35d67ea77eee52180ed5ba80dd5c45f08f9d1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 148,
+    "wrongChoicePairs": 153
+  },
+  "summary": "全153組で送り仮名、正答だけに見えるかな、字種・長さで正答を絞れる形式指摘は0。",
+  "inputVerification": "2個別SHAとファイル名順の空白なしJSONから再計算したスナップショットが一致。",
+  "notes": {
+    "041": "わしい／らわしいはともに提示読みに合う。漢字数や表示かなの長さに差はあるが、正答特有の長さと一致にはならない。",
+    "007": "根拠に慙愧を別表記として記録。形式による消去判断とは別。"
+  },
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "002",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "003",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "004",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "005",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "006",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "007",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "008",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "009",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "010",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "011",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "012",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "013",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "014",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "015",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "016",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "017",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "018",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "019",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "020",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "021",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "022",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "023",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "024",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "025",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "026",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "027",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "028",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "029",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "030",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "031",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "032",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "033",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "034",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "035",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "036",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "037",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "038",
+      "wrongChoicePairs": 1,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "039",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "040",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "041",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "042",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "043",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "044",
+      "wrongChoicePairs": 6,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "045",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "046",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "047",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "048",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "049",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    },
+    {
+      "questionId": "050",
+      "wrongChoicePairs": 3,
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T03:39:02.229103+00:00"
+}

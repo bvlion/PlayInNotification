@@ -1,0 +1,1109 @@
+{
+  "revision": 2,
+  "batchId": "lv2-written-001-050",
+  "direction": "written_form_to_reading",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "作成担当の新規作成案50問。コトバンクの掲載辞書で正答・異読を照合。単なる音訓の組替えを増やさず、5問に自然な誤答を各1件追加。独立監査は未実施。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "菖蒲",
+        "reading": "しょうぶ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8F%96%E8%92%B2-79791"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しょうほ"
+        },
+        {
+          "reading": "しょうふ"
+        }
+      ],
+      "difficultyFit": "節句などで聞く植物名に、表記では蒲の読み分けが加わる。",
+      "directionAndCandidateRationale": "表記→読み。しょうほは蒲柳（ほりゅう）のホ、しょうふは蒲団（ふとん）のフを当てた読み。別読みのあやめ・そうぶは候補から除外。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "湖畔",
+        "reading": "こはん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B9%96%E7%95%94-503788"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こへん"
+        },
+        {
+          "reading": "こばん"
+        }
+      ],
+      "difficultyFit": "風景描写に出る語で、湖はなじみがあり、畔で読み分けが必要になる。",
+      "directionAndCandidateRationale": "表記→読み。こへんは境界を表す畔を同じ場所を指す「湖辺」の辺と取り違えた読み。こばんは畔と同じ半を持つ伴を「伴奏」の音で読んだ場合。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "若人",
+        "reading": "わこうど",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8B%A5%E4%BA%BA-664505"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じゃくじん"
+        },
+        {
+          "reading": "わかじん"
+        }
+      ],
+      "difficultyFit": "意味は若者と分かりやすく、人の部分に現代の一般的な人の呼び方とは異なる読みが残る。",
+      "directionAndCandidateRationale": "表記→読み。じゃくじんは「若年」のジャクと「老人」のジン、わかじんは「若者」のワカと「老人」のジンを当てた読み。わかびと・わかうどは別読みとして除外。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "忖度",
+        "reading": "そんたく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%96%E5%BA%A6-555929"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "そんど"
+        },
+        {
+          "reading": "すんたく"
+        }
+      ],
+      "difficultyFit": "報道で聞く機会があり、忖の字形と度の読み分けが問われる。",
+      "directionAndCandidateRationale": "表記→読み。そんどは「程度」のドを度に当てた読み。すんたくは忖の右側の寸を「寸法」のスンで読んだ場合。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "膠着",
+        "reading": "こうちゃく",
+        "sourceUrl": "https://kotobank.jp/word/%E8%86%A0%E7%9D%80-496548"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こうじゃく"
+        },
+        {
+          "reading": "ぼうちゃく"
+        }
+      ],
+      "difficultyFit": "試合の実況やニュースの「膠着状態」で聞く語。月偏を含む膠の字形を覚え、音になじみのある語と結びつける段階で難しさがある。",
+      "directionAndCandidateRationale": "表記→読み。こうじゃくは「執着（しゅうじゃく）」にもあるジャクを着に当てる読み。ぼうちゃくは、左が月偏で右下に彡を含む膠と膨を見違え、「膨張」のボウを当てる読み。旧仮名のかうちゃくは候補外。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "太刀魚",
+        "reading": "たちうお",
+        "sourceUrl": "https://kotobank.jp/word/%E5%A4%AA%E5%88%80%E9%AD%9A-560892"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "たちぎょ"
+        },
+        {
+          "reading": "たちざかな"
+        }
+      ],
+      "difficultyFit": "魚の形から太刀を推測でき、魚の読みを選ぶところに難しさがある。",
+      "directionAndCandidateRationale": "表記→読み。たちぎょは「金魚」のギョ、たちざかなは「焼き魚」のザカナを末字に当てた読み。たちのうお・たちいおは別読みとして除外。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "山茶花",
+        "reading": "さざんか",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B1%B1%E8%8C%B6%E8%8A%B1-510279"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "さんちゃげ"
+        },
+        {
+          "reading": "やまちゃばな"
+        }
+      ],
+      "difficultyFit": "冬の花として聞き覚えがあっても、名の読みを三字のそれぞれから割り出しにくい。",
+      "directionAndCandidateRationale": "表記→読み。さんちゃげは山茶をサンチャと取り、「沈丁花」のように花をゲとする植物名だと読む場合。やまちゃばなは末尾の二字を茶席にいける「茶花（ちゃばな）」と見て、山にある茶花とひとまとまりにする読み。さんざか・さんさか、旧仮名のさざんくわ等は候補外。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "沈丁花",
+        "reading": "じんちょうげ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B2%88%E4%B8%81%E8%8A%B1-538435"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じんていげ"
+        },
+        {
+          "reading": "じんちょうか"
+        }
+      ],
+      "difficultyFit": "季節の花として聞いたことのある読みを、読みの異なる漢字三字に結びつける。",
+      "directionAndCandidateRationale": "表記→読み。じんていげは「丁寧」のテイ、じんちょうかは「開花」のカをそれぞれ当てた読み。ちんちょうげは別読みとして除外。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "金木犀",
+        "reading": "きんもくせい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%87%91%E6%9C%A8%E7%8A%80-481842"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きんもくさい"
+        },
+        {
+          "reading": "きんぼくせい"
+        }
+      ],
+      "difficultyFit": "身近な香りのする木でも、表記からは木と犀のどの音を採るか判断する必要がある。",
+      "directionAndCandidateRationale": "表記→読み。きんもくさいは動物の犀（さい）、きんぼくせいは「土木」のボクを当てた読み。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "雑炊",
+        "reading": "ぞうすい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%91%E7%82%8A-89482"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ざつすい"
+        },
+        {
+          "reading": "ざっすい"
+        }
+      ],
+      "difficultyFit": "料理名を聞く機会がある一方、初字には日常的なザツと、雑巾にも現れるゾウの読み分けがある。",
+      "directionAndCandidateRationale": "表記→読み。ざつすいは「雑音」「雑用」と同じザツを初字に当てた読み。ざっすいは「雑草」のように直後がサ行音のときに雑をザッとする組み合わせからの類推。旧仮名のざふすいは候補外。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "牛蒡",
+        "reading": "ごぼう",
+        "sourceUrl": "https://kotobank.jp/word/%E7%89%9B%E8%92%A1-504180"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぎゅうぼう"
+        },
+        {
+          "reading": "ごほう"
+        }
+      ],
+      "difficultyFit": "給食や料理で名を聞く野菜でも、蒡の字形と、牛乳などと異なる牛の読みの両方を入り口にして語を思い出す必要がある。",
+      "directionAndCandidateRationale": "表記→読み。ぎゅうぼうは「牛乳」「牛肉」のなじみのあるギュウを採った読み。ごほうは草冠と下端の方を手がかりに蒡を芳と見違え、「芳香」のホウを当てた読み。 ごんぼう・ごんぼ・うまふふき等の別読みと旧仮名のごばうは候補外。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "廉価",
+        "reading": "れんか",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BB%89%E4%BE%A1-662014"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "けんか"
+        },
+        {
+          "reading": "れんね"
+        }
+      ],
+      "difficultyFit": "価格に関わる語と推測でき、あまり見ない廉の字形と価の音訓が読みの課題になる。",
+      "directionAndCandidateRationale": "表記→読み。けんかは廉の中の兼を「兼用」のケンで読んだ場合。れんねは、価格を表す価を「値段」の値に寄せて「ね」と読んだ場合。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "炬燵",
+        "reading": "こたつ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%82%AC%E7%87%B5-502145"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きょたつ"
+        },
+        {
+          "reading": "こたち"
+        }
+      ],
+      "difficultyFit": "暖房器具の名は身近で、二字とも見慣れない字形の中から読みを見分ける点に難しさがある。",
+      "directionAndCandidateRationale": "表記→読み。きょたつは炬の右側の巨を「巨大」のキョで読んだもの。こたちは燵の右側にそのまま含まれる達を「私達」「子供達」と同じタチで読んだもの。火燵は同じ読みの別表記。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "手際",
+        "reading": "てぎわ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%8B%E9%9A%9B-575507"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "てさい"
+        },
+        {
+          "reading": "てきわ"
+        }
+      ],
+      "difficultyFit": "普段使う語でも、際の音訓と複合語にしたときの濁りの両方を判断する。",
+      "directionAndCandidateRationale": "表記→読み。てさいは「手順」のテと「実際」のサイを当てた読み。てきわは「際で止める」のキワを、「窓際」などと違って濁らせずにつないだ読み。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "煎餅",
+        "reading": "せんべい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%85%8E%E9%A4%85-551216"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "せんもち"
+        },
+        {
+          "reading": "せんへい"
+        },
+        {
+          "reading": "せんぺい"
+        }
+      ],
+      "difficultyFit": "身近な食品名でも、餅の一般的な訓や音からベイを選ぶ必要がある。",
+      "directionAndCandidateRationale": "表記→読み。せんもちは「鏡餅」のモチをそのまま当てた読み。せんへいは餅の音ヘイを濁らせずにつないだ読み。せんぺいは、末字が同じ「月餅（げっぺい）」や、撥音の後に半濁音が来る「短編（たんぺん）」にならった読み。せんぺいは煎餅の辞書見出し・本文に見当たらず、読みから照合した辞書項目にも煎餅は見当たらない。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "御萩",
+        "reading": "おはぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BE%A1%E8%90%A9-453882"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ごはぎ"
+        },
+        {
+          "reading": "おしゅう"
+        }
+      ],
+      "difficultyFit": "菓子名は聞き覚えがあっても、御の接頭辞の読み分けと、普段は目にしにくい萩の字形が手がかりになる。",
+      "directionAndCandidateRationale": "表記→読み。ごはぎは「御飯」のように食べ物に付く御をゴと読む場合。おしゅうは萩の草冠の下にある秋を「秋分」のシュウで読んだ場合。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "若布",
+        "reading": "わかめ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8B%A5%E5%B8%83-664679"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "わかぬの"
+        },
+        {
+          "reading": "わかぶ"
+        }
+      ],
+      "difficultyFit": "給食などでなじみのある海藻を、字からは布の読みが直結しない表記で問う。",
+      "directionAndCandidateRationale": "表記→読み。わかぬのは若い布と捉えて「若葉」のワカと布のヌノを当てた読み。わかぶは「若葉」のワカと、同じ海藻の「昆布」のブを当てた読み。動植物名よみかた辞典のニキメは除外。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "氏子",
+        "reading": "うじこ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%8F%E5%AD%90-34483"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しし"
+        },
+        {
+          "reading": "うじっこ"
+        }
+      ],
+      "difficultyFit": "地域の祭りや神社の説明に出る語で、両字に学校で接する他の読みがある。",
+      "directionAndCandidateRationale": "表記→読み。ししは「氏名」のシと「子孫」のシを当てた読み。うじっこは、地域の祭りに関わる人という捉え方から「江戸っ子」のように促音を補った読み。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "宮司",
+        "reading": "ぐうじ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%AE%AE%E5%8F%B8-54875"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きゅうし"
+        },
+        {
+          "reading": "ぐうし"
+        }
+      ],
+      "difficultyFit": "神社に関わる役職名として身近で、宮と司にある普段の読みをそのまま当てると外れやすい。",
+      "directionAndCandidateRationale": "表記→読み。きゅうしは「宮殿」のキュウと「司会」のシ、ぐうしは「神宮」のグウと「司会」のシを当てた読み。みやづかさ・みやつかさは別読みとして除外。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "行脚",
+        "reading": "あんぎゃ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A1%8C%E8%84%9A-29064"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぎょうきゃく"
+        },
+        {
+          "reading": "こうきゃく"
+        }
+      ],
+      "difficultyFit": "各地を巡ることを表す文章語で、見慣れた二字の通常の読みからは語全体の音を予測しにくい。",
+      "directionAndCandidateRationale": "表記→読み。ぎょうきゃくは僧の旅を連想して「修行」のギョウを採り、脚を「三脚」と同じキャクで読む場合。こうきゃくは移動を連想して「行進」のコウを採り、「三脚」のキャクで続けた場合。旧仮名表記のあんぎやは候補外。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "托鉢",
+        "reading": "たくはつ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%89%98%E9%89%A2-92958"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "たくはち"
+        },
+        {
+          "reading": "たくばち"
+        }
+      ],
+      "difficultyFit": "歴史などで接する仏教の行いで、身近な器の鉢にどの音を当てるかが難しい。",
+      "directionAndCandidateRationale": "表記→読み。たくはちは「鉢植え」のハチ、たくばちは「植木鉢」のバチを鉢に当てた読み。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "数珠",
+        "reading": "じゅず",
+        "sourceUrl": "https://kotobank.jp/word/%E6%95%B0%E7%8F%A0-77740"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "すうじゅ"
+        },
+        {
+          "reading": "かずだま"
+        }
+      ],
+      "difficultyFit": "実物に見覚えがあっても、見慣れた数と珠の読みがこの語では予想しにくい。",
+      "directionAndCandidateRationale": "表記→読み。すうじゅは「数字」のスウと「真珠」のジュを当てた読み。かずだまは数を数える玉と捉えて「数々」のカズと「目玉」のダマを当てた読み。ずず・ずじゅ・じゅじゅは別読みとして除外。じゅじゅは精選版日本国語大辞典と改訂新版世界大百科事典の本文に記載。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "茗荷",
+        "reading": "みょうが",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8C%97%E8%8D%B7-640163"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "めいが"
+        },
+        {
+          "reading": "みょうか"
+        }
+      ],
+      "difficultyFit": "料理で聞く薬味の名と表記を結びつける。茗に含まれる名や、荷物で目にする荷からもとの音が決まりにくい。",
+      "directionAndCandidateRationale": "表記→読み。めいがは茗の草冠の下を「有名」の名と見てメイを当てる読み。みょうかは荷を「出荷」「負荷」と同じカで読む場合。別読みのめがと旧仮名のめうが・みゃうが、固有読みのみようがは候補外。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "琥珀",
+        "reading": "こはく",
+        "sourceUrl": "https://kotobank.jp/word/%E7%90%A5%E7%8F%80-65771"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こひゃく"
+        },
+        {
+          "reading": "こびゃく"
+        }
+      ],
+      "difficultyFit": "化石や装飾品の話に出る語で、王偏を外した残りの形に引かれやすい。",
+      "directionAndCandidateRationale": "表記→読み。こひゃくは珀の右の白を形の近い百のヒャクと見た読み。こびゃくは右側を白と見分けたうえで「白夜」のビャクを当てた読み。くはくは別読みとして除外。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "袈裟",
+        "reading": "けさ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A2%88%E8%A3%9F-59349"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かさ"
+        },
+        {
+          "reading": "けしゃ"
+        }
+      ],
+      "difficultyFit": "仏教や昔話で接する衣服名で、見覚えの薄い表記の上部から別の読みを推測しやすい。",
+      "directionAndCandidateRationale": "表記→読み。かさは袈の上の加を「加算」のカで読んだ場合。けしゃは裟の上の沙に、仏教語「沙弥（しゃみ）」のシャを当てた読み。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "金槌",
+        "reading": "かなづち",
+        "sourceUrl": "https://kotobank.jp/word/%E9%87%91%E6%A7%8C-465118"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きんつい"
+        },
+        {
+          "reading": "きんづち"
+        }
+      ],
+      "difficultyFit": "道具は身近で、金のカナとキンや、槌の読みの違いが判断点になる。",
+      "directionAndCandidateRationale": "表記→読み。きんついは「金属」のキンと槌の音ツイを組み合わせた読み。きんづちは金を同じくキンとし、槌には「木槌」のヅチを当てた読み。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "脚立",
+        "reading": "きゃたつ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%84%9A%E7%AB%8B-51765"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きゃくりつ"
+        },
+        {
+          "reading": "あしだち"
+        },
+        {
+          "reading": "きゃくたつ"
+        }
+      ],
+      "difficultyFit": "物は知っていても、脚のキャクから末尾のクが落ちる読みは字から見抜きにくい。",
+      "directionAndCandidateRationale": "表記→読み。きゃくりつは「脚本」のキャクと「直立」のリツを当てた読み。あしだちは「後ろ脚」のアシと「逆立ち」のダチを採り、脚で立つ道具と捉えた読み。きゃくたつは脚本と同じキャクを保ち、立に「立つ」のタツを当てた読み。きゃくたつと旧仮名相当形は辞書見出し・本文に見当たらない。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "供物",
+        "reading": "くもつ",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きょうもつ"
+        },
+        {
+          "reading": "くぶつ"
+        }
+      ],
+      "difficultyFit": "祭事で目にする語に、供のクとキョウ、物のモツとブツの読み分けがある。",
+      "directionAndCandidateRationale": "表記→読み。きょうもつは「供給」のキョウと「荷物」のモツを、くぶつは「供養」のクと「物体」のブツを当てた読み。そなえものは別読みとして除外。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "雑巾",
+        "reading": "ぞうきん",
+        "sourceUrl": "https://kotobank.jp/word/%E9%9B%91%E5%B7%BE-552074"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ざつきん"
+        },
+        {
+          "reading": "ざっきん"
+        }
+      ],
+      "difficultyFit": "掃除で使う身近な語で、音では知っていても雑の字からゾウを選ぶのに一段判断が要る。",
+      "directionAndCandidateRationale": "表記→読み。ざつきんは「雑誌」のザツと「布巾」のキンを当てた読み。ざっきんは同じ掃除の文脈で「雑菌」に引かれ、雑を「雑記」と同じく促音で読んだ場合。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "急須",
+        "reading": "きゅうす",
+        "sourceUrl": "https://kotobank.jp/word/%E6%80%A5%E9%A0%88-52096"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きゅうこう"
+        },
+        {
+          "reading": "きゅうじゅん"
+        }
+      ],
+      "difficultyFit": "日常的な道具の名と、必須など限られた語で出会う須を結びつける難しさがある。",
+      "directionAndCandidateRationale": "表記→読み。きゅうこうは須と項の右側が同じ頁であるため、「項目」のコウを当てて聞き慣れた「急行」と同じ音にする読み。きゅうじゅんは須の左側の三本の払いを川と見て、順番の「順」と読み違える場合。旧仮名のきふすは候補外。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "庫裏",
+        "reading": "くり",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BA%AB%E8%A3%8F-56699"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こり"
+        },
+        {
+          "reading": "くらうら"
+        }
+      ],
+      "difficultyFit": "寺の建物の語で、見慣れた二字をそのまま当てても日常の読みとは一致しない。",
+      "directionAndCandidateRationale": "表記→読み。こりは「金庫」のコと「裏面」のリを当てた読み。くらうらは庫を倉と同じ「くら」、裏を「裏口」のウラと捉え、倉の裏手と解した場合。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "白夜",
+        "reading": "びゃくや",
+        "sourceUrl": "https://kotobank.jp/word/%E7%99%BD%E5%A4%9C-20384"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はくよ"
+        },
+        {
+          "reading": "びゃくよ"
+        }
+      ],
+      "difficultyFit": "地理で接する現象で、白と夜のそれぞれに一般的な複数の読みがある。",
+      "directionAndCandidateRationale": "表記→読み。はくよは「白紙」のハクと「夜空」のヨ、びゃくよは「白衣（びゃくえ）」のビャクと「夜空」のヨを当てた読み。はくやは別読みとして除外。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "納戸",
+        "reading": "なんど",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8-590642"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "のうど"
+        },
+        {
+          "reading": "なと"
+        }
+      ],
+      "difficultyFit": "間取りなどで出会う語で、収納という意味を推測できても納のナンは字から出にくい。",
+      "directionAndCandidateRationale": "表記→読み。のうどは「納入」のノウと「雨戸」のドを当てた読み。なとは収納に関わる「納屋」のナと「戸棚」のトを当てた読み。字通の「のうこ」は納税の家を指す別読みのため除外。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "唐紙",
+        "reading": "からかみ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%94%90%E7%B4%99-47048"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "とうかみ"
+        },
+        {
+          "reading": "からし"
+        }
+      ],
+      "difficultyFit": "歴史や和室の文章に出る紙の名で、唐と紙の両方に見慣れた別の音がある。",
+      "directionAndCandidateRationale": "表記→読み。とうかみは「遣唐使」のトウに「紙袋」のカミを合わせた読み。からしは「唐揚げ」のカラに紙の種類を示す「和紙」のシを合わせた読み。とうしは別読みとして除外。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "友禅",
+        "reading": "ゆうぜん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8B%E7%A6%85-144782"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ゆうたん"
+        },
+        {
+          "reading": "ともぜん"
+        }
+      ],
+      "difficultyFit": "工芸品の説明で接する語で、友の音訓と禅の字形が読み分けの手がかりとなる。",
+      "directionAndCandidateRationale": "表記→読み。ゆうたんは禅の右の単を「単語」のタンで読んだ場合。ともぜんは友に「友達」のトモを当てた読み。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "八朔",
+        "reading": "はっさく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%85%AB%E6%9C%94-115038"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はちさく"
+        },
+        {
+          "reading": "やさく"
+        }
+      ],
+      "difficultyFit": "果物として聞く名前と暦の漢字の組み合わせで、八の促音化を確かめる必要がある。",
+      "directionAndCandidateRationale": "表記→読み。はちさくは「八月」のハチを保った読み。やさくは「八重桜」のヤを月や季節に関わる八朔の八にも当てた読み。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "洒脱",
+        "reading": "しゃだつ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B4%92%E8%84%B1-525347"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しゅだつ"
+        },
+        {
+          "reading": "せいだつ"
+        }
+      ],
+      "difficultyFit": "文章で人物や表現を評する語で、洒の右側の形を正しく見分ける必要がある。",
+      "directionAndCandidateRationale": "表記→読み。しゅだつは似た酒を「清酒」のシュで読んだ場合。せいだつは洒を正しく西とさんずいに分けたうえで「西洋」のセイを当てた読み。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "師走",
+        "reading": "しわす",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B8%AB%E8%B5%B0-522848"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しばしり"
+        },
+        {
+          "reading": "しそう"
+        }
+      ],
+      "difficultyFit": "12月の呼び方は耳にする一方、走の表記から連想する普段の読みと異なる。",
+      "directionAndCandidateRationale": "表記→読み。しばしりは「師が走る」と捉え、「先走り」のバシリで終える読み。しそうは「師弟」のシと「疾走」のソウを当てた読み。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "潮騒",
+        "reading": "しおさい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BD%AE%E9%A8%92-516854"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ちょうそう"
+        },
+        {
+          "reading": "しおさわぎ"
+        }
+      ],
+      "difficultyFit": "海辺を描く文章に現れる語。潮干狩りのシオや騒音のソウは身近で、二字でまとまったときの読みが判断しにくい。",
+      "directionAndCandidateRationale": "表記→読み。ちょうそうは海の音を表すと理解した上で「潮流」「騒音」と同じ音で通す読み。しおさわぎは波の音を潮の騒ぎと捉え、「大騒ぎ」にならって後字をサワギと読む場合。異読のしおざいと旧仮名のしほさゐは候補外。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "漸次",
+        "reading": "ぜんじ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ざんじ"
+        },
+        {
+          "reading": "ぜんし"
+        }
+      ],
+      "difficultyFit": "「次第に」を意味する文章語で、段階的な変化を説明する文章で見かける。漸の部品と次の読み分けが難所になり、Lv2の上限寄り。",
+      "directionAndCandidateRationale": "表記→読み。ざんじは漸の右にある斬を見て、同じ斬を含む「暫定」の暫と取り違える場合。ぜんしは、語が表す「次第に」の次からシを当てる場合。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "形相",
+        "reading": "ぎょうそう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BD%A2%E7%9B%B8-52853"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かたちそう"
+        },
+        {
+          "reading": "ぎょうしょう"
+        }
+      ],
+      "difficultyFit": "人の表情を描く文章に出る語で、形や相から意味を推測できても読みが定まりにくい。",
+      "directionAndCandidateRationale": "表記→読み。かたちそうは形にカタチ、顔つきを表す相に「人相」のソウを当てた読み。ぎょうしょうは相に「首相」のショウを当てた読み。けいそうは別読みとして除外。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "気障",
+        "reading": "きざ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E9%9A%9C-473328"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "きしょう"
+        },
+        {
+          "reading": "けしょう"
+        }
+      ],
+      "difficultyFit": "会話でも接する語に、日ごろ結びつけない表記が当てられている。",
+      "directionAndCandidateRationale": "表記→読み。きしょうは「気分」のキと「障害」のショウを当てた読み。けしょうは「気配」「気色」のケと「障害」のショウを当てた読み。きざわりは別読みとして除外。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "更迭",
+        "reading": "こうてつ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9B%B4%E8%BF%AD-496727"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こうちつ"
+        },
+        {
+          "reading": "こうしつ"
+        }
+      ],
+      "difficultyFit": "人事に関するニュースで出会う語。変更を表す更は比較的推測できるが、迭の字形と読みは普段なかなか触れないため、Lv2の上限寄り。",
+      "directionAndCandidateRationale": "表記→読み。こうちつは迭に含まれる失を、同じ形を右に持つ「秩序」の秩と結びつけて読んだ場合。こうしつは、しんにょうの内側の失を「失敗」のシツで読んだ場合。旧仮名のかうてつは候補外。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "干潟",
+        "reading": "ひがた",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B9%B2%E6%BD%9F-119188"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ほしがた"
+        },
+        {
+          "reading": "かんがた"
+        }
+      ],
+      "difficultyFit": "理科や地理で接する地形で、干が表す潮の引き方と潟の形の両方から読める。",
+      "directionAndCandidateRationale": "表記→読み。ほしがたは「干し柿」のホシを干に当てた読み。かんがたは実際に干潟が現れる「干潮」のカンに、「新潟」のガタを組み合わせた読み。旧町名のひかたは候補から除外。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "緻密",
+        "reading": "ちみつ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B7%BB%E5%AF%86-566496"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しみつ"
+        },
+        {
+          "reading": "ちひつ"
+        }
+      ],
+      "difficultyFit": "「緻密な計画」「緻密な描写」などで耳にする語。緻には手がかりに見える部品が複数あり、密も字の一部に引かれやすい。",
+      "directionAndCandidateRationale": "表記→読み。しみつは緻の右側に含まれる至を「至近距離」のシで読んだ場合。ちひつは、密のうかんむりの下にある必を「必要」のヒツで読んだ場合。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "確執",
+        "reading": "かくしつ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A2%BA%E5%9F%B7-460271"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かくじつ"
+        },
+        {
+          "reading": "かっしつ"
+        }
+      ],
+      "difficultyFit": "人物関係を説明する文章に出る語で、執の音とカクの促音化の有無を判断する。",
+      "directionAndCandidateRationale": "表記→読み。かくじつは共有する確と執のシツから頻出する「確実（かくじつ）」の音に引かれた読み。かっしつは「確固」のように確を促音化した読み。かくしゅうは別読みとして除外。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "凡例",
+        "reading": "はんれい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%87%A1%E4%BE%8B-118735"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぼんれい"
+        },
+        {
+          "reading": "はんれつ"
+        }
+      ],
+      "difficultyFit": "地図で目にする用語で、「凡人」などとは異なる凡の音と、例の細部を判断する。",
+      "directionAndCandidateRationale": "表記→読み。ぼんれいは「凡人」のボンを当てた読み。はんれつは例から人偏を見落とし、残った列を「列車」のレツで読んだ場合。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "建立",
+        "reading": "こんりゅう",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "けんりゅう"
+        },
+        {
+          "reading": "こんりつ"
+        }
+      ],
+      "difficultyFit": "寺院や仏像を扱う歴史の語で、二字とも普段の音と異なる読みが必要になる。",
+      "directionAndCandidateRationale": "表記→読み。けんりゅうは「建設」のケンを初字に当てた読み。こんりつは初字をコンと読み、立に「設立」のリツを当てた読み。けんりつは別読みとして除外。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "遵守",
+        "reading": "じゅんしゅ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%81%B5%E5%AE%88-529908"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "そんしゅ"
+        },
+        {
+          "reading": "じゅんす"
+        }
+      ],
+      "difficultyFit": "規則や注意書きで接する語で、遵の構成部分と守の音が推測の分かれ目になる。",
+      "directionAndCandidateRationale": "表記→読み。そんしゅは遵のしんにょうを見落として尊を「尊敬」のソンで読んだ場合。じゅんすは守の音に「留守」のスを当てた読み。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "稚拙",
+        "reading": "ちせつ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A8%9A%E6%8B%99-565915"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "すいせつ"
+        },
+        {
+          "reading": "ちしゅつ"
+        }
+      ],
+      "difficultyFit": "子どもっぽく未熟な表現などを評する文章語。授業や読書で意味に出会えても、読みには二字の部品を見分ける必要がある。",
+      "directionAndCandidateRationale": "表記→読み。すいせつは稚の右にある隹を、同じ右側を持つ「推薦」の推と結びつけて読む場合。ちしゅつは拙の右側を「出発」の出と見てシュツを当てた場合。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 48,
+    "3": 2
+  },
+  "wrongChoicePairs": 54,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "revisionResponse": {
+    "005": {
+      "before": "膠着",
+      "after": "膠着",
+      "oldOptions": [
+        "こうじゃく",
+        "こうちょく"
+      ],
+      "newOptions": [
+        "こうじゃく",
+        "ぼうちゃく"
+      ],
+      "reason": "表記→読み。こうじゃくは「執着（しゅうじゃく）」にもあるジャクを着に当てる読み。ぼうちゃくは、左が月偏で右下に彡を含む膠と膨を見違え、「膨張」のボウを当てる読み。旧仮名のかうちゃくは候補外。"
+    },
+    "007": {
+      "before": "山茶花",
+      "after": "山茶花",
+      "oldOptions": [
+        "さんちゃげ",
+        "やまちゃか",
+        "やまちゃばな"
+      ],
+      "newOptions": [
+        "さんちゃげ",
+        "やまちゃばな"
+      ],
+      "reason": "表記→読み。さんちゃげは山茶をサンチャと取り、「沈丁花」のように花をゲとする植物名だと読む場合。やまちゃばなは末尾の二字を茶席にいける「茶花（ちゃばな）」と見て、山にある茶花とひとまとまりにする読み。さんざか・さんさか、旧仮名のさざんくわ等は候補外。"
+    },
+    "010": {
+      "before": "鴨居",
+      "after": "雑炊",
+      "oldOptions": [
+        "おうきょ",
+        "かもおり"
+      ],
+      "newOptions": [
+        "ざつすい",
+        "ざっすい"
+      ],
+      "reason": "表記→読み。ざつすいは「雑音」「雑用」と同じザツを初字に当てた読み。ざっすいは「雑草」のように直後がサ行音のときに雑をザッとする組み合わせからの類推。旧仮名のざふすいは候補外。"
+    },
+    "011": {
+      "before": "茶筅",
+      "after": "牛蒡",
+      "oldOptions": [
+        "ちゃぜん",
+        "ちゃさき"
+      ],
+      "newOptions": [
+        "ぎゅうぼう",
+        "ごほう"
+      ],
+      "reason": "表記→読み。ぎゅうぼうは「牛乳」「牛肉」のなじみのあるギュウを採った読み。ごほうは草冠と下端の方を手がかりに蒡を芳と見違え、「芳香」のホウを当てた読み。 ごんぼう・ごんぼ・うまふふき等の別読みと旧仮名のごばうは候補外。"
+    },
+    "013": {
+      "before": "炬燵",
+      "after": "炬燵",
+      "oldOptions": [
+        "きょたつ",
+        "こたち"
+      ],
+      "newOptions": [
+        "きょたつ",
+        "こたち"
+      ],
+      "reason": "表記→読み。きょたつは炬の右側の巨を「巨大」のキョで読んだもの。こたちは燵の右側にそのまま含まれる達を「私達」「子供達」と同じタチで読んだもの。火燵は同じ読みの別表記。"
+    },
+    "016": {
+      "before": "御萩",
+      "after": "御萩",
+      "oldOptions": [
+        "ごはぎ",
+        "おしゅう"
+      ],
+      "newOptions": [
+        "ごはぎ",
+        "おしゅう"
+      ],
+      "reason": "表記→読み。ごはぎは「御飯」のように食べ物に付く御をゴと読む場合。おしゅうは萩の草冠の下にある秋を「秋分」のシュウで読んだ場合。"
+    },
+    "020": {
+      "before": "行脚",
+      "after": "行脚",
+      "oldOptions": [
+        "ぎょうきゃく",
+        "こうきゃく",
+        "ぎょうぎゃ"
+      ],
+      "newOptions": [
+        "ぎょうきゃく",
+        "こうきゃく"
+      ],
+      "reason": "表記→読み。ぎょうきゃくは僧の旅を連想して「修行」のギョウを採り、脚を「三脚」と同じキャクで読む場合。こうきゃくは移動を連想して「行進」のコウを採り、「三脚」のキャクで続けた場合。旧仮名表記のあんぎやは候補外。"
+    },
+    "023": {
+      "before": "撫子",
+      "after": "茗荷",
+      "oldOptions": [
+        "ぶし",
+        "なでこ"
+      ],
+      "newOptions": [
+        "めいが",
+        "みょうか"
+      ],
+      "reason": "表記→読み。めいがは茗の草冠の下を「有名」の名と見てメイを当てる読み。みょうかは荷を「出荷」「負荷」と同じカで読む場合。別読みのめがと旧仮名のめうが・みゃうが、固有読みのみようがは候補外。"
+    },
+    "030": {
+      "before": "急須",
+      "after": "急須",
+      "oldOptions": [
+        "きゅうしゅ",
+        "きゅうず"
+      ],
+      "newOptions": [
+        "きゅうこう",
+        "きゅうじゅん"
+      ],
+      "reason": "表記→読み。きゅうこうは須と項の右側が同じ頁であるため、「項目」のコウを当てて聞き慣れた「急行」と同じ音にする読み。きゅうじゅんは須の左側の三本の払いを川と見て、順番の「順」と読み違える場合。旧仮名のきふすは候補外。"
+    },
+    "039": {
+      "before": "如月",
+      "after": "潮騒",
+      "oldOptions": [
+        "にょがつ",
+        "にょげつ"
+      ],
+      "newOptions": [
+        "ちょうそう",
+        "しおさわぎ"
+      ],
+      "reason": "表記→読み。ちょうそうは海の音を表すと理解した上で「潮流」「騒音」と同じ音で通す読み。しおさわぎは波の音を潮の騒ぎと捉え、「大騒ぎ」にならって後字をサワギと読む場合。異読のしおざいと旧仮名のしほさゐは候補外。"
+    },
+    "040": {
+      "before": "弥生",
+      "after": "漸次",
+      "oldOptions": [
+        "やせい",
+        "みせい"
+      ],
+      "newOptions": [
+        "ざんじ",
+        "ぜんし"
+      ],
+      "reason": "表記→読み。ざんじは漸の右にある斬を見て、同じ斬を含む「暫定」の暫と取り違える場合。ぜんしは、語が表す「次第に」の次からシを当てる場合。"
+    },
+    "043": {
+      "before": "手筈",
+      "after": "更迭",
+      "oldOptions": [
+        "しゅはず",
+        "てばず"
+      ],
+      "newOptions": [
+        "こうちつ",
+        "こうしつ"
+      ],
+      "reason": "表記→読み。こうちつは迭に含まれる失を、同じ形を右に持つ「秩序」の秩と結びつけて読んだ場合。こうしつは、しんにょうの内側の失を「失敗」のシツで読んだ場合。旧仮名のかうてつは候補外。"
+    },
+    "045": {
+      "before": "魂胆",
+      "after": "緻密",
+      "oldOptions": [
+        "こんだん",
+        "こんきも"
+      ],
+      "newOptions": [
+        "しみつ",
+        "ちひつ"
+      ],
+      "reason": "表記→読み。しみつは緻の右側に含まれる至を「至近距離」のシで読んだ場合。ちひつは、密のうかんむりの下にある必を「必要」のヒツで読んだ場合。"
+    },
+    "050": {
+      "before": "市井",
+      "after": "稚拙",
+      "oldOptions": [
+        "しい",
+        "ししょう",
+        "いちせい"
+      ],
+      "newOptions": [
+        "すいせつ",
+        "ちしゅつ"
+      ],
+      "reason": "表記→読み。すいせつは稚の右にある隹を、同じ右側を持つ「推薦」の推と結びつけて読む場合。ちしゅつは拙の右側を「出発」の出と見てシュツを当てた場合。"
+    }
+  }
+}

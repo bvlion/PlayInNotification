@@ -1,0 +1,343 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 2,
+  "snapshotSha256": "eecb0ed3354abd9d0101e6896a02126fa96d0c6dc2627f7b90554e0cd91b4627",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイルを確認しTSV・根拠の各SHAおよびsnapshot再計算一致。",
+  "findings": [
+    {
+      "id": "JQ2-115-LV",
+      "questionId": "115",
+      "choice": "折角",
+      "reason": "会話で知っているせっかくを日常で漢字の折角と結び付けにくい。近音の候補は成立する。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/折角-547918"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ2-127-OPTION",
+      "questionId": "127",
+      "choice": "生物",
+      "reason": "文脈なしではせいぶつ・いきものが先に浮かびやすく、なまものを前提とする競合が弱い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/生物-546254"
+      ],
+      "status": "open"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "101",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "川遊びで身近。浅場は釣り寄り。浅、瀬、水辺の場所が共通。"
+    },
+    {
+      "questionId": "102",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "編み物は工作の具体語。編み目・編み針も手芸で末字以外が共通。"
+    },
+    {
+      "questionId": "103",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "名詞は抽象寄り。「気持ちの表れ」が自然。症状の現れ等では候補が近音・同型で競う。"
+    },
+    {
+      "questionId": "104",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な食材。揚げを共有し調理法や食材の場面が近い。"
+    },
+    {
+      "questionId": "105",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "休憩の言い回し。候補は一とひとを共有。別読みは提示音と異なる。"
+    },
+    {
+      "questionId": "106",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "雷の場面。稲穂・稲光とは稲を共有し、稲光は現象も同じ。"
+    },
+    {
+      "questionId": "107",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "会話に身近で自然な漢字表記。今頃・今時と語形も時間の場面も近い。"
+    },
+    {
+      "questionId": "108",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "山や海の具体的な場所。砂場・水場は場、岩間は岩が共通。"
+    },
+    {
+      "questionId": "109",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "食卓の大皿。小皿・平皿は同じ場面の食器で皿・ざらと表記を共有。"
+    },
+    {
+      "questionId": "110",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "水遊びの語。浮き草・浮き袋とは浮き方の関連がある。"
+    },
+    {
+      "questionId": "111",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "建物の出入口。裏道と裏庭は裏、間口は口を共有。"
+    },
+    {
+      "questionId": "112",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "比較は記録の場面で具体化でき、下回るは対語、出回るは後半が同じ。"
+    },
+    {
+      "questionId": "113",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "通学や案内の語。裏通り・表通りは後半、大回りは前半で競う移動語。"
+    },
+    {
+      "questionId": "114",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "折り紙は遊びで身近。折り箱は認知差があるが容器として具体的で同形。"
+    },
+    {
+      "questionId": "115",
+      "directionFit": "適",
+      "qualityStatus": "要修正",
+      "rationale": "会話で聞く「せっかく」の認知を折角の表記へ結び付けにくい。近音候補は成立。"
+    },
+    {
+      "questionId": "116",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "国語で触れる。訓読みは対語で棒読みも読みを共有。"
+    },
+    {
+      "questionId": "117",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "店や家庭で使う。洗い物・縫い物・食い物は「い物」を共有。"
+    },
+    {
+      "questionId": "118",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "下校の場面。回り道・寄り道・通り道は「り道」と場面を共有。"
+    },
+    {
+      "questionId": "119",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "顔の表情の描写。目・手・腰の付き方はいずれも身体に関わる。"
+    },
+    {
+      "questionId": "120",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "通学や遠足の水筒。水道・水槽は一拍差で用例も水をくむ・ためる場面。"
+    },
+    {
+      "questionId": "121",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "散歩の場所。海辺・浜辺とは辺、川岸とは川が共通する水際の語。"
+    },
+    {
+      "questionId": "122",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "外遊び。葉陰は文章寄りだが日陰や物陰と影の生じ方の接点がある。"
+    },
+    {
+      "questionId": "123",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "遊びや教室のルール。締まり等は三拍でまりを共有。"
+    },
+    {
+      "questionId": "124",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "表情の場面。足元・耳元・目元は身体の部位と元を共有。"
+    },
+    {
+      "questionId": "125",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "空模様の具体例。先行きは比喩寄り、奥行きは寸法。ともに行き・ゆきで競合。"
+    },
+    {
+      "questionId": "126",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "小鳩は接触少なめ。小鹿・小熊と小・こで始まる三拍の動物語。"
+    },
+    {
+      "questionId": "127",
+      "directionFit": "適",
+      "qualityStatus": "要修正",
+      "rationale": "品物は身近。生物は無文脈でせいぶつ・いきものを先に想起しやすく、なまもの読みでの競合が弱い。"
+    },
+    {
+      "questionId": "128",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "提出や掲示。貸切・踏切も掲示の二字表記で切・きりを共有。"
+    },
+    {
+      "questionId": "129",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "朱色は鳥居や絵の具で具体的。候補の色名は身近で色・いろを共有。"
+    },
+    {
+      "questionId": "130",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "食事の語。大豆は食材、代金・台本はだいと末拍が近い。"
+    },
+    {
+      "questionId": "131",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "持ち物や物語の宝。宝箱・宝船は宝と五拍が共通。"
+    },
+    {
+      "questionId": "132",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "具体的な栽培。植木・若木は同じ場面で三拍と木が共通。"
+    },
+    {
+      "questionId": "133",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "遊びの語。手近は文章寄りだが手近な物で具体化。二候補が手と近音を共有。"
+    },
+    {
+      "questionId": "134",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "位置の説明。手間は前半、出前と名前は後半が共通。"
+    },
+    {
+      "questionId": "135",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "外出で身近。出かけるも自然だが出掛けるの形は候補と揃う。"
+    },
+    {
+      "questionId": "136",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "冬の道具。紙袋・胃袋は袋・ぶくろで競う。"
+    },
+    {
+      "questionId": "137",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "移動中の語。土中は清濁差、中途は順序差、空中は中・ちゅうが競合。"
+    },
+    {
+      "questionId": "138",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "朝の赤い空。夕焼けは空の現象、日焼け・霜焼けは身体で起きる現象。同じ焼け。"
+    },
+    {
+      "questionId": "139",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "冬や夕方の描写。夜空・星空と空・ぞらが共通。"
+    },
+    {
+      "questionId": "140",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "身近な雨雲。朝雲は文章寄りだが一拍差、雪雲は雲、雨具はあまぐが共通。"
+    },
+    {
+      "questionId": "141",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "石造りの階段。階段と一段は段、石垣とは石造物の場面を共有。"
+    },
+    {
+      "questionId": "142",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "身近な食品。黒豆と空豆も四拍で豆が共通。"
+    },
+    {
+      "questionId": "143",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "春の観察。候補も植物の三拍語で葉が共通。"
+    },
+    {
+      "questionId": "144",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "身近な収納。本棚・書棚・神棚は認知差があるが同じ棚でだなを共有。"
+    },
+    {
+      "questionId": "145",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "食事の語。茶番は比喩、茶瓶は古風だが字と音が近い。"
+    },
+    {
+      "questionId": "146",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "台所の語。校長・膨張は同じ四拍で初拍差。膨張は理科の場面。"
+    },
+    {
+      "questionId": "147",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "食卓の語。熱湯は初拍差、納得は末拍差。"
+    },
+    {
+      "questionId": "148",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "駅の語。改作は文章寄りでも、全候補は一拍差。"
+    },
+    {
+      "questionId": "149",
+      "directionFit": "適",
+      "qualityStatus": "境界",
+      "rationale": "絵本・図鑑の語。汽車に地域差があり、候補も乗り物で車を共有。"
+    },
+    {
+      "questionId": "150",
+      "directionFit": "適",
+      "qualityStatus": "適",
+      "rationale": "冬の観察。火柱・茶柱・水柱は柱状の形とばしらが同じ。"
+    }
+  ],
+  "observations": [
+    {
+      "questionId": "103",
+      "note": "『気持ちの表れ』が自然。現れを『症状の現れ』などと説明する余地はあるが、問題構成は成立。"
+    }
+  ],
+  "receivedAt": "2026-12-10T19:59:46.654799+00:00"
+}

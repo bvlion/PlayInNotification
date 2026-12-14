@@ -1,0 +1,858 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "23972314add179b7330aace97567555a913a0c06d332ad36ecbf2b580e74a810",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 147,
+    "wrongChoicePairs": 150
+  },
+  "reportSha256": "54901ef2178d850c3c83cc92604d170e006f74fd91b3eb94e9f3c09da9cbbca6",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "全197候補の辞書および青空文庫のルビ付き14,019ファイルの全語・分割ルビ・旧仮名を照合。013の睫に独立3著者の提示読みを確認して要修正。単独著者用例の002・021・025は本人判断。",
+  "findings": [
+    {
+      "id": "COR2-013",
+      "questionId": "013",
+      "choice": "睫",
+      "reason": "睫《まぶた》が泉鏡花『草迷宮』、樋口一葉『闇桜』、野村胡堂『釣針の鯉』の3作品・3著者にあり、各文脈も瞼の意。誤答睫が提示「まぶた」に適合する。字通所引の名義抄の睫「まなぶた」は瞼の別読にも一致。眸は「ひとみ／ぼう」、字通に古訓「まなこ／まなじり」。啄木の瞼《ひとみ》は提示外の孤立例。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/2/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%9E%BC-635406",
+        "https://kotobank.jp/word/%E7%9D%AB-634823",
+        "https://kotobank.jp/word/%E7%9C%B8-626979",
+        "https://kotobank.jp/word/%E7%9D%AB-2957161",
+        "https://kotobank.jp/word/%E7%9C%B8-2960000",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3586_ruby_12102/3586_ruby_12102.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000064/files/4527_ruby_27466/4527_ruby_27466.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001670/files/54577_ruby_57537/54577_ruby_57537.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/4103_ruby_9483/4103_ruby_9483.txt"
+      ]
+    }
+  ],
+  "boundaryNotes": [
+    {
+      "questionId": "002",
+      "judgment": "本人判断",
+      "reason": "誤答の諫める・戒めるが「いましめる」で重なる資料あり。夢野久作『ドグラ・マグラ』の諫《いまし》めてもを1作品で確認。大辞泉で諫める・窘めるの語釈にも「いましめる」が出る。両語の見出しは「いさめる／たしなめる」。戒めるの通常の「いましめる」と同列に扱える別読かは未確定。提示「とがめる」との一致なし。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+        "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+        "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt"
+      ]
+    },
+    {
+      "questionId": "021",
+      "judgment": "本人判断",
+      "reason": "谷譲次の紀行『踊る地平線 海のモザイク』に「デッキに設《こしら》えたプウル」とあり、設えるが提示「こしらえる」に当たる孤立ルビ。大辞泉の見出しは「しつらえる」で、語釈「こしらえ設ける」は意味の説明。別読としての定着は未確定。提示外では拵える「あつらえる」を泉鏡花・木暮理太郎、「しつらえる」を橘外男等の作品で確認。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000272/files/4363_ruby_5763/4363_ruby_5763.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001373/files/55992_ruby_53548/55992_ruby_53548.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001397/files/51246_ruby_68432/51246_ruby_68432.txt"
+      ]
+    },
+    {
+      "questionId": "025",
+      "judgment": "本人判断",
+      "reason": "繕う・償うに「つぐのう」で共有する資料あり。泉鏡花『貝の穴に河童の居る事』で、幼い語調の台詞「網を繕《つぐの》うでしゅ」に1例。償う「つぐのう」は大辞泉・日国、JMdictと独立した複数作品にある。繕うの一般的な別読かは未確定。提示「ぬぐう」との一致なし。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571355",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000082/files/476_ruby_33083/476_ruby_33083.txt"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "ずさん",
+      "answerEvidence": "杜撰／ずさん〔大辞泉、精選日国、JMdict 1444550、JMdict別読 ずざん（1444550）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "珠算／しゅざん〔大辞泉、精選日国、JMdict 1328790、辞書別読 たまざん、JMdict別読 たまざん（1328790）、青空文庫ルビに同読あり〕 ／ 試算／しさん〔大辞泉、精選日国、JMdict 1312460、辞書別読 ためしざん〕 ／ 図鑑／ずかん〔大辞泉、精選日国、JMdict 1370370〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "杜撰は「ずざん」も可。珠算の「たまざん」と試算の「ためしざん」を含め、提示および誤答相互で一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9D%9C%E6%92%B0-541610",
+        "https://kotobank.jp/word/%E7%8F%A0%E7%AE%97-528476",
+        "https://kotobank.jp/word/%E8%A9%A6%E7%AE%97-518916",
+        "https://kotobank.jp/word/%E5%9B%B3%E9%91%91-540922"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "とがめる",
+      "answerEvidence": "咎める／とがめる〔大辞泉、精選日国、JMdict 1565100、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "諫める／いさめる〔大辞泉、精選日国、JMdict 1572800、青空文庫ルビに同読あり〕 ／ 窘める／たしなめる〔大辞泉、精選日国、JMdict 1570200、青空文庫ルビに同読あり〕 ／ 戒める／いましめる〔大辞泉、精選日国、JMdict 1200650、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "誤答の諫める・戒めるが「いましめる」で重なる資料あり。夢野久作『ドグラ・マグラ』の諫《いまし》めてもを1作品で確認。大辞泉で諫める・窘めるの語釈にも「いましめる」が出る。両語の見出しは「いさめる／たしなめる」。戒めるの通常の「いましめる」と同列に扱える別読かは未確定。提示「とがめる」との一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+        "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+        "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "しんしゃく",
+      "answerEvidence": "斟酌／しんしゃく〔大辞泉、精選日国、JMdict 1567850、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "伸縮／しんしゅく〔大辞泉、精選日国、JMdict 1358960、辞書別読 のびちぢみ、青空文庫ルビに同読あり〕 ／ 浸食／しんしょく〔大辞泉、JMdict 1595160〕 ／ 進捗／しんちょく〔大辞泉、精選日国、JMdict 1366140、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "日国は進捗の「しんしょう」を誤読と明記。伸縮の「のびちぢみ」も含め、提示および誤答相互で一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
+        "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
+        "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-2011688"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "ひいらぎ",
+      "answerEvidence": "柊／ひいらぎ〔大辞泉、精選日国、JMdict 1922100、辞書別読 ひらぎ、JMdict別読 ひらぎ（1922100）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "檜／ひのき〔大辞泉、JMdict 1568030、辞書別読 ひ、JMdict別読 ひ（1568030）、青空文庫ルビに同読あり〕 ／ 欅／けやき〔大辞泉、精選日国、JMdict 2067380、青空文庫ルビに同読あり〕 ／ 榊／さかき〔大辞泉、精選日国、JMdict 1297160、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "柊に「ひらぎ」、檜に「ひ」、欅に字音「きょ」の記載。各樹木名の見出しと訓が区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9F%8A-608337",
+        "https://kotobank.jp/word/%E6%AA%9C-607552",
+        "https://kotobank.jp/word/%E6%AC%85-491082",
+        "https://kotobank.jp/word/%E6%A6%8A-508938"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "しょうすい",
+      "answerEvidence": "憔悴／しょうすい〔大辞泉、精選日国、JMdict 1566930、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "昏睡／こんすい〔大辞泉、精選日国、JMdict 1289950、青空文庫ルビに同読あり〕 ／ 浄水／じょうすい〔大辞泉、精選日国、JMdict 1356640、青空文庫ルビに同読あり〕 ／ 精粋／せいすい〔大辞泉、精選日国、JMdict 1380050、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "昏睡・浄水・精粋はそれぞれ こんすい・じょうすい・せいすい。歴史的仮名遣いも提示との衝突を生じない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%86%94%E6%82%B4-532185",
+        "https://kotobank.jp/word/%E6%98%8F%E7%9D%A1-67282",
+        "https://kotobank.jp/word/%E6%B5%84%E6%B0%B4-532188",
+        "https://kotobank.jp/word/%E7%B2%BE%E7%B2%8B-545561"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "こじれる",
+      "answerEvidence": "拗れる／こじれる〔大辞泉、精選日国、JMdict 1567270、JMdict別読 ねじれる（1600150）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "縺れる／もつれる〔大辞泉、精選日国、JMdict 1612070、青空文庫ルビに同読あり〕 ／ 捩れる／ねじれる〔大辞泉、精選日国、JMdict 1600150、辞書別読 よじれる・もじれる、JMdict別読 よじれる（2010020）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "大辞泉・日国とJMdictでは拗れる／捩れるに「ねじれる」。牧野富太郎と幸田露伴にも拗れるの用例があり、押川春浪「よぢれる」、夢野久作「よれる」は各1作品。いずれも提示「こじれる」と異なり、誤答組の縺れる「もつれる」と捩れるの実在共有読は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%97%E3%82%8C%E3%82%8B-501573",
+        "https://kotobank.jp/word/%E7%B8%BA%E3%82%8C%E3%82%8B-645923",
+        "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-594964",
+        "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-654321",
+        "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-645574",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46820_ruby_29304/46820_ruby_29304.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000051/files/3199_ruby_6102/3199_ruby_6102.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000077/files/1323_ruby_30726/1323_ruby_30726.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/939_ruby_21953/939_ruby_21953.txt"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "ざんき",
+      "answerEvidence": "慚愧／ざんき〔大辞泉、精選日国、JMdict 2060730、JMdict別読 ざんぎ（2060730）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "懺悔／ざんげ〔大辞泉、精選日国、JMdict 1585740、辞書別読 さんげ・せんげ、JMdict別読 さんげ（1585740）、青空文庫ルビに同読あり〕 ／ 残滓／ざんし〔大辞泉、精選日国、JMdict 1650060、辞書別読 ざんさい・のこりかす、JMdict別読 ざんさい（1650060）、青空文庫ルビに同読あり〕 ／ 残響／ざんきょう〔大辞泉、精選日国、JMdict 1304550〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "慚愧に「ざんぎ」、懺悔に「さんげ／せんげ」、残滓に「ざんさい／のこりかす」。別読みを含め衝突なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%85%99%E6%84%A7-513113",
+        "https://kotobank.jp/word/%E6%87%BA%E6%82%94-70615",
+        "https://kotobank.jp/word/%E6%AE%8B%E6%BB%93-513447",
+        "https://kotobank.jp/word/%E6%AE%8B%E9%9F%BF-70515"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "ぜんしん",
+      "answerEvidence": "漸進／ぜんしん〔大辞泉、精選日国、JMdict 1394660、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "斬新／ざんしん〔大辞泉、精選日国、JMdict 1304410、青空文庫ルビに同読あり〕 ／ 先進／せんしん〔大辞泉、精選日国、JMdict 1387930〕 ／ 先陣／せんじん〔大辞泉、精選日国、JMdict 1387970、辞書別読 さきじん、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "先陣の「さきじん」も確認。斬新・先進・先陣の見出しは提示と異なり、誤答相互も異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%B8%E9%80%B2-550289",
+        "https://kotobank.jp/word/%E6%96%AC%E6%96%B0-513874",
+        "https://kotobank.jp/word/%E5%85%88%E9%80%B2-550268",
+        "https://kotobank.jp/word/%E5%85%88%E9%99%A3-550276"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "いくどうおん",
+      "answerEvidence": "異口同音／いくどうおん〔大辞泉、精選日国、JMdict 1157650、辞書別読 いこうどうおん、JMdict別読 いこうどうおん（1157650）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "異曲同工／いきょくどうこう〔大辞泉、精選日国、JMdict 2821680〕 ／ 一口同音／いっくどうおん〔大辞泉、精選日国、JMdict 1162390〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "日国の「一口同音」の定義に異口同音（いくどうおん）が出る。見出しは「いっくどうおん」。異口同音の「いこうどうおん」も別に載る。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%B0%E5%8F%A3%E5%90%8C%E9%9F%B3-431493",
+        "https://kotobank.jp/word/%E7%95%B0%E6%9B%B2%E5%90%8C%E5%B7%A5-431364",
+        "https://kotobank.jp/word/%E4%B8%80%E5%8F%A3%E5%90%8C%E9%9F%B3-434052",
+        "https://kotobank.jp/word/%E4%B8%80%E5%8F%A3%E5%90%8C%E9%9F%B3-1878165"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "ののしる",
+      "answerEvidence": "罵る／ののしる〔大辞泉、JMdict 1471520、辞書別読 のる・める、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "詰る／なじる〔大辞泉、精選日国、JMdict 1226560、辞書別読 つまる、青空文庫ルビに同読あり〕 ／ 誹る／そしる〔大辞泉、精選日国、JMdict 1634550、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "詰るには「なじる」のほか旧送り仮名の「つまる」。誹るは「そしる」。罵るの古訓「のる／める」は提示とも誤答各読みとも異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%BD%B5%E3%82%8B-597154",
+        "https://kotobank.jp/word/%E8%A9%B0%E3%82%8B-572465",
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "すうせい",
+      "answerEvidence": "趨勢／すうせい〔大辞泉、精選日国、JMdict 1373390、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "終生／しゅうせい〔大辞泉、精選日国、JMdict 1653450、青空文庫ルビに同読あり〕 ／ 衰勢／すいせい〔大辞泉、精選日国、JMdict 1372520、青空文庫ルビに同読あり〕 ／ 時勢／じせい〔大辞泉、精選日国、JMdict 1316260、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "終生・衰勢・時勢は しゅうせい・すいせい・じせい。読みの末尾のみ共通する。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B6%A8%E5%8B%A2-540460",
+        "https://kotobank.jp/word/%E7%B5%82%E7%94%9F-527039",
+        "https://kotobank.jp/word/%E8%A1%B0%E5%8B%A2-539874",
+        "https://kotobank.jp/word/%E6%99%82%E5%8B%A2-519853"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "けいがい",
+      "answerEvidence": "形骸／けいがい〔大辞泉、精選日国、JMdict 1250250、辞書別読 ぎょうがい、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "圏外／けんがい〔大辞泉、精選日国、JMdict 1257090、青空文庫ルビに同読あり〕 ／ 軽快／けいかい〔大辞泉、精選日国、JMdict 1252600、青空文庫ルビに同読あり〕 ／ 形態／けいたい〔大辞泉、精選日国、JMdict 1250390、青空文庫ルビに同読あり〕 ／ 慶賀／けいが〔大辞泉、精選日国、JMdict 1250510、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "日国に形骸「ぎょうがい」もある。形骸・形態に「かたち」の文献ルビを複数著者で確認（例は高山樗牛／小栗虫太郎）。提示「けいがい」とは別。4誤答の6組では共通の読みは見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BD%A2%E9%AA%B8-488211",
+        "https://kotobank.jp/word/%E5%9C%8F%E5%A4%96-491498",
+        "https://kotobank.jp/word/%E8%BB%BD%E5%BF%AB-488210",
+        "https://kotobank.jp/word/%E5%BD%A2%E6%85%8B-488987",
+        "https://kotobank.jp/word/%E6%85%B6%E8%B3%80-488202",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000271/files/1556_ruby_1907/1556_ruby_1907.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000125/files/1317_ruby_22263/1317_ruby_22263.txt"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "まぶた",
+      "answerEvidence": "瞼／まぶた〔大辞泉、精選日国、JMdict 1569920、辞書別読 まなぶた、JMdict別読 まなぶた（2869729）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "睫／まつげ〔大辞泉、精選日国、JMdict 1569890、青空文庫ルビに同読あり〕 ／ 眸／ひとみ〔大辞泉の漢字項目の訓、普及版 字通の字訓、JMdict 1453900、辞書別読 ぼう、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "要修正",
+      "rationale": "睫《まぶた》が泉鏡花『草迷宮』、樋口一葉『闇桜』、野村胡堂『釣針の鯉』の3作品・3著者にあり、各文脈も瞼の意。誤答睫が提示「まぶた」に適合する。字通所引の名義抄の睫「まなぶた」は瞼の別読にも一致。眸は「ひとみ／ぼう」、字通に古訓「まなこ／まなじり」。啄木の瞼《ひとみ》は提示外の孤立例。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%9E%BC-635406",
+        "https://kotobank.jp/word/%E7%9D%AB-634823",
+        "https://kotobank.jp/word/%E7%9C%B8-626979",
+        "https://kotobank.jp/word/%E7%9D%AB-2957161",
+        "https://kotobank.jp/word/%E7%9C%B8-2960000",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3586_ruby_12102/3586_ruby_12102.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000064/files/4527_ruby_27466/4527_ruby_27466.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001670/files/54577_ruby_57537/54577_ruby_57537.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/4103_ruby_9483/4103_ruby_9483.txt"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "かいらい",
+      "answerEvidence": "傀儡／かいらい〔大辞泉、精選日国、JMdict 1585480、辞書別読 くぐつ、JMdict別読 くぐつ（1585480）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "外来／がいらい〔大辞泉、精選日国、JMdict 1204240、青空文庫ルビに同読あり〕 ／ 家来／けらい〔大辞泉、JMdict 1192530、青空文庫ルビに同読あり〕 ／ 快楽／かいらく〔大辞泉、精選日国、JMdict 1199980、辞書別読 けらく、JMdict別読 けらく（1199980）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "傀儡の「くぐつ」と快楽の「けらく」も確認。外来・家来・快楽は「かいらい」および誤答相互と異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%82%80%E5%84%A1-458644",
+        "https://kotobank.jp/word/%E5%A4%96%E6%9D%A5-458645",
+        "https://kotobank.jp/word/%E5%AE%B6%E6%9D%A5-60005",
+        "https://kotobank.jp/word/%E5%BF%AB%E6%A5%BD-458656"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "ねぎらう",
+      "answerEvidence": "労う／ねぎらう〔大辞泉、精選日国、JMdict 1560220、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "弔う／とむらう〔大辞泉、精選日国、JMdict 1581760、JMdict別読 とぶらう（1581760）、青空文庫ルビに同読あり〕 ／ 倣う／ならう〔大辞泉、JMdict 1599680、青空文庫ルビに同読あり〕 ／ 敬う／うやまう〔大辞泉、精選日国、JMdict 1250700、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "弔うは「とむらう／とぶらう」、倣うは「ならう」、敬うは「うやまう」。提示と誤答相互に一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722",
+        "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914",
+        "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961",
+        "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "りゅうちょう",
+      "answerEvidence": "流暢／りゅうちょう〔大辞泉、精選日国、JMdict 1552430、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "悠長／ゆうちょう〔大辞泉、精選日国、JMdict 1540710、青空文庫ルビに同読あり〕 ／ 流通／りゅうつう〔大辞泉、精選日国、JMdict 1552440、辞書別読 るずう・るつう、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "流通に仏教語「るずう」と日国の「るつう」。悠長の「ゆうちょう」と共有しない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%81%E6%9A%A2-658844",
+        "https://kotobank.jp/word/%E6%82%A0%E9%95%B7-650985",
+        "https://kotobank.jp/word/%E6%B5%81%E9%80%9A-179061"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "じょうぜつ",
+      "answerEvidence": "饒舌／じょうぜつ〔大辞泉、精選日国、JMdict 1574520、辞書別読 にょうぜつ、JMdict別読 にょうぜつ（1574520）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "常設／じょうせつ〔大辞泉、精選日国、JMdict 1356060〕 ／ 弁舌／べんぜつ〔大辞泉、精選日国、JMdict 1513040、青空文庫ルビに同読あり〕 ／ 口舌／こうぜつ〔大辞泉、精選日国、JMdict 1578680、辞書別読 くぜち・くぜつ・くぜり・くぜ、JMdict別読 くぜつ（1276470）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "饒舌の「にょうぜつ」と、口舌の「くぜつ／くぜち／くぜり／くぜ」を確認。常設・弁舌・口舌の誤答間に共通の読みなし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A5%92%E8%88%8C-532299",
+        "https://kotobank.jp/word/%E5%B8%B8%E8%A8%AD-532298",
+        "https://kotobank.jp/word/%E5%BC%81%E8%88%8C-626384",
+        "https://kotobank.jp/word/%E5%8F%A3%E8%88%8C-483696"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "ためらう",
+      "answerEvidence": "躊躇う／ためらう〔大辞泉、JMdict 1573390、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "戸惑う／とまどう〔大辞泉、精選日国、JMdict 1267100、青空文庫ルビに同読あり〕 ／ 揺蕩う／たゆたう〔大辞泉、精選日国、JMdict 2067460、JMdict別読 たゆとう（2842270）、青空文庫ルビに同読あり〕 ／ 彷徨う／さまよう〔大辞泉、精選日国、JMdict 1566730、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "JMdictで揺蕩う「たゆとう」も確認。躊躇う「たゆたう／たゆたふ」は幸田露伴・高山樗牛・伊東静雄などに見え、揺蕩うの通常読「たゆたう」にも当たるが提示「ためらう」と異なる。誤答の戸惑う・揺蕩う・彷徨うの3組に共有読は見当たらない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
+        "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
+        "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
+        "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000051/files/50351_ruby_36038/50351_ruby_36038.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000271/files/1556_ruby_1907/1556_ruby_1907.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001197/files/45280_ruby_18469/45280_ruby_18469.txt"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "りんぎ",
+      "answerEvidence": "稟議／りんぎ〔大辞泉、精選日国、JMdict 1606340、辞書別読 ひんぎ、JMdict別読 ひんぎ（1606340）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "臨機／りんき〔大辞泉、精選日国、JMdict 1815770、青空文庫ルビに同読あり〕 ／ 論議／ろんぎ〔大辞泉、精選日国、JMdict 1561660、青空文庫ルビに同読あり〕 ／ 審議／しんぎ〔大辞泉、精選日国、JMdict 1360360、青空文庫ルビに同読あり〕 ／ 倫理／りんり〔大辞泉、精選日国、JMdict 1555390、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "稟議は「ひんぎ」も見出しにあり、りんぎは慣用として載る。臨機・論議・審議・倫理の読みと区別。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A8%9F%E8%AD%B0-614557",
+        "https://kotobank.jp/word/%E8%87%A8%E6%A9%9F-659933",
+        "https://kotobank.jp/word/%E8%AB%96%E8%AD%B0-664017",
+        "https://kotobank.jp/word/%E5%AF%A9%E8%AD%B0-81452",
+        "https://kotobank.jp/word/%E5%80%AB%E7%90%86-660231"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "はんすう",
+      "answerEvidence": "反芻／はんすう〔大辞泉、精選日国、JMdict 1481160、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "搬送／はんそう〔大辞泉、精選日国、JMdict 1481300、青空文庫ルビに同読あり〕 ／ 半周／はんしゅう〔大辞泉、精選日国、JMdict 1479390、青空文庫ルビに同読あり〕 ／ 反訴／はんそ〔大辞泉、精選日国、JMdict 1480630〕 ／ 範疇／はんちゅう〔大辞泉、精選日国、JMdict 1481910、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "搬送・半周・反訴・範疇の「はん」以降はそれぞれ そう・しゅう・そ・ちゅう。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8D%E8%8A%BB-606667",
+        "https://kotobank.jp/word/%E6%90%AC%E9%80%81-606753",
+        "https://kotobank.jp/word/%E5%8D%8A%E5%91%A8-606527",
+        "https://kotobank.jp/word/%E5%8F%8D%E8%A8%B4-118214",
+        "https://kotobank.jp/word/%E7%AF%84%E7%96%87-118340"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "こしらえる",
+      "answerEvidence": "拵える／こしらえる〔大辞泉、精選日国、JMdict 1567390、辞書別読 こさえる・こせえる、JMdict別読 こさえる（2868537）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "誂える／あつらえる〔大辞泉、精選日国、JMdict 1572680、青空文庫ルビに同読あり〕 ／ 設える／しつらえる〔大辞泉、JMdict 1385990、青空文庫ルビに同読あり〕 ／ 準える／なぞらえる〔大辞泉、精選日国、JMdict 1341500、辞書別読 なずらえる、JMdict別読 なずらえる（1341500）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "谷譲次の紀行『踊る地平線 海のモザイク』に「デッキに設《こしら》えたプウル」とあり、設えるが提示「こしらえる」に当たる孤立ルビ。大辞泉の見出しは「しつらえる」で、語釈「こしらえ設ける」は意味の説明。別読としての定着は未確定。提示外では拵える「あつらえる」を泉鏡花・木暮理太郎、「しつらえる」を橘外男等の作品で確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000272/files/4363_ruby_5763/4363_ruby_5763.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001373/files/55992_ruby_53548/55992_ruby_53548.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001397/files/51246_ruby_68432/51246_ruby_68432.txt"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "しっこく",
+      "answerEvidence": "漆黒／しっこく〔大辞泉、精選日国、JMdict 1320540、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "失効／しっこう〔大辞泉、精選日国、JMdict 1319980〕 ／ 失格／しっかく〔大辞泉、精選日国、JMdict 1319820〕 ／ 失脚／しっきゃく〔大辞泉、精選日国、JMdict 1319850、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "字通の「しつこく」「しつかく」「しつきやく」は大辞泉の「しっこく」「しっかく」「しっきゃく」と照合。失効は「しっこう」。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%86%E9%BB%92-192802",
+        "https://kotobank.jp/word/%E5%A4%B1%E5%8A%B9-521286",
+        "https://kotobank.jp/word/%E5%A4%B1%E6%A0%BC-521119",
+        "https://kotobank.jp/word/%E5%A4%B1%E8%84%9A-521161"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "させん",
+      "answerEvidence": "左遷／させん〔大辞泉、精選日国、JMdict 1290940、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "座禅／ざぜん〔大辞泉、JMdict 1291910、青空文庫ルビに同読あり〕 ／ 斜線／しゃせん〔大辞泉、精選日国、JMdict 1322450、青空文庫ルビに同読あり〕 ／ 査定／さてい〔大辞泉、精選日国、JMdict 1291450〕 ／ 打線／だせん〔大辞泉、精選日国、JMdict 1408930〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "座禅・斜線・査定・打線は ざぜん・しゃせん・さてい・だせん。提示および誤答同士で一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B7%A6%E9%81%B7-510771",
+        "https://kotobank.jp/word/%E5%BA%A7%E7%A6%85-510775",
+        "https://kotobank.jp/word/%E6%96%9C%E7%B7%9A-525322",
+        "https://kotobank.jp/word/%E6%9F%BB%E5%AE%9A-511278",
+        "https://kotobank.jp/word/%E6%89%93%E7%B7%9A-560615"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "そご",
+      "answerEvidence": "齟齬／そご〔大辞泉、精選日国、JMdict 1575540、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "錯誤／さくご〔大辞泉、精選日国、JMdict 1298420、青空文庫ルビに同読あり〕 ／ 素行／そこう〔大辞泉、精選日国、JMdict 1397210、青空文庫ルビに同読あり〕 ／ 祖国／そこく〔大辞泉、精選日国、JMdict 1396800、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "錯誤・素行・祖国は さくご・そこう・そこく。近い音を含むが各々区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204",
+        "https://kotobank.jp/word/%E9%8C%AF%E8%AA%A4-68690",
+        "https://kotobank.jp/word/%E7%B4%A0%E8%A1%8C-554217",
+        "https://kotobank.jp/word/%E7%A5%96%E5%9B%BD-554239"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "ぬぐう",
+      "answerEvidence": "拭う／ぬぐう〔大辞泉、精選日国、JMdict 1357220、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "掬う／すくう〔大辞泉、精選日国、JMdict 1226200、青空文庫ルビに同読あり〕 ／ 繕う／つくろう〔大辞泉、精選日国、JMdict 1396480、辞書別読 つくらう・つたう、青空文庫ルビに同読あり〕 ／ 償う／つぐなう〔大辞泉、精選日国、JMdict 1346020、辞書別読 つぐのう・まよう、JMdict別読 つぐのう（1346020）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "繕う・償うに「つぐのう」で共有する資料あり。泉鏡花『貝の穴に河童の居る事』で、幼い語調の台詞「網を繕《つぐの》うでしゅ」に1例。償う「つぐのう」は大辞泉・日国、JMdictと独立した複数作品にある。繕うの一般的な別読かは未確定。提示「ぬぐう」との一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571355",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000082/files/476_ruby_33083/476_ruby_33083.txt"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "ごい",
+      "answerEvidence": "語彙／ごい〔大辞泉、精選日国、JMdict 1271260、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "御意／ぎょい〔大辞泉、精選日国、JMdict 1270200、青空文庫ルビに同読あり〕 ／ 合意／ごうい〔大辞泉、精選日国、JMdict 1284550、青空文庫ルビに同読あり〕 ／ 語義／ごぎ〔大辞泉、精選日国、JMdict 1271050、青空文庫ルビに同読あり〕 ／ 語尾／ごび〔大辞泉、精選日国、JMdict 1271180、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "御意・合意・語義・語尾の辞書見出しは ぎょい・ごうい・ごぎ・ごび。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AA%9E%E5%BD%99-61254",
+        "https://kotobank.jp/word/%E5%BE%A1%E6%84%8F-477555",
+        "https://kotobank.jp/word/%E5%90%88%E6%84%8F-493975",
+        "https://kotobank.jp/word/%E8%AA%9E%E7%BE%A9-498845",
+        "https://kotobank.jp/word/%E8%AA%9E%E5%B0%BE-65833"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "いけい",
+      "answerEvidence": "畏敬／いけい〔大辞泉、精選日国、JMdict 1157450、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "異見／いけん〔大辞泉、精選日国、JMdict 1157640、青空文庫ルビに同読あり〕 ／ 威厳／いげん〔大辞泉、精選日国、JMdict 1156270、青空文庫ルビに同読あり〕 ／ 畏怖／いふ〔大辞泉、精選日国、JMdict 1157470、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "異見・威厳・畏怖は いけん・いげん・いふ。いけい に一致する見出しなし。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%8F%E6%95%AC-431547",
+        "https://kotobank.jp/word/%E7%95%B0%E8%A6%8B-431663",
+        "https://kotobank.jp/word/%E5%A8%81%E5%8E%B3-431668",
+        "https://kotobank.jp/word/%E7%95%8F%E6%80%96-435587"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "さわら",
+      "answerEvidence": "鰆／さわら〔大辞泉、精選日国、JMdict 1574930、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "鯖／さば〔大辞泉、精選日国、JMdict 1299610、青空文庫ルビに同読あり〕 ／ 鰍／かじか〔大辞泉、精選日国、JMdict 1207700、JMdict別読 いなだ（2192980）、青空文庫ルビに同読あり〕 ／ 鱈／たら〔大辞泉、精選日国、JMdict 1416790、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "鰍は「いなだ／どじょう」等の訓も載る。鯖の「さば」、鱈の「たら」と区別。魚名や古訓を照合した。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B0%86-512727",
+        "https://kotobank.jp/word/%E9%AF%96-188412",
+        "https://kotobank.jp/word/%E9%B0%8D-461979",
+        "https://kotobank.jp/word/%E9%B1%88-563171"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "さんいつ",
+      "answerEvidence": "散逸／さんいつ〔大辞泉、精選日国、JMdict 1754680、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "散失／さんしつ〔大辞泉、精選日国、JMdict該当なし〕 ／ 算出／さんしゅつ〔大辞泉、精選日国、JMdict 1303910〕 ／ 三密／さんみつ〔大辞泉、精選日国、JMdict 2271630、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "散失は大辞泉・日国で「さんしつ」。両辞書の語釈の「散逸」は同義語。算出・三密も提示と異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%A3%E9%80%B8-512830",
+        "https://kotobank.jp/word/%E6%95%A3%E5%A4%B1-513587",
+        "https://kotobank.jp/word/%E7%AE%97%E5%87%BA-513724",
+        "https://kotobank.jp/word/%E4%B8%89%E5%AF%86-71523"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "くらむ",
+      "answerEvidence": "眩む／くらむ〔大辞泉、精選日国、JMdict 1980700、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "霞む／かすむ〔大辞泉、精選日国、JMdict 1196520、青空文庫ルビに同読あり〕 ／ 歪む／ゆがむ〔大辞泉、精選日国、JMdict 1585360、辞書別読 いがむ・ひずむ、JMdict別読 いがむ（1585360）・ひずむ（2846709）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "歪むに「いがむ／ひずむ」。霞むは「かすむ」。類似の感覚を表すが辞書の訓は個別。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788",
+        "https://kotobank.jp/word/%E9%9C%9E%E3%82%80-462768",
+        "https://kotobank.jp/word/%E6%AD%AA%E3%82%80-431003"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "ひょうせつ",
+      "answerEvidence": "剽窃／ひょうせつ〔大辞泉、精選日国、JMdict 1564770、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "評決／ひょうけつ〔大辞泉、精選日国、JMdict 1490050〕 ／ 小説／しょうせつ〔大辞泉、精選日国、JMdict 1348430、青空文庫ルビに同読あり〕 ／ 盗窃／とうせつ〔大辞泉、精選日国、JMdict該当なし〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "盗窃は大辞泉・日国で「とうせつ」。評決「ひょうけつ」・小説「しょうせつ」と読み分けられる。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%89%BD%E7%AA%83-161931",
+        "https://kotobank.jp/word/%E8%A9%95%E6%B1%BA-613199",
+        "https://kotobank.jp/word/%E5%B0%8F%E8%AA%AC-79434",
+        "https://kotobank.jp/word/%E7%9B%97%E7%AA%83-580760"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "すいこう",
+      "answerEvidence": "推敲／すいこう〔大辞泉、精選日国、JMdict 1371250、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "施工／せこう〔大辞泉、精選日国、JMdict 1618920、辞書別読 しこう、JMdict別読 しこう（1618920）〕 ／ 推挙／すいきょ〔大辞泉、精選日国、JMdict 1371090、青空文庫ルビに同読あり〕 ／ 推奨／すいしょう〔大辞泉、精選日国、JMdict 1371120、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "施工は「せこう／しこう」の両方で載る。推挙・推奨の読みとも異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8E%A8%E6%95%B2-539689",
+        "https://kotobank.jp/word/%E6%96%BD%E5%B7%A5-518525",
+        "https://kotobank.jp/word/%E6%8E%A8%E6%8C%99-539619",
+        "https://kotobank.jp/word/%E6%8E%A8%E5%A5%A8-539802"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "いきしょうちん",
+      "answerEvidence": "意気消沈／いきしょうちん〔大辞泉、精選日国、JMdict 1156460〕",
+      "wrongAnswerEvidence": "意気衝天／いきしょうてん〔大辞泉、精選日国、JMdict 1759920、青空文庫ルビに同読あり〕 ／ 意気軒昂／いきけんこう〔大辞泉、精選日国、JMdict 1156440、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "意気衝天・意気軒昂の全文字で「いきしょうてん」「いきけんこう」を確認。共通する「意気」は句全体の同音を生じない。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E6%B6%88%E6%B2%88-431221",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%A1%9D%E5%A4%A9-431222",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%BB%92%E6%98%82-431202"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "ねつぞう",
+      "answerEvidence": "捏造／ねつぞう〔大辞泉、精選日国、JMdict 1567420、辞書別読 でつぞう、JMdict別読 でつぞう（1567420）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "熱情／ねつじょう〔大辞泉、精選日国、JMdict 1467900、青空文庫ルビに同読あり〕 ／ 熱量／ねつりょう〔大辞泉、精選日国、JMdict 1468010〕 ／ 偽造／ぎぞう〔大辞泉、精選日国、JMdict 1224580、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "捏造には「でつぞう」もある。熱情・熱量・偽造は ねつじょう・ねつりょう・ぎぞう。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8D%8F%E9%80%A0-576232",
+        "https://kotobank.jp/word/%E7%86%B1%E6%83%85-595223",
+        "https://kotobank.jp/word/%E7%86%B1%E9%87%8F-111455",
+        "https://kotobank.jp/word/%E5%81%BD%E9%80%A0-474157"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "ほころぶ",
+      "answerEvidence": "綻ぶ／ほころぶ〔大辞泉、精選日国、JMdict 2523720、辞書別読 ふくろぶ、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "転ぶ／ころぶ〔大辞泉、精選日国、JMdict 1582130、辞書別読 まろぶ・まるぶ、JMdict別読 まろぶ（1582130）、青空文庫ルビに同読あり〕 ／ 滅ぶ／ほろぶ〔大辞泉、精選日国、JMdict 2013360、青空文庫ルビに同読あり〕 ／ 喜ぶ／よろこぶ〔大辞泉、精選日国、JMdict 1218760、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "綻ぶに「ふくろぶ」、転ぶに「まろぶ／まるぶ」。滅ぶ・喜ぶとは区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B6%BB%E3%81%B6-617655",
+        "https://kotobank.jp/word/%E8%BB%A2%E3%81%B6-505622",
+        "https://kotobank.jp/word/%E6%BB%85%E3%81%B6-631852",
+        "https://kotobank.jp/word/%E5%96%9C%E3%81%B6-655266"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "かたつむり",
+      "answerEvidence": "蝸牛／かたつむり〔大辞泉、精選日国、JMdict 1572070、辞書別読 かぎゅう・かたつぶり・でんでんむし・でんでむし・ででむし・でんでんでむし・かたつび・かいつむり、JMdict別読 かたつぶり（1572070）・かぎゅう（2858629）・でんでんむし（2858630）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "蛞蝓／なめくじ〔大辞泉、精選日国、JMdict 1571930、辞書別読 なめくじら・なめくじり・かつゆ、青空文庫ルビに同読あり〕 ／ 蟷螂／かまきり〔大辞泉、JMdict 1585940、辞書別読 とうろう・いもじり、JMdict別読 とうろう（1585940）・いもじり（1585940）・いいぼむしり（1585940）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "蛞蝓は「なめくじ／なめくじら／なめくじり／かつゆ」、蟷螂は「かまきり／とうろう／いもじり」等。旧訳『青玉の十字架』に蝸牛《なめくじ》1例。正答表記側の提示外の孤立例で、蛞蝓・蟷螂のどちらにも「かたつむり」は確認できない。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9D%B8%E7%89%9B-43491",
+        "https://kotobank.jp/word/%E8%9B%9E%E8%9D%93-589878",
+        "https://kotobank.jp/word/%E8%9F%B7%E8%9E%82-436087",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001123/files/42932_ruby_35454/42932_ruby_35454.txt"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "あいにく",
+      "answerEvidence": "生憎／あいにく〔大辞泉、精選日国、JMdict 1379210、辞書別読 あやにく、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "愛憎／あいぞう〔大辞泉、精選日国、JMdict 1575670、青空文庫ルビに同読あり〕 ／ 皮肉／ひにく〔大辞泉、精選日国、JMdict 1483900、青空文庫ルビに同読あり〕 ／ 愛嬌／あいきょう〔大辞泉、JMdict 1150620、JMdict別読 あいぎょう（1150620）、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "生憎の「あやにく」と、字通で漢籍を示す「せいそう」、愛嬌の「あいぎょう」を確認。愛憎・皮肉・愛嬌の通常の読みは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
+        "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
+        "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
+        "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "ひるむ",
+      "answerEvidence": "怯む／ひるむ〔大辞泉、精選日国、JMdict 1236640、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "竦む／すくむ〔大辞泉、精選日国、JMdict 1570220、青空文庫ルビに同読あり〕 ／ 緩む／ゆるむ〔大辞泉、精選日国、JMdict 1214430、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "竦む・緩むの見出しは「すくむ」「ゆるむ」。竦むの定義は恐れで硬直することなど。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240",
+        "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309",
+        "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "ちょうらく",
+      "answerEvidence": "凋落／ちょうらく〔大辞泉、精選日国、JMdict 1427490、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "墜落／ついらく〔大辞泉、精選日国、JMdict 1432240、青空文庫ルビに同読あり〕 ／ 集落／しゅうらく〔大辞泉、精選日国、JMdict 1333800〕 ／ 没落／ぼつらく〔大辞泉、精選日国、JMdict 1522040、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "墜落・集落・没落の先頭は つい・しゅう・ぼつ。「ちょうらく」および組の内部で共有なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%87%8B%E8%90%BD-569158",
+        "https://kotobank.jp/word/%E5%A2%9C%E8%90%BD-570374",
+        "https://kotobank.jp/word/%E9%9B%86%E8%90%BD-77470",
+        "https://kotobank.jp/word/%E6%B2%A1%E8%90%BD-630862"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "しゅうえん",
+      "answerEvidence": "終焉／しゅうえん〔大辞泉、精選日国、JMdict 1333050、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "修練／しゅうれん〔大辞泉、精選日国、JMdict 1594800、辞書別読 しゅれん、青空文庫ルビに同読あり〕 ／ 終戦／しゅうせん〔大辞泉、精選日国、JMdict 1332900〕 ／ 終点／しゅうてん〔大辞泉、精選日国、JMdict 1332950、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "修練の古い「しゅれん」も判断に含めた。終戦・終点とも別の読み。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%82%E7%84%89-526307",
+        "https://kotobank.jp/word/%E4%BF%AE%E7%B7%B4-527891",
+        "https://kotobank.jp/word/%E7%B5%82%E6%88%A6-527081",
+        "https://kotobank.jp/word/%E7%B5%82%E7%82%B9-77236"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "わずらわしい",
+      "answerEvidence": "煩わしい／わずらわしい〔大辞泉、精選日国、JMdict 1481940、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "紛らわしい／まぎらわしい〔大辞泉、精選日国、JMdict 1504990、青空文庫ルビに同読あり〕 ／ 汚らわしい／けがらわしい〔大辞泉、精選日国、JMdict 1178980、青空文庫ルビに同読あり〕 ／ 疑わしい／うたがわしい〔大辞泉、精選日国、JMdict 1225530、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "紛らわしい・汚らわしい・疑わしいは まぎらわしい・けがらわしい・うたがわしい。歴史的仮名遣いも確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%85%A9%E3%82%8F%E3%81%97%E3%81%84-665125",
+        "https://kotobank.jp/word/%E7%B4%9B%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-633603",
+        "https://kotobank.jp/word/%E6%B1%9A%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-489618",
+        "https://kotobank.jp/word/%E7%96%91%E3%82%8F%E3%81%97%E3%81%84-440129"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "いんとく",
+      "answerEvidence": "隠匿／いんとく〔大辞泉、精選日国、JMdict 1170790、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "陰刻／いんこく〔大辞泉、精選日国、JMdict 1859610、青空文庫ルビに同読あり〕 ／ 隠遁／いんとん〔大辞泉、精選日国、JMdict 1170820、青空文庫ルビに同読あり〕 ／ 委託／いたく〔大辞泉、精選日国、JMdict 1156160、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "陰刻・隠遁・委託は いんこく・いんとん・いたく。各々提示とも誤答相互とも別読み。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9A%A0%E5%8C%BF-437820",
+        "https://kotobank.jp/word/%E9%99%B0%E5%88%BB-32857",
+        "https://kotobank.jp/word/%E9%9A%A0%E9%81%81-33172",
+        "https://kotobank.jp/word/%E5%A7%94%E8%A8%97-432908"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "きょうじゅ",
+      "answerEvidence": "享受／きょうじゅ〔大辞泉、精選日国、JMdict 1233280、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "教示／きょうじ〔大辞泉、精選日国、JMdict 1237140、JMdict別読 きょうし（1237140）、青空文庫ルビに同読あり〕 ／ 供与／きょうよ〔大辞泉、精選日国、JMdict 1233890、青空文庫ルビに同読あり〕 ／ 饗応／きょうおう〔大辞泉、精選日国、JMdict 1238640、辞書別読 きょうよう、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "饗応には日国「きょうよう」の見出し、供与は「きょうよ」。末尾の長音が異なる。教示にはJMdict「きょうし」もある。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%AB%E5%8F%97-478286",
+        "https://kotobank.jp/word/%E6%95%99%E7%A4%BA-52679",
+        "https://kotobank.jp/word/%E4%BE%9B%E4%B8%8E-479094",
+        "https://kotobank.jp/word/%E9%A5%97%E5%BF%9C-477784",
+        "https://kotobank.jp/word/%E9%A5%97%E5%BF%9C-1937742"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "ぎょうぎょうしい",
+      "answerEvidence": "仰々しい／ぎょうぎょうしい〔大辞泉、精選日国、JMdict 1592070、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "禍々しい／まがまがしい〔大辞泉、JMdict 2057220、青空文庫ルビに同読あり〕 ／ 刺々しい／とげとげしい〔大辞泉、精選日国、JMdict 1598720、青空文庫ルビに同読あり〕 ／ 騒々しい／そうぞうしい〔大辞泉、JMdict 1596440、青空文庫ルビに同読あり〕 ／ 図々しい／ずうずうしい〔大辞泉、精選日国、JMdict 1595940、辞書別読 ずずしい、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "辞書の仰仰／禍禍／刺刺／騒騒／図図と、出題の「々」を同一の反復表記として照合。図々しいの「ずずしい」も確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BB%B0%E4%BB%B0%E3%81%97%E3%81%84-477999",
+        "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405",
+        "https://kotobank.jp/word/%E5%88%BA%E5%88%BA%E3%81%97%E3%81%84-583081",
+        "https://kotobank.jp/word/%E9%A8%92%E9%A8%92%E3%81%97%E3%81%84-552771",
+        "https://kotobank.jp/word/%E5%9B%B3%E5%9B%B3%E3%81%97%E3%81%84-540456"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "かいじゅう",
+      "answerEvidence": "懐柔／かいじゅう〔大辞泉、精選日国、JMdict 1200560、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "解除／かいじょ〔大辞泉、精選日国、JMdict 1199030、辞書別読 げじょ〕 ／ 改修／かいしゅう〔大辞泉、精選日国、JMdict 1200880〕 ／ 懐旧／かいきゅう〔大辞泉、精選日国、JMdict 1200540、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "解除は「げじょ」も載る。改修「かいしゅう」、懐旧「かいきゅう」と提示の読みは区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
+        "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
+        "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
+        "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "がんちく",
+      "answerEvidence": "含蓄／がんちく〔大辞泉、精選日国、JMdict 1216950、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "蘊蓄／うんちく〔大辞泉、精選日国、JMdict 1571830、青空文庫ルビに同読あり〕 ／ 建築／けんちく〔大辞泉、精選日国、JMdict 1257500、青空文庫ルビに同読あり〕 ／ 貯蓄／ちょちく〔大辞泉、精選日国、JMdict 1597700、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "蘊蓄・建築・貯蓄の「ちく」以前は うん・けん・ちょ。異表記の「薀蓄」も同じ読み。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%90%AB%E8%93%84-470793",
+        "https://kotobank.jp/word/%E8%98%8A%E8%93%84-442642",
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AF%89-60867",
+        "https://kotobank.jp/word/%E8%B2%AF%E8%93%84-98394"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "せつじょく",
+      "answerEvidence": "雪辱／せつじょく〔大辞泉、精選日国、JMdict 1386640、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "屈辱／くつじょく〔大辞泉、精選日国、JMdict 1246600、青空文庫ルビに同読あり〕 ／ 切除／せつじょ〔大辞泉、精選日国、JMdict 1385090〕 ／ 摂食／せっしょく〔大辞泉、精選日国、JMdict 1385720〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "屈辱・切除・摂食は くつじょく・せつじょ・せっしょく。促音も含め提示と組内で一致なし。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9B%AA%E8%BE%B1-548195",
+        "https://kotobank.jp/word/%E5%B1%88%E8%BE%B1-484313",
+        "https://kotobank.jp/word/%E5%88%87%E9%99%A4-548166",
+        "https://kotobank.jp/word/%E6%91%82%E9%A3%9F-157590"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "けんそん",
+      "answerEvidence": "謙遜／けんそん〔大辞泉、精選日国、JMdict 1260240、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "欠損／けっそん〔大辞泉、精選日国、JMdict 1254040、青空文庫ルビに同読あり〕 ／ 減損／げんそん〔大辞泉、精選日国、JMdict 1682960〕 ／ 謙譲／けんじょう〔大辞泉、精選日国、JMdict 1260210、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "欠損・減損・謙譲は けっそん・げんそん・けんじょう。読みの一部のみ共通。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AC%99%E9%81%9C-492607",
+        "https://kotobank.jp/word/%E6%AC%A0%E6%90%8D-490649",
+        "https://kotobank.jp/word/%E6%B8%9B%E6%90%8D-492610",
+        "https://kotobank.jp/word/%E8%AC%99%E8%AD%B2-492278"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "たずさえる",
+      "answerEvidence": "携える／たずさえる〔大辞泉、精選日国、JMdict 1250650、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "蓄える／たくわえる〔大辞泉、精選日国、JMdict 1596860、青空文庫ルビに同読あり〕 ／ 支える／ささえる〔大辞泉、精選日国、JMdict 1310090、辞書別読 つかえる・つっかえる、JMdict別読 つかえる（1607170）・つっかえる（1607170）、青空文庫ルビに同読あり〕 ／ 湛える／たたえる〔大辞泉、精選日国、JMdict 1982910、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "支えるに「つかえる／つっかえる」がある。蓄える・湛えると支えるの各訓を照合。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%90%BA%E3%81%88%E3%82%8B-560561",
+        "https://kotobank.jp/word/%E8%93%84%E3%81%88%E3%82%8B-559969",
+        "https://kotobank.jp/word/%E6%94%AF%E3%81%88%E3%82%8B-510111",
+        "https://kotobank.jp/word/%E6%B9%9B%E3%81%88%E3%82%8B-560678"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "ひいき",
+      "answerEvidence": "贔屓／ひいき〔大辞泉、精選日国、JMdict 1573200、辞書別読 ひき、JMdict別読 びいき（2543850）・ひき（2839925）・びし（2839925）、青空文庫ルビに同読あり〕",
+      "wrongAnswerEvidence": "筆記／ひっき〔大辞泉、精選日国、JMdict 1487800、青空文庫ルビに同読あり〕 ／ 兵器／へいき〔大辞泉、精選日国、JMdict 1506320、青空文庫ルビに同読あり〕 ／ 意気／いき〔大辞泉、精選日国、JMdict 1156430、青空文庫ルビに同読あり〕",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "贔屓の「ひき／びいき／びし」も確認。筆記・兵器・意気の通常の読みは区別できる。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B4%94%E5%B1%93-607919",
+        "https://kotobank.jp/word/%E7%AD%86%E8%A8%98-610704",
+        "https://kotobank.jp/word/%E5%85%B5%E5%99%A8-128826",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97-431127"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-13T06:51:00.684321+00:00"
+}

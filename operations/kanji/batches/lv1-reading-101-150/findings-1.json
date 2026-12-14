@@ -1,0 +1,33 @@
+{
+  "revision": 1,
+  "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ1-109-OPTIONS",
+      "questionId": "109",
+      "choice": "受け身・受け口",
+      "reason": "食器・鉢。受け身・受け口は受け以外で音と場面が離れ、受け口は子どもの接点も少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/受け身-897996",
+        "https://kotobank.jp/word/受け口-819485"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-120-OPTIONS",
+      "questionId": "120",
+      "choice": "後付け・釘付け",
+      "reason": "学校や家庭。後付け・釘付けはづけ以外の音と場面が離れ、片付けだけ身近さが突出。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/後付-425911",
+        "https://kotobank.jp/word/釘付け-482826"
+      ],
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-101-150/audits/1/kanji_japanese_quality_auditor.json"
+    }
+  ]
+}

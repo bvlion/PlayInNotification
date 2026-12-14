@@ -1,0 +1,1291 @@
+{
+  "revision": 1,
+  "batchId": "lv3-reading-051-100",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "Lv3固定素材は参考に再選定し、正答一致30件、新規20件。先行001〜050版4と正答表記・読みの重複なし。辞書見出し・本文、JMdictおよび青空文庫17,436本文の全語・分割・送り仮名付きルビを作成担当が照合。全候補の形と競合の理由を記録。",
+  "questions": [
+    {
+      "id": "051",
+      "correct": {
+        "writtenForm": "慇懃",
+        "reading": "いんぎん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%87%E6%87%83-437230"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "陰気",
+          "reading": "いんき",
+          "sourceUrl": "https://kotobank.jp/word/%E9%99%B0%E6%B0%97-437198"
+        },
+        {
+          "writtenForm": "印鑑",
+          "reading": "いんかん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8D%B0%E9%91%91-437192"
+        },
+        {
+          "writtenForm": "因縁",
+          "reading": "いんねん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9B%A0%E7%B8%81-33182"
+        }
+      ],
+      "difficultyFit": "「慇懃な応対」のように、礼儀正しい態度を表す人物描写で使われる。馴染みの薄い二字を、同じ「いん」で始まる語から選ぶ。",
+      "directionAndCandidateRationale": "陰気は冒頭の「いん」が一致し、「ぎ」と「き」は清濁の違い。印鑑は「いん」と末拍の「ん」が一致。因縁も「いん」と末拍の「ん」が一致する。"
+    },
+    {
+      "id": "052",
+      "correct": {
+        "writtenForm": "善哉",
+        "reading": "ぜんざい",
+        "sourceUrl": "https://kotobank.jp/word/%E5%96%84%E5%93%89-88278"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "前菜",
+          "reading": "ぜんさい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%89%8D%E8%8F%9C-88277"
+        },
+        {
+          "writtenForm": "潜在",
+          "reading": "せんざい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BD%9C%E5%9C%A8-549950"
+        },
+        {
+          "writtenForm": "食材",
+          "reading": "しょくざい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A3%9F%E6%9D%90-534137"
+        }
+      ],
+      "difficultyFit": "食文化で身近な甘味を、漢字の音読みだけで二字に結び付ける。仏典・古典に別義で出る表記でもある。",
+      "directionAndCandidateRationale": "前菜は「ざ／さ」の清濁だけが異なり、食べ物でもある。潜在は初拍の「ぜ／せ」の清濁だけが異なる。食材は末尾の「ざい」が同じで、食べ物に関わる。"
+    },
+    {
+      "id": "053",
+      "correct": {
+        "writtenForm": "燭台",
+        "reading": "しょくだい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%87%AD%E5%8F%B0-80157"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "食材",
+          "reading": "しょくざい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A3%9F%E6%9D%90-534137"
+        },
+        {
+          "writtenForm": "食卓",
+          "reading": "しょくたく",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A3%9F%E5%8D%93-80158"
+        },
+        {
+          "writtenForm": "灯台",
+          "reading": "とうだい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%81%AF%E5%8F%B0-103858"
+        }
+      ],
+      "difficultyFit": "歴史や物語に出るろうそく立てを表す。照明器具を表す字や、同じ音で始まる二字を区別する。",
+      "directionAndCandidateRationale": "食材は「だ／ざ」以外の三拍が一致。食卓は「しょく」を共有し、卓上に置かれる道具という連想も働く。灯台は「台」と「だい」が同じで、光を用いる物を指す。"
+    },
+    {
+      "id": "054",
+      "correct": {
+        "writtenForm": "蒟蒻",
+        "reading": "こんにゃく",
+        "sourceUrl": "https://kotobank.jp/word/%E8%92%9F%E8%92%BB-506500"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "婚約",
+          "reading": "こんやく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A9%9A%E7%B4%84-271357"
+        },
+        {
+          "writtenForm": "今昔",
+          "reading": "こんじゃく",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%8A%E6%98%94-506135"
+        },
+        {
+          "writtenForm": "混濁",
+          "reading": "こんだく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B7%B7%E6%BF%81-506314"
+        }
+      ],
+      "difficultyFit": "食材名は身近で、普段は仮名で見かける。音の近い二字熟語から、植物・食品の表記を思い出す負荷がある。",
+      "directionAndCandidateRationale": "婚約は「にゃ／や」以外が一致。今昔は「にゃ／じゃ」以外が一致。混濁は「にゃ／だ」以外が一致する。"
+    },
+    {
+      "id": "055",
+      "correct": {
+        "writtenForm": "嵩む",
+        "reading": "かさむ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B5%A9%E3%82%80-461781"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "霞む",
+          "reading": "かすむ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9C%9E%E3%82%80-462768"
+        },
+        {
+          "writtenForm": "挟む",
+          "reading": "はさむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8C%9F%E3%82%80-510543"
+        }
+      ],
+      "difficultyFit": "費用や分量が増すことを表す動詞。一般的な読みから、会計や生活の文章に出る「嵩」の訓を選ぶ。",
+      "directionAndCandidateRationale": "霞むは「か・む」が一致し、第二拍もサ行。挟むは「さ・む」が一致し、初拍は同じア段。"
+    },
+    {
+      "id": "056",
+      "correct": {
+        "writtenForm": "撓む",
+        "reading": "たわむ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%92%93%E3%82%80-433083"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "屈む",
+          "reading": "かがむ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B1%88%E3%82%80-459423"
+        },
+        {
+          "writtenForm": "畳む",
+          "reading": "たたむ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%95%B3%E3%82%80-560817"
+        },
+        {
+          "writtenForm": "歪む",
+          "reading": "ゆがむ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AD%AA%E3%82%80-431003"
+        }
+      ],
+      "difficultyFit": "力を受けた物が弓なりになるという描写に使う。形の変化を表す身近な動詞の中から「撓」の訓を選ぶ。",
+      "directionAndCandidateRationale": "屈むは三拍で母音列が同じで、曲がる動作を表す。畳むは「た・む」が一致し、物を折り曲げる動作を表す。歪むは三拍で第三拍が一致し、物の形が変わる点も近い。"
+    },
+    {
+      "id": "057",
+      "correct": {
+        "writtenForm": "撓る",
+        "reading": "しなる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%92%93%E3%82%8B-451086"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "唸る",
+          "reading": "うなる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%94%B8%E3%82%8B-441098"
+        },
+        {
+          "writtenForm": "反る",
+          "reading": "そる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E3%82%8B-555563"
+        }
+      ],
+      "difficultyFit": "枝などがしなやかに曲がるという描写に使う。耳に馴染みのある「しなる」を、同じ送り仮名の動詞から選ぶ。",
+      "directionAndCandidateRationale": "唸るは初拍だけが異なり「なる」が一致。反るは末尾の「る」が同じで、物が弓なりに曲がる意味も近い。"
+    },
+    {
+      "id": "058",
+      "correct": {
+        "writtenForm": "漲る",
+        "reading": "みなぎる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%BC%B2%E3%82%8B-639031"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "遮る",
+          "reading": "さえぎる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%81%AE%E3%82%8B-507344"
+        },
+        {
+          "writtenForm": "限る",
+          "reading": "かぎる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%99%90%E3%82%8B-459964"
+        },
+        {
+          "writtenForm": "過る",
+          "reading": "よぎる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%81%8E%E3%82%8B-653637"
+        }
+      ],
+      "difficultyFit": "水がいっぱいになる、気力が満ちるという描写で出る語。見慣れた「ぎる」の音から、先行する訓と一字の表記を結び付ける。",
+      "directionAndCandidateRationale": "遮るは末尾の「ぎる」と拍数が一致。限ると過るはともに提示より一拍短く、末尾二拍の「ぎる」が一致する。"
+    },
+    {
+      "id": "059",
+      "correct": {
+        "writtenForm": "捗る",
+        "reading": "はかどる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8D%97%E3%82%8B-599831"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "辿る",
+          "reading": "たどる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BE%BF%E3%82%8B-561793"
+        },
+        {
+          "writtenForm": "戻る",
+          "reading": "もどる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%88%BB%E3%82%8B-646120"
+        },
+        {
+          "writtenForm": "宿る",
+          "reading": "やどる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AE%BF%E3%82%8B-648767"
+        }
+      ],
+      "difficultyFit": "作業が順調に進むという場面で耳にする動詞。読みだけから、進み具合を表す訓と同じ送り仮名の動詞を区別する。",
+      "directionAndCandidateRationale": "辿るは「どる」が一致し、物事の経過をたどるという用法もある。戻ると宿るは末尾二拍の「どる」が一致する三拍の動詞。"
+    },
+    {
+      "id": "060",
+      "correct": {
+        "writtenForm": "抉る",
+        "reading": "えぐる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8A%89%E3%82%8B-444356"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "潜る",
+          "reading": "もぐる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BD%9C%E3%82%8B-482920"
+        },
+        {
+          "writtenForm": "殴る",
+          "reading": "なぐる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AE%B4%E3%82%8B-588454"
+        },
+        {
+          "writtenForm": "探る",
+          "reading": "さぐる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8E%A2%E3%82%8B-426095"
+        }
+      ],
+      "difficultyFit": "物をえぐり取る動作や、真相に深く迫る比喩で使われる。三拍の動詞を並べて、難しい訓を読みから引き出す。",
+      "directionAndCandidateRationale": "潜る・殴る・探るはいずれも「ぐる」が一致し、初拍だけが異なる。探るには表面から見えないものを調べる用法もある。"
+    },
+    {
+      "id": "061",
+      "correct": {
+        "writtenForm": "胡坐",
+        "reading": "あぐら",
+        "sourceUrl": "https://kotobank.jp/word/%E8%83%A1%E5%BA%8A-423614"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "神楽",
+          "reading": "かぐら",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A5%9E%E6%A5%BD-43842"
+        },
+        {
+          "writtenForm": "穴蔵",
+          "reading": "あなぐら",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A9%B4%E8%94%B5-166326"
+        }
+      ],
+      "difficultyFit": "普段は仮名表記で出会う座り方。読みだけから「ぐら」の音を含む二字を比較し、身体動作を表す「胡坐」を選ぶ。",
+      "directionAndCandidateRationale": "神楽は末尾の「ぐら」が一致し、初拍だけが違う。穴蔵は「あ・ぐ・ら」が同じ順で現れ、第二拍に「な」が加わる。"
+    },
+    {
+      "id": "062",
+      "correct": {
+        "writtenForm": "飛沫",
+        "reading": "しぶき",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B9%81%E5%90%B9%E3%81%8D-523176"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "吹雪",
+          "reading": "ふぶき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%B9%E9%9B%AA-155714"
+        },
+        {
+          "writtenForm": "息吹",
+          "reading": "いぶき",
+          "sourceUrl": "https://kotobank.jp/word/%E6%81%AF%E5%90%B9-435611"
+        }
+      ],
+      "difficultyFit": "海や滝の描写に出る、水が細かく飛び散る現象の熟字訓。「ひまつ」とも読む二字を、似た三拍の読みから区別する。",
+      "directionAndCandidateRationale": "吹雪は「ぶき」が一致し、細かい粒が風で舞う自然現象でもある。息吹も「ぶき」が一致し、吹く・息を吐くことに関わる。"
+    },
+    {
+      "id": "063",
+      "correct": {
+        "writtenForm": "訝る",
+        "reading": "いぶかる",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A8%9D%E3%82%8B-435607"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "測る",
+          "reading": "はかる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A8%88%E3%82%8B-599904"
+        },
+        {
+          "writtenForm": "光る",
+          "reading": "ひかる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%89%E3%82%8B-608883"
+        },
+        {
+          "writtenForm": "怒る",
+          "reading": "いかる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%80%92%E3%82%8B-431055"
+        }
+      ],
+      "difficultyFit": "人物が事情や真意を不審に思う場面で用いる動詞。「いぶかる」という読みを、末尾の音が近い訓読みから区別する。",
+      "directionAndCandidateRationale": "測るは「かる」が同じで、人の意図や心情を推し量る用法もある。光るも末尾の「かる」が同じ。怒るは「い・か・る」が一致し、第二拍に「ぶ」を足すと提示の読みになる。"
+    },
+    {
+      "id": "064",
+      "correct": {
+        "writtenForm": "括れる",
+        "reading": "くびれる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8B%AC%E3%82%8C%E3%82%8B-482922"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "痺れる",
+          "reading": "しびれる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%97%BA%E3%82%8C%E3%82%8B-523102"
+        },
+        {
+          "writtenForm": "窶れる",
+          "reading": "やつれる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AA%B6%E3%82%8C%E3%82%8B-648706"
+        }
+      ],
+      "difficultyFit": "腰や胴が細くなることを表す身近な訓読み。一字に送り仮名「れる」を付けた形の中から、身体の描写に合う表記を選ぶ。",
+      "directionAndCandidateRationale": "痺れるは初拍だけが異なり「びれる」が一致し、身体を描写する語。窶れるは「れる」を共有し、やせて姿が変わるという身体の変化を表す。"
+    },
+    {
+      "id": "065",
+      "correct": {
+        "writtenForm": "掠れる",
+        "reading": "かすれる",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8E%A0%E3%82%8C%E3%82%8B-462827"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "外れる",
+          "reading": "はずれる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%96%E3%82%8C%E3%82%8B-601500"
+        },
+        {
+          "writtenForm": "忘れる",
+          "reading": "わすれる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%98%E3%82%8C%E3%82%8B-665154"
+        }
+      ],
+      "difficultyFit": "文字や声が薄れたりはっきりしなくなったりする様子を表す。日常で聞く訓読みを、音の近い動詞の表記から見分ける。",
+      "directionAndCandidateRationale": "外れるは前半二拍の母音列が同じで、「す／ず」は清濁の違い。忘れるは初拍だけが違い、「すれる」が一致する。"
+    },
+    {
+      "id": "066",
+      "correct": {
+        "writtenForm": "萎える",
+        "reading": "なえる",
+        "sourceUrl": "https://kotobank.jp/word/%E8%90%8E%E3%81%88%E3%82%8B-587466"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "冴える",
+          "reading": "さえる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%86%B4%E3%81%88%E3%82%8B-508792"
+        },
+        {
+          "writtenForm": "映える",
+          "reading": "はえる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%98%A0%E3%81%88%E3%82%8B-599693"
+        }
+      ],
+      "difficultyFit": "草木がしおれる様子や、気力が弱まる様子を表す。聞き慣れた訓と一字の漢字を、一拍違いの動詞から結び付ける。",
+      "directionAndCandidateRationale": "冴えるは初拍だけが違い、気分や調子が良くなるという対照的な用法がある。映えるも初拍だけが違い、「える」が一致する。"
+    },
+    {
+      "id": "067",
+      "correct": {
+        "writtenForm": "聳える",
+        "reading": "そびえる",
+        "sourceUrl": "https://kotobank.jp/word/%E8%81%B3%E3%81%88%E3%82%8B-555102"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "怯える",
+          "reading": "おびえる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%80%AF%E3%81%88%E3%82%8B-453988"
+        },
+        {
+          "writtenForm": "凍える",
+          "reading": "こごえる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%87%8D%E3%81%88%E3%82%8B-498854"
+        }
+      ],
+      "difficultyFit": "山や建物が高くそびえ立つ様子を表す描写語。聞いたことのある読みを、同じ字面の動詞から選ぶ。",
+      "directionAndCandidateRationale": "怯えるは初拍だけが違い、「びえる」が一致。凍えるは「そ・び／こ・ご」の二拍が違い、初拍はどちらもオ段で、「える」と拍数が同じ。"
+    },
+    {
+      "id": "068",
+      "correct": {
+        "writtenForm": "焦れる",
+        "reading": "じれる",
+        "sourceUrl": "https://kotobank.jp/word/%E7%84%A6%E3%82%8C%E3%82%8B-436343"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "知れる",
+          "reading": "しれる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%A5%E3%82%8C%E3%82%8B-536108"
+        },
+        {
+          "writtenForm": "切れる",
+          "reading": "きれる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%88%87%E3%82%8C%E3%82%8B-480580"
+        },
+        {
+          "writtenForm": "擦れる",
+          "reading": "すれる",
+          "sourceUrl": "https://kotobank.jp/word/%E6%93%A6%E3%82%8C%E3%82%8B-501785"
+        }
+      ],
+      "difficultyFit": "待ち遠しさなどで気持ちが落ち着かない場面に出る。訓読み「じれる」と字の対応を、音の近い選択肢から見分ける。",
+      "directionAndCandidateRationale": "知れるは初拍「じ／し」の清濁だけが違う。切れるは初拍が同じイ段で、末尾二拍が一致。擦れるも初拍だけが違い「れる」が一致する。"
+    },
+    {
+      "id": "069",
+      "correct": {
+        "writtenForm": "喘ぐ",
+        "reading": "あえぐ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%96%98%E3%81%90-422122"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "仰ぐ",
+          "reading": "あおぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%B0%E3%81%90-422233"
+        },
+        {
+          "writtenForm": "凌ぐ",
+          "reading": "しのぐ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%87%8C%E3%81%90-522598"
+        }
+      ],
+      "difficultyFit": "息苦しさにあえぐ様子や、苦しい状況に置かれることを表す。三拍の動詞から、読みと一字の表記を結び付ける。",
+      "directionAndCandidateRationale": "仰ぐは「あ・ぐ」が一致して第二拍だけが異なる。凌ぐは三拍で語末が一致し、苦しい状態に対処する意味が近い。"
+    },
+    {
+      "id": "070",
+      "correct": {
+        "writtenForm": "唆す",
+        "reading": "そそのかす",
+        "sourceUrl": "https://kotobank.jp/word/%E5%94%86%E3%81%99-554497"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "促す",
+          "reading": "うながす",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BF%83%E3%81%99-441059"
+        },
+        {
+          "writtenForm": "諭す",
+          "reading": "さとす",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AB%AD%E3%81%99-511404"
+        }
+      ],
+      "difficultyFit": "何かをするよう人を誘いかける場面に出る動詞。読みを手掛かりに、他者の行動を変えようとする語の表記を区別する。",
+      "directionAndCandidateRationale": "促すは相手に行動させる意味が近く、「な・が・す」と「の・か・す」は子音の並びが近い。諭すは相手に言葉を掛けて行動を改めさせる意味が近く、初拍はともにサ行。"
+    },
+    {
+      "id": "071",
+      "correct": {
+        "writtenForm": "凪",
+        "reading": "なぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%87%AA-588275"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "渚",
+          "reading": "なぎさ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B8%9A-530230"
+        },
+        {
+          "writtenForm": "凩",
+          "reading": "こがらし",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E6%9E%AF%E3%82%89%E3%81%97-498760"
+        }
+      ],
+      "difficultyFit": "風がやんで海面が静まる場面に出る、一字の訓読み。海や風に関わる近い字を並べ、読みから意味と字形を結び付ける。",
+      "directionAndCandidateRationale": "渚は冒頭の二拍「なぎ」が一致し、海辺に関わる。凩は風に関わる語で、凪と同じ外枠「几」の中の字で意味が変わる。"
+    },
+    {
+      "id": "072",
+      "correct": {
+        "writtenForm": "疎ましい",
+        "reading": "うとましい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%96%8E%E3%81%BE%E3%81%97%E3%81%84-441036"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "妬ましい",
+          "reading": "ねたましい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A6%AC%E3%81%BE%E3%81%97%E3%81%84-595080"
+        },
+        {
+          "writtenForm": "好ましい",
+          "reading": "このましい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A5%BD%E3%81%BE%E3%81%97%E3%81%84-503624"
+        },
+        {
+          "writtenForm": "望ましい",
+          "reading": "のぞましい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%9B%E3%81%BE%E3%81%97%E3%81%84-596925"
+        }
+      ],
+      "difficultyFit": "相手をわずらわしく感じる気持ちを表す語。心情を描く文章に出る訓読みを、似た語調の評価語から選ぶ。",
+      "directionAndCandidateRationale": "妬ましいは「ましい」が一致し、第二拍が同じタ行で、否定的な感情を表す。好ましいと望ましいは読みの長さと「ましい」が一致し、どちらも価値を肯定する対照的な語。"
+    },
+    {
+      "id": "073",
+      "correct": {
+        "writtenForm": "轡",
+        "reading": "くつわ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BD%A1-55605"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鞍",
+          "reading": "くら",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9E%8D-56133"
+        },
+        {
+          "writtenForm": "鐙",
+          "reading": "あぶみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%90%99-26804"
+        }
+      ],
+      "difficultyFit": "馬の口に含ませる馬具。歴史や物語の描写に出る「くつわ」を、一字の馬具名から選ぶ。",
+      "directionAndCandidateRationale": "鞍は初拍の「く」が同じで、末拍も同じア段。鐙も乗馬の道具で、鞍に取り付けて足をかける物。三候補とも馬具を一字で表す。"
+    },
+    {
+      "id": "074",
+      "correct": {
+        "writtenForm": "襟足",
+        "reading": "えりあし",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A5%9F%E8%B6%B3-446837"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "襟元",
+          "reading": "えりもと",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A5%9F%E5%85%83-446923"
+        },
+        {
+          "writtenForm": "素足",
+          "reading": "すあし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%A0%E8%B6%B3-539424"
+        },
+        {
+          "writtenForm": "足首",
+          "reading": "あしくび",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B6%B3%E9%A6%96-424475"
+        }
+      ],
+      "difficultyFit": "身体の部位は日常的だが、どの位置を指すかと難しめの字の組合せを覚えている必要がある。",
+      "directionAndCandidateRationale": "襟元は「襟」と「えり」を共有し、首の周辺を指す。素足は語末二拍の「あし」と「足」が一致。足首は「あし」と「足」が語頭にあり、身体の部位を表す。"
+    },
+    {
+      "id": "075",
+      "correct": {
+        "writtenForm": "常磐",
+        "reading": "ときわ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90-79732"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "常世",
+          "reading": "とこよ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B8%B8%E4%B8%96-583212"
+        },
+        {
+          "writtenForm": "常春",
+          "reading": "とこはる",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B8%B8%E6%98%A5-583192"
+        }
+      ],
+      "difficultyFit": "和歌や古い文章に出る、常に変わらないことを表す語。初字が共通する二字から、それぞれの訓の組合せを区別する。",
+      "directionAndCandidateRationale": "常世は最初の「と」と「常」が一致し、永遠の世界をいう用法がある。常春も「と」と「常」が同じで、季節が変わらないことを表す。"
+    },
+    {
+      "id": "076",
+      "correct": {
+        "writtenForm": "浅葱",
+        "reading": "あさぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%85%E8%91%B1-424019"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "浅瀬",
+          "reading": "あさせ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%85%E7%80%AC-424104"
+        },
+        {
+          "writtenForm": "萌黄",
+          "reading": "もえぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%90%8C%E9%BB%84-193016"
+        }
+      ],
+      "difficultyFit": "衣服や歴史の記述で出る伝統色の名。「あさぎ」の音を、同じ初字の語や同じ語末音の色名から区別する。",
+      "directionAndCandidateRationale": "浅瀬は「浅」と冒頭の「あさ」が一致し、末拍だけが違う。萌黄は末拍の「ぎ」が一致し、同じく伝統的な色名。"
+    },
+    {
+      "id": "077",
+      "correct": {
+        "writtenForm": "朽葉",
+        "reading": "くちば",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%BD%E8%91%89-484152"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "落葉",
+          "reading": "おちば",
+          "sourceUrl": "https://kotobank.jp/word/%E8%90%BD%E8%91%89-147049"
+        },
+        {
+          "writtenForm": "枯葉",
+          "reading": "かれは",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9E%AF%E8%91%89-505041"
+        },
+        {
+          "writtenForm": "若葉",
+          "reading": "わかば",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8B%A5%E8%91%89-664640"
+        }
+      ],
+      "difficultyFit": "落ち葉の描写や染め色の名称に現れる。「くちば」の音を、同じ「葉」で終わる身近な語の読みから区別する。",
+      "directionAndCandidateRationale": "落葉は「ちば」が一致して初拍だけ異なり、指す物も近い。枯葉は同じく枯れた葉を表し、初拍がカ行、末拍「は／ば」は清濁違い。若葉は末拍と「葉」が一致し、葉の成長段階が対照的。"
+    },
+    {
+      "id": "078",
+      "correct": {
+        "writtenForm": "朝靄",
+        "reading": "あさもや",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9C%9D%E9%9D%84-424262"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "朝霧",
+          "reading": "あさぎり",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%9D%E9%9C%A7-424033"
+        },
+        {
+          "writtenForm": "夕靄",
+          "reading": "ゆうもや",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A4%95%E9%9D%84-651230"
+        },
+        {
+          "writtenForm": "朝霞",
+          "reading": "あさがすみ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%9D%E9%9C%9E-423973"
+        }
+      ],
+      "difficultyFit": "景色を描く文章で出る、朝に立ちこめるもやの名。時間帯と自然現象を表す二字の組合せを、読みから見分ける。",
+      "directionAndCandidateRationale": "朝霧は「朝」と「あさ」を共有する近い自然現象。夕靄は「靄」と「もや」を共有し、時間帯だけが違う。朝霞は「朝」と「あさ」を共有し、霞がかかった朝を表す。"
+    },
+    {
+      "id": "079",
+      "correct": {
+        "writtenForm": "薬缶",
+        "reading": "やかん",
+        "sourceUrl": "https://kotobank.jp/word/%E8%96%AC%E7%BC%B6-647628"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "予感",
+          "reading": "よかん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BA%88%E6%84%9F-653620"
+        },
+        {
+          "writtenForm": "土管",
+          "reading": "どかん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%9F%E7%AE%A1-582155"
+        },
+        {
+          "writtenForm": "保管",
+          "reading": "ほかん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BF%9D%E7%AE%A1-8782"
+        }
+      ],
+      "difficultyFit": "道具は身近でも、現代では仮名で見かけることが多い。三拍の読みを聞いて、この道具の二字を思い出す。",
+      "directionAndCandidateRationale": "予感・土管・保管はすべて初拍だけが違い、語末の「かん」が一致する。土管も日常の具体物を表す。"
+    },
+    {
+      "id": "080",
+      "correct": {
+        "writtenForm": "何卒",
+        "reading": "なにとぞ",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BD%95%E5%8D%92-589291"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "何分",
+          "reading": "なにぶん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BD%95%E5%88%86-589306"
+        },
+        {
+          "writtenForm": "何事",
+          "reading": "なにごと",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BD%95%E4%BA%8B-589269"
+        }
+      ],
+      "difficultyFit": "手紙や改まった依頼に使う副詞。「なにとぞ」に対応する二字を、何で始まる自然な表記から見分ける。",
+      "directionAndCandidateRationale": "何分は冒頭の「なに」と「何」を共有し、依頼を切り出す用法もある。何事も冒頭の「なに」と「何」が同じで、提示の第三拍にある「と」が末拍に現れる。"
+    },
+    {
+      "id": "081",
+      "correct": {
+        "writtenForm": "挫折",
+        "reading": "ざせつ",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8C%AB%E6%8A%98-69054"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "座席",
+          "reading": "ざせき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BA%A7%E5%B8%AD-510752"
+        },
+        {
+          "writtenForm": "左折",
+          "reading": "させつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B7%A6%E6%8A%98-510757"
+        },
+        {
+          "writtenForm": "仮説",
+          "reading": "かせつ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BB%AE%E8%AA%AC-44765"
+        }
+      ],
+      "difficultyFit": "目標に向かう途中でくじけることを表す、人物描写や論説に出る語。「ざ」の音と「挫折」の二字を近音語から選び分ける。",
+      "directionAndCandidateRationale": "座席は末拍だけが違い、「ざせ」が同じ。左折は「ざ／さ」の清濁だけが異なり「折」を共有する。仮説は初拍だけが違い、「せつ」が一致。"
+    },
+    {
+      "id": "082",
+      "correct": {
+        "writtenForm": "達観",
+        "reading": "たっかん",
+        "sourceUrl": "https://kotobank.jp/word/%E9%81%94%E8%A6%B3-561193"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "楽観",
+          "reading": "らっかん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A5%BD%E8%A6%B3-656236"
+        },
+        {
+          "writtenForm": "奪還",
+          "reading": "だっかん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A5%AA%E9%82%84-561197"
+        },
+        {
+          "writtenForm": "直感",
+          "reading": "ちょっかん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9B%B4%E6%84%9F-569497"
+        }
+      ],
+      "difficultyFit": "物事の本質を見通したり目先のことに動じなかったりする態度を表す語。評論・人物描写で見かける二字を近音語から選ぶ。",
+      "directionAndCandidateRationale": "楽観・奪還・直感はすべて初拍だけが異なり「っかん」が一致。楽観は「観」を共有し、ものの見方を表す点も近い。"
+    },
+    {
+      "id": "083",
+      "correct": {
+        "writtenForm": "愕然",
+        "reading": "がくぜん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%84%95%E7%84%B6-460454"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "漠然",
+          "reading": "ばくぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%BC%A0%E7%84%B6-600317"
+        },
+        {
+          "writtenForm": "俄然",
+          "reading": "がぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BF%84%E7%84%B6-463043"
+        },
+        {
+          "writtenForm": "厳然",
+          "reading": "げんぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8E%B3%E7%84%B6-492541"
+        }
+      ],
+      "difficultyFit": "強く驚く人物の描写に使われる。多くの副詞が共有する「然」を手掛かりにしても、初字を音と結び付ける必要がある。",
+      "directionAndCandidateRationale": "漠然は初拍だけが異なり「くぜん」が一致。俄然は「く」が一拍抜けた音で、急な変化を述べる。厳然は「然」と「ぜん」を共有し、三語とも「と」を伴う用法がある。"
+    },
+    {
+      "id": "084",
+      "correct": {
+        "writtenForm": "暗礁",
+        "reading": "あんしょう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9A%97%E7%A4%81-29205"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "岩礁",
+          "reading": "がんしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B2%A9%E7%A4%81-48901"
+        },
+        {
+          "writtenForm": "感傷",
+          "reading": "かんしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%84%9F%E5%82%B7-470141"
+        },
+        {
+          "writtenForm": "腕章",
+          "reading": "わんしょう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%85%95%E7%AB%A0-666025"
+        }
+      ],
+      "difficultyFit": "航海の用語で、困難に直面する比喩としても文章に出る。音の近い熟語の中からこの読みを表す二字を選ぶ。",
+      "directionAndCandidateRationale": "岩礁・感傷・腕章はどれも初拍だけが異なり「んしょう」が一致する。岩礁は「礁」も同じで、海の岩場を表す。"
+    },
+    {
+      "id": "085",
+      "correct": {
+        "writtenForm": "恩恵",
+        "reading": "おんけい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%81%A9%E6%81%B5-41880"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "音声",
+          "reading": "おんせい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9F%B3%E5%A3%B0-41919"
+        },
+        {
+          "writtenForm": "穏健",
+          "reading": "おんけん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%A9%8F%E5%81%A5-455750"
+        },
+        {
+          "writtenForm": "原形",
+          "reading": "げんけい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8E%9F%E5%BD%A2-491722"
+        }
+      ],
+      "difficultyFit": "自然や制度から受ける恵みについて述べる評論や報道で使う。「恵」を「けい」と読む熟語を近音語から選ぶ。",
+      "directionAndCandidateRationale": "音声は「おん」と末拍の「い」が一致する。穏健は末拍だけが違い「おんけ」が一致。原形は初拍だけが違い「んけい」が一致する。"
+    },
+    {
+      "id": "086",
+      "correct": {
+        "writtenForm": "抑揚",
+        "reading": "よくよう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%8A%91%E6%8F%9A-653773"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "欲情",
+          "reading": "よくじょう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AC%B2%E6%83%85-653709"
+        },
+        {
+          "writtenForm": "翌朝",
+          "reading": "よくちょう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BF%8C%E6%9C%9D-653675"
+        },
+        {
+          "writtenForm": "抑留",
+          "reading": "よくりゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8A%91%E7%95%99-145994"
+        }
+      ],
+      "difficultyFit": "話し方や文章で音調・調子が変化することを表す。音の構成が似た語から、「抑」と「揚」の対になる二字を区別する。",
+      "directionAndCandidateRationale": "欲情・翌朝・抑留はすべて「よく」と最後の「う」が同じで、違うのは第三拍だけ。抑留は「抑」も共有する。"
+    },
+    {
+      "id": "087",
+      "correct": {
+        "writtenForm": "風刺",
+        "reading": "ふうし",
+        "sourceUrl": "https://kotobank.jp/word/%E9%A2%A8%E5%88%BA-122956"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "封書",
+          "reading": "ふうしょ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%81%E6%9B%B8-615840"
+        },
+        {
+          "writtenForm": "風習",
+          "reading": "ふうしゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A2%A8%E7%BF%92-615838"
+        },
+        {
+          "writtenForm": "風土",
+          "reading": "ふうど",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A2%A8%E5%9C%9F-123002"
+        }
+      ],
+      "difficultyFit": "社会や人物の問題点を遠回しに批判する表現を指す。評論や文学の語としての表記を、音が近い二字から選ぶ。",
+      "directionAndCandidateRationale": "封書は第三拍の「し／しょ」だけが異なる。風習は「風」を共有し、冒頭の「ふう」と、その次の音もサ行で近い。風土は「風」と「ふう」を共有し、第三拍だけが異なる。"
+    },
+    {
+      "id": "088",
+      "correct": {
+        "writtenForm": "粉飾",
+        "reading": "ふんしょく",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B2%89%E9%A3%BE-623313"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "服飾",
+          "reading": "ふくしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%8D%E9%A3%BE-617328"
+        },
+        {
+          "writtenForm": "腐食",
+          "reading": "ふしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%85%90%E9%A3%9F-124567"
+        },
+        {
+          "writtenForm": "物色",
+          "reading": "ぶっしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E7%89%A9%E8%89%B2-619292"
+        }
+      ],
+      "difficultyFit": "欠点を覆い隠して良く見せるという意味で、報道の「粉飾決算」などに出る。読みを音が近い熟語の表記と区別する。",
+      "directionAndCandidateRationale": "服飾は第二拍の「ん／く」だけが異なり「飾」が同じ。腐食は「ん」を除く読みが一致。物色は「しょく」が一致し、先頭二拍も「ふん／ぶっ」と短く詰まる。"
+    },
+    {
+      "id": "089",
+      "correct": {
+        "writtenForm": "遊説",
+        "reading": "ゆうぜい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%81%8A%E8%AA%AC-650862"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "遊星",
+          "reading": "ゆうせい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%81%8A%E6%98%9F-650852"
+        },
+        {
+          "writtenForm": "雄弁",
+          "reading": "ゆうべん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%84%E5%BC%81-651190"
+        },
+        {
+          "writtenForm": "免税",
+          "reading": "めんぜい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%85%8D%E7%A8%8E-644588"
+        }
+      ],
+      "difficultyFit": "政治活動の報道で、各地を回って意見を述べることを表す。「説」の読みを含め、近い音を持つ二字から表記を選ぶ。",
+      "directionAndCandidateRationale": "遊星は「遊」と「ゆう」を共有し、第三拍「ぜ／せ」は清濁だけが違う。雄弁は「ゆう」が一致し、人前で話すことに関係する。免税は末尾二拍の「ぜい」が一致。"
+    },
+    {
+      "id": "090",
+      "correct": {
+        "writtenForm": "慰留",
+        "reading": "いりゅう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%B0%E7%95%99-436473"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "気流",
+          "reading": "きりゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%97%E6%B5%81-53758"
+        },
+        {
+          "writtenForm": "主流",
+          "reading": "しゅりゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%BB%E6%B5%81-529511"
+        },
+        {
+          "writtenForm": "拘留",
+          "reading": "こうりゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%8B%98%E7%95%99-63364"
+        }
+      ],
+      "difficultyFit": "辞職を思いとどまらせる場面で使う報道語。「いりゅう」の短い音から、末尾音が一致する語の二字を区別する。",
+      "directionAndCandidateRationale": "気流と主流は初拍だけが異なり「りゅう」が一致。拘留は末尾「りゅう」と「留」を共有し、人を留める意味も持つ。"
+    },
+    {
+      "id": "091",
+      "correct": {
+        "writtenForm": "享楽",
+        "reading": "きょうらく",
+        "sourceUrl": "https://kotobank.jp/word/%E4%BA%AB%E6%A5%BD-479119"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "行楽",
+          "reading": "こうらく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A1%8C%E6%A5%BD-497793"
+        },
+        {
+          "writtenForm": "娯楽",
+          "reading": "ごらく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A8%AF%E6%A5%BD-505130"
+        },
+        {
+          "writtenForm": "協約",
+          "reading": "きょうやく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8D%94%E7%B4%84-479057"
+        }
+      ],
+      "difficultyFit": "快楽にふける人物や社会を述べる評論・小説に出る語。同じ「楽」の熟語と、音が近い二字の中から表記を選ぶ。",
+      "directionAndCandidateRationale": "行楽は初拍だけが異なり、「うらく」と「楽」が一致する。娯楽は末尾の「らく」と「楽」を共有し、楽しみに関わる。協約は第三拍だけが異なり、「きょう」と末拍の「く」が一致する。"
+    },
+    {
+      "id": "092",
+      "correct": {
+        "writtenForm": "逼迫",
+        "reading": "ひっぱく",
+        "sourceUrl": "https://kotobank.jp/word/%E9%80%BC%E8%BF%AB-611002"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "圧迫",
+          "reading": "あっぱく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9C%A7%E8%BF%AB-425589"
+        },
+        {
+          "writtenForm": "切迫",
+          "reading": "せっぱく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%88%87%E8%BF%AB-548446"
+        },
+        {
+          "writtenForm": "脅迫",
+          "reading": "きょうはく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%84%85%E8%BF%AB-478889"
+        }
+      ],
+      "difficultyFit": "資金や医療などの余裕がなくなる状況を述べる報道語。音と字が近く、圧力や切迫した状態を表す四つの二字を区別する。",
+      "directionAndCandidateRationale": "圧迫と切迫は初拍だけが異なり、「っぱく」と「迫」が一致。切迫は危機が差し迫る意味も近い。脅迫は同じ「迫」を含み、語末の「く」が一致し、「は」と「ぱ」は同じア段。"
+    },
+    {
+      "id": "093",
+      "correct": {
+        "writtenForm": "欺瞞",
+        "reading": "ぎまん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%AC%BA%E7%9E%9E-475714"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "疑問",
+          "reading": "ぎもん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%96%91%E5%95%8F-475920"
+        },
+        {
+          "writtenForm": "傲慢",
+          "reading": "ごうまん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%82%B2%E6%85%A2-63207"
+        },
+        {
+          "writtenForm": "自慢",
+          "reading": "じまん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%87%AA%E6%85%A2-523786"
+        }
+      ],
+      "difficultyFit": "人を欺く言動を批判する評論や小説に出る語。近い三拍・四拍の熟語から、二字の抽象語を区別する。",
+      "directionAndCandidateRationale": "疑問は第二拍の「ま／も」だけが異なる。自慢は初拍だけが異なり「まん」が一致。傲慢も「まん」が一致し、他者に対する否定的な態度を述べる語。"
+    },
+    {
+      "id": "094",
+      "correct": {
+        "writtenForm": "示唆",
+        "reading": "しさ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%A4%BA%E5%94%86-518823"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "司祭",
+          "reading": "しさい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%B8%E7%A5%AD-839708"
+        },
+        {
+          "writtenForm": "試作",
+          "reading": "しさく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A9%A6%E4%BD%9C-518879"
+        },
+        {
+          "writtenForm": "主査",
+          "reading": "しゅさ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%BB%E6%9F%BB-528453"
+        }
+      ],
+      "difficultyFit": "物事を間接的に示す、あるいはそそのかすことを表す。評論の「結果が示唆する」などに現れ、短い読みを聞いて表記を見分ける。",
+      "directionAndCandidateRationale": "司祭と試作は「しさ」に末拍が一つ加わる。主査は末拍が一致し、初拍の「し／しゅ」だけが異なる。"
+    },
+    {
+      "id": "095",
+      "correct": {
+        "writtenForm": "脱却",
+        "reading": "だっきゃく",
+        "sourceUrl": "https://kotobank.jp/word/%E8%84%B1%E5%8D%B4-561203"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "脱穀",
+          "reading": "だっこく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%84%B1%E7%A9%80-561252"
+        },
+        {
+          "writtenForm": "売却",
+          "reading": "ばいきゃく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A3%B2%E5%8D%B4-598636"
+        },
+        {
+          "writtenForm": "脱落",
+          "reading": "だつらく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%84%B1%E8%90%BD-561468"
+        }
+      ],
+      "difficultyFit": "従来の枠や悪い状況から抜け出すことを述べる評論・報道で使う。「脱」のある語などから、促音を含む二字の読みを選ぶ。",
+      "directionAndCandidateRationale": "脱穀は「だっ」と末拍の「く」が一致し「脱」も同じ。売却は「きゃく」と「却」を共有する。脱落は初拍と末拍が一致し、「脱」と離脱に関わる意味も共通。"
+    },
+    {
+      "id": "096",
+      "correct": {
+        "writtenForm": "忌避",
+        "reading": "きひ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%8C%E9%81%BF-51420"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "機微",
+          "reading": "きび",
+          "sourceUrl": "https://kotobank.jp/word/%E6%A9%9F%E5%BE%AE-475397"
+        },
+        {
+          "writtenForm": "奇異",
+          "reading": "きい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%A5%87%E7%95%B0-472110"
+        },
+        {
+          "writtenForm": "忌日",
+          "reading": "きじつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%8C%E6%97%A5-51232"
+        }
+      ],
+      "difficultyFit": "好ましくない物事を避けることを表し、評論や制度の説明で使われる。二拍の音から、訓読みとは異なる「忌」と「避」の音を組み合わせる。",
+      "directionAndCandidateRationale": "機微は末拍の「ひ／び」の清濁だけが違う。奇異は初拍が同じで、末拍もイ段。忌日は「忌」と初拍の「き」が一致する。"
+    },
+    {
+      "id": "097",
+      "correct": {
+        "writtenForm": "糾弾",
+        "reading": "きゅうだん",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B3%BE%E5%BC%BE-477159"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "教壇",
+          "reading": "きょうだん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%95%99%E5%A3%87-478647"
+        },
+        {
+          "writtenForm": "集団",
+          "reading": "しゅうだん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%9B%86%E5%9B%A3-77172"
+        },
+        {
+          "writtenForm": "講談",
+          "reading": "こうだん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AC%9B%E8%AB%87-62698"
+        }
+      ],
+      "difficultyFit": "罪や責任を厳しく問いただす場面を表す、報道や歴史の語。語末三拍が同じ二字を並べて、「糾」の音と表記の対応を問う。",
+      "directionAndCandidateRationale": "教壇・集団・講談は全て「うだん」が一致し、初拍だけが異なる。"
+    },
+    {
+      "id": "098",
+      "correct": {
+        "writtenForm": "凌駕",
+        "reading": "りょうが",
+        "sourceUrl": "https://kotobank.jp/word/%E5%87%8C%E9%A7%95-659109"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "氷河",
+          "reading": "ひょうが",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B0%B7%E6%B2%B3-121208"
+        },
+        {
+          "writtenForm": "寮歌",
+          "reading": "りょうか",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AF%AE%E6%AD%8C-149914"
+        },
+        {
+          "writtenForm": "両替",
+          "reading": "りょうがえ",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%A1%E6%9B%BF-149923"
+        }
+      ],
+      "difficultyFit": "実力や成績で相手を上回る場面に出る。文章で見かける抽象的な動きを、音が似た二字から選ぶ。",
+      "directionAndCandidateRationale": "氷河は初拍だけが違い「うが」が一致。寮歌は末拍の「が／か」が清濁違い。両替は「りょうが」に一拍の「え」を足した読み。"
+    },
+    {
+      "id": "099",
+      "correct": {
+        "writtenForm": "淘汰",
+        "reading": "とうた",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B7%98%E6%B1%B0-103856"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "到達",
+          "reading": "とうたつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%88%B0%E9%81%94-580873"
+        },
+        {
+          "writtenForm": "踏破",
+          "reading": "とうは",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B8%8F%E7%A0%B4-581166"
+        },
+        {
+          "writtenForm": "陶器",
+          "reading": "とうき",
+          "sourceUrl": "https://kotobank.jp/word/%E9%99%B6%E5%99%A8-103268"
+        }
+      ],
+      "difficultyFit": "生物や社会の変化を述べる文章で、不適なものが取り除かれることを表す。近い音を持つ熟語から、読み全体で表記を区別する。",
+      "directionAndCandidateRationale": "到達は「とうた」に末拍の「つ」を加えた読み。踏破と陶器は末拍だけが違う。陶器の「陶」と淘汰の「淘」は右側の部分も共通する。"
+    },
+    {
+      "id": "100",
+      "correct": {
+        "writtenForm": "反駁",
+        "reading": "はんばく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E9%A7%81-607197"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "反目",
+          "reading": "はんもく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E7%9B%AE-607377"
+        },
+        {
+          "writtenForm": "反発",
+          "reading": "はんぱつ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%8F%8D%E7%99%BA-118593"
+        },
+        {
+          "writtenForm": "万博",
+          "reading": "ばんぱく",
+          "sourceUrl": "https://kotobank.jp/word/%E4%B8%87%E5%8D%9A-177690"
+        }
+      ],
+      "difficultyFit": "小論文や討論で相手の意見に反論することを表す語。「反」を含む関連語や音の近い熟語の中から「駁」の表記を区別する。",
+      "directionAndCandidateRationale": "反目は「反」と「はん」が同じで、末拍も一致する。反発は「反」と「はん」が同じで、意見に反対する意味も近い。万博は「ば／は」「ぱ／ば」の清濁・半濁の差があり、「ん」と末拍の「く」は一致する。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "3": 35,
+    "2": 15
+  },
+  "wrongChoicePairs": 120,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

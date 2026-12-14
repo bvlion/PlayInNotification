@@ -1,0 +1,16 @@
+{
+  "role": "kanji_creator",
+  "revision": 1,
+  "snapshotSha256": "c5cd6122b6bc18c3ce25b4ef9266b3bd50e60dec4dda4cfca1b75c19c228610e",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 106,
+    "wrongChoicePairs": 62
+  },
+  "receivedAt": "2026-12-13T01:48:42.366480+00:00",
+  "sourceCheck": {
+    "path": "operations/kanji/batches/lv5-written-001-050/creator-source-check-1.json",
+    "sha256": "d22c9e0bcbfb9f7f2a67b46c3fdec1ee976f4fe546a70ab366a7732973a0c16f"
+  }
+}

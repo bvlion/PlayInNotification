@@ -1,0 +1,922 @@
+{
+  "revision": 1,
+  "batchId": "lv3-written-001-050",
+  "direction": "written_form_to_reading",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "固定素材を参考にLv3表記→読みとして再選定。途中保存から正答語14件を変更。全50件を固定辞書とJMdictで照合し、青空文庫の主要旧字・分割ルビ・送り仮名を確認。採用誤答と本文ルビの一致なしと作成担当から報告。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "杜撰",
+        "reading": "ずさん",
+        "sourceUrl": "https://kotobank.jp/word/杜撰-541610"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ずせん"
+        },
+        {
+          "reading": "とさん"
+        }
+      ],
+      "difficultyFit": "報道の「杜撰な管理」などで出会う。語を耳で知っていても、杜と撰の日ごろ見かける読みを抑えて二字を慣用音で結び直す必要がある。",
+      "directionAndCandidateRationale": "ずせん＝前半を保ち、撰を字形も近い「選」や「撰集」のセンで読む。とさん＝漢詩の「杜甫」のトを選び、後半は聞き覚えのあるサンを保つ。辞書・本文にある「ずざん」「づさん」「づざん」は候補から外した。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "慇懃",
+        "reading": "いんぎん",
+        "sourceUrl": "https://kotobank.jp/word/慇懃-437230"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "いんごん"
+        },
+        {
+          "reading": "おんぎん"
+        }
+      ],
+      "difficultyFit": "小説や評論の「慇懃無礼」で目にする。音を知っていても、二字の上に見える殷と勤の読みをそのまま当てると迷う。",
+      "directionAndCandidateRationale": "いんごん＝「勤行」で聞く勤のゴンを、懃に含まれる勤の形から移す。おんぎん＝慇の上の殷を「殷賑」のインと異なる字音オンで取る。辞書の「おんごん」と本文ルビの「いんきん」は除いた。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "憔悴",
+        "reading": "しょうすい",
+        "sourceUrl": "https://kotobank.jp/word/憔悴-532185"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しょうさい"
+        },
+        {
+          "reading": "しょうそつ"
+        }
+      ],
+      "difficultyFit": "小説で疲弊した様子を表す語。憔は「焦」で推測できるが、悴の読みは右側の形だけでは決めにくい。",
+      "directionAndCandidateRationale": "しょうさい＝悴の「卒」を共通部分に持つ「砕」のサイを移す。しょうそつ＝悴の右側に見える「卒」のソツをそのまま当てる。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "狼藉",
+        "reading": "ろうぜき",
+        "sourceUrl": "https://kotobank.jp/word/狼藉-662635"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ろうせき"
+        },
+        {
+          "reading": "ろうしゃく"
+        }
+      ],
+      "difficultyFit": "歴史の読み物や事件記事でも出会う語。「狼」の音は手がかりになり、珍しい「藉」の音と濁り方が問われる。",
+      "directionAndCandidateRationale": "ろうせき＝「書籍」などで親しい同系のセキを清音のまま当てる。ろうしゃく＝「藉」のシャクを清音のまま当てる。別見出し「ろうじゃく」と旧仮名「らうぜき」は候補に入れない。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "杞憂",
+        "reading": "きゆう",
+        "sourceUrl": "https://kotobank.jp/word/杞憂-476573"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こゆう"
+        },
+        {
+          "reading": "きう"
+        }
+      ],
+      "difficultyFit": "古典に由来し、評論や意見文で余計な心配をいう語。杞の旁から同系の複数の音が思い浮かび、憂の長音まで語として思い出す必要がある。",
+      "directionAndCandidateRationale": "こゆう＝杞の右の「己」を「自己」のコで読み、「固有」と同じ音の並びを選ぶ。きう＝憂の字音のウを当て、ユウの長音ごと短く読む。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "捏造",
+        "reading": "ねつぞう",
+        "sourceUrl": "https://kotobank.jp/word/捏造-576232"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ねんぞう"
+        },
+        {
+          "reading": "ねつそう"
+        }
+      ],
+      "difficultyFit": "ニュースで耳にしても「捏」を単独で見る機会は少ない。表記から見間違えやすい字を避け、語の音を正確に再現する難しさがある。",
+      "directionAndCandidateRationale": "ねんぞう＝手偏で形の似る「捻」と取り違え、「捻出」のネンを当てる。ねつそう＝造をソウにすると「製造」などで聞く音の濁りが消える。ソウは「造次」の古い読み「そうし」にも見られる。辞書・本文の「でつぞう」は除いた。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "訃報",
+        "reading": "ふほう",
+        "sourceUrl": "https://kotobank.jp/word/訃報-620217"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "とほう"
+        },
+        {
+          "reading": "けいほう"
+        },
+        {
+          "reading": "ぼくほう"
+        }
+      ],
+      "difficultyFit": "報道や追悼の記事で見かける語。前半の訃を単独で覚える機会が少なく、つくりやよく見る熟語が音の推測を左右する。",
+      "directionAndCandidateRationale": "とほう＝訃の右の「卜」を片仮名のトのように見てしまい、音も「途方」と重なる。けいほう＝卜と十を見違えて言偏の「計」に寄り、聞き慣れた「警報」の音にも引かれる。ぼくほう＝「占卜」の卜のボクを、「訃」の右側が同形なので当てる。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "遵法",
+        "reading": "じゅんぽう",
+        "sourceUrl": "https://kotobank.jp/word/遵法-530143"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "そんぽう"
+        },
+        {
+          "reading": "じゅんほう"
+        }
+      ],
+      "difficultyFit": "公民や法律の記事で目にする。遵と尊を区別し、法がこの語では半濁音になることも判断する必要がある。",
+      "directionAndCandidateRationale": "そんぽう＝遵のつくり「尊」のソンで読み、法は「憲法」と同じポウを選ぶ。じゅんほう＝遵のジュンは保ち、法に「用法」のホウを当てる。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "施錠",
+        "reading": "せじょう",
+        "sourceUrl": "https://kotobank.jp/word/施錠-547687"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しじょう"
+        },
+        {
+          "reading": "せてい"
+        }
+      ],
+      "difficultyFit": "施設の注意書きにも出る語。「施策」と異なる音で読む施と、定を含む錠を表記から判別する。",
+      "directionAndCandidateRationale": "しじょう＝施に「施策」「施工」のシを当てる。せてい＝錠のつくり「定」を「予定」のテイで読む。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "破綻",
+        "reading": "はたん",
+        "sourceUrl": "https://kotobank.jp/word/破綻-601875"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はじょう"
+        },
+        {
+          "reading": "はてい"
+        }
+      ],
+      "difficultyFit": "経済記事や意見文で見かける語。耳慣れた語でも「綻」の定とは異なる音に結び付けて読む必要がある。",
+      "directionAndCandidateRationale": "はじょう＝「綻」の定を「定規」のジョウで読む。はてい＝同じ旁を「予定」のテイで読む。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "紛糾",
+        "reading": "ふんきゅう",
+        "sourceUrl": "https://kotobank.jp/word/紛糾-623058"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ふんきょう"
+        },
+        {
+          "reading": "ぶんきゅう"
+        },
+        {
+          "reading": "ふんしゅう"
+        }
+      ],
+      "difficultyFit": "会議や論争を扱う記事で出会う語。「紛」の濁りと「糾」のつくりをどちらも処理する必要がある。",
+      "directionAndCandidateRationale": "ふんきょう＝糾と同じ「丩」を含む「叫」のキョウを当てる。ぶんきゅう＝紛の旁「分」のブンを当てる。ふんしゅう＝糾の「丩」が「収」の左部に似ているため、収のシュウを当てる。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "陶冶",
+        "reading": "とうや",
+        "sourceUrl": "https://kotobank.jp/word/陶冶-581537"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "とうじ"
+        },
+        {
+          "reading": "とうち"
+        }
+      ],
+      "difficultyFit": "教育・思想の文章で「人格の陶冶」などと出会う語。「冶」を見慣れた「治」から区別して慣用音を読むため、Lv3の上寄り。",
+      "directionAndCandidateRationale": "とうじ＝冶の冫と治の氵を見落とし、「統治」のジを当てる。とうち＝同じ取り違えで、「政治」のチを当てる。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "治癒",
+        "reading": "ちゆ",
+        "sourceUrl": "https://kotobank.jp/word/治癒-96982"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じゆ"
+        },
+        {
+          "reading": "ちゆう"
+        }
+      ],
+      "difficultyFit": "保健の授業や医療記事で耳にする二字熟語。治の音の選択と、癒で長音を入れないことを表記から判断する。",
+      "directionAndCandidateRationale": "じゆ＝治に「統治」のジを当てる。ちゆう＝「癒」に見える「俞」の系統の字音ユを、日常の「優」「有」に多いユウと同じ長さに引き延ばす。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "執拗",
+        "reading": "しつよう",
+        "sourceUrl": "https://kotobank.jp/word/執拗-521092"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しゅうよう"
+        },
+        {
+          "reading": "しつゆう"
+        }
+      ],
+      "difficultyFit": "小説や評伝で強い粘りを表す。「執念」の執と読み分け、読み慣れない拗の右側が似字に見えることにも注意が要る。",
+      "directionAndCandidateRationale": "しゅうよう＝執を「執念」のシュウで読む。しつゆう＝拗の旁は「幺」と「力」で「幼」と同形なので、ユウを当てる。辞書・本文の別読み「しつおう」は除いた。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "生殺与奪",
+        "reading": "せいさつよだつ",
+        "sourceUrl": "https://kotobank.jp/word/生殺与奪-545106"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しょうさつよだつ"
+        },
+        {
+          "reading": "せいせつよだつ"
+        }
+      ],
+      "difficultyFit": "歴史や小説で権力を述べる際に現れる熟語。生・殺には日常語で馴染みのある他の音があり、語のまとまりで読む判断が要る。",
+      "directionAndCandidateRationale": "しょうさつよだつ＝「生死」「生涯」にある生のショウを使う。せいせつよだつ＝「殺生」のセッに現れる殺のセツをここでも使う。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "隠匿",
+        "reading": "いんとく",
+        "sourceUrl": "https://kotobank.jp/word/隠匿-437820"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "おんとく"
+        },
+        {
+          "reading": "いんじゃく"
+        }
+      ],
+      "difficultyFit": "事件や歴史を扱う文章で、意図して物を隠す場面に出る。隠に複数の字音があり、匿の若が読みを惑わせる。",
+      "directionAndCandidateRationale": "おんとく＝隠の字音オンを採り、音の並びも「恩徳」と重なる。いんじゃく＝匿の中の「若」を見て「老若」のジャクを当てる。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "有象無象",
+        "reading": "うぞうむぞう",
+        "sourceUrl": "https://kotobank.jp/word/有象無象-440039"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ゆうぞうむぞう"
+        },
+        {
+          "reading": "うしょうむしょう"
+        }
+      ],
+      "difficultyFit": "小説や評論に出る成句。「有」の短い音に加え、二度現れる「象」が「現象」などと異なる音になることを、語のまとまりとして判断する。",
+      "directionAndCandidateRationale": "ゆうぞうむぞう＝有に「有名」のユウを当てる。うしょうむしょう＝二つの象を「現象」「対象」のショウでそろえて読む。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "千載一遇",
+        "reading": "せんざいいちぐう",
+        "sourceUrl": "https://kotobank.jp/word/千載一遇-549957"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "せんさいいちぐう"
+        },
+        {
+          "reading": "せんざいいちぐ"
+        }
+      ],
+      "difficultyFit": "文章で好機を表す四字熟語。載を熟語の中で濁らせ、遇の長音まで正しく結び付けられるかを問う。",
+      "directionAndCandidateRationale": "せんさいいちぐう＝「掲載」のサイを載に当て、清音を保つ。せんざいいちぐ＝遇を同系字「隅」のグと取り、末尾を長く伸ばさず読む。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "充填",
+        "reading": "じゅうてん",
+        "sourceUrl": "https://kotobank.jp/word/充填-77237"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じゅうしん"
+        },
+        {
+          "reading": "じゅうちん"
+        }
+      ],
+      "difficultyFit": "化学や技術の記事で、空間を材料で満たすことを表す。充は「充電」から見当がつきやすい一方で、填は旁の真を含む別の字を想起しやすい。",
+      "directionAndCandidateRationale": "じゅうしん＝填の右の「真」をシンと読み、「重心」と同じ音に引かれる。じゅうちん＝填と同じく右が真の「鎮」を想起し、チンを当てる。「重鎮」と同じ音になる。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "羨望",
+        "reading": "せんぼう",
+        "sourceUrl": "https://kotobank.jp/word/羨望-551246"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "えんぼう"
+        },
+        {
+          "reading": "せんもう"
+        }
+      ],
+      "difficultyFit": "小説や評論で感情を表す語。羨に慣用の音とは別の字音があり、望もボウとモウで迷うため、表記から語全体を読めるかを問う。",
+      "directionAndCandidateRationale": "えんぼう＝羨に「羨道」のエンを当てる。せんもう＝望に「本望」のモウを当てる。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "押韻",
+        "reading": "おういん",
+        "sourceUrl": "https://kotobank.jp/word/押韻-38536"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "おしいん"
+        },
+        {
+          "reading": "おうおん"
+        }
+      ],
+      "difficultyFit": "詩歌や漢文の学習で出会う。押は見慣れていてもこの語の音は思い出しにくく、韻に見える音の字が別の読みを誘う。",
+      "directionAndCandidateRationale": "おしいん＝押を「押し花」などのオシで読む。おうおん＝韻の左にある「音」を「発音」と同じオンで読む。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "浅葱",
+        "reading": "あさぎ",
+        "sourceUrl": "https://kotobank.jp/word/浅葱-424019"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "あさねぎ"
+        },
+        {
+          "reading": "せんそう"
+        }
+      ],
+      "difficultyFit": "文学や服飾で目にする色名。平易な「浅」と見慣れにくい「葱」の組合せを音訓だけで決めにくい。",
+      "directionAndCandidateRationale": "あさねぎ＝「浅い」のアサと野菜のネギを逐字で読む。せんそう＝「浅海」「葱韮」に見られるセン・ソウを当て、二字音読みと考える。植物の別読み「あさつき」「あさずき」は候補に入れない。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "萌黄",
+        "reading": "もえぎ",
+        "sourceUrl": "https://kotobank.jp/word/萌黄-193016"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "もえき"
+        },
+        {
+          "reading": "ほうこう"
+        }
+      ],
+      "difficultyFit": "文芸の季節描写や色名で見る語。萌えるという意味を知っていても、和語の色名で黄が濁ることまで表記から思い出せるかを問う。",
+      "directionAndCandidateRationale": "もえき＝黄を「黄色」のキのままつなぎ、連濁しないと解釈する。ほうこう＝萌を「萌芽」のホウ、黄を「黄砂」のコウで音読し、「方向」などのよく知る音形に引かれる。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "聡明",
+        "reading": "そうめい",
+        "sourceUrl": "https://kotobank.jp/word/聡明-553260"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こうめい"
+        },
+        {
+          "reading": "そうみょう"
+        }
+      ],
+      "difficultyFit": "人物評や小説で、理解や判断に優れた様子を表す。聡には同じ形の部品を使う別字があり、明にもよく使う別の音があるため、表記を見て読み分ける。",
+      "directionAndCandidateRationale": "こうめい＝聡の右上に含まれる「公」のコウに引かれ、音形も「公明」と重なる。そうみょう＝明に「光明」や「明朝体」のミョウを当てる。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "囀る",
+        "reading": "さえずる",
+        "sourceUrl": "https://kotobank.jp/word/囀る-508775"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "てんずる"
+        },
+        {
+          "reading": "しゃべる"
+        }
+      ],
+      "difficultyFit": "鳥の声を表す語は身近でも、漢字表記は文学や自然を扱う文章で出会うことが多い。右側を見て転換の動詞に引かれるか、口偏から発話の動詞を想起するかで迷う。",
+      "directionAndCandidateRationale": "てんずる＝「囀」の右「轉」がそのまま入る「転ずる」に引かれる。しゃべる＝口偏で右に細かい横画と縦画がある「喋る」に読み違える。全候補で送り仮名「る」に対応する。辞書の「さいずる」と旧仮名の「さへづる」は除いた。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "装丁",
+        "reading": "そうてい",
+        "sourceUrl": "https://kotobank.jp/word/装丁-89596"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "そうちょう"
+        },
+        {
+          "reading": "しょうてい"
+        }
+      ],
+      "difficultyFit": "本に関わる語。装も丁も日常的だが、二字それぞれに複数の音があり、語を聞いて知っていても表記から選びにくい。",
+      "directionAndCandidateRationale": "そうちょう＝丁を「一丁目」のチョウの系列で読む。しょうてい＝装を「装束」のショウで読む。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "前代未聞",
+        "reading": "ぜんだいみもん",
+        "sourceUrl": "https://kotobank.jp/word/前代未聞-550562"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぜんたいみもん"
+        },
+        {
+          "reading": "ぜんだいみぶん"
+        }
+      ],
+      "difficultyFit": "報道などで耳にするが、表記から読むと代・聞に日常の熟語の別音が浮かぶ。耳慣れたことばの読みを表記に結び付けるLv3の下寄り。",
+      "directionAndCandidateRationale": "ぜんたいみもん＝代を「交代」のタイで読み、前の音と合わせて「全体」と同音になる。ぜんだいみぶん＝聞を「新聞」のブンで読み、後半をよく耳にする「身分」と同じ音に取る。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "猶予",
+        "reading": "ゆうよ",
+        "sourceUrl": "https://kotobank.jp/word/猶予-651260"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しゅうよ"
+        },
+        {
+          "reading": "ゆうじょ"
+        }
+      ],
+      "difficultyFit": "「執行猶予」「猶予期間」などで目にする。聞いたことがあっても字形に沿って別の音を選び得る、Lv3の下寄りの語。",
+      "directionAndCandidateRationale": "しゅうよ＝猶の旁「酋」のシュウを当てる。ゆうじょ＝予を「序」の一部と捉えて序のジョを当てる。辞書の「ゆよ」は候補に入れない。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "凝視",
+        "reading": "ぎょうし",
+        "sourceUrl": "https://kotobank.jp/word/凝視-478232"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぎし"
+        },
+        {
+          "reading": "きょうし"
+        }
+      ],
+      "difficultyFit": "小説の描写で使う語。凝の構成に引かれるか、濁ったギョウを維持できるかが表記からの判別点。",
+      "directionAndCandidateRationale": "ぎし＝凝の旁「疑」のギを当てる。きょうし＝凝のギョウの濁りを落とし、「教師」と同音の既知の音形に引かれる。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "脊椎",
+        "reading": "せきつい",
+        "sourceUrl": "https://kotobank.jp/word/脊椎-547289"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "せきすい"
+        },
+        {
+          "reading": "せきしい"
+        }
+      ],
+      "difficultyFit": "生物や保健の授業で耳にする語。脊を正しく読めても、椎の旁を共有する字や、木の名としての読みがあり、語としての読みを問える。",
+      "directionAndCandidateRationale": "せきすい＝椎に旁「隹」を共有する「錐」のスイを当てる。せきしい＝椎を木の名のシイで読む。本文ルビ「せきずゐ」および「せのつちぼね」は除いた。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "颯爽",
+        "reading": "さっそう",
+        "sourceUrl": "https://kotobank.jp/word/颯爽-511115"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "さっしょう"
+        },
+        {
+          "reading": "そうそう"
+        }
+      ],
+      "difficultyFit": "人物描写で使う語。見慣れにくい颯が促音になり、爽が「そう」と読まれる慣用を判断する。",
+      "directionAndCandidateRationale": "さっしょう＝爽の字音ショウを当てる。そうそう＝先頭の颯を「爽」と同様にソウと取り、二字を同音で続ける。辞書の旧式の「さつそう」表記は候補に入れない。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "拝領",
+        "reading": "はいりょう",
+        "sourceUrl": "https://kotobank.jp/word/拝領-599491"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "はいれい"
+        },
+        {
+          "reading": "はいりょ"
+        }
+      ],
+      "difficultyFit": "古典や歴史の文章で上位者からの受領を表す語。領の旁と長音が音の推測を分ける。",
+      "directionAndCandidateRationale": "はいれい＝領の左側「令」のレイに引かれ、既知語「拝礼」と同音になる。はいりょ＝領のリョウを短く読み、既知語「配慮」の音に寄る。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "倦怠",
+        "reading": "けんたい",
+        "sourceUrl": "https://kotobank.jp/word/倦怠-492622"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "かんたい"
+        },
+        {
+          "reading": "けんだい"
+        }
+      ],
+      "difficultyFit": "医療の記事の「倦怠感」や文学で出会う語。倦の旁と怠の上部がそれぞれ異なる読みを誘う。",
+      "directionAndCandidateRationale": "かんたい＝倦の旁「巻」のカンを当てる。けんだい＝怠の上部「台」のダイを当てる。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "白眉",
+        "reading": "はくび",
+        "sourceUrl": "https://kotobank.jp/word/白眉-600456"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "びゃくび"
+        },
+        {
+          "reading": "はくみ"
+        }
+      ],
+      "difficultyFit": "国語や評伝で、同類の中で優れたものを表す語。白・眉とも馴染みのある別の読みがあるため、成句での音を選ぶ必要がある。",
+      "directionAndCandidateRationale": "びゃくび＝白を「白夜」のビャクで読む。はくみ＝眉を「眉間」のミで読む。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "巧言令色",
+        "reading": "こうげんれいしょく",
+        "sourceUrl": "https://kotobank.jp/word/巧言令色-495024"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "こうごんれいしょく"
+        },
+        {
+          "reading": "こうげんれいしき"
+        }
+      ],
+      "difficultyFit": "漢文や評論で出会う四字熟語。見慣れた四字でも、言と色の字音をこの成句に合わせるには学習時の読みを思い出す必要がある。",
+      "directionAndCandidateRationale": "こうごんれいしょく＝言を「無言」のゴンで読む。こうげんれいしき＝色を「景色」のシキで読む。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "青天白日",
+        "reading": "せいてんはくじつ",
+        "sourceUrl": "https://kotobank.jp/word/青天白日-545951"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しょうてんはくじつ"
+        },
+        {
+          "reading": "せいてんびゃくじつ"
+        }
+      ],
+      "difficultyFit": "文学や報道で潔白さを述べる熟語。基本的な漢字でも青と白の字音が一つずつに定まらず、成句での読み分けが必要になる。",
+      "directionAndCandidateRationale": "しょうてんはくじつ＝青を「緑青」のショウで読む。せいてんびゃくじつ＝白を「白夜」のビャクで読む。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "高飛車",
+        "reading": "たかびしゃ",
+        "sourceUrl": "https://kotobank.jp/word/高飛車-559417"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "たかひしゃ"
+        },
+        {
+          "reading": "こうびしゃ"
+        }
+      ],
+      "difficultyFit": "態度を表す日常表現でも、表記を見せると将棋の飛車の読みや、高の別の音が浮かぶため、慣用読みを選ぶ問題になる。Lv3の下寄り。",
+      "directionAndCandidateRationale": "たかひしゃ＝将棋の駒「飛車」のヒシャをそのまま続けて、濁らせず読む。こうびしゃ＝高に「高圧」のコウを使い、比喩表現で聞いた後半のビシャを保つ。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "譲歩",
+        "reading": "じょうほ",
+        "sourceUrl": "https://kotobank.jp/word/譲歩-533259"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じょうぽ"
+        },
+        {
+          "reading": "じょうぶ"
+        }
+      ],
+      "difficultyFit": "議論や交渉を扱う文章に出る語。語を知っていても、「歩」に普通の別の音を当てそうになるためLv3の下寄り。",
+      "directionAndCandidateRationale": "じょうぽ＝歩を「散歩」のポと同じ半濁音で読む。じょうぶ＝歩を「歩合」に使われるブで取り、「丈夫」の音にも引かれる。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "彷徨",
+        "reading": "ほうこう",
+        "sourceUrl": "https://kotobank.jp/word/彷徨-131944"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ぼうこう"
+        },
+        {
+          "reading": "ほうおう"
+        }
+      ],
+      "difficultyFit": "文芸や評論で定まらずにさまよう様子を表す。両字のつくりにはよく知られた別の読みがあり、語としての音を知らないと判別しにくい。",
+      "directionAndCandidateRationale": "ぼうこう＝彷の右側の「方」に引かれ、同じ旁を持つ「妨害」「坊主」のボウを当てる。ほうおう＝徨の旁の「皇」を「天皇」のオウで読む。辞書・本文の「さまよい」など訓の用例は除いた。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "上梓",
+        "reading": "じょうし",
+        "sourceUrl": "https://kotobank.jp/word/上梓-531720"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じょうしん"
+        },
+        {
+          "reading": "じょうさい"
+        }
+      ],
+      "difficultyFit": "本の序文や出版記事で目にする。梓の字音を知る必要があり、熟語の見かけに対する読みの推測が難しいLv3の上寄り。",
+      "directionAndCandidateRationale": "じょうしん＝梓の右の「辛」を「辛口」の漢字から思い浮かべ、「辛抱」のシンを移す。じょうさい＝梓で目立つ「辛」が「宰」の下部と同じため、「宰相」のサイを当てる。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "詰問",
+        "reading": "きつもん",
+        "sourceUrl": "https://kotobank.jp/word/詰問-474858"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しつもん"
+        },
+        {
+          "reading": "きちもん"
+        }
+      ],
+      "difficultyFit": "小説や記事で強い問い掛けを表す語。意味も音も近い「質問」に引かれず、言偏の字を読めるかを問う。",
+      "directionAndCandidateRationale": "しつもん＝末尾の「問」を共有する「質問」が先に浮かび、詰のキツを近いシツに置き換える。きちもん＝詰の旁「吉」を「吉日」のキチで読む。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "辛辣",
+        "reading": "しんらつ",
+        "sourceUrl": "https://kotobank.jp/word/辛辣-539239"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "しんらい"
+        },
+        {
+          "reading": "しんそく"
+        }
+      ],
+      "difficultyFit": "書評や論評に出る語。辣を単独で見る機会が少なく、前半の辛を読めても、後半を似た字や既知の熟語から区別する必要がある。",
+      "directionAndCandidateRationale": "しんらい＝辣と「頼」で共通する「束」に引かれ、聞き慣れた「信頼」と同じライを当てる。しんそく＝辣の右側「束」をソクで読み、「神速」と同じ音の並びになる。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "成就",
+        "reading": "じょうじゅ",
+        "sourceUrl": "https://kotobank.jp/word/成就-531881"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "せいじゅ"
+        },
+        {
+          "reading": "じょうしゅう"
+        }
+      ],
+      "difficultyFit": "「願いの成就」などで目にする語。成も就も身近だが、この語では二字とも普段見かける別の熟語の音から読み替える必要がある。",
+      "directionAndCandidateRationale": "せいじゅ＝成に「成功」のセイを当てる。じょうしゅう＝就に「就職」のシュウを当てる。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "叙情",
+        "reading": "じょじょう",
+        "sourceUrl": "https://kotobank.jp/word/叙情-534668"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じょせい"
+        },
+        {
+          "reading": "じょうじょう"
+        }
+      ],
+      "difficultyFit": "詩や音楽を説明する文章で出会う。情の旁の青に引かれるか、前後の異なる母音の長さを保てるかが表記からの判別点。",
+      "directionAndCandidateRationale": "じょせい＝情の右の青を「青年」のセイで読み、聞き慣れた「女性」の音にも引かれる。じょうじょう＝後半のジョウに引かれて前半も延ばし、「上々」と同様の繰り返しで読む。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "銘柄",
+        "reading": "めいがら",
+        "sourceUrl": "https://kotobank.jp/word/銘柄-9198"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "みょうがら"
+        },
+        {
+          "reading": "めいへい"
+        }
+      ],
+      "difficultyFit": "経済や商品を扱う記事で出会う。銘と柄のそれぞれに、見慣れた旁から推測できる別の音があり、表記からの読み分けが必要になる。",
+      "directionAndCandidateRationale": "みょうがら＝銘のつくり「名」を「名字」のミョウで読む。めいへい＝柄のつくりが「丙」であることや「権柄」のヘイ系の字音から、後半をヘイと取る。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "憂慮",
+        "reading": "ゆうりょ",
+        "sourceUrl": "https://kotobank.jp/word/憂慮-651298"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "うりょ"
+        },
+        {
+          "reading": "ゆうりょう"
+        }
+      ],
+      "difficultyFit": "報道や意見文で見かける語。日常の訓読みより熟語で出会いやすく、二字の長音の有無を同時に見分ける必要がある。",
+      "directionAndCandidateRationale": "うりょ＝憂の呉音ウから、冒頭を長く伸ばさず読む。ゆうりょう＝慮を「虜」と同系のリョと見ながら、語末を「有料」など既知語と同じリョウに延ばす。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "有頂天",
+        "reading": "うちょうてん",
+        "sourceUrl": "https://kotobank.jp/word/有頂天-34863"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ゆうちょうてん"
+        },
+        {
+          "reading": "うていてん"
+        }
+      ],
+      "difficultyFit": "小説や会話では大喜びする様子を表す。漢字を見て拾いやすい字音とは異なる二字の読みを、語全体の知識から判断する。",
+      "directionAndCandidateRationale": "ゆうちょうてん＝有を「有名」のユウで読む。うていてん＝頂の左の「丁」を「訂正」のテイに結びつける。読みの並びは「定点」とも部分的に重なる。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "漸進",
+        "reading": "ぜんしん",
+        "sourceUrl": "https://kotobank.jp/word/漸進-550289"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "ざんしん"
+        },
+        {
+          "reading": "せんしん"
+        }
+      ],
+      "difficultyFit": "評論や歴史で、段階を追って進む変化を述べる語。二字目に手がかりがある一方、一字目によく似た形の字や清濁の違う熟語が浮かぶ。",
+      "directionAndCandidateRationale": "ざんしん＝漸の右側「斬」をそのままザンと読み、「斬新」と同音になる。せんしん＝漸と同じ氵を持ち、右に細かな横画が重なる「浅」のセンに引かれ、「先進」と同じ音になる。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "実入り",
+        "reading": "みいり",
+        "sourceUrl": "https://kotobank.jp/word/実入り-637048"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "じついり"
+        },
+        {
+          "reading": "みはいり"
+        }
+      ],
+      "difficultyFit": "経済や生活に関する記事で収入を表す語。文字は平易だが、実と入の慣用の訓読みを使う必要があるためLv3の下寄り。",
+      "directionAndCandidateRationale": "じついり＝実の「実益」のジツを採り、後半は「入り」のイリと読む。みはいり＝実はミとし、入を「入る」のハイで取る。送り仮名「り」は全候補で一致する。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "一瞥",
+        "reading": "いちべつ",
+        "sourceUrl": "https://kotobank.jp/word/一瞥-433668"
+      },
+      "wrongAnswers": [
+        {
+          "reading": "いっぺつ"
+        },
+        {
+          "reading": "いちへい"
+        }
+      ],
+      "difficultyFit": "小説や評論でちらっと見ることを表す語。瞥を読む手がかりが乏しく、敝の形や一を含む熟語で慣れた促音の型に引かれやすい。",
+      "directionAndCandidateRationale": "いっぺつ＝「一筆」「一片」にならって一を促音化し、後続の音をペツとする。いちへい＝瞥の上の「敝」を見て、同じ形を含む「弊害」のヘイを移す。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "2": 48,
+    "3": 2
+  },
+  "wrongChoicePairs": 54,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

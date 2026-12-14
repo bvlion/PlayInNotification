@@ -1,0 +1,725 @@
+{
+  "role": "kanji_format_auditor",
+  "revision": 6,
+  "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 126,
+    "wrongChoicePairs": 102
+  },
+  "inputVerification": "指定3ファイル全文読取、固定ハッシュとスナップショット照合。",
+  "summary": "全問で正答と誤答は表示の字数・文字種・送り仮名の形が一致。102組の表示だけで一意にできる例は0件。拍数等は読みを知る必要がある。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "choicePairs": [
+        [
+          "足音",
+          "足元"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "002",
+      "choicePairs": [
+        [
+          "愛称",
+          "相性"
+        ],
+        [
+          "愛称",
+          "愛想"
+        ],
+        [
+          "相性",
+          "愛想"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "003",
+      "choicePairs": [
+        [
+          "的",
+          "孫"
+        ],
+        [
+          "的",
+          "角"
+        ],
+        [
+          "孫",
+          "角"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "004",
+      "choicePairs": [
+        [
+          "工事",
+          "装置"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "005",
+      "choicePairs": [
+        [
+          "港",
+          "幹"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "006",
+      "choicePairs": [
+        [
+          "統計",
+          "都会"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "007",
+      "choicePairs": [
+        [
+          "良否",
+          "両手"
+        ],
+        [
+          "良否",
+          "漁師"
+        ],
+        [
+          "両手",
+          "漁師"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "008",
+      "choicePairs": [
+        [
+          "感謝",
+          "代謝"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "009",
+      "choicePairs": [
+        [
+          "終える",
+          "増える"
+        ],
+        [
+          "終える",
+          "据える"
+        ],
+        [
+          "増える",
+          "据える"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "010",
+      "choicePairs": [
+        [
+          "瓦屋",
+          "川面"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "011",
+      "choicePairs": [
+        [
+          "合間",
+          "愛護"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "012",
+      "choicePairs": [
+        [
+          "相棒",
+          "合図"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "013",
+      "choicePairs": [
+        [
+          "作動",
+          "茶道"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "014",
+      "choicePairs": [
+        [
+          "改札",
+          "警察"
+        ],
+        [
+          "改札",
+          "偵察"
+        ],
+        [
+          "警察",
+          "偵察"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "015",
+      "choicePairs": [
+        [
+          "余計",
+          "女帝"
+        ],
+        [
+          "余計",
+          "予鈴"
+        ],
+        [
+          "女帝",
+          "予鈴"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "016",
+      "choicePairs": [
+        [
+          "足跡",
+          "足元"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "017",
+      "choicePairs": [
+        [
+          "形式",
+          "見識"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "018",
+      "choicePairs": [
+        [
+          "実り",
+          "怒り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "019",
+      "choicePairs": [
+        [
+          "系統",
+          "生徒"
+        ],
+        [
+          "系統",
+          "経度"
+        ],
+        [
+          "生徒",
+          "経度"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "020",
+      "choicePairs": [
+        [
+          "済む",
+          "住む"
+        ],
+        [
+          "済む",
+          "涼む"
+        ],
+        [
+          "住む",
+          "涼む"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "021",
+      "choicePairs": [
+        [
+          "金魚",
+          "近著"
+        ],
+        [
+          "金魚",
+          "緊張"
+        ],
+        [
+          "近著",
+          "緊張"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "022",
+      "choicePairs": [
+        [
+          "慣れる",
+          "晴れる"
+        ],
+        [
+          "慣れる",
+          "腫れる"
+        ],
+        [
+          "晴れる",
+          "腫れる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "023",
+      "choicePairs": [
+        [
+          "狙い",
+          "苦い"
+        ],
+        [
+          "狙い",
+          "長い"
+        ],
+        [
+          "苦い",
+          "長い"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "024",
+      "choicePairs": [
+        [
+          "開ける",
+          "立てる"
+        ],
+        [
+          "開ける",
+          "捨てる"
+        ],
+        [
+          "立てる",
+          "捨てる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "025",
+      "choicePairs": [
+        [
+          "怒り",
+          "飾り"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "026",
+      "choicePairs": [
+        [
+          "戦場",
+          "店長"
+        ],
+        [
+          "戦場",
+          "洗浄"
+        ],
+        [
+          "店長",
+          "洗浄"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "027",
+      "choicePairs": [
+        [
+          "火災",
+          "多彩"
+        ],
+        [
+          "火災",
+          "多才"
+        ],
+        [
+          "多彩",
+          "多才"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "028",
+      "choicePairs": [
+        [
+          "破れる",
+          "荒れる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "029",
+      "choicePairs": [
+        [
+          "消化",
+          "正月"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "030",
+      "choicePairs": [
+        [
+          "眠い",
+          "煙い"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "031",
+      "choicePairs": [
+        [
+          "網",
+          "姉"
+        ],
+        [
+          "網",
+          "亀"
+        ],
+        [
+          "姉",
+          "亀"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "032",
+      "choicePairs": [
+        [
+          "和む",
+          "止む"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "033",
+      "choicePairs": [
+        [
+          "漁港",
+          "利口"
+        ],
+        [
+          "漁港",
+          "流行"
+        ],
+        [
+          "利口",
+          "流行"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "034",
+      "choicePairs": [
+        [
+          "案外",
+          "館内"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "035",
+      "choicePairs": [
+        [
+          "荒れ",
+          "割れ"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "036",
+      "choicePairs": [
+        [
+          "高原",
+          "応援"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "037",
+      "choicePairs": [
+        [
+          "石垣",
+          "板垣"
+        ],
+        [
+          "石垣",
+          "竹垣"
+        ],
+        [
+          "板垣",
+          "竹垣"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "038",
+      "choicePairs": [
+        [
+          "濡れる",
+          "売れる"
+        ],
+        [
+          "濡れる",
+          "暮れる"
+        ],
+        [
+          "売れる",
+          "暮れる"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "039",
+      "choicePairs": [
+        [
+          "花見",
+          "鼻血"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "040",
+      "choicePairs": [
+        [
+          "煮物",
+          "二月"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "041",
+      "choicePairs": [
+        [
+          "失敗",
+          "先輩"
+        ],
+        [
+          "失敗",
+          "乾杯"
+        ],
+        [
+          "先輩",
+          "乾杯"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "042",
+      "choicePairs": [
+        [
+          "一万",
+          "一枚"
+        ],
+        [
+          "一万",
+          "一念"
+        ],
+        [
+          "一枚",
+          "一念"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "043",
+      "choicePairs": [
+        [
+          "一般",
+          "一環"
+        ],
+        [
+          "一般",
+          "一貫"
+        ],
+        [
+          "一環",
+          "一貫"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "044",
+      "choicePairs": [
+        [
+          "一年",
+          "一円"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "045",
+      "choicePairs": [
+        [
+          "中身",
+          "仲居"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "046",
+      "choicePairs": [
+        [
+          "一瞬",
+          "一睡"
+        ],
+        [
+          "一瞬",
+          "一生"
+        ],
+        [
+          "一睡",
+          "一生"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "047",
+      "choicePairs": [
+        [
+          "一緒",
+          "一升"
+        ],
+        [
+          "一緒",
+          "一生"
+        ],
+        [
+          "一升",
+          "一生"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "048",
+      "choicePairs": [
+        [
+          "一代",
+          "一旦"
+        ],
+        [
+          "一代",
+          "一端"
+        ],
+        [
+          "一旦",
+          "一端"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "049",
+      "choicePairs": [
+        [
+          "一倍",
+          "一派"
+        ],
+        [
+          "一倍",
+          "一発"
+        ],
+        [
+          "一派",
+          "一発"
+        ]
+      ],
+      "status": "pass"
+    },
+    {
+      "questionId": "050",
+      "choicePairs": [
+        [
+          "一味",
+          "一字"
+        ],
+        [
+          "一味",
+          "一時"
+        ],
+        [
+          "一字",
+          "一時"
+        ]
+      ],
+      "status": "pass"
+    }
+  ],
+  "receivedAt": "2026-12-10T19:46:16.079233+00:00"
+}

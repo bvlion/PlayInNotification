@@ -1,0 +1,1306 @@
+{
+  "revision": 2,
+  "batchId": "lv1-reading-051-100",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "retrievedOn": "2026-12-10",
+  "sourceVerification": "変更行は作成担当がコトバンクの辞書見出し・本文に照合。維持行は版1の根拠を保持し、作成担当が全URLを再取得した。",
+  "questions": [
+    {
+      "id": "051",
+      "correct": {
+        "writtenForm": "余り",
+        "reading": "あまり",
+        "sourceUrl": "https://kotobank.jp/word/余り-427212"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "甘み",
+          "reading": "あまみ",
+          "sourceUrl": "https://kotobank.jp/word/甘み-427173"
+        },
+        {
+          "writtenForm": "辺り",
+          "reading": "あたり",
+          "sourceUrl": "https://kotobank.jp/word/辺り-425345"
+        }
+      ],
+      "difficultyFit": "割り算や物を分ける場面で聞く。",
+      "directionAndCandidateRationale": "漢字一字＋仮名一字の名詞で、甘みは先頭二拍、辺りは初拍と末拍を共有。"
+    },
+    {
+      "id": "052",
+      "correct": {
+        "writtenForm": "後味",
+        "reading": "あとあじ",
+        "sourceUrl": "https://kotobank.jp/word/後味-425833"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "後足",
+          "reading": "あとあし",
+          "sourceUrl": "https://kotobank.jp/word/後足-425831"
+        },
+        {
+          "writtenForm": "後先",
+          "reading": "あとさき",
+          "sourceUrl": "https://kotobank.jp/word/後先-425882"
+        }
+      ],
+      "difficultyFit": "食べ物や飲み物の感想で使う。",
+      "directionAndCandidateRationale": "後足とは「あとあ」、後先とは「あと」と二字表記を共有。後半で区別。"
+    },
+    {
+      "id": "053",
+      "correct": {
+        "writtenForm": "後回し",
+        "reading": "あとまわし",
+        "sourceUrl": "https://kotobank.jp/word/後回し-425981"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "遠回し",
+          "reading": "とおまわし",
+          "sourceUrl": "https://kotobank.jp/word/遠回し-581954"
+        },
+        {
+          "writtenForm": "手回し",
+          "reading": "てまわし",
+          "sourceUrl": "https://kotobank.jp/word/手回し-576842"
+        }
+      ],
+      "difficultyFit": "宿題や片付けの先送りを表す。",
+      "directionAndCandidateRationale": "回し・まわしを共有し、先頭部分の読みを比べる。"
+    },
+    {
+      "id": "054",
+      "correct": {
+        "writtenForm": "危ない",
+        "reading": "あぶない",
+        "sourceUrl": "https://kotobank.jp/word/危ない-426520"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "危うい",
+          "reading": "あやうい",
+          "sourceUrl": "https://kotobank.jp/word/危うい-427580"
+        },
+        {
+          "writtenForm": "少ない",
+          "reading": "すくない",
+          "sourceUrl": "https://kotobank.jp/word/少ない-541289"
+        }
+      ],
+      "difficultyFit": "安全の声かけで聞く。",
+      "directionAndCandidateRationale": "危ういは「危」と「あ」、少ないは「ない」を共有。同形の形容詞で語幹と送り仮名を照合。"
+    },
+    {
+      "id": "055",
+      "correct": {
+        "writtenForm": "泡立つ",
+        "reading": "あわだつ",
+        "sourceUrl": "https://kotobank.jp/word/泡立つ-428955"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "逆立つ",
+          "reading": "さかだつ",
+          "sourceUrl": "https://kotobank.jp/word/逆立つ-509057"
+        },
+        {
+          "writtenForm": "目立つ",
+          "reading": "めだつ",
+          "sourceUrl": "https://kotobank.jp/word/目立つ-643887"
+        },
+        {
+          "writtenForm": "苛立つ",
+          "reading": "いらだつ",
+          "sourceUrl": "https://kotobank.jp/word/苛立つ-436326"
+        }
+      ],
+      "difficultyFit": "石けんや飲み物の泡の現象。",
+      "directionAndCandidateRationale": "立つ・だつを共有する同形の動詞で、前半の読みを比較する。"
+    },
+    {
+      "id": "056",
+      "correct": {
+        "writtenForm": "慌てる",
+        "reading": "あわてる",
+        "sourceUrl": "https://kotobank.jp/word/慌てる-428974"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "当てる",
+          "reading": "あてる",
+          "sourceUrl": "https://kotobank.jp/word/当てる-425784"
+        },
+        {
+          "writtenForm": "育てる",
+          "reading": "そだてる",
+          "sourceUrl": "https://kotobank.jp/word/育てる-554538"
+        },
+        {
+          "writtenForm": "合わせる",
+          "reading": "あわせる",
+          "sourceUrl": "https://kotobank.jp/word/合せる-428938"
+        }
+      ],
+      "difficultyFit": "急ぐ場面や急に驚く場面で使う日常語。",
+      "directionAndCandidateRationale": "すべて漢字一字と仮名二字。当てるは「わ」の有無、育てるは四拍で日常語の「てる」を共有、合わせるは四拍で「あわ」と「る」を共有。どの組にも同じ拍数の誤答と「てる」が共通する誤答がある。"
+    },
+    {
+      "id": "057",
+      "correct": {
+        "writtenForm": "今頃",
+        "reading": "いまごろ",
+        "sourceUrl": "https://kotobank.jp/word/今頃-435826"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "今更",
+          "reading": "いまさら",
+          "sourceUrl": "https://kotobank.jp/word/今更-435828"
+        },
+        {
+          "writtenForm": "今時",
+          "reading": "いまどき",
+          "sourceUrl": "https://kotobank.jp/word/今時-435867"
+        }
+      ],
+      "difficultyFit": "時刻や状況を話すときに使う。",
+      "directionAndCandidateRationale": "「今・いま」が共通する二字表記で、後半二拍を比較する。"
+    },
+    {
+      "id": "058",
+      "correct": {
+        "writtenForm": "入口",
+        "reading": "いりぐち",
+        "sourceUrl": "https://kotobank.jp/word/入口-436395"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "出口",
+          "reading": "でぐち",
+          "sourceUrl": "https://kotobank.jp/word/出口-575541"
+        },
+        {
+          "writtenForm": "裏口",
+          "reading": "うらぐち",
+          "sourceUrl": "https://kotobank.jp/word/裏口-441785"
+        }
+      ],
+      "difficultyFit": "学校や建物で表記を見る。",
+      "directionAndCandidateRationale": "建物の出入りに使う同形語で「口・ぐち」が共通。先頭の読みを比較。"
+    },
+    {
+      "id": "059",
+      "correct": {
+        "writtenForm": "上着",
+        "reading": "うわぎ",
+        "sourceUrl": "https://kotobank.jp/word/上着-442378"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "浮気",
+          "reading": "うわき",
+          "sourceUrl": "https://kotobank.jp/word/浮気-442377"
+        },
+        {
+          "writtenForm": "上辺",
+          "reading": "うわべ",
+          "sourceUrl": "https://kotobank.jp/word/上辺-442465"
+        },
+        {
+          "writtenForm": "上絵",
+          "reading": "うわえ",
+          "sourceUrl": "https://kotobank.jp/word/上絵-442351"
+        }
+      ],
+      "difficultyFit": "衣替えや防寒の会話で使う。",
+      "directionAndCandidateRationale": "「うわ」が共通し末尾一拍だけが異なる。上辺・上絵は先頭字も同じ。"
+    },
+    {
+      "id": "060",
+      "correct": {
+        "writtenForm": "腕前",
+        "reading": "うでまえ",
+        "sourceUrl": "https://kotobank.jp/word/腕前-441001"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "出前",
+          "reading": "でまえ",
+          "sourceUrl": "https://kotobank.jp/word/出前-576794"
+        },
+        {
+          "writtenForm": "人前",
+          "reading": "ひとまえ",
+          "sourceUrl": "https://kotobank.jp/word/人前-611659"
+        },
+        {
+          "writtenForm": "片腕",
+          "reading": "かたうで",
+          "sourceUrl": "https://kotobank.jp/word/片腕-463295"
+        }
+      ],
+      "difficultyFit": "工作やスポーツの上手さを表して具体的。",
+      "directionAndCandidateRationale": "出前は初拍「う」の有無と「前」を共有。人前は四拍で「まえ」と「前」が同じ。片腕は四拍で「うで」「腕」が末尾にある。漢字二字でどの組にも同じ拍数の候補がある。"
+    },
+    {
+      "id": "061",
+      "correct": {
+        "writtenForm": "埋める",
+        "reading": "うめる",
+        "sourceUrl": "https://kotobank.jp/word/埋める-439957"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "詰める",
+          "reading": "つめる",
+          "sourceUrl": "https://kotobank.jp/word/詰める-572623"
+        },
+        {
+          "writtenForm": "込める",
+          "reading": "こめる",
+          "sourceUrl": "https://kotobank.jp/word/込める-504792"
+        }
+      ],
+      "difficultyFit": "穴を埋めるという具体的な動作。",
+      "directionAndCandidateRationale": "同形の動詞で語頭一拍差。物を入れて満たす意味の関連でも競合。"
+    },
+    {
+      "id": "062",
+      "correct": {
+        "writtenForm": "笑顔",
+        "reading": "えがお",
+        "sourceUrl": "https://kotobank.jp/word/笑顔-444009"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "絵柄",
+          "reading": "えがら",
+          "sourceUrl": "https://kotobank.jp/word/絵柄-444033"
+        },
+        {
+          "writtenForm": "似顔",
+          "reading": "にがお",
+          "sourceUrl": "https://kotobank.jp/word/似顔-591088"
+        },
+        {
+          "writtenForm": "寝顔",
+          "reading": "ねがお",
+          "sourceUrl": "https://kotobank.jp/word/寝顔-594665"
+        }
+      ],
+      "difficultyFit": "身近な表情。",
+      "directionAndCandidateRationale": "絵柄は「えが」、似顔・寝顔は「がお」を共有。いずれも一拍差の二字語。"
+    },
+    {
+      "id": "063",
+      "correct": {
+        "writtenForm": "大雨",
+        "reading": "おおあめ",
+        "sourceUrl": "https://kotobank.jp/word/大雨-449481"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大汗",
+          "reading": "おおあせ",
+          "sourceUrl": "https://kotobank.jp/word/大汗-449473"
+        },
+        {
+          "writtenForm": "長雨",
+          "reading": "ながあめ",
+          "sourceUrl": "https://kotobank.jp/word/長雨-587542"
+        },
+        {
+          "writtenForm": "大荒れ",
+          "reading": "おおあれ",
+          "sourceUrl": "https://kotobank.jp/word/大荒れ-449489"
+        }
+      ],
+      "difficultyFit": "天気や登下校の会話で聞く。",
+      "directionAndCandidateRationale": "大汗・大荒れと「おおあ」、長雨と「雨・あめ」を共有。"
+    },
+    {
+      "id": "064",
+      "correct": {
+        "writtenForm": "海辺",
+        "reading": "うみべ",
+        "sourceUrl": "https://kotobank.jp/word/海辺-441549"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "水辺",
+          "reading": "みずべ",
+          "sourceUrl": "https://kotobank.jp/word/水辺-540191"
+        },
+        {
+          "writtenForm": "浜辺",
+          "reading": "はまべ",
+          "sourceUrl": "https://kotobank.jp/word/浜辺-604433"
+        }
+      ],
+      "difficultyFit": "海の近くという具体的な場所。",
+      "directionAndCandidateRationale": "水に近い場所を表し「辺・べ」を共有。先頭の名詞を表す部分を比較。"
+    },
+    {
+      "id": "065",
+      "correct": {
+        "writtenForm": "飾り",
+        "reading": "かざり",
+        "sourceUrl": "https://kotobank.jp/word/飾り-461788"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "語り",
+          "reading": "かたり",
+          "sourceUrl": "https://kotobank.jp/word/語り-45015"
+        },
+        {
+          "writtenForm": "香り",
+          "reading": "かおり",
+          "sourceUrl": "https://kotobank.jp/word/香り-459142"
+        }
+      ],
+      "difficultyFit": "行事や工作で作る具体物。",
+      "directionAndCandidateRationale": "「か」と「り」の間の一拍が違う同形語。"
+    },
+    {
+      "id": "066",
+      "correct": {
+        "writtenForm": "片隅",
+        "reading": "かたすみ",
+        "sourceUrl": "https://kotobank.jp/word/片隅-463480"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "肩身",
+          "reading": "かたみ",
+          "sourceUrl": "https://kotobank.jp/word/肩身-463698"
+        },
+        {
+          "writtenForm": "片袖",
+          "reading": "かたそで",
+          "sourceUrl": "https://kotobank.jp/word/片袖-463488"
+        },
+        {
+          "writtenForm": "片側",
+          "reading": "かたがわ",
+          "sourceUrl": "https://kotobank.jp/word/片側-463349"
+        }
+      ],
+      "difficultyFit": "「部屋の片隅」など具体的な位置。",
+      "directionAndCandidateRationale": "肩身は「す」の有無、片袖と片側は「片・かた」の後ろ二拍で異なる。"
+    },
+    {
+      "id": "067",
+      "correct": {
+        "writtenForm": "空き地",
+        "reading": "あきち",
+        "sourceUrl": "https://kotobank.jp/word/空き地-423103"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "空き家",
+          "reading": "あきや",
+          "sourceUrl": "https://kotobank.jp/word/空き家-422987"
+        },
+        {
+          "writtenForm": "空き巣",
+          "reading": "あきす",
+          "sourceUrl": "https://kotobank.jp/word/空き巣-423061"
+        }
+      ],
+      "difficultyFit": "通学路などで見る場所。",
+      "directionAndCandidateRationale": "「空き・あき」を共有し、最後の一拍と一字で区別する。"
+    },
+    {
+      "id": "068",
+      "correct": {
+        "writtenForm": "空色",
+        "reading": "そらいろ",
+        "sourceUrl": "https://kotobank.jp/word/空色-192848"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "灰色",
+          "reading": "はいいろ",
+          "sourceUrl": "https://kotobank.jp/word/灰色-192911"
+        },
+        {
+          "writtenForm": "青色",
+          "reading": "あおいろ",
+          "sourceUrl": "https://kotobank.jp/word/青色-422179"
+        },
+        {
+          "writtenForm": "水色",
+          "reading": "みずいろ",
+          "sourceUrl": "https://kotobank.jp/word/水色-193006"
+        }
+      ],
+      "difficultyFit": "図画の場面で理解しやすい。",
+      "directionAndCandidateRationale": "色名で「色・いろ」を共有。色を表す前半の読みが異なる。"
+    },
+    {
+      "id": "069",
+      "correct": {
+        "writtenForm": "気配",
+        "reading": "けはい",
+        "sourceUrl": "https://kotobank.jp/word/気配-475319"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "支配",
+          "reading": "しはい",
+          "sourceUrl": "https://kotobank.jp/word/支配-74673"
+        },
+        {
+          "writtenForm": "手配",
+          "reading": "てはい",
+          "sourceUrl": "https://kotobank.jp/word/手配-576605"
+        }
+      ],
+      "difficultyFit": "物語で「人の気配」の状況を想像できる。",
+      "directionAndCandidateRationale": "「配・はい」を共有する一拍差の二字語。先頭の母音・子音を比較。"
+    },
+    {
+      "id": "070",
+      "correct": {
+        "writtenForm": "機嫌",
+        "reading": "きげん",
+        "sourceUrl": "https://kotobank.jp/word/機嫌-473139"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "危険",
+          "reading": "きけん",
+          "sourceUrl": "https://kotobank.jp/word/危険-473132"
+        },
+        {
+          "writtenForm": "加減",
+          "reading": "かげん",
+          "sourceUrl": "https://kotobank.jp/word/加減-461308"
+        }
+      ],
+      "difficultyFit": "「機嫌がよい」など会話で使う。",
+      "directionAndCandidateRationale": "危険は「げ／け」、加減は「き／か」が異なる二字語。"
+    },
+    {
+      "id": "071",
+      "correct": {
+        "writtenForm": "着物",
+        "reading": "きもの",
+        "sourceUrl": "https://kotobank.jp/word/着物-475907"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "煮物",
+          "reading": "にもの",
+          "sourceUrl": "https://kotobank.jp/word/煮物-110357"
+        },
+        {
+          "writtenForm": "小物",
+          "reading": "こもの",
+          "sourceUrl": "https://kotobank.jp/word/小物-504882"
+        }
+      ],
+      "difficultyFit": "行事や昔話で見る衣服。",
+      "directionAndCandidateRationale": "「物・もの」を共有する一拍差の二字語。"
+    },
+    {
+      "id": "072",
+      "correct": {
+        "writtenForm": "霧雨",
+        "reading": "きりさめ",
+        "sourceUrl": "https://kotobank.jp/word/霧雨-53601"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "春雨",
+          "reading": "はるさめ",
+          "sourceUrl": "https://kotobank.jp/word/春雨-117186"
+        },
+        {
+          "writtenForm": "小雨",
+          "reading": "こさめ",
+          "sourceUrl": "https://kotobank.jp/word/小雨-493514"
+        },
+        {
+          "writtenForm": "秋雨",
+          "reading": "あきさめ",
+          "sourceUrl": "https://kotobank.jp/word/秋雨-423043"
+        }
+      ],
+      "difficultyFit": "細かい雨の情景を想像できる。候補も季節や雨の強さなど身近な情景。",
+      "directionAndCandidateRationale": "末尾に「雨」「さめ」を共有する漢字二字。春雨・秋雨は四拍で季節の雨、小雨は三拍で小降りの雨。各組に同じ拍数の候補がある。"
+    },
+    {
+      "id": "073",
+      "correct": {
+        "writtenForm": "口笛",
+        "reading": "くちぶえ",
+        "sourceUrl": "https://kotobank.jp/word/口笛-484186"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "口紅",
+          "reading": "くちべに",
+          "sourceUrl": "https://kotobank.jp/word/口紅-55489"
+        },
+        {
+          "writtenForm": "口癖",
+          "reading": "くちぐせ",
+          "sourceUrl": "https://kotobank.jp/word/口癖-484047"
+        },
+        {
+          "writtenForm": "口振り",
+          "reading": "くちぶり",
+          "sourceUrl": "https://kotobank.jp/word/口振り-484190"
+        }
+      ],
+      "difficultyFit": "遊びや物語に出る動作と音。",
+      "directionAndCandidateRationale": "「口・くち」を共有。口振りとは「くちぶ」まで、ほかに二字形の候補もある。"
+    },
+    {
+      "id": "074",
+      "correct": {
+        "writtenForm": "怪しい",
+        "reading": "あやしい",
+        "sourceUrl": "https://kotobank.jp/word/怪しい-427602"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "優しい",
+          "reading": "やさしい",
+          "sourceUrl": "https://kotobank.jp/word/優しい-648190"
+        },
+        {
+          "writtenForm": "詳しい",
+          "reading": "くわしい",
+          "sourceUrl": "https://kotobank.jp/word/詳しい-487503"
+        }
+      ],
+      "difficultyFit": "不思議なものや人物を表す日常語。",
+      "directionAndCandidateRationale": "字数・文字種・末尾「しい」が同じ。語幹の前半を比較。"
+    },
+    {
+      "id": "075",
+      "correct": {
+        "writtenForm": "山脈",
+        "reading": "さんみゃく",
+        "sourceUrl": "https://kotobank.jp/word/山脈-71526"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "山岳",
+          "reading": "さんがく",
+          "sourceUrl": "https://kotobank.jp/word/山岳-512961"
+        },
+        {
+          "writtenForm": "動脈",
+          "reading": "どうみゃく",
+          "sourceUrl": "https://kotobank.jp/word/動脈-104214"
+        },
+        {
+          "writtenForm": "山林",
+          "reading": "さんりん",
+          "sourceUrl": "https://kotobank.jp/word/山林-71614"
+        }
+      ],
+      "difficultyFit": "小学校の地理で触れる、山の連なりを表す具体語。",
+      "directionAndCandidateRationale": "全候補が漢字二字・四拍。山岳は「山」「さん」「く」、動脈は「脈」「みゃく」、山林は「山」「さん」を共有。どの組にも山の語がある。"
+    },
+    {
+      "id": "076",
+      "correct": {
+        "writtenForm": "小遣い",
+        "reading": "こづかい",
+        "sourceUrl": "https://kotobank.jp/word/小遣い-502348"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "気遣い",
+          "reading": "きづかい",
+          "sourceUrl": "https://kotobank.jp/word/気遣い-474646"
+        },
+        {
+          "writtenForm": "心遣い",
+          "reading": "こころづかい",
+          "sourceUrl": "https://kotobank.jp/word/心遣い-500650"
+        }
+      ],
+      "difficultyFit": "買い物や家庭のお金の話題。",
+      "directionAndCandidateRationale": "「遣い・づかい」と同じ字形を共有し冒頭の音を比較する。"
+    },
+    {
+      "id": "077",
+      "correct": {
+        "writtenForm": "好み",
+        "reading": "このみ",
+        "sourceUrl": "https://kotobank.jp/word/好み-503629"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "頼み",
+          "reading": "たのみ",
+          "sourceUrl": "https://kotobank.jp/word/頼み-562117"
+        },
+        {
+          "writtenForm": "望み",
+          "reading": "のぞみ",
+          "sourceUrl": "https://kotobank.jp/word/望み-596926"
+        }
+      ],
+      "difficultyFit": "食べ物や遊びの好みを話す。",
+      "directionAndCandidateRationale": "頼みは「のみ」、望みは「の」と「み」が近い。字形が共通。"
+    },
+    {
+      "id": "078",
+      "correct": {
+        "writtenForm": "錆びる",
+        "reading": "さびる",
+        "sourceUrl": "https://kotobank.jp/word/錆びる-511721"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "伸びる",
+          "reading": "のびる",
+          "sourceUrl": "https://kotobank.jp/word/伸びる-597202"
+        },
+        {
+          "writtenForm": "帯びる",
+          "reading": "おびる",
+          "sourceUrl": "https://kotobank.jp/word/帯びる-454091"
+        },
+        {
+          "writtenForm": "浴びる",
+          "reading": "あびる",
+          "sourceUrl": "https://kotobank.jp/word/浴びる-426435"
+        }
+      ],
+      "difficultyFit": "金属の具体的な変化。",
+      "directionAndCandidateRationale": "送り仮名「びる」を共有し、各候補は語頭一拍差。"
+    },
+    {
+      "id": "079",
+      "correct": {
+        "writtenForm": "寂しい",
+        "reading": "さびしい",
+        "sourceUrl": "https://kotobank.jp/word/寂しい-511690"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "厳しい",
+          "reading": "きびしい",
+          "sourceUrl": "https://kotobank.jp/word/厳しい-475410"
+        },
+        {
+          "writtenForm": "眩しい",
+          "reading": "まぶしい",
+          "sourceUrl": "https://kotobank.jp/word/眩しい-635610"
+        }
+      ],
+      "difficultyFit": "感情を表す基本形容詞。",
+      "directionAndCandidateRationale": "厳しいは語頭一拍差、眩しいは「しい」を共有し「び／ぶ」が近い。"
+    },
+    {
+      "id": "080",
+      "correct": {
+        "writtenForm": "静か",
+        "reading": "しずか",
+        "sourceUrl": "https://kotobank.jp/word/静か-519671"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "僅か",
+          "reading": "わずか",
+          "sourceUrl": "https://kotobank.jp/word/僅か-602241"
+        },
+        {
+          "writtenForm": "確か",
+          "reading": "たしか",
+          "sourceUrl": "https://kotobank.jp/word/確か-560354"
+        },
+        {
+          "writtenForm": "微か",
+          "reading": "かすか",
+          "sourceUrl": "https://kotobank.jp/word/幽か-462540"
+        }
+      ],
+      "difficultyFit": "周囲の音の様子を表す日常語。",
+      "directionAndCandidateRationale": "漢字一字と「か」、三拍。僅かは「ずか」、確かは「し」「か」、微かは中拍が清濁だけ異なる「す／ず」で末拍も一致。微かな音と静かな場面で使用場面が関連。大辞泉の本文は微かの表記を掲載。"
+    },
+    {
+      "id": "081",
+      "correct": {
+        "writtenForm": "下向き",
+        "reading": "したむき",
+        "sourceUrl": "https://kotobank.jp/word/下向き-520633"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "上向き",
+          "reading": "うわむき",
+          "sourceUrl": "https://kotobank.jp/word/上向き-442473"
+        },
+        {
+          "writtenForm": "下書き",
+          "reading": "したがき",
+          "sourceUrl": "https://kotobank.jp/word/下書き-2046204"
+        },
+        {
+          "writtenForm": "下敷き",
+          "reading": "したじき",
+          "sourceUrl": "https://kotobank.jp/word/下敷-520462"
+        }
+      ],
+      "difficultyFit": "物や顔の向きを表す。",
+      "directionAndCandidateRationale": "上向きと「向き・むき」、下書き・下敷きと「下・した」と語末「き」を共有。"
+    },
+    {
+      "id": "082",
+      "correct": {
+        "writtenForm": "斜め",
+        "reading": "ななめ",
+        "sourceUrl": "https://kotobank.jp/word/斜め-589221"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "眺め",
+          "reading": "ながめ",
+          "sourceUrl": "https://kotobank.jp/word/眺め-588145"
+        },
+        {
+          "writtenForm": "慰め",
+          "reading": "なぐさめ",
+          "sourceUrl": "https://kotobank.jp/word/慰め-588419"
+        }
+      ],
+      "difficultyFit": "線や物の向きを伝える基本語。",
+      "directionAndCandidateRationale": "すべて漢字一字＋め。眺めは中拍一拍差の名詞。慰めは独立した名詞で、どちらも初拍「な」と末拍「め」を共有。"
+    },
+    {
+      "id": "083",
+      "correct": {
+        "writtenForm": "白波",
+        "reading": "しらなみ",
+        "sourceUrl": "https://kotobank.jp/word/白波-535527"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "荒波",
+          "reading": "あらなみ",
+          "sourceUrl": "https://kotobank.jp/word/荒波-427987"
+        },
+        {
+          "writtenForm": "高波",
+          "reading": "たかなみ",
+          "sourceUrl": "https://kotobank.jp/word/高波-559310"
+        }
+      ],
+      "difficultyFit": "海の白い波という具体語。",
+      "directionAndCandidateRationale": "荒波は語頭一拍差。高波も「波・なみ」を共有する情景語。"
+    },
+    {
+      "id": "084",
+      "correct": {
+        "writtenForm": "素直",
+        "reading": "すなお",
+        "sourceUrl": "https://kotobank.jp/word/素直-542751"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "素顔",
+          "reading": "すがお",
+          "sourceUrl": "https://kotobank.jp/word/素顔-540763"
+        },
+        {
+          "writtenForm": "砂場",
+          "reading": "すなば",
+          "sourceUrl": "https://kotobank.jp/word/砂場-542802"
+        }
+      ],
+      "difficultyFit": "性格や返事について聞く。",
+      "directionAndCandidateRationale": "中央一拍が違う素顔、語末一拍が違う砂場と、二字表記の読みを照合。"
+    },
+    {
+      "id": "085",
+      "correct": {
+        "writtenForm": "背中",
+        "reading": "せなか",
+        "sourceUrl": "https://kotobank.jp/word/背中-548599"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "最中",
+          "reading": "さなか",
+          "sourceUrl": "https://kotobank.jp/word/最中-142594"
+        },
+        {
+          "writtenForm": "夜中",
+          "reading": "よなか",
+          "sourceUrl": "https://kotobank.jp/word/夜中-648544"
+        }
+      ],
+      "difficultyFit": "体の部位。",
+      "directionAndCandidateRationale": "「中・なか」が共通し、どちらも語頭一拍差。"
+    },
+    {
+      "id": "086",
+      "correct": {
+        "writtenForm": "空腹",
+        "reading": "くうふく",
+        "sourceUrl": "https://kotobank.jp/word/空腹-482574"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "幸福",
+          "reading": "こうふく",
+          "sourceUrl": "https://kotobank.jp/word/幸福-63084"
+        },
+        {
+          "writtenForm": "回復",
+          "reading": "かいふく",
+          "sourceUrl": "https://kotobank.jp/word/回復-2254"
+        },
+        {
+          "writtenForm": "空白",
+          "reading": "くうはく",
+          "sourceUrl": "https://kotobank.jp/word/空白-482558"
+        }
+      ],
+      "difficultyFit": "おなかが空いた状態。",
+      "directionAndCandidateRationale": "幸福は最初の母音、回復は前半、空白は第三拍で異なる。「ふく」等を比較。"
+    },
+    {
+      "id": "087",
+      "correct": {
+        "writtenForm": "空想",
+        "reading": "くうそう",
+        "sourceUrl": "https://kotobank.jp/word/空想-54885"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "構想",
+          "reading": "こうそう",
+          "sourceUrl": "https://kotobank.jp/word/構想-496247"
+        },
+        {
+          "writtenForm": "感想",
+          "reading": "かんそう",
+          "sourceUrl": "https://kotobank.jp/word/感想-470628"
+        }
+      ],
+      "difficultyFit": "物語や作文で扱う。",
+      "directionAndCandidateRationale": "「想・そう」が共通。構想は先頭一拍差で、感想も前半で異なる。"
+    },
+    {
+      "id": "088",
+      "correct": {
+        "writtenForm": "大切",
+        "reading": "たいせつ",
+        "sourceUrl": "https://kotobank.jp/word/大切-449791"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "体積",
+          "reading": "たいせき",
+          "sourceUrl": "https://kotobank.jp/word/体積-91488"
+        },
+        {
+          "writtenForm": "解説",
+          "reading": "かいせつ",
+          "sourceUrl": "https://kotobank.jp/word/解説-457755"
+        }
+      ],
+      "difficultyFit": "「物を大切にする」などで日常的に使う。",
+      "directionAndCandidateRationale": "四拍の二字語で体積は語末、解説は語頭が一拍差。"
+    },
+    {
+      "id": "089",
+      "correct": {
+        "writtenForm": "高める",
+        "reading": "たかめる",
+        "sourceUrl": "https://kotobank.jp/word/高める-559483"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "固める",
+          "reading": "かためる",
+          "sourceUrl": "https://kotobank.jp/word/固める-463734"
+        },
+        {
+          "writtenForm": "深める",
+          "reading": "ふかめる",
+          "sourceUrl": "https://kotobank.jp/word/深める-616806"
+        },
+        {
+          "writtenForm": "確かめる",
+          "reading": "たしかめる",
+          "sourceUrl": "https://kotobank.jp/word/確かめる-560357"
+        }
+      ],
+      "difficultyFit": "学校や運動などで「力を高める」。",
+      "directionAndCandidateRationale": "固めるは前半二拍の入替、深めるは語頭一拍差、確かめるは「し」の挿入。"
+    },
+    {
+      "id": "090",
+      "correct": {
+        "writtenForm": "滝",
+        "reading": "たき",
+        "sourceUrl": "https://kotobank.jp/word/滝-92847"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "竹",
+          "reading": "たけ",
+          "sourceUrl": "https://kotobank.jp/word/竹-559058"
+        },
+        {
+          "writtenForm": "柿",
+          "reading": "かき",
+          "sourceUrl": "https://kotobank.jp/word/柿-459531"
+        },
+        {
+          "writtenForm": "谷",
+          "reading": "たに",
+          "sourceUrl": "https://kotobank.jp/word/谷-93905"
+        }
+      ],
+      "difficultyFit": "水が落ちる具体的な地形。",
+      "directionAndCandidateRationale": "一字二拍の候補で全員が一拍差。"
+    },
+    {
+      "id": "091",
+      "correct": {
+        "writtenForm": "土台",
+        "reading": "どだい",
+        "sourceUrl": "https://kotobank.jp/word/土台-105258"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "土塁",
+          "reading": "どるい",
+          "sourceUrl": "https://kotobank.jp/word/土塁-586156"
+        },
+        {
+          "writtenForm": "舞台",
+          "reading": "ぶたい",
+          "sourceUrl": "https://kotobank.jp/word/舞台-124896"
+        },
+        {
+          "writtenForm": "時代",
+          "reading": "じだい",
+          "sourceUrl": "https://kotobank.jp/word/時代-22257"
+        }
+      ],
+      "difficultyFit": "建物や工作を支える部分。",
+      "directionAndCandidateRationale": "土塁は「土・ど」、時代は「だい」、舞台は「台」と「たい／だい」が近い。"
+    },
+    {
+      "id": "092",
+      "correct": {
+        "writtenForm": "土手",
+        "reading": "どて",
+        "sourceUrl": "https://kotobank.jp/word/土手-584151"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "土器",
+          "reading": "どき",
+          "sourceUrl": "https://kotobank.jp/word/土器-104584"
+        },
+        {
+          "writtenForm": "土間",
+          "reading": "どま",
+          "sourceUrl": "https://kotobank.jp/word/土間-105756"
+        }
+      ],
+      "difficultyFit": "川沿いなどの具体的な場所。",
+      "directionAndCandidateRationale": "初字と初拍が一致し、最後の一拍のみが違う。"
+    },
+    {
+      "id": "093",
+      "correct": {
+        "writtenForm": "手頃",
+        "reading": "てごろ",
+        "sourceUrl": "https://kotobank.jp/word/手頃-575683"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "日頃",
+          "reading": "ひごろ",
+          "sourceUrl": "https://kotobank.jp/word/日頃-609622"
+        },
+        {
+          "writtenForm": "見頃",
+          "reading": "みごろ",
+          "sourceUrl": "https://kotobank.jp/word/見頃-637561"
+        }
+      ],
+      "difficultyFit": "日用品の大きさなどを説明する語。",
+      "directionAndCandidateRationale": "同じ二字表記で「頃・ごろ」を共有。語頭一拍差。"
+    },
+    {
+      "id": "094",
+      "correct": {
+        "writtenForm": "手軽",
+        "reading": "てがる",
+        "sourceUrl": "https://kotobank.jp/word/手軽-575216"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "気軽",
+          "reading": "きがる",
+          "sourceUrl": "https://kotobank.jp/word/気軽-472529"
+        },
+        {
+          "writtenForm": "身軽",
+          "reading": "みがる",
+          "sourceUrl": "https://kotobank.jp/word/身軽-637293"
+        }
+      ],
+      "difficultyFit": "身近な行動を説明する語。",
+      "directionAndCandidateRationale": "「軽・がる」が共通する二字語。語頭一拍差で区別。"
+    },
+    {
+      "id": "095",
+      "correct": {
+        "writtenForm": "手本",
+        "reading": "てほん",
+        "sourceUrl": "https://kotobank.jp/word/手本-576788"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "絵本",
+          "reading": "えほん",
+          "sourceUrl": "https://kotobank.jp/word/絵本-37362"
+        },
+        {
+          "writtenForm": "台本",
+          "reading": "だいほん",
+          "sourceUrl": "https://kotobank.jp/word/台本-92024"
+        }
+      ],
+      "difficultyFit": "書写や工作で見る。",
+      "directionAndCandidateRationale": "絵本は語頭一拍差。台本も「本・ほん」と二字表記が共通。"
+    },
+    {
+      "id": "096",
+      "correct": {
+        "writtenForm": "遠回り",
+        "reading": "とおまわり",
+        "sourceUrl": "https://kotobank.jp/word/遠回り-581955"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大回り",
+          "reading": "おおまわり",
+          "sourceUrl": "https://kotobank.jp/word/大回り-450880"
+        },
+        {
+          "writtenForm": "小回り",
+          "reading": "こまわり",
+          "sourceUrl": "https://kotobank.jp/word/小回り-504508"
+        },
+        {
+          "writtenForm": "遠回し",
+          "reading": "とおまわし",
+          "sourceUrl": "https://kotobank.jp/word/遠回し-581954"
+        }
+      ],
+      "difficultyFit": "帰り道などで経路を選ぶ話題。",
+      "directionAndCandidateRationale": "大回りは初拍、小回りは接頭部が異なる。遠回しは「とおまわ」を共有。"
+    },
+    {
+      "id": "097",
+      "correct": {
+        "writtenForm": "元旦",
+        "reading": "がんたん",
+        "sourceUrl": "https://kotobank.jp/word/元旦-470768"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "元日",
+          "reading": "がんじつ",
+          "sourceUrl": "https://kotobank.jp/word/元日-48851"
+        },
+        {
+          "writtenForm": "元年",
+          "reading": "がんねん",
+          "sourceUrl": "https://kotobank.jp/word/元年-471150"
+        },
+        {
+          "writtenForm": "簡単",
+          "reading": "かんたん",
+          "sourceUrl": "https://kotobank.jp/word/簡単-470763"
+        }
+      ],
+      "difficultyFit": "正月に耳にする季節の語。",
+      "directionAndCandidateRationale": "元日・元年とは初字と「がん」を共有。簡単は語頭の濁点差。"
+    },
+    {
+      "id": "098",
+      "correct": {
+        "writtenForm": "青空",
+        "reading": "あおぞら",
+        "sourceUrl": "https://kotobank.jp/word/青空-422299"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "大空",
+          "reading": "おおぞら",
+          "sourceUrl": "https://kotobank.jp/word/大空-450135"
+        },
+        {
+          "writtenForm": "夕空",
+          "reading": "ゆうぞら",
+          "sourceUrl": "https://kotobank.jp/word/夕空-673962"
+        }
+      ],
+      "difficultyFit": "天気の身近な描写。",
+      "directionAndCandidateRationale": "大空は初拍だけが違い、夕空にも「空・ぞら」を共有する。"
+    },
+    {
+      "id": "099",
+      "correct": {
+        "writtenForm": "山頂",
+        "reading": "さんちょう",
+        "sourceUrl": "https://kotobank.jp/word/山頂-514279"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "参上",
+          "reading": "さんじょう",
+          "sourceUrl": "https://kotobank.jp/word/参上-513773"
+        },
+        {
+          "writtenForm": "山椒",
+          "reading": "さんしょう",
+          "sourceUrl": "https://kotobank.jp/word/山椒-513744"
+        }
+      ],
+      "difficultyFit": "山登りや地理で使う。",
+      "directionAndCandidateRationale": "「さん」と末尾の長音が共通し「ちょ／じょ／しょ」で区別。山椒とは「山」を共有。"
+    },
+    {
+      "id": "100",
+      "correct": {
+        "writtenForm": "海岸",
+        "reading": "かいがん",
+        "sourceUrl": "https://kotobank.jp/word/海岸-174796"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "階段",
+          "reading": "かいだん",
+          "sourceUrl": "https://kotobank.jp/word/階段-42652"
+        },
+        {
+          "writtenForm": "会館",
+          "reading": "かいかん",
+          "sourceUrl": "https://kotobank.jp/word/会館-42195"
+        }
+      ],
+      "difficultyFit": "地図や海への外出の身近な場所。",
+      "directionAndCandidateRationale": "「かい」で始まり「ん」で終わる二字語。「が／だ／か」を比較。"
+    }
+  ],
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending",
+  "candidateCountDistribution": {
+    "2": 30,
+    "3": 20
+  },
+  "wrongChoicePairs": 90,
+  "openCreationItems": [],
+  "revisionResponse": {
+    "056": {
+      "oldOptions": [
+        "当てる",
+        "荒れる",
+        "合わせる"
+      ],
+      "newOptions": [
+        "当てる",
+        "育てる",
+        "合わせる"
+      ],
+      "reason": "すべて漢字一字と仮名二字。当てるは「わ」の有無、育てるは四拍で日常語の「てる」を共有、合わせるは四拍で「あわ」と「る」を共有。どの組にも同じ拍数の誤答と「てる」が共通する誤答がある。"
+    },
+    "060": {
+      "oldOptions": [
+        "出前",
+        "手前",
+        "腕立て"
+      ],
+      "newOptions": [
+        "出前",
+        "人前",
+        "片腕"
+      ],
+      "reason": "出前は初拍「う」の有無と「前」を共有。人前は四拍で「まえ」と「前」が同じ。片腕は四拍で「うで」「腕」が末尾にある。漢字二字でどの組にも同じ拍数の候補がある。"
+    },
+    "072": {
+      "oldOptions": [
+        "春雨",
+        "小雨",
+        "氷雨"
+      ],
+      "newOptions": [
+        "春雨",
+        "小雨",
+        "秋雨"
+      ],
+      "reason": "末尾に「雨」「さめ」を共有する漢字二字。春雨・秋雨は四拍で季節の雨、小雨は三拍で小降りの雨。各組に同じ拍数の候補がある。"
+    },
+    "075": {
+      "oldOptions": [
+        "山岳",
+        "動脈",
+        "静脈"
+      ],
+      "newOptions": [
+        "山岳",
+        "動脈",
+        "山林"
+      ],
+      "reason": "全候補が漢字二字・四拍。山岳は「山」「さん」「く」、動脈は「脈」「みゃく」、山林は「山」「さん」を共有。どの組にも山の語がある。"
+    },
+    "080": {
+      "oldOptions": [
+        "僅か",
+        "確か",
+        "豊か"
+      ],
+      "newOptions": [
+        "僅か",
+        "確か",
+        "微か"
+      ],
+      "reason": "漢字一字と「か」、三拍。僅かは「ずか」、確かは「し」「か」、微かは中拍が清濁だけ異なる「す／ず」で末拍も一致。微かな音と静かな場面で使用場面が関連。大辞泉の本文は微かの表記を掲載。"
+    },
+    "082": {
+      "oldOptions": [
+        "眺め",
+        "固め"
+      ],
+      "newOptions": [
+        "眺め",
+        "慰め"
+      ],
+      "reason": "すべて漢字一字＋め。眺めは中拍一拍差の名詞。慰めは独立した名詞で、どちらも初拍「な」と末拍「め」を共有。"
+    }
+  },
+  "evidenceFindingResponses": {
+    "JQ1-075-EVIDENCE": {
+      "status": "revised_pending_reaudit",
+      "term": "静脈",
+      "reason": "大辞泉・ニッポニカはじょうみゃくを見出しとする。精選版日国のせいみゃくはじょうみゃくを示し、1886年資料を挙げる。版1の記録を維持し、版2では候補構成上の理由で選択肢から外す。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/静脈-79876",
+        "https://kotobank.jp/word/静-519629"
+      ]
+    }
+  }
+}

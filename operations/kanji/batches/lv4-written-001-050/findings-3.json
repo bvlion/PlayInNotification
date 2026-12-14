@@ -1,0 +1,193 @@
+{
+  "revision": 3,
+  "snapshotSha256": "bba2368ec1a6d3c4f854b21f14b9b6939535202b062a5e577b1eb0503595620e",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ2-016",
+      "questionId": "016",
+      "choice": "えびこ・かこ",
+      "reason": "Lv4は身近な食材名の難しい表記として適合。えびこ・かこはともに「蛄」を「古」の音の「こ」に固定し、違いは蝦をえび／かで機械的につなぐことだけ。えびこには食材名として蝦を認識する足掛かりがあるが、かこは造語的。かこと正答は二拍で、主因は字数より組の読み違いの偏り。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%9D%A6%E8%9B%84-525054"
+      ]
+    },
+    {
+      "id": "JQ2-018",
+      "questionId": "018",
+      "choice": "かいしょう",
+      "reason": "Lv4は海産物名の熟字訓として適合。うみさやは海と刀の鞘の素直な訓で競う。かいしょうは全体を漢語と読む場合に生じ、鞘自体にも「しょう」の音があるため同表記の別読としての実例確認が重要。正答二拍に対し誤答はともに四拍で、三択の短さが強い手掛かりになる。",
+      "status": "retained_for_repair",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%B5%B7%E9%9E%98-631376"
+      ]
+    },
+    {
+      "id": "JQ2-020",
+      "questionId": "020",
+      "choice": "あさとうふう・ちょうとうふう",
+      "reason": "季語・東風の熟字訓と濁りを問う語としてLv4に適合。あさとうふう・ちょうとうふうは両方とも東風を「とうふう」に固定し、いずれも六拍で正答だけ四拍。朝と東風の実際の分かち方から「あさこち」も強く浮かぶため、同語の別読に当たるかを含めて組を再確認したい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%9C%9D%E6%9D%B1%E9%A2%A8-195725"
+      ]
+    },
+    {
+      "id": "COR2-027",
+      "questionId": "027",
+      "choice": "こうばり",
+      "reason": "誤答「こうばり」を精選日国「こうりょう【虹梁】」の本文が同語の読みとして明記する。「にじりょう」の一致は確認されない。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/2/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390",
+        "https://kotobank.jp/word/%E8%99%B9%E6%A2%81-63390#E7.B2.BE.E9.81.B8.E7.89.88.20.E6.97.A5.E6.9C.AC.E5.9B.BD.E8.AA.9E.E5.A4.A7.E8.BE.9E.E5.85.B8",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001395/files/49891_41902.html",
+        "https://raw.githubusercontent.com/takahashim/aozorabunko_html/master/cards/001566/files/54403_54217.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/takahashim/aozorabunko_html"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ3-002",
+      "questionId": "002",
+      "choice": "つぶやく",
+      "reason": "Lv4適合。つぶやくの呟は旁が簡単な玄で、嘯の肅とは大きく違う。ささやくの囁には口偏と旁の密度が近い余地があるが、耳三つと肅の違いが残る。「く」は全択で合う一方、両誤答が発話の種類と口偏を頼りに同じ推測へ寄り、つぶやくの表記からの競合が弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%98%AF%E3%81%8F-440060"
+      ]
+    },
+    {
+      "id": "JQ3-003",
+      "questionId": "003",
+      "choice": "なじる",
+      "reason": "Lv4適合。たばかるは謀と謗の言偏と旁の上下構成で競合し得る。なじるは詰の吉と謗の旁が離れ、提示される「謗る」だけでは言偏・「る」・悪口に近い意味を超える手掛かりが乏しい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420"
+      ]
+    },
+    {
+      "id": "JQ3-006",
+      "questionId": "006",
+      "choice": "こする・さする",
+      "reason": "Lv4適合。こする・さするはどちらも「擦る」の読みで、手偏・旁の画数・「る」が重なる。同じ別表記一字への取り違えを両択が共有し、「擽」と「擦」が違うと見抜くだけで二択を一度に除外できる。各候補の単独の自然さに比べ、組にした際の競合が弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%93%BD%E3%82%8B-483528"
+      ]
+    },
+    {
+      "id": "JQ3-013",
+      "questionId": "013",
+      "choice": "さぎいろ",
+      "reason": "Lv4適合。つるいろは鴇・鶴で右側の鳥が一致して競う。さぎいろは鷺の鳥が下で、上部の路も鴇の左側と似ない。提示に鳥の種を鷺へ絞る手掛かりがなく、二つの鳥名のうちこちらが表記に根ざさない。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%B4%87%E8%89%B2-192881"
+      ]
+    },
+    {
+      "id": "JQ3-017",
+      "questionId": "017",
+      "choice": "つぶやく",
+      "reason": "Lv4適合。なげくは「嘆く」と口偏・「く」・苦痛を声にする動作が重なり候補になり得る。つぶやくは呻の申と呟の玄が離れ、口偏と「く」から小声の語を挙げる以上の根拠が乏しい。同じ発声動詞の連想に両択が寄る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%91%BB%E3%81%8F-441604"
+      ]
+    },
+    {
+      "id": "JQ3-018",
+      "questionId": "018",
+      "choice": "つねいわいろ",
+      "reason": "Lv4適合。じょうばんいろは地名の読み、ときわしょくは色名末尾を音にする読みで競う。つねいわいろは「常」「磐」の一字ずつの訓をつなぎ、色の語幹となる「つねいわ」のまとまりや具体的な類例がない。これを含む二組に弱さが残る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%B8%B8%E7%A3%90%E8%89%B2-192882"
+      ]
+    },
+    {
+      "id": "JQ3-025",
+      "questionId": "025",
+      "choice": "さびせんそう",
+      "reason": "Lv4適合。さびあさねぎは普通の訓、さびあさつきは浅葱を既知の植物名として捉える誤読。さびせんそうだけは浅海と葱嶺から独立に音を採っており、「浅葱」を色名または植物名として読む二経路に匹敵する具体的な切り分けがない。この候補を含む二組に弱さが残る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%8C%86%E6%B5%85%E8%91%B1-192784"
+      ]
+    },
+    {
+      "id": "JQ3-045",
+      "questionId": "045",
+      "choice": "頑迷・がんもう",
+      "reason": "Lv4適合に難あり。「頑固」の頑と「迷路」の迷を通常音で続ければ解ける。がんまいは米と未の取り違えを説明できるが、がんもうは迷と蒙に似た形や同じ旁がなく、「頑蒙」という難しい別語の意味に頼る。三択にした場合も誤答の方が難しくなりやすい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E9%A0%91%E8%BF%B7-471573"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "020",
+      "judgment": "本人判断",
+      "reason": "JMnedict #5225372 に「玉響／たまひびき」の姓登録。一般語の辞書見出し・全体ルビには同候補を確認できない。大辞泉の万葉集引用「たまかぎる」と日国の「玉のふれあう音」は候補外。表記のみで固有名の読みを除外できるか編集判断。残り2候補に一致する読みは確認できない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%8E%89%E9%9F%BF-562921",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text/tree/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards",
+        "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmnedict-all-3.6.2%2B20261208010459.json.zip"
+      ]
+    },
+    {
+      "questionId": "030",
+      "reason": "方向・候補は適合。「從」のじゅうと「甬」系のゆうが競う。語そのものの出現域が狭くLv4上限。「部品から推測できるため上限寄り」は因果が逆で、希少性の根拠を明示したい。"
+    },
+    {
+      "questionId": "032",
+      "reason": "生薬名で日常の接触が少なく、一般向けLv4の上限を超えないか精査したい。ろくじは茸の耳を拾う部分形への短絡。ろくたけは茸自体の訓だが生薬名で音訓を混ぜる足掛かりが弱く、表記を読んだ競合が薄い。正答だけ仮名五文字だが「ろくたけ」は同じ四拍。"
+    },
+    {
+      "questionId": "044",
+      "reason": "Lv4適合。たくましいは可視の「ましい」と字の内部の四角・横画が重なる。すさましいも送りは一致するが、広く馴染む「凄まじい」の送りは「まじい」。提示証拠の「凄ましい」が現代の読みとして成立する範囲と、促される誤読として十分自然かを精査したい。"
+    },
+    {
+      "questionId": "048",
+      "reason": "Lv4は食品名に特有の読みとして適合。なまこちょうは海鼠を実際の動物名で読み、かいそちょうは三字の音を順に拾う機械的な組み立てに寄る。正答だけ仮名が二文字短く、拍では一拍差。「なまこわた」等の自然な訓の組み合わせも、別読確認を前提に比較したい。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv4-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
+  },
+  "candidateSearchNotes": "020の姓の読み、044の送り仮名を本人判断に記録。新しい作成担当の登録が実行基盤で失敗しており、指定モデルで作成を再開予定。"
+}

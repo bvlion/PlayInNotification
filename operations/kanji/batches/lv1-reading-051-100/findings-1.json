@@ -1,0 +1,96 @@
+{
+  "revision": 1,
+  "snapshotSha256": "0069e1113eb9bc64ee5b200ee67c6ffb32fc2b74dee551bed3f08f400f60d338",
+  "status": "revision_requested",
+  "findings": [
+    {
+      "id": "F1-056-MORA",
+      "questionId": "056",
+      "pair": [
+        "当てる",
+        "荒れる"
+      ],
+      "reason": "慌てるだけ4拍で、当てる・荒れるは3拍。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+    },
+    {
+      "id": "F1-060-MORA",
+      "questionId": "060",
+      "pair": [
+        "出前",
+        "手前"
+      ],
+      "reason": "腕前だけ4拍で、出前・手前は3拍。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+    },
+    {
+      "id": "F1-072-MORA",
+      "questionId": "072",
+      "pair": [
+        "小雨",
+        "氷雨"
+      ],
+      "reason": "霧雨だけ4拍で、小雨・氷雨は3拍。",
+      "status": "open",
+      "sourceRole": "kanji_format_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_format_auditor.json"
+    },
+    {
+      "id": "JQ1-080-OPTIONS",
+      "questionId": "080",
+      "choice": "豊か",
+      "reason": "豊かは送り仮名と形式以外で有効な近さに乏しく、確か・豊かの組が弱い。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/豊か-651934"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-082-OPTION",
+      "questionId": "082",
+      "choice": "固め",
+      "reason": "固めの近さは表記形式と末尾が中心で、唯一の組で眺めだけが強く競合する。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/固め-463729"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-075-EVIDENCE",
+      "questionId": "075",
+      "choice": "静脈",
+      "reason": "監査担当は児童向けには「せいみゃく」を代表として記録するよう提案。",
+      "status": "needs_source_comparison",
+      "sourceUrls": [
+        "https://kotobank.jp/word/静脈-79876"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ1-075-OPTIONS",
+      "questionId": "075",
+      "choice": "動脈・静脈",
+      "reason": "動脈と静脈の組は身体語に偏り、山の字が手掛かりになりやすい。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/動脈-104214",
+        "https://kotobank.jp/word/静脈-79876"
+      ],
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-051-100/audits/1/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "reviewNotes": [
+    "拍数は読み→表記の選択肢に直接表示されない。056・060は日本語監査で全組に音か字形の競合があると判定されており、形式監査の指摘と併せて作成担当が維持・変更の根拠を示す。072は難易度・候補も再評価する。",
+    "075の静脈の一般的な読みと辞書表記を確認し、代表読みの提案は根拠を照合する。"
+  ]
+}

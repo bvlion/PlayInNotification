@@ -1,0 +1,371 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "bd3861e1817a2f8e80f11bd6869b5c0d1acf8700053c9ace26dbf806f928e928",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイルを確認しTSV・根拠・snapshotのハッシュを照合。",
+  "results": [
+    {
+      "questionId": "101",
+      "written": "浅瀬",
+      "reading": "あさせ",
+      "status": "pass",
+      "sourceNotes": "コトバンク収録辞書で確認"
+    },
+    {
+      "questionId": "102",
+      "written": "編み物",
+      "reading": "あみもの",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "103",
+      "written": "現れ",
+      "reading": "あらわれ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "104",
+      "written": "油揚げ",
+      "reading": "あぶらあげ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "105",
+      "written": "一息",
+      "reading": "ひといき",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "106",
+      "written": "稲妻",
+      "reading": "いなずま",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "107",
+      "written": "今更",
+      "reading": "いまさら",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "108",
+      "written": "岩場",
+      "reading": "いわば",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "109",
+      "written": "受け皿",
+      "reading": "うけざら",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "110",
+      "written": "浮き輪",
+      "reading": "うきわ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "111",
+      "written": "裏口",
+      "reading": "うらぐち",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "112",
+      "written": "上回る",
+      "reading": "うわまわる",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "113",
+      "written": "大通り",
+      "reading": "おおどおり",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "114",
+      "written": "折り紙",
+      "reading": "おりがみ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "115",
+      "written": "折角",
+      "reading": "せっかく",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "116",
+      "written": "音読み",
+      "reading": "おんよみ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "117",
+      "written": "買い物",
+      "reading": "かいもの",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "118",
+      "written": "帰り道",
+      "reading": "かえりみち",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "119",
+      "written": "顔付き",
+      "reading": "かおつき",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "120",
+      "written": "片付け",
+      "reading": "かたづけ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "121",
+      "written": "川辺",
+      "reading": "かわべ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "122",
+      "written": "木陰",
+      "reading": "こかげ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "123",
+      "written": "決まり",
+      "reading": "きまり",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "124",
+      "written": "口元",
+      "reading": "くちもと",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "125",
+      "written": "雲行き",
+      "reading": "くもゆき",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "126",
+      "written": "小鳥",
+      "reading": "ことり",
+      "status": "pass",
+      "sourceNotes": "コトバンク収録辞書で確認"
+    },
+    {
+      "questionId": "127",
+      "written": "品物",
+      "reading": "しなもの",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "128",
+      "written": "締切",
+      "reading": "しめきり",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "129",
+      "written": "朱色",
+      "reading": "しゅいろ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "130",
+      "written": "大根",
+      "reading": "だいこん",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "131",
+      "written": "宝物",
+      "reading": "たからもの",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "132",
+      "written": "苗木",
+      "reading": "なえぎ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "133",
+      "written": "手品",
+      "reading": "てじな",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "134",
+      "written": "手前",
+      "reading": "てまえ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "135",
+      "written": "出掛ける",
+      "reading": "でかける",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "136",
+      "written": "手袋",
+      "reading": "てぶくろ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "137",
+      "written": "途中",
+      "reading": "とちゅう",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "138",
+      "written": "朝焼け",
+      "reading": "あさやけ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "139",
+      "written": "冬空",
+      "reading": "ふゆぞら",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "140",
+      "written": "雨雲",
+      "reading": "あまぐも",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "141",
+      "written": "石段",
+      "reading": "いしだん",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "142",
+      "written": "枝豆",
+      "reading": "えだまめ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "143",
+      "written": "若葉",
+      "reading": "わかば",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "144",
+      "written": "戸棚",
+      "reading": "とだな",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "145",
+      "written": "茶碗",
+      "reading": "ちゃわん",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "146",
+      "written": "包丁",
+      "reading": "ほうちょう",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "147",
+      "written": "納豆",
+      "reading": "なっとう",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "148",
+      "written": "改札",
+      "reading": "かいさつ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "149",
+      "written": "汽車",
+      "reading": "きしゃ",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    },
+    {
+      "questionId": "150",
+      "written": "霜柱",
+      "reading": "しもばしら",
+      "status": "pass",
+      "sourceNotes": "JMdictとコトバンクで照合"
+    }
+  ],
+  "findings": [],
+  "sourceNotes": "JMdict 3.6.2で178/180。101浅場は大辞泉・精選日国、126小鳩は精選日国。提示読みで成立する誤答と別表記は0。106・110・121・137は意味が近いが読みで区別。",
+  "sources": [
+    "https://kotobank.jp/word/浅場-424173",
+    "https://kotobank.jp/word/小鳩-2039863"
+  ],
+  "receivedAt": "2026-12-10T14:35:27.482561+00:00"
+}

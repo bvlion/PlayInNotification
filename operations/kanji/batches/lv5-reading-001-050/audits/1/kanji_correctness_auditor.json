@@ -1,0 +1,446 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "eec5ce2bbc59fee5ee44b544ed726dc16331180c750335034668115fedf3e359",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 132,
+    "wrongChoicePairs": 114
+  },
+  "inputVerification": "TSVの全50行と根拠、個別SHAとスナップショットの再計算が一致。",
+  "summary": "辞書見出しと本文ルビを照合。提示と同読の候補3問、誤答相互の同読3問、出典・根拠の指摘4問。",
+  "notes": {
+    "045": "同じ固定版の中断前担当は別組の鐺・鐙に字通のとうを確認。修正案でもこの組を照合する。",
+    "043・044": "正答側が持つ別読まげ・かんざしの衝突とは別に、提示に一致する誤答の本文例を確定。"
+  },
+  "findings": [
+    {
+      "id": "COR1-003",
+      "questionId": "003",
+      "choice": "鵤の出典",
+      "reason": "固定の見出しはいかるが。登録いかるは斑鳩・鵤の別項目で確認し差し替える。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/斑鳩-431053"
+      ]
+    },
+    {
+      "id": "COR1-005",
+      "questionId": "005",
+      "choice": "鵤の出典",
+      "reason": "固定の見出しはいかるが。登録いかるは斑鳩・鵤の別項目で確認し差し替える。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/斑鳩-431053"
+      ]
+    },
+    {
+      "id": "COR1-031",
+      "questionId": "031",
+      "choice": "慳吝・吝嗇",
+      "reason": "吉川英治と泉鏡花の文献で誤答同士の付訓がけちで重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001562/files/52418_ruby_50895/52418_ruby_50895.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000050/files/521_ruby_20582/521_ruby_20582.txt"
+      ]
+    },
+    {
+      "id": "COR1-040",
+      "questionId": "040",
+      "choice": "攫取の根拠",
+      "reason": "かくしゅは辞書の読み。根拠の「提示と同じ」は、実際の提示かくしゃくとは異なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/攫取-460316"
+      ]
+    },
+    {
+      "id": "COR1-042",
+      "questionId": "042",
+      "choice": "襖の根拠",
+      "reason": "ふすまは建具以外に衣服のあおと同語義の例が日国にある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/襖-24073"
+      ]
+    },
+    {
+      "id": "COR1-043",
+      "questionId": "043",
+      "choice": "髷",
+      "reason": "藤九郎の島の髷に、提示と同じもとどりのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001224/files/46102_ruby_39197/46102_ruby_39197.txt"
+      ]
+    },
+    {
+      "id": "COR1-044",
+      "questionId": "044",
+      "choice": "簪",
+      "reason": "日本精神史研究の簪に、提示と同じこうがいのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001395/files/49905_ruby_63224/49905_ruby_63224.txt"
+      ]
+    },
+    {
+      "id": "COR1-045",
+      "questionId": "045",
+      "choice": "鐺・鎬",
+      "reason": "南方熊楠の付訓と字通の字訓で、誤答同士のなべが重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000093/files/1916_ruby_22740/1916_ruby_22740.txt",
+        "https://kotobank.jp/word/鎬-522591"
+      ]
+    },
+    {
+      "id": "COR1-046",
+      "questionId": "046",
+      "choice": "鑿",
+      "reason": "黒死館殺人事件と山浦清麿の鑿に、提示と同じたがねのルビがある。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/000125/files/1317_ruby_22263/1317_ruby_22263.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001562/files/56053_ruby_52983/56053_ruby_52983.txt"
+      ]
+    },
+    {
+      "id": "COR1-049",
+      "questionId": "049",
+      "choice": "欷歔・欷泣",
+      "reason": "小公女と蒼茫夢で、すすりなきながらの本文ルビと送り仮名が重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv5-reading-001-050/audits/1/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001045/files/4881_ruby_18562/4881_ruby_18562.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/master/cards/001095/files/45830_ruby_38245/45830_ruby_38245.txt"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "writtenForm": "鷦鷯",
+      "reading": "みそさざい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "002",
+      "writtenForm": "鶺鴒",
+      "reading": "せきれい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "003",
+      "writtenForm": "鶚",
+      "reading": "みさご",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "004",
+      "writtenForm": "鵯",
+      "reading": "ひよどり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "005",
+      "writtenForm": "鵲",
+      "reading": "かささぎ",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "006",
+      "writtenForm": "鯎",
+      "reading": "うぐい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "007",
+      "writtenForm": "鱵",
+      "reading": "さより",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "008",
+      "writtenForm": "鰍",
+      "reading": "かじか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "009",
+      "writtenForm": "鯒",
+      "reading": "こち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "010",
+      "writtenForm": "玉筋魚",
+      "reading": "いかなご",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "011",
+      "writtenForm": "蘿蔔",
+      "reading": "すずしろ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "012",
+      "writtenForm": "蘿藦",
+      "reading": "ががいも",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "013",
+      "writtenForm": "繁縷",
+      "reading": "はこべ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "014",
+      "writtenForm": "萵苣",
+      "reading": "ちしゃ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "015",
+      "writtenForm": "羊蹄",
+      "reading": "ぎしぎし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "016",
+      "writtenForm": "野老",
+      "reading": "ところ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "017",
+      "writtenForm": "鳶尾",
+      "reading": "いちはつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "018",
+      "writtenForm": "射干",
+      "reading": "ひおうぎ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "019",
+      "writtenForm": "酢漿草",
+      "reading": "かたばみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "020",
+      "writtenForm": "車前草",
+      "reading": "おおばこ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "021",
+      "writtenForm": "凌霄花",
+      "reading": "のうぜんかずら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "022",
+      "writtenForm": "紫雲英",
+      "reading": "げんげ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "023",
+      "writtenForm": "莨菪",
+      "reading": "はしりどころ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "024",
+      "writtenForm": "蚰蜒",
+      "reading": "げじげじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "025",
+      "writtenForm": "螻蛄",
+      "reading": "けら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "026",
+      "writtenForm": "蠑螈",
+      "reading": "いもり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "027",
+      "writtenForm": "蜚蠊",
+      "reading": "ごきぶり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "028",
+      "writtenForm": "眇める",
+      "reading": "すがめる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "029",
+      "writtenForm": "傅く",
+      "reading": "かしずく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "030",
+      "writtenForm": "嘶く",
+      "reading": "いななく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "031",
+      "writtenForm": "慳貪",
+      "reading": "けんどん",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "032",
+      "writtenForm": "諂諛",
+      "reading": "てんゆ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "033",
+      "writtenForm": "謦咳",
+      "reading": "けいがい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "034",
+      "writtenForm": "狷介",
+      "reading": "けんかい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "035",
+      "writtenForm": "渺茫",
+      "reading": "びょうぼう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "036",
+      "writtenForm": "浩瀚",
+      "reading": "こうかん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "037",
+      "writtenForm": "杳然",
+      "reading": "ようぜん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "038",
+      "writtenForm": "咫尺",
+      "reading": "しせき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "039",
+      "writtenForm": "忿懣",
+      "reading": "ふんまん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "040",
+      "writtenForm": "矍鑠",
+      "reading": "かくしゃく",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "041",
+      "writtenForm": "袿",
+      "reading": "うちき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "042",
+      "writtenForm": "衵",
+      "reading": "あこめ",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "043",
+      "writtenForm": "髻",
+      "reading": "もとどり",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "044",
+      "writtenForm": "笄",
+      "reading": "こうがい",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "045",
+      "writtenForm": "錣",
+      "reading": "しころ",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "046",
+      "writtenForm": "鏨",
+      "reading": "たがね",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "047",
+      "writtenForm": "甑",
+      "reading": "こしき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "048",
+      "writtenForm": "艫",
+      "reading": "とも",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "049",
+      "writtenForm": "欸乃",
+      "reading": "あいだい",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "050",
+      "writtenForm": "晦朔",
+      "reading": "かいさく",
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T15:10:56.057043+00:00"
+}

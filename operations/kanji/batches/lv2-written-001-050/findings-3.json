@@ -1,0 +1,162 @@
+{
+  "revision": 3,
+  "snapshotSha256": "8af2e51dd50c236d1db88af8ae5fd137ec6447af93d1f9c6b30c3755306907cc",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ2-018",
+      "questionId": "018",
+      "choice": "うじっこ",
+      "reason": "祭りの語でLv2・表記→読み。ししは氏名・子孫の音で選び得る。うじっこは江戸っ子型というが、例では促音が表記され、氏子の字面から補う根拠が弱い。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%B0%8F%E5%AD%90-34483"
+      ]
+    },
+    {
+      "id": "JQ2-045",
+      "questionId": "045",
+      "choice": "ちひつ",
+      "reason": "文章・生活語でLv2・表記→読み。しみつは緻に含まれる至に引かれ得る。ちひつは見慣れた密で宀と山を外して必だけ読む想定で弱く、正答が浮きやすい。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%B7%BB%E5%AF%86-566496"
+      ]
+    },
+    {
+      "id": "JQ2-046",
+      "questionId": "046",
+      "choice": "かっしつ",
+      "reason": "人物関係の文章語でLv2上寄り・表記→読み。かくじつは確実への引き寄せが自然。かっしつは、カ行前で促音化する確固ではシの前の促音化を説明できない。",
+      "status": "resolved_by_reaudit",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%A2%BA%E5%9F%B7-460271"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ3-002",
+      "questionId": "002",
+      "choice": "こへん",
+      "reason": "Lv2風景描写。こばんは畔と半を共有する伴の音で自然。こへんは同義の別語である湖辺に置き換えたもの。畔と辺は字形を共有せず、表示の畔をヘンと読む字音・部品の類例も証拠にないため、二候補のうち片方が書字から選びにくい。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%B9%96%E7%95%94-503788"
+      ]
+    },
+    {
+      "id": "JQ3-012",
+      "questionId": "012",
+      "choice": "れんね",
+      "reason": "Lv2価格語。けんかは廉の中の兼による自然な誤読。れんねは提示されていない値のネへの意味上の置換に依存し、表示された価を語末でネと判断する読みの類例が証拠にない。二択分の競争が実質一候補に寄る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BB%89%E4%BE%A1-662014"
+      ]
+    },
+    {
+      "id": "JQ3-038",
+      "questionId": "038",
+      "choice": "しばしり",
+      "reason": "Lv2の月名。しそうは師弟・疾走で自然。しばしりは師が走るという理解が助けになるが、根拠の「先走り」には候補末尾のリが実際に書かれ、表示の走から単独でバシリを選ばせる同型例がない。二候補の成立度に差がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%B8%AB%E8%B5%B0-522848"
+      ]
+    },
+    {
+      "id": "JQ3-039",
+      "questionId": "039",
+      "choice": "しおさわぎ",
+      "reason": "Lv2海辺の描写語。ちょうそうは潮流・騒音から自然。しおさわぎは根拠の大騒ぎのほか胸騒ぎなどでもギが表記され、表示された末字の騒だけをサワギとする裏付けが薄い。意味の言い換えに頼る分、二候補の成立度に差がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%BD%AE%E9%A8%92-516854"
+      ]
+    },
+    {
+      "id": "COR3-040",
+      "questionId": "040",
+      "choice": "ざんじ",
+      "reason": "「ざんじ」は坪井正五郎『コロボックル風俗考』の石器成形に1件、牧野富太郎『植物知識』のヤマユリ輸出とミカンの内壁の毛に計2件。いずれも「次第に」の意味で全文字に付くルビ。大辞泉・日国・字通では「ぜんじ」、別語「暫時」は「ざんじ」。異なる著者の実例があるため候補の交換を要する。「ぜんし」は見当たらない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019",
+        "https://www.aozora.gr.jp/cards/001242/card46443.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001242/files/46443_ruby_33559/46443_ruby_33559.txt",
+        "https://www.aozora.gr.jp/cards/001266/card46821.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46821_ruby_29302/46821_ruby_29302.txt",
+        "https://kotobank.jp/word/暫時-513530"
+      ]
+    },
+    {
+      "id": "COR3-048",
+      "questionId": "048",
+      "choice": "こんりつ",
+      "reason": "「こんりつ」は三遊亭圓朝『怪談牡丹灯籠』で濡れ仏を建てる場面、小川未明『稚子ヶ淵』で村人が小祠を建てる場面に各1件。いずれも正答と同義で全文字に付くルビ。辞書の異読「けんりつ」とは別に、異なる作品の実例があるため候補の交換を要する。「けんりゅう」は見当たらない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278",
+        "https://www.aozora.gr.jp/cards/000989/card2577.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000989/files/2577_ruby_37419/2577_ruby_37419.txt",
+        "https://www.aozora.gr.jp/cards/001475/card53154.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001475/files/53154_ruby_59512/53154_ruby_59512.txt"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "011",
+      "judgment": "本人判断",
+      "reason": "佐藤垢石『想い出』で鮎を引き抜く場面に「牛蒡《ごほう》抜き」が1件。蒡のホウは字音で、ルビは「牛蒡」の二字に付く。辞書の「牛蒡抜き」は「ごぼうぬき」で、単独語「牛蒡」の「ごほう」は辞書・他作品で未確認。底本のルビか誤植か判断できない。「ぎゅうぼう」は見当たらない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%89%9B%E8%92%A1-504180",
+        "https://www.aozora.gr.jp/cards/001248/card46771.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46771_ruby_26747/46771_ruby_26747.txt",
+        "https://kotobank.jp/word/牛蒡抜き-504200"
+      ]
+    },
+    {
+      "questionId": "028",
+      "judgment": "本人判断",
+      "reason": "石川啄木『葬列』で稲荷社の白狐へ油揚などを供える場面に「供物《くぶつ》」が1件。二字の音読みが一致し同じ意味で使われるが、辞書見出し・他作品ではこの読みを確認できず、定着した異読か判断できない。「きょうもつ」は見当たらない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101",
+        "https://www.aozora.gr.jp/cards/000153/card45465.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/45465_ruby_32323/45465_ruby_32323.txt"
+      ]
+    },
+    {
+      "questionId": "031",
+      "reason": "表記→読みは成立するが、寺院の建物を指す庫裏は中学生の一般的な接点が薄い。こりは通常音の誤読、くらうらは倉の裏という字義による解釈。裏のリ自体は通常音。"
+    },
+    {
+      "questionId": "037",
+      "reason": "表記→読みは成立し、しゅだつは酒との混同、せいだつは西の音から選び得る。洒脱は文学・批評に偏り、一般の中学生が語全体に触れる想定は弱い。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json"
+  }
+}

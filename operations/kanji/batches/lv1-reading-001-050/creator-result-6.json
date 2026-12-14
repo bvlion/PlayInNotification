@@ -1,0 +1,110 @@
+{
+  "role": "kanji_creator",
+  "revision": 6,
+  "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 126,
+    "wrongChoicePairs": 102
+  },
+  "responses": {
+    "optionChanges": {
+      "005": {
+        "before": [
+          "先",
+          "幹"
+        ],
+        "after": [
+          "港",
+          "幹"
+        ],
+        "newCandidateRationale": {
+          "港": "岬と海辺の地理を表す一字名詞で、語頭の「み」を共有する。"
+        }
+      },
+      "028": {
+        "before": [
+          "破れる",
+          "敗れる"
+        ],
+        "after": [
+          "破れる",
+          "荒れる"
+        ],
+        "newCandidateRationale": {
+          "荒れる": "「あばれる」から「ば」を除いた読み。態度が荒れる場合は乱暴になる意味にも接点。"
+        }
+      },
+      "032": {
+        "before": [
+          "病む",
+          "止む"
+        ],
+        "after": [
+          "和む",
+          "止む"
+        ],
+        "newCandidateRationale": {
+          "和む": "第二拍「や／ご」だけ異なる気持ちを表す動詞。文語「のどむ」は別読み。"
+        }
+      },
+      "042": {
+        "before": [
+          "一旦",
+          "一端",
+          "一念"
+        ],
+        "after": [
+          "一万",
+          "一枚",
+          "一念"
+        ],
+        "newCandidateRationale": {
+          "一万": "第三拍「だ／ま」だけ異なる。算数や一万円などで身近な数。",
+          "一枚": "初めの「いち」を共有。紙などの身近な数え方。"
+        }
+      }
+    },
+    "readingNotes": {
+      "005": {
+        "reading": "さき",
+        "reason": "大辞泉・精選版に「岬」の併記。先の候補を港に変更。",
+        "sources": [
+          "https://kotobank.jp/word/崎-471997",
+          "https://kotobank.jp/word/先-509271"
+        ]
+      },
+      "020": {
+        "reading": "すさむ",
+        "reason": "大辞泉に別語義で進むの表記。",
+        "sources": [
+          "https://kotobank.jp/word/荒む-541607"
+        ]
+      },
+      "021": {
+        "reading": "キンショ",
+        "reason": "精選版の『源平盛衰記』用例。現代の見出しと区別した版4対応を維持。",
+        "sources": [
+          "https://kotobank.jp/word/近所-481265"
+        ]
+      },
+      "042": {
+        "reading": "いったん",
+        "reason": "布帛の大きさの単位で一段・一端の異表記。候補一端と同音の一旦を併せて変更。",
+        "sources": [
+          "https://kotobank.jp/word/一反-434364",
+          "https://kotobank.jp/word/一端-433588"
+        ]
+      },
+      "045": {
+        "reading": "ちゅうげん",
+        "reason": "武家などに仕える奉公人の旧い語義の表記。",
+        "sources": [
+          "https://kotobank.jp/word/中間-97157"
+        ]
+      }
+    }
+  },
+  "receivedAt": "2026-12-10T14:37:58.008224+00:00"
+}

@@ -1,0 +1,223 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 4,
+  "snapshotSha256": "79c27da9edefa6e0e8ecd169f6925ec6faa4dc4eed587ef94fcda0aa7901d6eb",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 117,
+    "wrongChoicePairs": 84
+  },
+  "findings": [],
+  "results": [
+    {
+      "questionId": "051",
+      "status": "pass"
+    },
+    {
+      "questionId": "052",
+      "status": "pass"
+    },
+    {
+      "questionId": "053",
+      "status": "pass"
+    },
+    {
+      "questionId": "054",
+      "status": "pass"
+    },
+    {
+      "questionId": "055",
+      "status": "pass"
+    },
+    {
+      "questionId": "056",
+      "status": "pass"
+    },
+    {
+      "questionId": "057",
+      "status": "pass"
+    },
+    {
+      "questionId": "058",
+      "status": "pass"
+    },
+    {
+      "questionId": "059",
+      "status": "pass"
+    },
+    {
+      "questionId": "060",
+      "status": "pass"
+    },
+    {
+      "questionId": "061",
+      "status": "pass"
+    },
+    {
+      "questionId": "062",
+      "status": "pass"
+    },
+    {
+      "questionId": "063",
+      "status": "pass"
+    },
+    {
+      "questionId": "064",
+      "status": "pass"
+    },
+    {
+      "questionId": "065",
+      "status": "pass"
+    },
+    {
+      "questionId": "066",
+      "status": "pass"
+    },
+    {
+      "questionId": "067",
+      "status": "pass"
+    },
+    {
+      "questionId": "068",
+      "status": "pass"
+    },
+    {
+      "questionId": "069",
+      "status": "pass"
+    },
+    {
+      "questionId": "070",
+      "status": "pass"
+    },
+    {
+      "questionId": "071",
+      "status": "pass"
+    },
+    {
+      "questionId": "072",
+      "status": "pass"
+    },
+    {
+      "questionId": "073",
+      "status": "pass"
+    },
+    {
+      "questionId": "074",
+      "status": "pass"
+    },
+    {
+      "questionId": "075",
+      "status": "pass"
+    },
+    {
+      "questionId": "076",
+      "status": "pass"
+    },
+    {
+      "questionId": "077",
+      "status": "pass"
+    },
+    {
+      "questionId": "078",
+      "status": "pass"
+    },
+    {
+      "questionId": "079",
+      "status": "pass"
+    },
+    {
+      "questionId": "080",
+      "status": "pass"
+    },
+    {
+      "questionId": "081",
+      "status": "pass"
+    },
+    {
+      "questionId": "082",
+      "status": "pass"
+    },
+    {
+      "questionId": "083",
+      "status": "pass"
+    },
+    {
+      "questionId": "084",
+      "status": "pass"
+    },
+    {
+      "questionId": "085",
+      "status": "pass"
+    },
+    {
+      "questionId": "086",
+      "status": "pass"
+    },
+    {
+      "questionId": "087",
+      "status": "pass"
+    },
+    {
+      "questionId": "088",
+      "status": "pass"
+    },
+    {
+      "questionId": "089",
+      "status": "pass"
+    },
+    {
+      "questionId": "090",
+      "status": "pass"
+    },
+    {
+      "questionId": "091",
+      "status": "pass"
+    },
+    {
+      "questionId": "092",
+      "status": "pass"
+    },
+    {
+      "questionId": "093",
+      "status": "pass"
+    },
+    {
+      "questionId": "094",
+      "status": "pass"
+    },
+    {
+      "questionId": "095",
+      "status": "pass"
+    },
+    {
+      "questionId": "096",
+      "status": "pass"
+    },
+    {
+      "questionId": "097",
+      "status": "pass"
+    },
+    {
+      "questionId": "098",
+      "status": "pass"
+    },
+    {
+      "questionId": "099",
+      "status": "pass"
+    },
+    {
+      "questionId": "100",
+      "status": "pass"
+    }
+  ],
+  "inputVerification": "固定3ファイル・各SHAと再計算したsnapshotを確認、全50行対応。",
+  "summary": "JMdictとコトバンク167語を独立照合。正答の不一致・提示読みで成立する誤答0。交番に対し、黒板はこくばん・くろいた、当番はとうばん・あたりばん。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/交番-497167",
+    "https://kotobank.jp/word/黒板-499732",
+    "https://kotobank.jp/word/当番-581208"
+  ],
+  "receivedAt": "2026-12-10T20:01:10.529364+00:00"
+}

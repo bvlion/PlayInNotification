@@ -1,0 +1,962 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 3,
+  "snapshotSha256": "edf971ad65d5d300b30770bb369a7d30616881abfd40eae0d31c2996b137f104",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 150,
+    "wrongChoicePairs": 157
+  },
+  "reportSha256": "503d610930824701dff9ecc15359bc3495f368a682aaa14c51fd6b9927f6635e",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "全50問、誤答150件、157組を辞書と青空文庫17,158本文の分割ルビ等で照合。002は独立2文献と古辞書の根拠により要修正。021・025は単例の扱いを本人判断。",
+  "findings": [
+    {
+      "id": "COR3-002",
+      "questionId": "002",
+      "choice": "諫める・戒める",
+      "reason": "諫める・戒めるが「いましめる」を共有。夢野久作『ドグラ・マグラ』の諫《いまし》めてもと、佐藤垢石『酒渇記』の連用形由来の名詞「貴殿の諫《いまし》め」が独立して同じ読みを示す。字通「諫」は『名義抄』の「イマシム」を引く。逆方向の戒《いさ》めは豊島与志雄訳『レ・ミゼラブル』の単例。窘めるは提示読みともこの他候補とも異なる。類語欄の「とがめる」は窘めるの異読として扱わない。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+        "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+        "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46784_ruby_26290/46784_ruby_26290.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001094/files/42600_ruby_25027/42600_ruby_25027.txt",
+        "https://kotobank.jp/word/%E8%AB%AB-469092"
+      ]
+    }
+  ],
+  "boundaryNotes": [
+    {
+      "questionId": "021",
+      "judgment": "本人判断",
+      "reason": "誤答「設える」に提示読みの実例、谷譲次『踊る地平線』「デッキに設《こしら》えたプウル」。字通「設」の訓義「こしらえる」は一字の意味の説明。設えるの独立見出しでは「しつらえる」、本文の独立した第二例は未確認。誂の字に『名義抄』『字鏡集』の古訓「コシラフ」があるが、現代形「誂える」の見出し読みや近代本文の同読は未確認。拵える側には「あつらえる」「しつらえる」の独立した複数の用例、準える側には「ととのえる」の複数の用例がある。誤答同士に実用上の共有は未確認。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000009/files/43471_ruby_16500/43471_ruby_16500.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000272/files/4363_ruby_5763/4363_ruby_5763.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001373/files/55992_ruby_53548/55992_ruby_53548.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/4586_ruby_44371/4586_ruby_44371.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001397/files/51243_ruby_65932/51243_ruby_65932.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000290/files/48051_ruby_31590/48051_ruby_31590.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001341/files/49640_ruby_37909/49640_ruby_37909.txt",
+        "https://kotobank.jp/word/%E8%A8%AD-547830",
+        "https://kotobank.jp/word/%E8%AA%82-2002576"
+      ]
+    },
+    {
+      "questionId": "025",
+      "judgment": "本人判断",
+      "reason": "償う「つぐのう」は大辞泉・精選日国・JMdictに掲載。泉鏡花『貝の穴に河童の居る事』「漁師が網を繕《つぐの》うでしゅ」に繕うの同読が一度ある。繕うの同読を持つ辞書見出しや独立した二例目は未確認。登場人物の発話に限定された例の扱いを要判断。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/24457_ruby_32392/24457_ruby_32392.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000148/files/761_ruby_1861/761_ruby_1861.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000082/files/476_ruby_33083/476_ruby_33083.txt"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "prompt": "ずさん",
+      "answerEvidence": "杜撰（ずさん） 大辞泉・精選日国・JMdict 1444550・青空の本文表記66テキスト、同読ルビ25テキスト",
+      "wrongAnswerEvidence": "珠算（しゅざん） 大辞泉・精選日国・JMdict 1328790・青空の本文表記19テキスト、同読ルビ2テキスト ｜ 試算（しさん） 大辞泉・精選日国・JMdict 1312460・青空の本文表記1テキスト、同読ルビ0テキスト ｜ 図鑑（ずかん） 大辞泉・精選日国・JMdict 1370370・青空の本文表記31テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "珠算「たまざん」、試算「ためしざん」の辞書異読を含めても別。杜撰「ずざん」はJMdictの旧形と青空の本文例。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9D%9C%E6%92%B0-541610",
+        "https://kotobank.jp/word/%E7%8F%A0%E7%AE%97-528476",
+        "https://kotobank.jp/word/%E8%A9%A6%E7%AE%97-518916",
+        "https://kotobank.jp/word/%E5%9B%B3%E9%91%91-540922",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000042/files/42699_ruby_18719/42699_ruby_18719.txt"
+      ]
+    },
+    {
+      "questionId": "002",
+      "prompt": "とがめる",
+      "answerEvidence": "咎める（とがめる） 大辞泉・精選日国・JMdict 1565100・青空の本文表記409テキスト、同読ルビ208テキスト",
+      "wrongAnswerEvidence": "諫める（いさめる） 大辞泉・精選日国・JMdict 1572800・青空の本文表記42テキスト、同読ルビ25テキスト ｜ 窘める（たしなめる） 大辞泉・精選日国・JMdict 1570200・青空の本文表記57テキスト、同読ルビ39テキスト ｜ 戒める（いましめる） 大辞泉・精選日国・JMdict 1200650・青空の本文表記83テキスト、同読ルビ16テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "要修正",
+      "rationale": "諫める・戒めるが「いましめる」を共有。夢野久作『ドグラ・マグラ』の諫《いまし》めてもと、佐藤垢石『酒渇記』の連用形由来の名詞「貴殿の諫《いまし》め」が独立して同じ読みを示す。字通「諫」は『名義抄』の「イマシム」を引く。逆方向の戒《いさ》めは豊島与志雄訳『レ・ミゼラブル』の単例。窘めるは提示読みともこの他候補とも異なる。類語欄の「とがめる」は窘めるの異読として扱わない。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%92%8E%E3%82%81%E3%82%8B-582132",
+        "https://kotobank.jp/word/%E8%AB%AB%E3%82%81%E3%82%8B-431844",
+        "https://kotobank.jp/word/%E7%AA%98%E3%82%81%E3%82%8B-560403",
+        "https://kotobank.jp/word/%E6%88%92%E3%82%81%E3%82%8B-435841",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000096/files/2093_ruby_28087/2093_ruby_28087.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46784_ruby_26290/46784_ruby_26290.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001094/files/42600_ruby_25027/42600_ruby_25027.txt",
+        "https://kotobank.jp/word/%E8%AB%AB-469092"
+      ]
+    },
+    {
+      "questionId": "003",
+      "prompt": "しんしゃく",
+      "answerEvidence": "斟酌（しんしゃく） 大辞泉・精選日国・JMdict 1567850・青空の本文表記180テキスト、同読ルビ100テキスト",
+      "wrongAnswerEvidence": "伸縮（しんしゅく） 大辞泉・精選日国・JMdict 1358960・青空の本文表記111テキスト、同読ルビ1テキスト ｜ 浸食（しんしょく） 大辞泉・JMdict 1595160・青空の本文表記6テキスト、同読ルビ0テキスト ｜ 進捗（しんちょく） 大辞泉・精選日国・JMdict 1366140・青空の本文表記141テキスト、同読ルビ60テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "伸縮「のびちぢみ」、進捗「しんしょう」を含めても読みは別。青空の進捗「はかど」は語釈に近い当て方。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%96%9F%E9%85%8C-537680",
+        "https://kotobank.jp/word/%E4%BC%B8%E7%B8%AE-537754",
+        "https://kotobank.jp/word/%E6%B5%B8%E9%A3%9F-537882",
+        "https://kotobank.jp/word/%E9%80%B2%E6%8D%97-538441",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000025/files/213_ruby_20456/213_ruby_20456.txt"
+      ]
+    },
+    {
+      "questionId": "004",
+      "prompt": "ひいらぎ",
+      "answerEvidence": "柊（ひいらぎ） 大辞泉・精選日国・JMdict 1922100・青空の本文表記88テキスト、同読ルビ37テキスト",
+      "wrongAnswerEvidence": "檜（ひのき） 大辞泉・JMdict 1568030・青空の本文表記649テキスト、同読ルビ158テキスト ｜ 欅（けやき） 大辞泉・精選日国・JMdict 2067380・青空の本文表記370テキスト、同読ルビ165テキスト ｜ 榊（さかき） 大辞泉・精選日国・JMdict 1297160・青空の本文表記216テキスト、同読ルビ47テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "柊「ひらぎ」、檜「ひ」の辞書異読を確認。「檜」の「ひのくま」は『古事記』中の宮の所在地名。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9F%8A-608337",
+        "https://kotobank.jp/word/%E6%AA%9C-607552",
+        "https://kotobank.jp/word/%E6%AC%85-491082",
+        "https://kotobank.jp/word/%E6%A6%8A-508938",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000025/files/56503_ruby_67372/56503_ruby_67372.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001518/files/51731_ruby_50520/51731_ruby_50520.txt"
+      ]
+    },
+    {
+      "questionId": "005",
+      "prompt": "しょうすい",
+      "answerEvidence": "憔悴（しょうすい） 大辞泉・精選日国・JMdict 1566930・青空の本文表記237テキスト、同読ルビ105テキスト",
+      "wrongAnswerEvidence": "昏睡（こんすい） 大辞泉・精選日国・JMdict 1289950・青空の本文表記177テキスト、同読ルビ52テキスト ｜ 浄水（じょうすい） 大辞泉・精選日国・JMdict 1356640・青空の本文表記27テキスト、同読ルビ3テキスト ｜ 精粋（せいすい） 大辞泉・精選日国・JMdict 1380050・青空の本文表記26テキスト、同読ルビ2テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%86%94%E6%82%B4-532185",
+        "https://kotobank.jp/word/%E6%98%8F%E7%9D%A1-67282",
+        "https://kotobank.jp/word/%E6%B5%84%E6%B0%B4-532188",
+        "https://kotobank.jp/word/%E7%B2%BE%E7%B2%8B-545561",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000042/files/24411_ruby_13376/24411_ruby_13376.txt"
+      ]
+    },
+    {
+      "questionId": "006",
+      "prompt": "こじれる",
+      "answerEvidence": "拗れる（こじれる） 大辞泉・精選日国・JMdict 1567270・青空の本文表記4テキスト、同読ルビ2テキスト",
+      "wrongAnswerEvidence": "縺れる（もつれる） 大辞泉・精選日国・JMdict 1612070・青空の本文表記36テキスト、同読ルビ23テキスト ｜ 捩れる（ねじれる） 大辞泉・精選日国・JMdict 1600150・青空の本文表記6テキスト、同読ルビ1テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "「ねじれる」は拗れると捩れるの辞書にある。提示の「こじれる」とは別。捩れるの「よじれる・もじれる」と縺れる「もつれる」は別。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%97%E3%82%8C%E3%82%8B-501573",
+        "https://kotobank.jp/word/%E7%B8%BA%E3%82%8C%E3%82%8B-645923",
+        "https://kotobank.jp/word/%E6%8D%A9%E3%82%8C%E3%82%8B-594964",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000076/files/45641_ruby_63812/45641_ruby_63812.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46820_ruby_29304/46820_ruby_29304.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48386_ruby_60866/48386_ruby_60866.txt"
+      ]
+    },
+    {
+      "questionId": "007",
+      "prompt": "ざんき",
+      "answerEvidence": "慚愧（ざんき） 大辞泉・精選日国・JMdict 2060730・青空の本文表記187テキスト、同読ルビ132テキスト",
+      "wrongAnswerEvidence": "懺悔（ざんげ） 大辞泉・精選日国・JMdict 1585740・青空の本文表記498テキスト、同読ルビ226テキスト ｜ 残滓（ざんし） 大辞泉・精選日国・JMdict 1650060・青空の本文表記65テキスト、同読ルビ16テキスト ｜ 残響（ざんきょう） 大辞泉・精選日国・JMdict 1304550・青空の本文表記10テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "懺悔「さんげ・せんげ」、残滓「ざんさい・のこりかす」、慚愧「ざんぎ」も照合。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%85%99%E6%84%A7-513113",
+        "https://kotobank.jp/word/%E6%87%BA%E6%82%94-70615",
+        "https://kotobank.jp/word/%E6%AE%8B%E6%BB%93-513447",
+        "https://kotobank.jp/word/%E6%AE%8B%E9%9F%BF-70515",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/1703_ruby_10317/1703_ruby_10317.txt"
+      ]
+    },
+    {
+      "questionId": "008",
+      "prompt": "ぜんしん",
+      "answerEvidence": "漸進（ぜんしん） 大辞泉・精選日国・JMdict 1394660・青空の本文表記58テキスト、同読ルビ7テキスト",
+      "wrongAnswerEvidence": "斬新（ざんしん） 大辞泉・精選日国・JMdict 1304410・青空の本文表記121テキスト、同読ルビ25テキスト ｜ 先進（せんしん） 大辞泉・精選日国・JMdict 1387930・青空の本文表記137テキスト、同読ルビ0テキスト ｜ 先陣（せんじん） 大辞泉・精選日国・JMdict 1387970・青空の本文表記124テキスト、同読ルビ3テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "先陣「さきじん」および歴史的仮名遣い「せんぢん」を照合。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%B8%E9%80%B2-550289",
+        "https://kotobank.jp/word/%E6%96%AC%E6%96%B0-513874",
+        "https://kotobank.jp/word/%E5%85%88%E9%80%B2-550268",
+        "https://kotobank.jp/word/%E5%85%88%E9%99%A3-550276",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000094/files/882_ruby_20929/882_ruby_20929.txt"
+      ]
+    },
+    {
+      "questionId": "009",
+      "prompt": "いくどうおん",
+      "answerEvidence": "異口同音（いくどうおん） 大辞泉・精選日国・JMdict 1157650・青空の本文表記160テキスト、同読ルビ20テキスト",
+      "wrongAnswerEvidence": "異曲同工（いきょくどうこう） 大辞泉・精選日国・JMdict 2821680・青空の本文表記1テキスト、同読ルビ0テキスト ｜ 一口同音（いっくどうおん） 大辞泉・精選日国・JMdict 1162390・青空の本文表記0テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "異口同音「いこうどうおん」も掲載。一口同音は大辞泉・精選日国の独立見出し「いっくどうおん」。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%B0%E5%8F%A3%E5%90%8C%E9%9F%B3-431493",
+        "https://kotobank.jp/word/%E7%95%B0%E6%9B%B2%E5%90%8C%E5%B7%A5-431364",
+        "https://kotobank.jp/word/%E4%B8%80%E5%8F%A3%E5%90%8C%E9%9F%B3-434052",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000005/files/53194_ruby_44732/53194_ruby_44732.txt"
+      ]
+    },
+    {
+      "questionId": "010",
+      "prompt": "ののしる",
+      "answerEvidence": "罵る（ののしる） 大辞泉・JMdict 1471520・青空の本文表記392テキスト、同読ルビ147テキスト",
+      "wrongAnswerEvidence": "詰る（なじる） 大辞泉・精選日国・JMdict 1226560・青空の本文表記252テキスト、同読ルビ73テキスト ｜ 誹る（そしる） 大辞泉・精選日国・JMdict 1634550・青空の本文表記41テキスト、同読ルビ36テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "詰るは「なじる・つまる」、青空に「つめる・つむる」のルビもある。誹る「そしる」と異なる。罵るは「のる・める」も掲載。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%BD%B5%E3%82%8B-597154",
+        "https://kotobank.jp/word/%E8%A9%B0%E3%82%8B-572465",
+        "https://kotobank.jp/word/%E8%AC%97%E3%82%8B-554420",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/3310_ruby_8278/3310_ruby_8278.txt"
+      ]
+    },
+    {
+      "questionId": "011",
+      "prompt": "すうせい",
+      "answerEvidence": "趨勢（すうせい） 大辞泉・精選日国・JMdict 1373390・青空の本文表記140テキスト、同読ルビ55テキスト",
+      "wrongAnswerEvidence": "終生（しゅうせい） 大辞泉・精選日国・JMdict 1653450・青空の本文表記262テキスト、同読ルビ8テキスト ｜ 衰勢（すいせい） 大辞泉・精選日国・JMdict 1372520・青空の本文表記14テキスト、同読ルビ1テキスト ｜ 時勢（じせい） 大辞泉・精選日国・JMdict 1316260・青空の本文表記612テキスト、同読ルビ17テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B6%A8%E5%8B%A2-540460",
+        "https://kotobank.jp/word/%E7%B5%82%E7%94%9F-527039",
+        "https://kotobank.jp/word/%E8%A1%B0%E5%8B%A2-539874",
+        "https://kotobank.jp/word/%E6%99%82%E5%8B%A2-519853",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000042/files/2358_ruby_4685/2358_ruby_4685.txt"
+      ]
+    },
+    {
+      "questionId": "012",
+      "prompt": "けいがい",
+      "answerEvidence": "形骸（けいがい） 大辞泉・精選日国・JMdict 1250250・青空の本文表記141テキスト、同読ルビ35テキスト",
+      "wrongAnswerEvidence": "圏外（けんがい） 大辞泉・精選日国・JMdict 1257090・青空の本文表記134テキスト、同読ルビ11テキスト ｜ 軽快（けいかい） 大辞泉・精選日国・JMdict 1252600・青空の本文表記411テキスト、同読ルビ2テキスト ｜ 形態（けいたい） 大辞泉・精選日国・JMdict 1250390・青空の本文表記554テキスト、同読ルビ4テキスト ｜ 慶賀（けいが） 大辞泉・精選日国・JMdict 1250510・青空の本文表記90テキスト、同読ルビ2テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "形骸と形態に「かたち」の本文例。形骸と形態は正答側と誤答側の組で、提示「けいがい」と誤答同士の読みは重ならない。「かたち」は辞書で両語の独立見出し読みとしては未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BD%A2%E9%AA%B8-488211",
+        "https://kotobank.jp/word/%E5%9C%8F%E5%A4%96-491498",
+        "https://kotobank.jp/word/%E8%BB%BD%E5%BF%AB-488210",
+        "https://kotobank.jp/word/%E5%BD%A2%E6%85%8B-488987",
+        "https://kotobank.jp/word/%E6%85%B6%E8%B3%80-488202",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000025/files/1144_ruby_12163/1144_ruby_12163.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000271/files/1556_ruby/1556_ruby.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000125/files/1317_ruby_22263/1317_ruby_22263.txt"
+      ]
+    },
+    {
+      "questionId": "013",
+      "prompt": "かつぼう",
+      "answerEvidence": "渇望（かつぼう） 大辞泉・精選日国・JMdict 1208540・青空の本文表記218テキスト、同読ルビ17テキスト",
+      "wrongAnswerEvidence": "切望（せつぼう） 大辞泉・精選日国・JMdict 1385220・青空の本文表記184テキスト、同読ルビ1テキスト ｜ 活用（かつよう） 大辞泉・精選日国・JMdict 1208460・青空の本文表記314テキスト、同読ルビ0テキスト ｜ 絶望（ぜつぼう） 大辞泉・精選日国・JMdict 1386960・青空の本文表記1550テキスト、同読ルビ21テキスト ｜ 願望（がんぼう） 大辞泉・精選日国・JMdict 1577710・青空の本文表記408テキスト、同読ルビ2テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "願望「がんもう」、青空の絶望「ぜつまう」なども照合。切望と絶望は濁音の有無で異なる。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B8%87%E6%9C%9B-464570",
+        "https://kotobank.jp/word/%E5%88%87%E6%9C%9B-548487",
+        "https://kotobank.jp/word/%E6%B4%BB%E7%94%A8-45395",
+        "https://kotobank.jp/word/%E7%B5%B6%E6%9C%9B-87423",
+        "https://kotobank.jp/word/%E9%A1%98%E6%9C%9B-471456",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/2294_ruby_20171/2294_ruby_20171.txt"
+      ]
+    },
+    {
+      "questionId": "014",
+      "prompt": "かいらい",
+      "answerEvidence": "傀儡（かいらい） 大辞泉・精選日国・JMdict 1585480・青空の本文表記182テキスト、同読ルビ62テキスト",
+      "wrongAnswerEvidence": "外来（がいらい） 大辞泉・精選日国・JMdict 1204240・青空の本文表記241テキスト、同読ルビ1テキスト ｜ 家来（けらい） 大辞泉・JMdict 1192530・青空の本文表記677テキスト、同読ルビ82テキスト ｜ 快楽（かいらく） 大辞泉・精選日国・JMdict 1199980・青空の本文表記474テキスト、同読ルビ6テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "傀儡「くぐつ」、快楽「けらく」を確認。外来と家来に共通する読みは未確認。傀儡と家来の青空の口語ルビ「けえれい」「けれい」も表記上別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%82%80%E5%84%A1-458644",
+        "https://kotobank.jp/word/%E5%A4%96%E6%9D%A5-458645",
+        "https://kotobank.jp/word/%E5%AE%B6%E6%9D%A5-60005",
+        "https://kotobank.jp/word/%E5%BF%AB%E6%A5%BD-458656",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/1699_ruby_1922/1699_ruby_1922.txt"
+      ]
+    },
+    {
+      "questionId": "015",
+      "prompt": "ねぎらう",
+      "answerEvidence": "労う（ねぎらう） 大辞泉・精選日国・JMdict 1560220・青空の本文表記14テキスト、同読ルビ6テキスト",
+      "wrongAnswerEvidence": "弔う（とむらう） 大辞泉・精選日国・JMdict 1581760・青空の本文表記84テキスト、同読ルビ24テキスト ｜ 倣う（ならう） 大辞泉・JMdict 1599680・青空の本文表記62テキスト、同読ルビ32テキスト ｜ 敬う（うやまう） 大辞泉・精選日国・JMdict 1250700・青空の本文表記80テキスト、同読ルビ8テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "弔う「とぶらう」と本文の「とむろう」、倣う「なろう」、敬う「うやもう」も確認。労うの「つかう」は別義。字通は字の古訓として敬「ナラフ」を引く。現代の「敬う」に対する「ならう」の辞書見出し・本文ルビは未確認。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8A%B4%E3%81%86-594722",
+        "https://kotobank.jp/word/%E5%BC%94%E3%81%86-584914",
+        "https://kotobank.jp/word/%E5%80%A3%E3%81%86-589961",
+        "https://kotobank.jp/word/%E6%95%AC%E3%81%86-441686",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/4635_ruby_17984/4635_ruby_17984.txt",
+        "https://kotobank.jp/word/%E6%95%AC-488053"
+      ]
+    },
+    {
+      "questionId": "016",
+      "prompt": "りゅうちょう",
+      "answerEvidence": "流暢（りゅうちょう） 大辞泉・精選日国・JMdict 1552430・青空の本文表記198テキスト、同読ルビ77テキスト",
+      "wrongAnswerEvidence": "悠長（ゆうちょう） 大辞泉・精選日国・JMdict 1540710・青空の本文表記298テキスト、同読ルビ49テキスト ｜ 流通（りゅうつう） 大辞泉・精選日国・JMdict 1552440・青空の本文表記179テキスト、同読ルビ1テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "流通の仏教語「るずう・るつう」も照合。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%81%E6%9A%A2-658844",
+        "https://kotobank.jp/word/%E6%82%A0%E9%95%B7-650985",
+        "https://kotobank.jp/word/%E6%B5%81%E9%80%9A-179061",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/1699_ruby_1922/1699_ruby_1922.txt"
+      ]
+    },
+    {
+      "questionId": "017",
+      "prompt": "じょうぜつ",
+      "answerEvidence": "饒舌（じょうぜつ） 大辞泉・精選日国・JMdict 1574520・青空の本文表記835テキスト、同読ルビ143テキスト",
+      "wrongAnswerEvidence": "常設（じょうせつ） 大辞泉・精選日国・JMdict 1356060・青空の本文表記69テキスト、同読ルビ0テキスト ｜ 弁舌（べんぜつ） 大辞泉・精選日国・JMdict 1513040・青空の本文表記226テキスト、同読ルビ6テキスト ｜ 口舌（こうぜつ） 大辞泉・精選日国・JMdict 1578680・青空の本文表記63テキスト、同読ルビ10テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "口舌「くぜつ・くぜち・くぜり・くぜ」、饒舌「にょうぜつ」を確認。「ぜうせつ」は饒舌の青空単例で提示音の曖昧性に該当しない。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A5%92%E8%88%8C-532299",
+        "https://kotobank.jp/word/%E5%B8%B8%E8%A8%AD-532298",
+        "https://kotobank.jp/word/%E5%BC%81%E8%88%8C-626384",
+        "https://kotobank.jp/word/%E5%8F%A3%E8%88%8C-483696",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000025/files/1144_ruby_12163/1144_ruby_12163.txt"
+      ]
+    },
+    {
+      "questionId": "018",
+      "prompt": "ためらう",
+      "answerEvidence": "躊躇う（ためらう） 大辞泉・JMdict 1573390・青空の本文表記21テキスト、同読ルビ15テキスト",
+      "wrongAnswerEvidence": "戸惑う（とまどう） 大辞泉・精選日国・JMdict 1267100・青空の本文表記23テキスト、同読ルビ3テキスト ｜ 揺蕩う（たゆたう） 大辞泉・精選日国・JMdict 2067460・青空の本文表記0テキスト、同読ルビ0テキスト ｜ 彷徨う（さまよう） 大辞泉・精選日国・JMdict 1566730・青空の本文表記74テキスト、同読ルビ61テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "提示「ためらう」は大辞泉が躊躇うの見出しに採録。正答側の躊躇《たゆた》う／ふ／い／ひは幸田露伴、高山樗牛、伊東静雄に独立実例があり、誤答の揺蕩うとこの別読を共有する。提示読みへの衝突および誤答同士の共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%BA%8A%E8%BA%87%E3%81%86-563074",
+        "https://kotobank.jp/word/%E6%88%B8%E6%83%91%E3%81%86-584783",
+        "https://kotobank.jp/word/%E6%8F%BA%E8%95%A9%E3%81%86-563149",
+        "https://kotobank.jp/word/%E3%81%95%E8%BF%B7%E3%81%86-511950",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000038/files/43272_ruby_16092/43272_ruby_16092.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000051/files/43289_ruby_16762/43289_ruby_16762.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000271/files/1556_ruby/1556_ruby.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001197/files/45280_ruby_18469/45280_ruby_18469.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000183/files/52820_ruby_44537/52820_ruby_44537.txt"
+      ]
+    },
+    {
+      "questionId": "019",
+      "prompt": "りんぎ",
+      "answerEvidence": "稟議（りんぎ） 大辞泉・精選日国・JMdict 1606340・青空の本文表記2テキスト、同読ルビ1テキスト",
+      "wrongAnswerEvidence": "臨機（りんき） 大辞泉・精選日国・JMdict 1815770・青空の本文表記136テキスト、同読ルビ4テキスト ｜ 論議（ろんぎ） 大辞泉・精選日国・JMdict 1561660・青空の本文表記420テキスト、同読ルビ3テキスト ｜ 審議（しんぎ） 大辞泉・精選日国・JMdict 1360360・青空の本文表記103テキスト、同読ルビ2テキスト ｜ 倫理（りんり） 大辞泉・精選日国・JMdict 1555390・青空の本文表記449テキスト、同読ルビ5テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "稟議「ひんぎ」も確認。臨機の青空の「さそく」は単例。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A8%9F%E8%AD%B0-614557",
+        "https://kotobank.jp/word/%E8%87%A8%E6%A9%9F-659933",
+        "https://kotobank.jp/word/%E8%AB%96%E8%AD%B0-664017",
+        "https://kotobank.jp/word/%E5%AF%A9%E8%AD%B0-81452",
+        "https://kotobank.jp/word/%E5%80%AB%E7%90%86-660231",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001562/files/56760_ruby_58767/56760_ruby_58767.txt"
+      ]
+    },
+    {
+      "questionId": "020",
+      "prompt": "はんすう",
+      "answerEvidence": "反芻（はんすう） 大辞泉・精選日国・JMdict 1481160・青空の本文表記115テキスト、同読ルビ52テキスト",
+      "wrongAnswerEvidence": "搬送（はんそう） 大辞泉・精選日国・JMdict 1481300・青空の本文表記6テキスト、同読ルビ1テキスト ｜ 半周（はんしゅう） 大辞泉・精選日国・JMdict 1479390・青空の本文表記29テキスト、同読ルビ1テキスト ｜ 反訴（はんそ） 大辞泉・精選日国・JMdict 1480630・青空の本文表記0テキスト、同読ルビ0テキスト ｜ 範疇（はんちゅう） 大辞泉・精選日国・JMdict 1481910・青空の本文表記172テキスト、同読ルビ34テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8D%E8%8A%BB-606667",
+        "https://kotobank.jp/word/%E6%90%AC%E9%80%81-606753",
+        "https://kotobank.jp/word/%E5%8D%8A%E5%91%A8-606527",
+        "https://kotobank.jp/word/%E5%8F%8D%E8%A8%B4-118214",
+        "https://kotobank.jp/word/%E7%AF%84%E7%96%87-118340",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/18359_ruby_32523/18359_ruby_32523.txt"
+      ]
+    },
+    {
+      "questionId": "021",
+      "prompt": "こしらえる",
+      "answerEvidence": "拵える（こしらえる） 大辞泉・精選日国・JMdict 1567390・青空の本文表記268テキスト、同読ルビ116テキスト",
+      "wrongAnswerEvidence": "誂える（あつらえる） 大辞泉・精選日国・JMdict 1572680・青空の本文表記22テキスト、同読ルビ14テキスト ｜ 設える（しつらえる） 大辞泉・JMdict 1385990・青空の本文表記1テキスト、同読ルビ0テキスト ｜ 準える（なぞらえる） 大辞泉・精選日国・JMdict 1341500・青空の本文表記3テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "誤答「設える」に提示読みの実例、谷譲次『踊る地平線』「デッキに設《こしら》えたプウル」。字通「設」の訓義「こしらえる」は一字の意味の説明。設えるの独立見出しでは「しつらえる」、本文の独立した第二例は未確認。誂の字に『名義抄』『字鏡集』の古訓「コシラフ」があるが、現代形「誂える」の見出し読みや近代本文の同読は未確認。拵える側には「あつらえる」「しつらえる」の独立した複数の用例、準える側には「ととのえる」の複数の用例がある。誤答同士に実用上の共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%B5%E3%81%88%E3%82%8B-500837",
+        "https://kotobank.jp/word/%E8%AA%82%E3%81%88%E3%82%8B-425677",
+        "https://kotobank.jp/word/%E8%A8%AD%E3%81%88%E3%82%8B-521788",
+        "https://kotobank.jp/word/%E6%BA%96%E3%81%88%E3%82%8B-588781",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000009/files/43471_ruby_16500/43471_ruby_16500.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000272/files/4363_ruby_5763/4363_ruby_5763.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/48402_ruby_62510/48402_ruby_62510.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001373/files/55992_ruby_53548/55992_ruby_53548.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/4586_ruby_44371/4586_ruby_44371.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001397/files/51243_ruby_65932/51243_ruby_65932.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000290/files/48051_ruby_31590/48051_ruby_31590.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001341/files/49640_ruby_37909/49640_ruby_37909.txt",
+        "https://kotobank.jp/word/%E8%A8%AD-547830",
+        "https://kotobank.jp/word/%E8%AA%82-2002576"
+      ]
+    },
+    {
+      "questionId": "022",
+      "prompt": "しっこく",
+      "answerEvidence": "漆黒（しっこく） 大辞泉・精選日国・JMdict 1320540・青空の本文表記186テキスト、同読ルビ54テキスト",
+      "wrongAnswerEvidence": "失効（しっこう） 大辞泉・精選日国・JMdict 1319980・青空の本文表記96テキスト、同読ルビ0テキスト ｜ 失格（しっかく） 大辞泉・精選日国・JMdict 1319820・青空の本文表記40テキスト、同読ルビ0テキスト ｜ 失脚（しっきゃく） 大辞泉・精選日国・JMdict 1319850・青空の本文表記125テキスト、同読ルビ2テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%86%E9%BB%92-192802",
+        "https://kotobank.jp/word/%E5%A4%B1%E5%8A%B9-521286",
+        "https://kotobank.jp/word/%E5%A4%B1%E6%A0%BC-521119",
+        "https://kotobank.jp/word/%E5%A4%B1%E8%84%9A-521161",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000009/files/43471_ruby_16500/43471_ruby_16500.txt"
+      ]
+    },
+    {
+      "questionId": "023",
+      "prompt": "させん",
+      "answerEvidence": "左遷（させん） 大辞泉・精選日国・JMdict 1290940・青空の本文表記53テキスト、同読ルビ12テキスト",
+      "wrongAnswerEvidence": "座禅（ざぜん） 大辞泉・JMdict 1291910・青空の本文表記36テキスト、同読ルビ4テキスト ｜ 斜線（しゃせん） 大辞泉・精選日国・JMdict 1322450・青空の本文表記33テキスト、同読ルビ1テキスト ｜ 査定（さてい） 大辞泉・精選日国・JMdict 1291450・青空の本文表記31テキスト、同読ルビ0テキスト ｜ 打線（だせん） 大辞泉・精選日国・JMdict 1408930・青空の本文表記0テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B7%A6%E9%81%B7-510771",
+        "https://kotobank.jp/word/%E5%BA%A7%E7%A6%85-510775",
+        "https://kotobank.jp/word/%E6%96%9C%E7%B7%9A-525322",
+        "https://kotobank.jp/word/%E6%9F%BB%E5%AE%9A-511278",
+        "https://kotobank.jp/word/%E6%89%93%E7%B7%9A-560615",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/300_ruby_19944/300_ruby_19944.txt"
+      ]
+    },
+    {
+      "questionId": "024",
+      "prompt": "そご",
+      "answerEvidence": "齟齬（そご） 大辞泉・精選日国・JMdict 1575540・青空の本文表記128テキスト、同読ルビ91テキスト",
+      "wrongAnswerEvidence": "錯誤（さくご） 大辞泉・精選日国・JMdict 1298420・青空の本文表記276テキスト、同読ルビ18テキスト ｜ 素行（そこう） 大辞泉・精選日国・JMdict 1397210・青空の本文表記139テキスト、同読ルビ12テキスト ｜ 祖国（そこく） 大辞泉・精選日国・JMdict 1396800・青空の本文表記338テキスト、同読ルビ7テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%BD%9F%E9%BD%AC-554204",
+        "https://kotobank.jp/word/%E9%8C%AF%E8%AA%A4-68690",
+        "https://kotobank.jp/word/%E7%B4%A0%E8%A1%8C-554217",
+        "https://kotobank.jp/word/%E7%A5%96%E5%9B%BD-554239",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt"
+      ]
+    },
+    {
+      "questionId": "025",
+      "prompt": "ぬぐう",
+      "answerEvidence": "拭う（ぬぐう） 大辞泉・精選日国・JMdict 1357220・青空の本文表記188テキスト、同読ルビ54テキスト",
+      "wrongAnswerEvidence": "掬う（すくう） 大辞泉・精選日国・JMdict 1226200・青空の本文表記40テキスト、同読ルビ24テキスト ｜ 繕う（つくろう） 大辞泉・精選日国・JMdict 1396480・青空の本文表記83テキスト、同読ルビ26テキスト ｜ 償う（つぐなう） 大辞泉・精選日国・JMdict 1346020・青空の本文表記135テキスト、同読ルビ30テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "本人判断",
+      "rationale": "償う「つぐのう」は大辞泉・精選日国・JMdictに掲載。泉鏡花『貝の穴に河童の居る事』「漁師が網を繕《つぐの》うでしゅ」に繕うの同読が一度ある。繕うの同読を持つ辞書見出しや独立した二例目は未確認。登場人物の発話に限定された例の扱いを要判断。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8B%AD%E3%81%86-594107",
+        "https://kotobank.jp/word/%E6%8E%AC%E3%81%86-541236",
+        "https://kotobank.jp/word/%E7%B9%95%E3%81%86-571480",
+        "https://kotobank.jp/word/%E5%84%9F%E3%81%86-571343",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/24457_ruby_32392/24457_ruby_32392.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/3315_ruby_19573/3315_ruby_19573.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000148/files/761_ruby_1861/761_ruby_1861.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000082/files/476_ruby_33083/476_ruby_33083.txt"
+      ]
+    },
+    {
+      "questionId": "026",
+      "prompt": "ごい",
+      "answerEvidence": "語彙（ごい） 大辞泉・精選日国・JMdict 1271260・青空の本文表記156テキスト、同読ルビ41テキスト",
+      "wrongAnswerEvidence": "御意（ぎょい） 大辞泉・精選日国・JMdict 1270200・青空の本文表記643テキスト、同読ルビ144テキスト ｜ 合意（ごうい） 大辞泉・精選日国・JMdict 1284550・青空の本文表記110テキスト、同読ルビ2テキスト ｜ 語義（ごぎ） 大辞泉・精選日国・JMdict 1271050・青空の本文表記68テキスト、同読ルビ1テキスト ｜ 語尾（ごび） 大辞泉・精選日国・JMdict 1271180・青空の本文表記248テキスト、同読ルビ7テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "語彙の「ごゐ」と御意の「ぎよい・ぎよゐ」の歴史的仮名遣いを確認。御意の「みこころ」は文脈上の異読で、提示「ごい」とは別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AA%9E%E5%BD%99-61254",
+        "https://kotobank.jp/word/%E5%BE%A1%E6%84%8F-477555",
+        "https://kotobank.jp/word/%E5%90%88%E6%84%8F-493975",
+        "https://kotobank.jp/word/%E8%AA%9E%E7%BE%A9-498845",
+        "https://kotobank.jp/word/%E8%AA%9E%E5%B0%BE-65833",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/2277_ruby_4166/2277_ruby_4166.txt"
+      ]
+    },
+    {
+      "questionId": "027",
+      "prompt": "いけい",
+      "answerEvidence": "畏敬（いけい） 大辞泉・精選日国・JMdict 1157450・青空の本文表記260テキスト、同読ルビ69テキスト",
+      "wrongAnswerEvidence": "異見（いけん） 大辞泉・精選日国・JMdict 1157640・青空の本文表記67テキスト、同読ルビ12テキスト ｜ 威厳（いげん） 大辞泉・精選日国・JMdict 1156270・青空の本文表記693テキスト、同読ルビ25テキスト ｜ 畏怖（いふ） 大辞泉・精選日国・JMdict 1157470・青空の本文表記208テキスト、同読ルビ62テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%8F%E6%95%AC-431547",
+        "https://kotobank.jp/word/%E7%95%B0%E8%A6%8B-431663",
+        "https://kotobank.jp/word/%E5%A8%81%E5%8E%B3-431668",
+        "https://kotobank.jp/word/%E7%95%8F%E6%80%96-435587",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000008/files/697_ruby_20889/697_ruby_20889.txt"
+      ]
+    },
+    {
+      "questionId": "028",
+      "prompt": "さわら",
+      "answerEvidence": "鰆（さわら） 大辞泉・精選日国・JMdict 1574930・青空の本文表記19テキスト、同読ルビ12テキスト",
+      "wrongAnswerEvidence": "鯖（さば） 大辞泉・精選日国・JMdict 1299610・青空の本文表記131テキスト、同読ルビ56テキスト ｜ 鰍（かじか） 大辞泉・精選日国・JMdict 1207700・青空の本文表記47テキスト、同読ルビ21テキスト ｜ 鱈（たら） 大辞泉・精選日国・JMdict 1416790・青空の本文表記859テキスト、同読ルビ35テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "鰍「いなだ」と字通・本文の「どじょう」は鯖・鱈と別。鱈「だら」は「スケソウ鱈」の複合内の連濁。鰆の「さはら」は旧仮名。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B0%86-512727",
+        "https://kotobank.jp/word/%E9%AF%96-188412",
+        "https://kotobank.jp/word/%E9%B0%8D-461979",
+        "https://kotobank.jp/word/%E9%B1%88-563171",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000083/files/494_ruby_19911/494_ruby_19911.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001021/files/49373_ruby_39099/49373_ruby_39099.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001798/files/56773_ruby_58724/56773_ruby_58724.txt"
+      ]
+    },
+    {
+      "questionId": "029",
+      "prompt": "さんいつ",
+      "answerEvidence": "散逸（さんいつ） 大辞泉・精選日国・JMdict 1754680・青空の本文表記58テキスト、同読ルビ4テキスト",
+      "wrongAnswerEvidence": "散失（さんしつ） 大辞泉・精選日国・JMdict見出し未収録・青空の本文表記2テキスト、同読ルビ0テキスト ｜ 算出（さんしゅつ） 大辞泉・精選日国・JMdict 1303910・青空の本文表記77テキスト、同読ルビ0テキスト ｜ 三密（さんみつ） 大辞泉・精選日国・JMdict 2271630・青空の本文表記10テキスト、同読ルビ2テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "大辞泉・精選日国は散失を「さんしつ」とする。語釈にある散逸は同義語で、読み「さんいつ」の根拠にはしない。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%A3%E9%80%B8-512830",
+        "https://kotobank.jp/word/%E6%95%A3%E5%A4%B1-513587",
+        "https://kotobank.jp/word/%E7%AE%97%E5%87%BA-513724",
+        "https://kotobank.jp/word/%E4%B8%89%E5%AF%86-71523",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/237_ruby_20059/237_ruby_20059.txt"
+      ]
+    },
+    {
+      "questionId": "030",
+      "prompt": "くらむ",
+      "answerEvidence": "眩む（くらむ） 大辞泉・精選日国・JMdict 1980700・青空の本文表記170テキスト、同読ルビ98テキスト",
+      "wrongAnswerEvidence": "睨む（にらむ） 大辞泉・精選日国・JMdict 1569880・青空の本文表記359テキスト、同読ルビ123テキスト ｜ 絡む（からむ） 大辞泉・精選日国・JMdict 1548520・青空の本文表記62テキスト、同読ルビ32テキスト ｜ 恨む（うらむ） 大辞泉・精選日国・JMdict 1289780,2833583・青空の本文表記355テキスト、同読ルビ41テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9A%97%E3%82%80-485788",
+        "https://kotobank.jp/word/%E7%9D%A8%E3%82%80-593488",
+        "https://kotobank.jp/word/%E7%B5%A1%E3%82%80-467665",
+        "https://kotobank.jp/word/%E6%81%A8%E3%82%80-441945",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/3310_ruby_8278/3310_ruby_8278.txt"
+      ]
+    },
+    {
+      "questionId": "031",
+      "prompt": "ひょうせつ",
+      "answerEvidence": "剽窃（ひょうせつ） 大辞泉・精選日国・JMdict 1564770・青空の本文表記40テキスト、同読ルビ26テキスト",
+      "wrongAnswerEvidence": "評決（ひょうけつ） 大辞泉・精選日国・JMdict 1490050・青空の本文表記13テキスト、同読ルビ0テキスト ｜ 小説（しょうせつ） 大辞泉・精選日国・JMdict 1348430・青空の本文表記3582テキスト、同読ルビ8テキスト ｜ 盗窃（とうせつ） 大辞泉・精選日国・JMdict見出し未収録・青空の本文表記1テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "盗窃は大辞泉・精選日国で「とうせつ」。精選日国には旧字体「盗竊」の引用がある。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%89%BD%E7%AA%83-161931",
+        "https://kotobank.jp/word/%E8%A9%95%E6%B1%BA-613199",
+        "https://kotobank.jp/word/%E5%B0%8F%E8%AA%AC-79434",
+        "https://kotobank.jp/word/%E7%9B%97%E7%AA%83-580760",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/315_ruby_20040/315_ruby_20040.txt"
+      ]
+    },
+    {
+      "questionId": "032",
+      "prompt": "すいこう",
+      "answerEvidence": "推敲（すいこう） 大辞泉・精選日国・JMdict 1371250・青空の本文表記94テキスト、同読ルビ32テキスト",
+      "wrongAnswerEvidence": "施工（せこう） 大辞泉・精選日国・JMdict 1618920・青空の本文表記12テキスト、同読ルビ0テキスト ｜ 推挙（すいきょ） 大辞泉・精選日国・JMdict 1371090・青空の本文表記124テキスト、同読ルビ4テキスト ｜ 推奨（すいしょう） 大辞泉・精選日国・JMdict 1371120・青空の本文表記88テキスト、同読ルビ4テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "施工「しこう」を含め推敲「すいこう」および他の誤答と別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8E%A8%E6%95%B2-539689",
+        "https://kotobank.jp/word/%E6%96%BD%E5%B7%A5-518525",
+        "https://kotobank.jp/word/%E6%8E%A8%E6%8C%99-539619",
+        "https://kotobank.jp/word/%E6%8E%A8%E5%A5%A8-539802",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000042/files/2461_ruby_11008/2461_ruby_11008.txt"
+      ]
+    },
+    {
+      "questionId": "033",
+      "prompt": "いきしょうちん",
+      "answerEvidence": "意気消沈（いきしょうちん） 大辞泉・精選日国・JMdict 1156460・青空の本文表記29テキスト、同読ルビ0テキスト",
+      "wrongAnswerEvidence": "意気衝天（いきしょうてん） 大辞泉・精選日国・JMdict 1759920・青空の本文表記3テキスト、同読ルビ1テキスト ｜ 意気軒昂（いきけんこう） 大辞泉・精選日国・JMdict 1156440・青空の本文表記43テキスト、同読ルビ5テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E6%B6%88%E6%B2%88-431221",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%A1%9D%E5%A4%A9-431222",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97%E8%BB%92%E6%98%82-431202",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text/tree/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65"
+      ]
+    },
+    {
+      "questionId": "034",
+      "prompt": "ねつぞう",
+      "answerEvidence": "捏造（ねつぞう） 大辞泉・精選日国・JMdict 1567420・青空の本文表記136テキスト、同読ルビ56テキスト",
+      "wrongAnswerEvidence": "熱情（ねつじょう） 大辞泉・精選日国・JMdict 1467900・青空の本文表記729テキスト、同読ルビ2テキスト ｜ 熱量（ねつりょう） 大辞泉・精選日国・JMdict 1468010・青空の本文表記42テキスト、同読ルビ0テキスト ｜ 偽造（ぎぞう） 大辞泉・精選日国・JMdict 1224580・青空の本文表記114テキスト、同読ルビ1テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "捏造の辞書異読「でつぞう」と本文の歴史的仮名遣い「ねつざう」を照合。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8D%8F%E9%80%A0-576232",
+        "https://kotobank.jp/word/%E7%86%B1%E6%83%85-595223",
+        "https://kotobank.jp/word/%E7%86%B1%E9%87%8F-111455",
+        "https://kotobank.jp/word/%E5%81%BD%E9%80%A0-474157",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000025/files/1144_ruby_12163/1144_ruby_12163.txt"
+      ]
+    },
+    {
+      "questionId": "035",
+      "prompt": "ほころぶ",
+      "answerEvidence": "綻ぶ（ほころぶ） 大辞泉・精選日国・JMdict 2523720・青空の本文表記5テキスト、同読ルビ4テキスト",
+      "wrongAnswerEvidence": "転ぶ（ころぶ） 大辞泉・精選日国・JMdict 1582130・青空の本文表記194テキスト、同読ルビ18テキスト ｜ 滅ぶ（ほろぶ） 大辞泉・精選日国・JMdict 2013360・青空の本文表記66テキスト、同読ルビ6テキスト ｜ 喜ぶ（よろこぶ） 大辞泉・精選日国・JMdict 1218760・青空の本文表記1187テキスト、同読ルビ54テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "綻ぶ「ふくろぶ」、転ぶ「まろぶ・まるぶ」を含めても提示読みおよび誤答同士で重ならない。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B6%BB%E3%81%B6-617655",
+        "https://kotobank.jp/word/%E8%BB%A2%E3%81%B6-505622",
+        "https://kotobank.jp/word/%E6%BB%85%E3%81%B6-631852",
+        "https://kotobank.jp/word/%E5%96%9C%E3%81%B6-655266",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000885/files/3633_ruby_5944/3633_ruby_5944.txt"
+      ]
+    },
+    {
+      "questionId": "036",
+      "prompt": "かたつむり",
+      "answerEvidence": "蝸牛（かたつむり） 大辞泉・精選日国・JMdict 1572070・青空の本文表記165テキスト、同読ルビ80テキスト",
+      "wrongAnswerEvidence": "蛞蝓（なめくじ） 大辞泉・精選日国・JMdict 1571930・青空の本文表記58テキスト、同読ルビ38テキスト ｜ 蟷螂（かまきり） 大辞泉・JMdict 1585940・青空の本文表記95テキスト、同読ルビ47テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "蝸牛にチェスタートン邦訳の「なめくじ」単例と、宮沢賢治の同一作品別版の「なめくづら／なめくずら」。精選日国の蛞蝓の語誌は両生物の古い呼称の重なりを解説。蛞蝓「かたつむり」の独立見出しや本文ルビは未確認。蟷螂の「とうろう・いもじり」などは別。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9D%B8%E7%89%9B-43491",
+        "https://kotobank.jp/word/%E8%9B%9E%E8%9D%93-589878",
+        "https://kotobank.jp/word/%E8%9F%B7%E8%9E%82-436087",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000026/files/894_ruby_5790/894_ruby_5790.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001123/files/42932_ruby_35454/42932_ruby_35454.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000081/files/1923_ruby_9772/1923_ruby_9772.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000081/files/43760_ruby_17733/43760_ruby_17733.txt"
+      ]
+    },
+    {
+      "questionId": "037",
+      "prompt": "あいにく",
+      "answerEvidence": "生憎（あいにく） 大辞泉・精選日国・JMdict 1379210・青空の本文表記784テキスト、同読ルビ437テキスト",
+      "wrongAnswerEvidence": "愛憎（あいぞう） 大辞泉・精選日国・JMdict 1575670・青空の本文表記165テキスト、同読ルビ10テキスト ｜ 皮肉（ひにく） 大辞泉・精選日国・JMdict 1483900・青空の本文表記1836テキスト、同読ルビ46テキスト ｜ 愛嬌（あいきょう） 大辞泉・JMdict 1150620・青空の本文表記1100テキスト、同読ルビ304テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "生憎「あやにく」、愛憎「あいそ・あいそう」の本文例、愛嬌「あいぎょう」を含めて読みは別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%94%9F%E6%86%8E-421700",
+        "https://kotobank.jp/word/%E6%84%9B%E6%86%8E-421464",
+        "https://kotobank.jp/word/%E7%9A%AE%E8%82%89-611936",
+        "https://kotobank.jp/word/%E6%84%9B%E5%AC%8C-421190",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000006/files/1869_ruby_33306/1869_ruby_33306.txt"
+      ]
+    },
+    {
+      "questionId": "038",
+      "prompt": "ひるむ",
+      "answerEvidence": "怯む（ひるむ） 大辞泉・精選日国・JMdict 1236640・青空の本文表記46テキスト、同読ルビ40テキスト",
+      "wrongAnswerEvidence": "竦む（すくむ） 大辞泉・精選日国・JMdict 1570220・青空の本文表記67テキスト、同読ルビ41テキスト ｜ 緩む（ゆるむ） 大辞泉・精選日国・JMdict 1214430・青空の本文表記43テキスト、同読ルビ17テキスト",
+      "wrongChoicePairs": 1,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%80%AF%E3%82%80-614240",
+        "https://kotobank.jp/word/%E7%AB%A6%E3%82%80-541309",
+        "https://kotobank.jp/word/%E7%B7%A9%E3%82%80-652481",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000034/files/56908_ruby_64050/56908_ruby_64050.txt"
+      ]
+    },
+    {
+      "questionId": "039",
+      "prompt": "ちょうらく",
+      "answerEvidence": "凋落（ちょうらく） 大辞泉・精選日国・JMdict 1427490・青空の本文表記137テキスト、同読ルビ53テキスト",
+      "wrongAnswerEvidence": "墜落（ついらく） 大辞泉・精選日国・JMdict 1432240・青空の本文表記375テキスト、同読ルビ27テキスト ｜ 集落（しゅうらく） 大辞泉・精選日国・JMdict 1333800・青空の本文表記45テキスト、同読ルビ0テキスト ｜ 没落（ぼつらく） 大辞泉・精選日国・JMdict 1522040・青空の本文表記395テキスト、同読ルビ9テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%87%8B%E8%90%BD-569158",
+        "https://kotobank.jp/word/%E5%A2%9C%E8%90%BD-570374",
+        "https://kotobank.jp/word/%E9%9B%86%E8%90%BD-77470",
+        "https://kotobank.jp/word/%E6%B2%A1%E8%90%BD-630862",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/1587_ruby_18163/1587_ruby_18163.txt"
+      ]
+    },
+    {
+      "questionId": "040",
+      "prompt": "しゅうえん",
+      "answerEvidence": "終焉（しゅうえん） 大辞泉・精選日国・JMdict 1333050・青空の本文表記147テキスト、同読ルビ58テキスト",
+      "wrongAnswerEvidence": "修練（しゅうれん） 大辞泉・精選日国・JMdict 1594800・青空の本文表記183テキスト、同読ルビ1テキスト ｜ 終戦（しゅうせん） 大辞泉・精選日国・JMdict 1332900・青空の本文表記410テキスト、同読ルビ0テキスト ｜ 終点（しゅうてん） 大辞泉・精選日国・JMdict 1332950・青空の本文表記262テキスト、同読ルビ1テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "修練「しゅれん」、青空の終焉「おわり・いまわ」も別読みとして確認。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%82%E7%84%89-526307",
+        "https://kotobank.jp/word/%E4%BF%AE%E7%B7%B4-527891",
+        "https://kotobank.jp/word/%E7%B5%82%E6%88%A6-527081",
+        "https://kotobank.jp/word/%E7%B5%82%E7%82%B9-77236",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000027/files/2427_ruby_36013/2427_ruby_36013.txt"
+      ]
+    },
+    {
+      "questionId": "041",
+      "prompt": "わずらわしい",
+      "answerEvidence": "煩わしい（わずらわしい） 大辞泉・精選日国・JMdict 1481940・青空の本文表記117テキスト、同読ルビ33テキスト",
+      "wrongAnswerEvidence": "紛らわしい（まぎらわしい） 大辞泉・精選日国・JMdict 1504990・青空の本文表記29テキスト、同読ルビ5テキスト ｜ 汚らわしい（けがらわしい） 大辞泉・精選日国・JMdict 1178980・青空の本文表記92テキスト、同読ルビ19テキスト ｜ 疑わしい（うたがわしい） 大辞泉・精選日国・JMdict 1225530・青空の本文表記407テキスト、同読ルビ1テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E7%85%A9%E3%82%8F%E3%81%97%E3%81%84-665125",
+        "https://kotobank.jp/word/%E7%B4%9B%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-633603",
+        "https://kotobank.jp/word/%E6%B1%9A%E3%82%89%E3%82%8F%E3%81%97%E3%81%84-489618",
+        "https://kotobank.jp/word/%E7%96%91%E3%82%8F%E3%81%97%E3%81%84-440129",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000050/files/521_ruby_20582/521_ruby_20582.txt"
+      ]
+    },
+    {
+      "questionId": "042",
+      "prompt": "いんとく",
+      "answerEvidence": "隠匿（いんとく） 大辞泉・精選日国・JMdict 1170790・青空の本文表記123テキスト、同読ルビ30テキスト",
+      "wrongAnswerEvidence": "陰刻（いんこく） 大辞泉・精選日国・JMdict 1859610・青空の本文表記4テキスト、同読ルビ2テキスト ｜ 隠遁（いんとん） 大辞泉・精選日国・JMdict 1170820・青空の本文表記147テキスト、同読ルビ34テキスト ｜ 委託（いたく） 大辞泉・精選日国・JMdict 1156160・青空の本文表記118テキスト、同読ルビ3テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "隠匿「かくまう」系は本文の訓、陰刻・隠遁・委託の辞書読みとは別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9A%A0%E5%8C%BF-437820",
+        "https://kotobank.jp/word/%E9%99%B0%E5%88%BB-32857",
+        "https://kotobank.jp/word/%E9%9A%A0%E9%81%81-33172",
+        "https://kotobank.jp/word/%E5%A7%94%E8%A8%97-432908",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/1698_ruby/1698_ruby.txt"
+      ]
+    },
+    {
+      "questionId": "043",
+      "prompt": "きょうじゅ",
+      "answerEvidence": "享受（きょうじゅ） 大辞泉・精選日国・JMdict 1233280・青空の本文表記151テキスト、同読ルビ8テキスト",
+      "wrongAnswerEvidence": "教示（きょうじ） 大辞泉・精選日国・JMdict 1237140・青空の本文表記98テキスト、同読ルビ1テキスト ｜ 供与（きょうよ） 大辞泉・精選日国・JMdict 1233890・青空の本文表記19テキスト、同読ルビ2テキスト ｜ 饗応（きょうおう） 大辞泉・精選日国・JMdict 1238640・青空の本文表記282テキスト、同読ルビ104テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "教示「きょうし」、饗応「きょうよう」を確認。供与の「きょうよ」と饗応「きょうよう」は末尾の長音が異なる。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%AB%E5%8F%97-478286",
+        "https://kotobank.jp/word/%E6%95%99%E7%A4%BA-52679",
+        "https://kotobank.jp/word/%E4%BE%9B%E4%B8%8E-479094",
+        "https://kotobank.jp/word/%E9%A5%97%E5%BF%9C-477784",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000148/files/755_ruby_3617/755_ruby_3617.txt"
+      ]
+    },
+    {
+      "questionId": "044",
+      "prompt": "ぎょうぎょうしい",
+      "answerEvidence": "仰々しい（ぎょうぎょうしい） 大辞泉・精選日国・JMdict 1592070・青空の本文表記68テキスト、同読ルビ16テキスト",
+      "wrongAnswerEvidence": "禍々しい（まがまがしい） 大辞泉・JMdict 2057220・青空の本文表記2テキスト、同読ルビ1テキスト ｜ 刺々しい（とげとげしい） 大辞泉・精選日国・JMdict 1598720・青空の本文表記14テキスト、同読ルビ7テキスト ｜ 騒々しい（そうぞうしい） 大辞泉・精選日国・JMdict 1596440・青空の本文表記423テキスト、同読ルビ33テキスト ｜ 図々しい（ずうずうしい） 大辞泉・精選日国・JMdict 1595940・青空の本文表記254テキスト、同読ルビ29テキスト",
+      "wrongChoicePairs": 6,
+      "judgment": "適合",
+      "rationale": "図々しいの異形「ずずしい・ずーずーしい」、本文の旧仮名「づうづうしい」も別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BB%B0%E4%BB%B0%E3%81%97%E3%81%84-477999",
+        "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405",
+        "https://kotobank.jp/word/%E5%88%BA%E5%88%BA%E3%81%97%E3%81%84-583081",
+        "https://kotobank.jp/word/%E9%A8%92%E9%A8%92%E3%81%97%E3%81%84-552771",
+        "https://kotobank.jp/word/%E5%9B%B3%E5%9B%B3%E3%81%97%E3%81%84-540456",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000076/files/1284_ruby_13099/1284_ruby_13099.txt"
+      ]
+    },
+    {
+      "questionId": "045",
+      "prompt": "かいじゅう",
+      "answerEvidence": "懐柔（かいじゅう） 大辞泉・精選日国・JMdict 1200560・青空の本文表記63テキスト、同読ルビ12テキスト",
+      "wrongAnswerEvidence": "解除（かいじょ） 大辞泉・精選日国・JMdict 1199030・青空の本文表記149テキスト、同読ルビ0テキスト ｜ 改修（かいしゅう） 大辞泉・精選日国・JMdict 1200880・青空の本文表記96テキスト、同読ルビ0テキスト ｜ 懐旧（かいきゅう） 大辞泉・精選日国・JMdict 1200540・青空の本文表記91テキスト、同読ルビ4テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "解除の仏語「げじょ」と本文の旧仮名「かいぢよ」を照合。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%87%90%E6%9F%94-457529",
+        "https://kotobank.jp/word/%E8%A7%A3%E9%99%A4-42494",
+        "https://kotobank.jp/word/%E6%94%B9%E4%BF%AE-457524",
+        "https://kotobank.jp/word/%E6%87%90%E6%97%A7-457019",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000879/files/155_ruby_1146/155_ruby_1146.txt"
+      ]
+    },
+    {
+      "questionId": "046",
+      "prompt": "がんちく",
+      "answerEvidence": "含蓄（がんちく） 大辞泉・精選日国・JMdict 1216950・青空の本文表記218テキスト、同読ルビ47テキスト",
+      "wrongAnswerEvidence": "蘊蓄（うんちく） 大辞泉・精選日国・JMdict 1571830・青空の本文表記74テキスト、同読ルビ46テキスト ｜ 建築（けんちく） 大辞泉・精選日国・JMdict 1257500・青空の本文表記1315テキスト、同読ルビ12テキスト ｜ 貯蓄（ちょちく） 大辞泉・精選日国・JMdict 1597700・青空の本文表記203テキスト、同読ルビ3テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E5%90%AB%E8%93%84-470793",
+        "https://kotobank.jp/word/%E8%98%8A%E8%93%84-442642",
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AF%89-60867",
+        "https://kotobank.jp/word/%E8%B2%AF%E8%93%84-98394",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000035/files/2277_ruby_4166/2277_ruby_4166.txt"
+      ]
+    },
+    {
+      "questionId": "047",
+      "prompt": "せつじょく",
+      "answerEvidence": "雪辱（せつじょく） 大辞泉・精選日国・JMdict 1386640・青空の本文表記26テキスト、同読ルビ6テキスト",
+      "wrongAnswerEvidence": "屈辱（くつじょく） 大辞泉・精選日国・JMdict 1246600・青空の本文表記473テキスト、同読ルビ14テキスト ｜ 切除（せつじょ） 大辞泉・精選日国・JMdict 1385090・青空の本文表記20テキスト、同読ルビ0テキスト ｜ 摂食（せっしょく） 大辞泉・精選日国・JMdict 1385720・青空の本文表記6テキスト、同読ルビ0テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9B%AA%E8%BE%B1-548195",
+        "https://kotobank.jp/word/%E5%B1%88%E8%BE%B1-484313",
+        "https://kotobank.jp/word/%E5%88%87%E9%99%A4-548166",
+        "https://kotobank.jp/word/%E6%91%82%E9%A3%9F-157590",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000160/files/1251_ruby_16560/1251_ruby_16560.txt"
+      ]
+    },
+    {
+      "questionId": "048",
+      "prompt": "けんそん",
+      "answerEvidence": "謙遜（けんそん） 大辞泉・精選日国・JMdict 1260240・青空の本文表記651テキスト、同読ルビ192テキスト",
+      "wrongAnswerEvidence": "欠損（けっそん） 大辞泉・精選日国・JMdict 1254040・青空の本文表記56テキスト、同読ルビ3テキスト ｜ 減損（げんそん） 大辞泉・精選日国・JMdict 1682960・青空の本文表記10テキスト、同読ルビ0テキスト ｜ 謙譲（けんじょう） 大辞泉・精選日国・JMdict 1260210・青空の本文表記180テキスト、同読ルビ9テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "辞書の異読と青空文庫の本文ルビを照合。提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AC%99%E9%81%9C-492607",
+        "https://kotobank.jp/word/%E6%AC%A0%E6%90%8D-490649",
+        "https://kotobank.jp/word/%E6%B8%9B%E6%90%8D-492610",
+        "https://kotobank.jp/word/%E8%AC%99%E8%AD%B2-492278",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/55404_ruby_72592/55404_ruby_72592.txt"
+      ]
+    },
+    {
+      "questionId": "049",
+      "prompt": "たずさえる",
+      "answerEvidence": "携える（たずさえる） 大辞泉・精選日国・JMdict 1250650・青空の本文表記18テキスト、同読ルビ4テキスト",
+      "wrongAnswerEvidence": "蓄える（たくわえる） 大辞泉・精選日国・JMdict 1596860・青空の本文表記29テキスト、同読ルビ5テキスト ｜ 支える（ささえる） 大辞泉・精選日国・JMdict 1310090・青空の本文表記344テキスト、同読ルビ19テキスト ｜ 湛える（たたえる） 大辞泉・精選日国・JMdict 1982910・青空の本文表記26テキスト、同読ルビ12テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "支える「つかえる・つっかえる」を含めて別。「たづさへる・たくはへる・ささへる・たたへる」は旧仮名。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E6%90%BA%E3%81%88%E3%82%8B-560561",
+        "https://kotobank.jp/word/%E8%93%84%E3%81%88%E3%82%8B-559969",
+        "https://kotobank.jp/word/%E6%94%AF%E3%81%88%E3%82%8B-510111",
+        "https://kotobank.jp/word/%E6%B9%9B%E3%81%88%E3%82%8B-560678",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000081/files/42346_ruby_15892/42346_ruby_15892.txt"
+      ]
+    },
+    {
+      "questionId": "050",
+      "prompt": "ひいき",
+      "answerEvidence": "贔屓（ひいき） 大辞泉・精選日国・JMdict 1573200・青空の本文表記506テキスト、同読ルビ255テキスト",
+      "wrongAnswerEvidence": "筆記（ひっき） 大辞泉・精選日国・JMdict 1487800・青空の本文表記368テキスト、同読ルビ1テキスト ｜ 兵器（へいき） 大辞泉・精選日国・JMdict 1506320・青空の本文表記243テキスト、同読ルビ1テキスト ｜ 意気（いき） 大辞泉・精選日国・JMdict 1156430・青空の本文表記2413テキスト、同読ルビ16テキスト",
+      "wrongChoicePairs": 3,
+      "judgment": "適合",
+      "rationale": "贔屓「ひき・びし」と複合内連濁「びいき」を照合。筆記「ひつき」は本文で促音を大きな仮名で記した例で、提示「ひいき」とは別。 提示読みの誤答と誤答同士の実用共有は未確認。",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B4%94%E5%B1%93-607919",
+        "https://kotobank.jp/word/%E7%AD%86%E8%A8%98-610704",
+        "https://kotobank.jp/word/%E5%85%B5%E5%99%A8-128826",
+        "https://kotobank.jp/word/%E6%84%8F%E6%B0%97-431127",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/1698_ruby/1698_ruby.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000023/files/55437_ruby_76492/55437_ruby_76492.txt"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-13T21:13:26.246798+00:00"
+}

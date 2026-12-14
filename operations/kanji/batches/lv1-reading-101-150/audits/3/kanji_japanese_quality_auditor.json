@@ -1,0 +1,317 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 3,
+  "snapshotSha256": "8d3e6f29b35b3a9994a535c559dcffdc93873a4ff41ba36269c510ae1466b873",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイル全文、TSV・根拠と各SHAおよびsnapshot再計算一致。",
+  "summary": "全50問をLv1読み→表記で許容またはLv1内の境界と判定。明確な要修正0。",
+  "findings": [],
+  "results": [
+    {
+      "questionId": "101",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "川遊びで身近。浅場はあさ、早瀬・川瀬はせで競い、水辺が共通。"
+    },
+    {
+      "questionId": "102",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "毛糸の工作で聞く。編み目と編み針は同じ作業語であみの後を選べる。"
+    },
+    {
+      "questionId": "103",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "症状の現れは自然な用例。荒れ・哀れは字形と読みが近い。"
+    },
+    {
+      "questionId": "104",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "身近な食材。厚揚げも食材、素揚げと唐揚げは調理の語であげを共有。"
+    },
+    {
+      "questionId": "105",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "一息つくの場面。全候補がひとと四拍を共有。"
+    },
+    {
+      "questionId": "106",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "雷の光。稲穂・稲光はいなを共有。稲光は同じ現象。"
+    },
+    {
+      "questionId": "107",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "会話では身近で更の字はやや難しい。二字四拍の時間語で競合。"
+    },
+    {
+      "questionId": "108",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "海辺などの具体語。砂場・水場とはば、岩間とはいわが共通。"
+    },
+    {
+      "questionId": "109",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "盛り付けの語。小皿と平皿は大きさ・形で使い分ける同じ道具。"
+    },
+    {
+      "questionId": "110",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "水遊び。浮き草と浮き袋も同形で、浮き袋は用途も近い。"
+    },
+    {
+      "questionId": "111",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "出入口の語。裏道・裏庭はうら、間口はぐちを共有。"
+    },
+    {
+      "questionId": "112",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "記録の比較。下回るは対語、出回るはまわるを共有。"
+    },
+    {
+      "questionId": "113",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "通学や道案内。裏通りと表通りは後半、大回りは前半で競う。"
+    },
+    {
+      "questionId": "114",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "工作で身近。折り目・折り箱ともおりを共有する同型語。"
+    },
+    {
+      "questionId": "115",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "起床や登校の具体語。全候補が寝に関する三拍で、寝相は長音も近い。"
+    },
+    {
+      "questionId": "116",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "国語の授業。訓読みは対になる用語。棒読みもよみを共有。"
+    },
+    {
+      "questionId": "117",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "外出や家事の語。同じいもので語頭が競合。"
+    },
+    {
+      "questionId": "118",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "下校の具体語。回り道・寄り道・通り道も移動の語でりみちが共通。"
+    },
+    {
+      "questionId": "119",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "表情の描写。目付きは顔の部位。手付き・腰付きも身体とつきを共有。"
+    },
+    {
+      "questionId": "120",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "通学や遠足の道具。水道・水槽はすいと末尾が共通で、と・ど・その差。"
+    },
+    {
+      "questionId": "121",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "散歩や自然観察。海辺と浜辺はべ、川岸はかわを共有。"
+    },
+    {
+      "questionId": "122",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "外遊び。日陰・物陰・葉陰はかげを共有。葉陰の身近さには差がある。"
+    },
+    {
+      "questionId": "123",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "学校や遊びのルール。締まり・止まり・詰まりは同形三拍の初拍差。"
+    },
+    {
+      "questionId": "124",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "表情の描写。全候補が部位名ともと。耳元・目元は顔の近くでも競合。"
+    },
+    {
+      "questionId": "125",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "天気で具体的。先行きは抽象的、奥行きは別場面でもゆきと四拍が共通。"
+    },
+    {
+      "questionId": "126",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "絵本や観察で身近。小鳩は鳥、小鹿・小熊と三拍の動物語。"
+    },
+    {
+      "questionId": "127",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "店や贈り物。品数はしな、果物と建物はものを共有。果物は売り場でも競う。"
+    },
+    {
+      "questionId": "128",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "提出・応募の掲示の語。貸切・踏切の二字表記も掲示で見てきりを共有。"
+    },
+    {
+      "questionId": "129",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "塗り絵などの色名。いろを共有し、茶色・黄色は三拍も同じ。"
+    },
+    {
+      "questionId": "130",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "給食の野菜。大豆は食材、代金と台本はだいと末尾んが同じ。"
+    },
+    {
+      "questionId": "131",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "持ち物や絵本。宝箱と宝船は漢字二字五拍のたからを共有。"
+    },
+    {
+      "questionId": "132",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "育てる場面の語。植木はえ、若木はぎで競う木の語。"
+    },
+    {
+      "questionId": "133",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "遊びで身近。手近の表記は難しいが、手順と手＋一字で照合できる。"
+    },
+    {
+      "questionId": "134",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "道案内。手間はてま、出前と名前はまえ。出前は清濁差。"
+    },
+    {
+      "questionId": "135",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "外出の動作。見掛けると仕掛けるも掛けると四拍を共有。"
+    },
+    {
+      "questionId": "136",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "冬の道具。紙袋・胃袋とぶくろを共有、胃袋は四拍も一致。"
+    },
+    {
+      "questionId": "137",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "移動や作業の語。土中は清濁、中途は順序、空中は末尾。"
+    },
+    {
+      "questionId": "138",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "朝の具体的な空。夕焼けは空の色、日焼け・霜焼けもやけを共有。"
+    },
+    {
+      "questionId": "139",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "季節の空。夕空・夜空・星空はぞらの読みを共有。"
+    },
+    {
+      "questionId": "140",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "雨が降りそうな空。雨具はあまぐ、雪雲・朝雲はぐもを共有。"
+    },
+    {
+      "questionId": "141",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "寺社の設備。階段・一段はだん、石垣はいし。全候補が四拍で競う。"
+    },
+    {
+      "questionId": "142",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "食卓の語。黒豆と空豆は四拍二字の食品語でまめが共通。"
+    },
+    {
+      "questionId": "143",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "春の観察。三拍の葉の語でばを共有。"
+    },
+    {
+      "questionId": "144",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "家庭や教室の収納。棚の語でだなを共有。書棚は三拍も一致。"
+    },
+    {
+      "questionId": "145",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "食事で身近でも碗と茶瓶に初見感。茶番は一拍差、茶瓶は茶と器が共通。"
+    },
+    {
+      "questionId": "146",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "台所の語。膨張は字が難しいが校長とともに四拍の初拍差。"
+    },
+    {
+      "questionId": "147",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "食卓の語。熱湯と納得は初拍と末拍の別の位置で競う。"
+    },
+    {
+      "questionId": "148",
+      "levelFit": "境界",
+      "directionFit": "適",
+      "rationale": "駅の身近な語。改作は難しめでも全候補が一拍差。"
+    },
+    {
+      "questionId": "149",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "絵本の具体語。貨車・馬車は初拍差。客車も同じ鉄道の語。"
+    },
+    {
+      "questionId": "150",
+      "levelFit": "許容",
+      "directionFit": "適",
+      "rationale": "冬の登校や観察。柱状の見た目とばしらが共通、水柱は五拍も同じ。"
+    }
+  ],
+  "receivedAt": "2026-12-11T00:59:40.636700+00:00"
+}

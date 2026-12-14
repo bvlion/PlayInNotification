@@ -1,0 +1,328 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 4,
+  "snapshotSha256": "9e14a6d0bdab37845d96170f6a9b5ec9b0ccb69f15f117ebee2013abd9d7bc50",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 109,
+    "wrongChoicePairs": 68
+  },
+  "inputVerification": "TSVの表記・読み・順序と根拠JSONの全行が一致。各SHAと再計算したスナップショットが一致。",
+  "summary": "全159件を指定辞書と独立JMdictで照合。提示読みと一致する選択肢が全問で1件。正誤指摘と未解決は0。",
+  "notes": {
+    "172": "細道の見出しはほそみち。語義にこみちが出る。小径は選択肢外の別表記。",
+    "175": "粉雪と小雪はこゆきも共有するが、提示こなゆきで正答は一意。",
+    "176": "木の実このみ、木の芽このめの別読みは提示このはに該当しない。",
+    "188": "海面・湖面は古語うみづらの表記として併記されるが、提示こめんで正答は一意。"
+  },
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/細道-630303#w-630303",
+    "https://kotobank.jp/word/海面-441518#w-1889215"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "151",
+      "writtenForm": "朝顔",
+      "reading": "あさがお",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "152",
+      "writtenForm": "初雪",
+      "reading": "はつゆき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "153",
+      "writtenForm": "山里",
+      "reading": "やまざと",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "154",
+      "writtenForm": "浜辺",
+      "reading": "はまべ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "155",
+      "writtenForm": "雪解け",
+      "reading": "ゆきどけ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "156",
+      "writtenForm": "横顔",
+      "reading": "よこがお",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "157",
+      "writtenForm": "雨宿り",
+      "reading": "あまやどり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "158",
+      "writtenForm": "誤り",
+      "reading": "あやまり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "159",
+      "writtenForm": "一際",
+      "reading": "ひときわ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "160",
+      "writtenForm": "息抜き",
+      "reading": "いきぬき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "161",
+      "writtenForm": "心構え",
+      "reading": "こころがまえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "162",
+      "writtenForm": "居間",
+      "reading": "いま",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "163",
+      "writtenForm": "外側",
+      "reading": "そとがわ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "164",
+      "writtenForm": "大声",
+      "reading": "おおごえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "165",
+      "writtenForm": "大盛り",
+      "reading": "おおもり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "166",
+      "writtenForm": "大勢",
+      "reading": "おおぜい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "167",
+      "writtenForm": "表向き",
+      "reading": "おもてむき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "168",
+      "writtenForm": "手慣れる",
+      "reading": "てなれる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "169",
+      "writtenForm": "海沿い",
+      "reading": "うみぞい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "170",
+      "writtenForm": "空模様",
+      "reading": "そらもよう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "171",
+      "writtenForm": "小雨",
+      "reading": "こさめ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "172",
+      "writtenForm": "小道",
+      "reading": "こみち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "173",
+      "writtenForm": "出来事",
+      "reading": "できごと",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "174",
+      "writtenForm": "風向き",
+      "reading": "かざむき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "175",
+      "writtenForm": "粉雪",
+      "reading": "こなゆき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "176",
+      "writtenForm": "木の葉",
+      "reading": "このは",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "177",
+      "writtenForm": "桜",
+      "reading": "さくら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "178",
+      "writtenForm": "曲がる",
+      "reading": "まがる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "179",
+      "writtenForm": "潮風",
+      "reading": "しおかぜ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "180",
+      "writtenForm": "白髪",
+      "reading": "しらが",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "181",
+      "writtenForm": "砂場",
+      "reading": "すなば",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "182",
+      "writtenForm": "扇風機",
+      "reading": "せんぷうき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "183",
+      "writtenForm": "縮む",
+      "reading": "ちぢむ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "184",
+      "writtenForm": "通り道",
+      "reading": "とおりみち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "185",
+      "writtenForm": "下書き",
+      "reading": "したがき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "186",
+      "writtenForm": "節分",
+      "reading": "せつぶん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "187",
+      "writtenForm": "星空",
+      "reading": "ほしぞら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "188",
+      "writtenForm": "湖面",
+      "reading": "こめん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "189",
+      "writtenForm": "夕暮れ",
+      "reading": "ゆうぐれ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "190",
+      "writtenForm": "豆腐",
+      "reading": "とうふ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "191",
+      "writtenForm": "運賃",
+      "reading": "うんちん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "192",
+      "writtenForm": "車両",
+      "reading": "しゃりょう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "193",
+      "writtenForm": "天気",
+      "reading": "てんき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "194",
+      "writtenForm": "日陰",
+      "reading": "ひかげ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "195",
+      "writtenForm": "漬物",
+      "reading": "つけもの",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "196",
+      "writtenForm": "冬至",
+      "reading": "とうじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "197",
+      "writtenForm": "草原",
+      "reading": "そうげん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "198",
+      "writtenForm": "雷雲",
+      "reading": "らいうん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "199",
+      "writtenForm": "春風",
+      "reading": "はるかぜ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "200",
+      "writtenForm": "夜明け",
+      "reading": "よあけ",
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-11T11:21:10.766414+00:00"
+}

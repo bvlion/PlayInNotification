@@ -1,0 +1,414 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 6,
+  "snapshotSha256": "747941abd6412c23aecd996d6948ced3aeea3de66c78c325509e97510be5052c",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 143,
+    "wrongChoicePairs": 136
+  },
+  "inputVerification": "固定TSV全行と根拠JSON、個別SHAとスナップショット再計算が一致。",
+  "summary": "全193候補の辞書登録読みと青空文庫17,436点の付訓を照合。一般的な見出しと本文例を区別。要修正4問。",
+  "sourceScopeNotes": "263・279・294・296の該当読みは大辞泉・精選版日国で見出しを未確認。複数作品の同義の本文付訓に基づく。262薄暗いと282雫の単発付訓は出題読みとは異なる。288胡椒のとうがらしは語釈。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/揚物-423828"
+  ],
+  "boundaryNotes": [
+    {
+      "questionId": "258",
+      "reason": "微笑にえ／ゑと振った3文献は動詞連用形。候補の単独名詞えみを示す見出し・用例は未確認。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000275/card1675.html",
+        "https://www.aozora.gr.jp/cards/000275/card4713.html",
+        "https://www.aozora.gr.jp/cards/001529/card50685.html"
+      ]
+    },
+    {
+      "questionId": "268",
+      "reason": "泉鏡花『葛飾砂子』の優《おとな》しいは同義の一例。直接競合する本文ルビの扱いを後日判断。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000050/card48390.html"
+      ]
+    },
+    {
+      "questionId": "284",
+      "reason": "雨天のしけは泣き顔を雨天に見立てた単発用例、荒天のしけは航海に関する文献。一般的な共通読みとは区別。",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000264/card42773.html",
+        "https://www.aozora.gr.jp/cards/000290/card1806.html"
+      ]
+    },
+    {
+      "questionId": "260",
+      "reason": "大丈夫と丈夫にますらおの古訓・同義用例があるが、だいじょうぶの提示とは衝突しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/益荒男-634361"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "COR6-263",
+      "questionId": "263",
+      "choice": "終日",
+      "reason": "複数著者が一日じゅうを表す文脈で、終日に提示と同じいちにちのルビを付けている。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000096/card936.html",
+        "https://www.aozora.gr.jp/cards/000183/card45300.html",
+        "https://www.aozora.gr.jp/cards/000212/card46451.html"
+      ]
+    },
+    {
+      "id": "COR6-279",
+      "questionId": "279",
+      "choice": "言語",
+      "reason": "複数著者が言葉を表す文脈で、言語に提示と同じことばのルビを付けている。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000006/card46659.html",
+        "https://www.aozora.gr.jp/cards/000023/card1702.html",
+        "https://www.aozora.gr.jp/cards/000050/card4582.html"
+      ]
+    },
+    {
+      "id": "COR6-294",
+      "questionId": "294",
+      "choice": "夜中・夜半",
+      "reason": "誤答同士のよなかを本文で確認。夜半は複数著者・翻訳者で夜の半ばを同じように表す。提示まよなかの正答の一意性は保たれる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000012/card198.html",
+        "https://www.aozora.gr.jp/cards/000019/card44423.html",
+        "https://www.aozora.gr.jp/cards/000025/card1146.html"
+      ]
+    },
+    {
+      "id": "COR6-296",
+      "questionId": "296",
+      "choice": "友人・親友",
+      "reason": "複数著者が友人、親友を友達の意味でともだちと振る。提示読みと衝突し、誤答同士でも重なる。",
+      "status": "open",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/6/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://www.aozora.gr.jp/cards/000077/card1323.html",
+        "https://www.aozora.gr.jp/cards/000150/card46615.html",
+        "https://www.aozora.gr.jp/cards/000153/card45460.html",
+        "https://www.aozora.gr.jp/cards/000207/card47129.html",
+        "https://www.aozora.gr.jp/cards/000255/card47436.html"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "questionId": "251",
+      "writtenForm": "向日葵",
+      "reading": "ひまわり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "252",
+      "writtenForm": "峠",
+      "reading": "とうげ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "253",
+      "writtenForm": "意地悪",
+      "reading": "いじわる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "254",
+      "writtenForm": "山登り",
+      "reading": "やまのぼり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "255",
+      "writtenForm": "相撲",
+      "reading": "すもう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "256",
+      "writtenForm": "夕映え",
+      "reading": "ゆうばえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "257",
+      "writtenForm": "粗筋",
+      "reading": "あらすじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "258",
+      "writtenForm": "笑み",
+      "reading": "えみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "259",
+      "writtenForm": "入江",
+      "reading": "いりえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "260",
+      "writtenForm": "大丈夫",
+      "reading": "だいじょうぶ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "261",
+      "writtenForm": "紫陽花",
+      "reading": "あじさい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "262",
+      "writtenForm": "薄暗い",
+      "reading": "うすぐらい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "263",
+      "writtenForm": "一日",
+      "reading": "いちにち",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "264",
+      "writtenForm": "雷",
+      "reading": "かみなり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "265",
+      "writtenForm": "居場所",
+      "reading": "いばしょ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "266",
+      "writtenForm": "片付け",
+      "reading": "かたづけ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "267",
+      "writtenForm": "大雪",
+      "reading": "おおゆき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "268",
+      "writtenForm": "大人しい",
+      "reading": "おとなしい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "269",
+      "writtenForm": "縁側",
+      "reading": "えんがわ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "270",
+      "writtenForm": "鰹節",
+      "reading": "かつおぶし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "271",
+      "writtenForm": "案山子",
+      "reading": "かかし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "272",
+      "writtenForm": "更に",
+      "reading": "さらに",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "273",
+      "writtenForm": "女心",
+      "reading": "おんなごころ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "274",
+      "writtenForm": "小包",
+      "reading": "こづつみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "275",
+      "writtenForm": "渚",
+      "reading": "なぎさ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "276",
+      "writtenForm": "気持ち",
+      "reading": "きもち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "277",
+      "writtenForm": "森林",
+      "reading": "しんりん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "278",
+      "writtenForm": "手回し",
+      "reading": "てまわし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "279",
+      "writtenForm": "言葉",
+      "reading": "ことば",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "280",
+      "writtenForm": "錆びる",
+      "reading": "さびる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "281",
+      "writtenForm": "大晦日",
+      "reading": "おおみそか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "282",
+      "writtenForm": "雫",
+      "reading": "しずく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "283",
+      "writtenForm": "力持ち",
+      "reading": "ちからもち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "284",
+      "writtenForm": "曇天",
+      "reading": "どんてん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "285",
+      "writtenForm": "押入れ",
+      "reading": "おしいれ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "286",
+      "writtenForm": "折角",
+      "reading": "せっかく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "287",
+      "writtenForm": "秋風",
+      "reading": "あきかぜ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "288",
+      "writtenForm": "唐辛子",
+      "reading": "とうがらし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "289",
+      "writtenForm": "隣",
+      "reading": "となり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "290",
+      "writtenForm": "年明け",
+      "reading": "としあけ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "291",
+      "writtenForm": "手拭い",
+      "reading": "てぬぐい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "292",
+      "writtenForm": "砂丘",
+      "reading": "さきゅう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "293",
+      "writtenForm": "味噌汁",
+      "reading": "みそしる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "294",
+      "writtenForm": "真夜中",
+      "reading": "まよなか",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "295",
+      "writtenForm": "木立",
+      "reading": "こだち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "296",
+      "writtenForm": "友達",
+      "reading": "ともだち",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "297",
+      "writtenForm": "天麩羅",
+      "reading": "てんぷら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "298",
+      "writtenForm": "落葉",
+      "reading": "おちば",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "299",
+      "writtenForm": "雨合羽",
+      "reading": "あまがっぱ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "300",
+      "writtenForm": "細長い",
+      "reading": "ほそながい",
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T20:11:25.286782+00:00"
+}

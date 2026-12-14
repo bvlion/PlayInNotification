@@ -1,0 +1,949 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "00f025018303338e4e81193d0dd1a041e617f5c0ac5c9788bd4a62778f8b5231",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 143,
+    "wrongChoicePairs": 148
+  },
+  "reportSha256": "3a1ca7eebc359407273e31cf00b2d86a748d59b83a8a441f053ab87f818cced2",
+  "inputVerification": "固定スナップショット・件数・全50行のSHAを照合。",
+  "summary": "利用上限で最終報告前に中断。完了ファイルの全50問・143誤答・148組を固定入力と照合して回収。全50行で正誤上の指摘なし。",
+  "findings": [],
+  "boundaryNotes": [],
+  "results": [
+    {
+      "questionId": "051",
+      "prompt": "こがらし",
+      "answerEvidence": "木枯らし＝こがらし（公開辞書・JMdict 1593140、青空文庫 同表記同仮名の全語0／分割・送り仮名24）",
+      "wrongAnswerEvidence": "気晴らし＝きばらし（公開辞書・JMdict 1222390、青空文庫 同表記同仮名の全語0／分割・送り仮名1） ／ 見晴らし＝みはらし（公開辞書・JMdict 1259770、青空文庫 同表記同仮名の全語0／分割・送り仮名4）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。青空文庫「木枯《こが》らし」「気晴《きば》らし」の送り仮名付き実例で表記範囲を確認。「木枯《こがらし》らしく」の後続「らしく」は助動詞。",
+      "sources": [
+        "https://kotobank.jp/word/木枯らし-498760",
+        "https://www.aozora.gr.jp/cards/000290/card24377.html",
+        "https://kotobank.jp/word/気晴らし-51410",
+        "https://kotobank.jp/word/見晴し-639484",
+        "https://www.aozora.gr.jp/cards/001034/card4823.html",
+        "https://kotobank.jp/word/気晴し-475374",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "052",
+      "prompt": "のれん",
+      "answerEvidence": "暖簾＝のれん・のうれん・のんれん（公開辞書・JMdict 1419890、青空文庫 同表記同仮名の全語559／分割・送り仮名0）",
+      "wrongAnswerEvidence": "可憐＝かれん（公開辞書・JMdict 1191250、青空文庫 同表記同仮名の全語416／分割・送り仮名0） ／ 未練＝みれん（公開辞書・JMdict 1528130、青空文庫 同表記同仮名の全語110／分割・送り仮名0） ／ 悲恋＝ひれん（公開辞書・JMdict 1483360、青空文庫 同表記同仮名の全語2／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。暖簾には「のうれん・のんれん」もある。可憐の「可憐《いじら》しい」は仮名を伴う別語義の義訓。",
+      "sources": [
+        "https://kotobank.jp/word/暖簾-22945",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html",
+        "https://kotobank.jp/word/可憐-468432",
+        "https://kotobank.jp/word/未練-640494",
+        "https://kotobank.jp/word/悲恋-614295",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "053",
+      "prompt": "いるか",
+      "answerEvidence": "海豚＝いるか（公開辞書・JMdict 1201670、青空文庫 同表記同仮名の全語61／分割・送り仮名0）",
+      "wrongAnswerEvidence": "五日＝いつか・ごにち（公開辞書・JMdict 1268570、青空文庫 同表記同仮名の全語48／分割・送り仮名0、JMnedictの他の固有名読み いつかいち） ／ 田舎＝いなか・でんしゃ・でんじゃ（公開辞書・JMdict 1442750・2771530、青空文庫 同表記同仮名の全語1166／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。五日の「ごんち」は『三四郎』の会話。『氷河』の「海豚《ふぐ》」は腹のふくらみの比喩に現れる一例。田舎には別語義の「でんしゃ・でんじゃ」がある。",
+      "sources": [
+        "https://kotobank.jp/word/海豚-436539",
+        "https://www.aozora.gr.jp/cards/000027/card4624.html",
+        "https://kotobank.jp/word/五日-433924",
+        "https://kotobank.jp/word/田舎-435068",
+        "https://www.aozora.gr.jp/cards/000148/card794.html",
+        "https://www.aozora.gr.jp/cards/000037/card42808.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "054",
+      "prompt": "くらげ",
+      "answerEvidence": "海月＝くらげ（公開辞書・JMdict 1592420、青空文庫 同表記同仮名の全語81／分割・送り仮名0、JMnedictの他の固有名読み うつき・うみづき・かいげつ・かいずき・かいつき・かるな・みずき・みつき・みづき）",
+      "wrongAnswerEvidence": "木陰＝こかげ（公開辞書・JMdict 1534570、青空文庫 同表記同仮名の全語39／分割・送り仮名0） ／ 暗闇＝くらやみ・くれやみ（公開辞書・JMdict 1154370、青空文庫 同表記同仮名の全語263／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。『大辞泉』『精選版日国』とも水母と海月を「くらげ」の表記に収録。「海月（かいげつ）」は別見出し。暗闇「くらがり」は本文の暗所を指す義訓。",
+      "sources": [
+        "https://kotobank.jp/word/水母-171775",
+        "https://kotobank.jp/word/海月-457138",
+        "https://www.aozora.gr.jp/cards/000009/card43471.html",
+        "https://kotobank.jp/word/木陰-498655",
+        "https://kotobank.jp/word/暗闇-485821",
+        "https://www.aozora.gr.jp/cards/000048/card48803.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "055",
+      "prompt": "ゆず",
+      "answerEvidence": "柚子＝ゆず（公開辞書・JMdict 1605750、青空文庫 同表記同仮名の全語27／分割・送り仮名0、JMnedictの他の固有名読み ゆうこ・ゆうし・ゆこ・ゆずこ）",
+      "wrongAnswerEvidence": "地図＝ちず（公開辞書・JMdict 1421290、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 湯水＝ゆみず・とうすい（公開辞書・JMdict 1774260、青空文庫 同表記同仮名の全語2／分割・送り仮名0） ／ 数珠＝じゅず・ずず・ずじゅ・じゅじゅ（公開辞書・JMdict 1373080、青空文庫 同表記同仮名の全語170／分割・送り仮名0） ／ 絵図＝えず・かいず（公開辞書・JMdict 1202330、青空文庫 同表記同仮名の全語2／分割・送り仮名0） ／ 百舌＝もず（公開辞書・JMdict 1488290、青空文庫 同表記同仮名の全語62／分割・送り仮名0）",
+      "wrongChoicePairs": 10,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補5件の衝突0件。候補同士10組で確認範囲の読みの共有0組。数珠の「じゅず・ずず・ずじゅ」、百科本文の「じゅじゅ」、字通の「じゆず」、青空文庫の「数珠茅《じゆずがや》」を区別。「じゆず」には語頭の「じ」がある。「絵図《いいじい》」は琉球織物の文脈。「柚子《みかん》」は翻訳での一例。",
+      "sources": [
+        "https://kotobank.jp/word/ゆず-12739",
+        "https://kotobank.jp/word/柚子-1776316",
+        "https://www.aozora.gr.jp/cards/000106/card2415.html",
+        "https://kotobank.jp/word/地図-96154",
+        "https://kotobank.jp/word/湯水-652249",
+        "https://kotobank.jp/word/数珠-77740",
+        "https://kotobank.jp/word/絵図-162041",
+        "https://kotobank.jp/word/百舌-645581",
+        "https://www.aozora.gr.jp/cards/000050/card3244.html",
+        "https://www.aozora.gr.jp/cards/000106/card52958.html",
+        "https://www.aozora.gr.jp/cards/001520/card51820.html",
+        "https://www.aozora.gr.jp/cards/000019/card4376.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "056",
+      "prompt": "あでやか",
+      "answerEvidence": "艶やか＝あでやか・つややか（公開辞書・JMdict 1177720・2682080、青空文庫 同表記同仮名の全語0／分割・送り仮名79）",
+      "wrongAnswerEvidence": "鮮やか＝あざやか（公開辞書・JMdict 1392500、青空文庫 同表記同仮名の全語0／分割・送り仮名138） ／ 淑やか＝しとやか（公開辞書・JMdict 1337340、青空文庫 同表記同仮名の全語0／分割・送り仮名66） ／ 穏やか＝おだやか（公開辞書・JMdict 1183590、青空文庫 同表記同仮名の全語0／分割・送り仮名75）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。鮮やかの「あでやか」は大辞泉の類語欄。『少年の悲哀』の「鮮《さ》やか」は本文の別読。艶やかの「あでやか・つややか」はそれぞれ辞書見出しと送り仮名付き実例がある。",
+      "sources": [
+        "https://kotobank.jp/word/艶やか-425780",
+        "https://www.aozora.gr.jp/cards/000027/card221.html",
+        "https://kotobank.jp/word/鮮やか-424265",
+        "https://kotobank.jp/word/淑やか-522225",
+        "https://kotobank.jp/word/穏やか-452865",
+        "https://www.aozora.gr.jp/cards/000038/card326.html",
+        "https://www.aozora.gr.jp/cards/000005/card53194.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "057",
+      "prompt": "すがすがしい",
+      "answerEvidence": "清々しい＝すがすがしい（公開辞書・JMdict 1595560、青空文庫 同表記同仮名の全語0／分割・送り仮名82）",
+      "wrongAnswerEvidence": "瑞々しい＝みずみずしい（公開辞書・JMdict 1372810、青空文庫 同表記同仮名の全語0／分割・送り仮名22） ／ 若々しい＝わかわかしい（公開辞書・JMdict 1606610、青空文庫 同表記同仮名の全語0／分割・送り仮名4） ／ 図々しい＝ずうずうしい・ずーずーしい・ずずしい（公開辞書・JMdict 1595940、青空文庫 同表記同仮名の全語0／分割・送り仮名29）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。踊り字の表記を照合。図々しいには「ずずしい」、瑞々しい・図々しいには旧仮名の実例もある。",
+      "sources": [
+        "https://kotobank.jp/word/清清しい-540807",
+        "https://www.aozora.gr.jp/cards/000025/card206.html",
+        "https://kotobank.jp/word/瑞瑞しい-638141",
+        "https://kotobank.jp/word/若若しい-664732",
+        "https://kotobank.jp/word/図図しい-540456",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "058",
+      "prompt": "つまずく",
+      "answerEvidence": "躓く＝つまずく・つまづく（公開辞書・JMdict 1573400、青空文庫 同表記同仮名の全語0／分割・送り仮名38）",
+      "wrongAnswerEvidence": "呟く＝つぶやく（公開辞書・JMdict 1565120、青空文庫 同表記同仮名の全語0／分割・送り仮名263） ／ 続く＝つづく（公開辞書・JMdict 1405790、青空文庫 同表記同仮名の全語0／分割・送り仮名11） ／ 跪く＝ひざまずく・ひざまづく（公開辞書・JMdict 1573270、青空文庫 同表記同仮名の全語0／分割・送り仮名20）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。躓くの「つまづく」と跪くの「ひざまづく」を併記扱い。『茶話』の「呟《ぼや》く」は別の本文読み。",
+      "sources": [
+        "https://kotobank.jp/word/躓く-572416",
+        "https://www.aozora.gr.jp/cards/000022/card42174.html",
+        "https://kotobank.jp/word/呟く-572263",
+        "https://kotobank.jp/word/続く-571897",
+        "https://kotobank.jp/word/跪く-609747",
+        "https://www.aozora.gr.jp/cards/000150/card46616.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "059",
+      "prompt": "うとい",
+      "answerEvidence": "疎い＝うとい（公開辞書・JMdict 1396620、青空文庫 同表記同仮名の全語0／分割・送り仮名91）",
+      "wrongAnswerEvidence": "薄い＝うすい（公開辞書・JMdict 1475480、青空文庫 同表記同仮名の全語0／分割・送り仮名126） ／ 太い＝ふとい（公開辞書・JMdict 1408180、青空文庫 同表記同仮名の全語0／分割・送り仮名120） ／ 尊い＝とうとい・たっとい（公開辞書・JMdict 1598620、青空文庫 同表記同仮名の全語0／分割・送り仮名51）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。尊いの「とうとい」に提示読みの文字列が連続するが、一語の読みは「とうとい」。別読「たっとい」、歴史的仮名遣い「たふとい」も確認。",
+      "sources": [
+        "https://kotobank.jp/word/疎い-441018",
+        "https://www.aozora.gr.jp/cards/000009/card8.html",
+        "https://kotobank.jp/word/薄い-439773",
+        "https://kotobank.jp/word/太い-619658",
+        "https://kotobank.jp/word/尊い-561386",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "060",
+      "prompt": "めった",
+      "answerEvidence": "滅多＝めった（公開辞書・JMdict 1532980、青空文庫 同表記同仮名の全語333／分割・送り仮名0）",
+      "wrongAnswerEvidence": "滅茶＝めっちゃ・めちゃ・めっっちゃ・めっっっちゃ・めっっっっちゃ（公開辞書・JMdict 1808040・2183440、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 目下＝めした・もっか（公開辞書・JMdict 1535320・1535330、青空文庫 同表記同仮名の全語19／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。滅茶には「めちゃ」、目下には「もっか」がある。本文の滅多「めつた」は促音の表記差。",
+      "sources": [
+        "https://kotobank.jp/word/滅多-644027",
+        "https://www.aozora.gr.jp/cards/000025/card206.html",
+        "https://kotobank.jp/word/滅茶-643954",
+        "https://kotobank.jp/word/目下-643739",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "061",
+      "prompt": "かや",
+      "answerEvidence": "蚊帳＝かや・かちょう・ぶんちょう（公開辞書・JMdict 1590620、青空文庫 同表記同仮名の全語479／分割・送り仮名0）",
+      "wrongAnswerEvidence": "火薬＝かやく（公開辞書・JMdict 1194260、青空文庫 同表記同仮名の全語6／分割・送り仮名0） ／ 酒屋＝さかや・さけや（公開辞書・JMdict 1329040、青空文庫 同表記同仮名の全語70／分割・送り仮名0） ／ 貸家＝かしや・かしいえ（公開辞書・JMdict 1411170、青空文庫 同表記同仮名の全語20／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。「居酒屋《いざかや》」「火薬庫《かやくこ》」は複合語のルビ。「火薬《ハッパ》」は山での発破を指す用例。",
+      "sources": [
+        "https://kotobank.jp/word/蚊帳-46961",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html",
+        "https://kotobank.jp/word/火薬-467022",
+        "https://kotobank.jp/word/酒屋-68576",
+        "https://kotobank.jp/word/貸家-461957",
+        "https://www.aozora.gr.jp/cards/000025/card204.html",
+        "https://www.aozora.gr.jp/cards/000082/card33197.html",
+        "https://www.aozora.gr.jp/cards/001954/card58704.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "062",
+      "prompt": "まんじゅう",
+      "answerEvidence": "饅頭＝まんじゅう・まんとう・まんとー（公開辞書・JMdict 1574480・2825932、青空文庫 同表記同仮名の全語122／分割・送り仮名0）",
+      "wrongAnswerEvidence": "満場＝まんじょう（公開辞書・JMdict 1526820、青空文庫 同表記同仮名の全語2／分割・送り仮名0、JMnedictの他の固有名読み みつば） ／ 三十＝さんじゅう・みそ・みそじ（公開辞書・JMdict 1922770、青空文庫 同表記同仮名の全語0／分割・送り仮名0、JMnedictの他の固有名読み みと） ／ 先住＝せんじゅう（公開辞書・JMdict 1853300、青空文庫 同表記同仮名の全語3／分割・送り仮名0、JMnedictの他の固有名読み せんじゅ）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。三十の別読「みそ・みそじ」と、本文の旧仮名「さんじふ」を確認。饅頭には「マントー」、満場には「まんじょう」がある。",
+      "sources": [
+        "https://kotobank.jp/word/饅頭-137951",
+        "https://www.aozora.gr.jp/cards/000023/card1699.html",
+        "https://kotobank.jp/word/満場-636654",
+        "https://kotobank.jp/word/三十-513657",
+        "https://kotobank.jp/word/先住-550122",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "063",
+      "prompt": "ちくわ",
+      "answerEvidence": "竹輪＝ちくわ・たけわ（公開辞書・JMdict 1422410、青空文庫 同表記同仮名の全語4／分割・送り仮名0）",
+      "wrongAnswerEvidence": "竹林＝ちくりん・たけばやし・たかばやし（公開辞書・JMdict 1422400、青空文庫 同表記同仮名の全語20／分割・送り仮名0、JMnedictの他の固有名読み たけはやし） ／ 内輪＝うちわ・ないりん（公開辞書・JMdict 1459540・2129220、青空文庫 同表記同仮名の全語60／分割・送り仮名0） ／ 乳首＝ちくび・ちちくび・にゅうしゅ（公開辞書・JMdict 1582730、青空文庫 同表記同仮名の全語7／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。「たけわ」は竹の輪の別語義。内輪の「ないりん」、竹林の「たけばやし・たかばやし」、乳首の「ちちくび・にゅうしゅ」も照合。",
+      "sources": [
+        "https://kotobank.jp/word/竹輪-565672",
+        "https://www.aozora.gr.jp/cards/000160/card1252.html",
+        "https://kotobank.jp/word/竹林-560144",
+        "https://kotobank.jp/word/内輪-440701",
+        "https://kotobank.jp/word/乳首-565632",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "064",
+      "prompt": "ぞうすい",
+      "answerEvidence": "雑炊＝ぞうすい（公開辞書・JMdict 1299440、青空文庫 同表記同仮名の全語23／分割・送り仮名0）",
+      "wrongAnswerEvidence": "総帥＝そうすい（公開辞書・JMdict 1401650、青空文庫 同表記同仮名の全語42／分割・送り仮名0） ／ 香水＝こうすい・こうずい（公開辞書・JMdict 1283060・2730450、青空文庫 同表記同仮名の全語21／分割・送り仮名0、JMnedictの他の固有名読み かざみ・かすい・かゆ・きみ・こうみ・ころん・よしみ）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。香水の「こうずい」は仏前に供える水などの別語義。総帥「そうすい」は清音で、雑炊「ぞうすい」は濁音。",
+      "sources": [
+        "https://kotobank.jp/word/雑炊-89482",
+        "https://www.aozora.gr.jp/cards/000050/card43225.html",
+        "https://kotobank.jp/word/総帥-552648",
+        "https://kotobank.jp/word/香水-62394",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "065",
+      "prompt": "みりん",
+      "answerEvidence": "味醂＝みりん（公開辞書・JMdict 1527080、青空文庫 同表記同仮名の全語7／分割・送り仮名0）",
+      "wrongAnswerEvidence": "未練＝みれん（公開辞書・JMdict 1528130、青空文庫 同表記同仮名の全語110／分割・送り仮名0） ／ 微塵＝みじん・びじん（公開辞書・JMdict 1486050、青空文庫 同表記同仮名の全語425／分割・送り仮名0） ／ 密林＝みつりん（公開辞書・JMdict 1641750、青空文庫 同表記同仮名の全語11／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。",
+      "sources": [
+        "https://kotobank.jp/word/味醂-139901",
+        "https://www.aozora.gr.jp/cards/000051/card58306.html",
+        "https://kotobank.jp/word/未練-640494",
+        "https://kotobank.jp/word/微塵-610134",
+        "https://kotobank.jp/word/密林-638846",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "066",
+      "prompt": "みこ",
+      "answerEvidence": "巫女＝みこ・ふじょ・のろ（公開辞書・JMdict 1604450・2570090、青空文庫 同表記同仮名の全語209／分割・送り仮名0）",
+      "wrongAnswerEvidence": "神輿＝みこし・しんよ（公開辞書・JMdict 1270710、青空文庫 同表記同仮名の全語120／分割・送り仮名0） ／ 未婚＝みこん（公開辞書・JMdict 1527480、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。巫女の別読「ふじょ」、神輿の別読「しんよ」を確認。「御神輿《おみこし》」は接頭語付きの複合語。「みこし」「みこん」はいずれも末尾を含めた語の読み。",
+      "sources": [
+        "https://kotobank.jp/word/巫女-124556",
+        "https://www.aozora.gr.jp/cards/000005/card53194.html",
+        "https://kotobank.jp/word/神輿-138437",
+        "https://kotobank.jp/word/未婚-637564",
+        "https://www.aozora.gr.jp/cards/000050/card48414.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "067",
+      "prompt": "いわな",
+      "answerEvidence": "岩魚＝いわな（公開辞書・JMdict 1839090、青空文庫 同表記同仮名の全語58／分割・送り仮名0、JMnedictの他の固有名読み がんぎょ）",
+      "wrongAnswerEvidence": "岩屋＝いわや（公開辞書・JMdict 1217290、青空文庫 同表記同仮名の全語48／分割・送り仮名0） ／ 岩間＝いわま（公開辞書・JMdict 1217310、青空文庫 同表記同仮名の全語6／分割・送り仮名0、JMnedictの他の固有名読み ゆわま） ／ 岩場＝いわば（公開辞書・JMdict 1839100、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。岩屋・岩間・岩場は辞書の一般語の読みを確認。岩間の「がんかん」は本文の別読。",
+      "sources": [
+        "https://kotobank.jp/word/岩魚-436997",
+        "https://www.aozora.gr.jp/cards/000023/card50188.html",
+        "https://kotobank.jp/word/岩屋-32746",
+        "https://kotobank.jp/word/岩間-32727",
+        "https://kotobank.jp/word/岩場-437011",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "068",
+      "prompt": "がちょう",
+      "answerEvidence": "鵞鳥＝がちょう（公開辞書・JMdict 1575070、青空文庫 同表記同仮名の全語60／分割・送り仮名0）",
+      "wrongAnswerEvidence": "野鳥＝やちょう・のどり・のつとり（公開辞書・JMdict 1537570、青空文庫 同表記同仮名の全語2／分割・送り仮名0、JMnedictの他の固有名読み のとり） ／ 課長＝かちょう（公開辞書・JMdict 1195840、青空文庫 同表記同仮名の全語1／分割・送り仮名0） ／ 学長＝がくちょう（公開辞書・JMdict 1206990、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。野鳥の「のどり・のつとり」、鵞鳥の「がてう」と本文の「鵞鳥《あひる》」を照合。後者は『新・水滸伝』の一例。",
+      "sources": [
+        "https://kotobank.jp/word/鵞鳥-1753386",
+        "https://www.aozora.gr.jp/cards/000038/card323.html",
+        "https://kotobank.jp/word/野鳥-143783",
+        "https://kotobank.jp/word/課長-464003",
+        "https://kotobank.jp/word/学長-460515",
+        "https://www.aozora.gr.jp/cards/001562/card56146.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "069",
+      "prompt": "きじ",
+      "answerEvidence": "雉子＝きじ・きぎす・きぎし・ちし（公開辞書・JMdict 1591200・2863096、青空文庫 同表記同仮名の全語139／分割・送り仮名0）",
+      "wrongAnswerEvidence": "棋士＝きし（公開辞書・JMdict 1220640、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 議事＝ぎじ（公開辞書・JMdict 1226080、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 技師＝ぎし（公開辞書・JMdict 1225110、青空文庫 同表記同仮名の全語14／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。雉子の「きぎす・きぎし」と漢籍語釈の「ちし」も確認。棋士「きし」、議事「ぎじ」、技師「ぎし」は清濁が異なる。",
+      "sources": [
+        "https://kotobank.jp/word/雉-472682",
+        "https://kotobank.jp/word/雉子-239676",
+        "https://www.aozora.gr.jp/cards/000050/card1087.html",
+        "https://kotobank.jp/word/棋士-473443",
+        "https://kotobank.jp/word/議事-50343",
+        "https://kotobank.jp/word/技師-473467",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "070",
+      "prompt": "ぐうじ",
+      "answerEvidence": "宮司＝ぐうじ・みやづかさ（公開辞書・JMdict 1228420、青空文庫 同表記同仮名の全語9／分割・送り仮名0、JMnedictの他の固有名読み きゅうじ・みやし・みやじ・みやつかさ）",
+      "wrongAnswerEvidence": "軍事＝ぐんじ（公開辞書・JMdict 1248080、青空文庫 同表記同仮名の全語1／分割・送り仮名0） ／ 行司＝ぎょうじ（公開辞書・JMdict 1281920、青空文庫 同表記同仮名の全語12／分割・送り仮名0、JMnedictの他の固有名読み ゆくじ） ／ 公示＝こうじ・こうし（公開辞書・JMdict 1273810、青空文庫 同表記同仮名の全語1／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。宮司「みやづかさ」、公示「こうし」、行司の人名「ゆくじ」も照合。",
+      "sources": [
+        "https://kotobank.jp/word/宮司-54875",
+        "https://www.aozora.gr.jp/cards/000154/card52272.html",
+        "https://kotobank.jp/word/軍事-487691",
+        "https://kotobank.jp/word/行司-52680",
+        "https://kotobank.jp/word/公示-159358",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "071",
+      "prompt": "けいだい",
+      "answerEvidence": "境内＝けいだい・きょうない（公開辞書・JMdict 1236020、青空文庫 同表記同仮名の全語287／分割・送り仮名0、JMnedictの他の固有名読み さかいうち）",
+      "wrongAnswerEvidence": "形態＝けいたい（公開辞書・JMdict 1250390、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 盛大＝せいだい（公開辞書・JMdict 1379820、青空文庫 同表記同仮名の全語18／分割・送り仮名0） ／ 例題＝れいだい（公開辞書・JMdict 1556550、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 経済＝けいざい（公開辞書・JMdict 1251320、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 掲載＝けいさい（公開辞書・JMdict 1250610、青空文庫 同表記同仮名の全語10／分割・送り仮名0）",
+      "wrongChoicePairs": 10,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補5件の衝突0件。候補同士10組で確認範囲の読みの共有0組。境内の別義「きょうない」と本文の「けいない・さかいうち」も確認。形態の「えたい」は本文の別読。",
+      "sources": [
+        "https://kotobank.jp/word/境内-488994",
+        "https://www.aozora.gr.jp/cards/000019/card4376.html",
+        "https://kotobank.jp/word/形態-488987",
+        "https://kotobank.jp/word/盛大-545775",
+        "https://kotobank.jp/word/例題-661098",
+        "https://kotobank.jp/word/経済-488478",
+        "https://kotobank.jp/word/掲載-488474",
+        "https://www.aozora.gr.jp/cards/000050/card47337.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "072",
+      "prompt": "こうもり",
+      "answerEvidence": "蝙蝠＝こうもり・かわほり・へんぷく・こうぼり・かわぶり・こうぶり・こうむり（公開辞書・JMdict 1572090、青空文庫 同表記同仮名の全語317／分割・送り仮名0）",
+      "wrongAnswerEvidence": "子守＝こもり（公開辞書・JMdict 1307940、青空文庫 同表記同仮名の全語27／分割・送り仮名0） ／ 校門＝こうもん（公開辞書・JMdict 1279620、青空文庫 同表記同仮名の全語2／分割・送り仮名0） ／ 小売＝こうり（公開辞書・JMdict 1593050、青空文庫 同表記同仮名の全語1／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。子守は「こもり」。『巴里の秋』の「子守《ナース》」は場面に応じた外来語の義訓。蝙蝠「かうもり」は旧仮名遣い。",
+      "sources": [
+        "https://kotobank.jp/word/蝙蝠-468842",
+        "https://www.aozora.gr.jp/cards/000023/card199.html",
+        "https://kotobank.jp/word/子守-66311",
+        "https://kotobank.jp/word/校門-497634",
+        "https://kotobank.jp/word/小売-178972",
+        "https://www.aozora.gr.jp/cards/000076/card4547.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "073",
+      "prompt": "かぐら",
+      "answerEvidence": "神楽＝かぐら・かみがく・しんがく（公開辞書・JMdict 1364480、青空文庫 同表記同仮名の全語118／分割・送り仮名0、JMnedictの他の固有名読み からき・じんらく）",
+      "wrongAnswerEvidence": "家具＝かぐ（公開辞書・JMdict 1191870、青空文庫 同表記同仮名の全語7／分割・送り仮名0） ／ 胡坐＝あぐら・こざ（公開辞書・JMdict 1267520・2858980、青空文庫 同表記同仮名の全語432／分割・送り仮名0） ／ 川原＝かわら・せんげん（公開辞書・JMdict 1590760、青空文庫 同表記同仮名の全語19／分割・送り仮名0、JMnedictの他の固有名読み かわはら・かわはらさき・かわはらざき・かわばら・かわばる・かわらさき・かわらざき・かわわざき・こうばら）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。胡坐は「あぐら・こざ」。川原には「せんげん」の漢籍語釈と「かわはら・かわばる」等の固有名を確認。",
+      "sources": [
+        "https://kotobank.jp/word/神楽-43842",
+        "https://www.aozora.gr.jp/cards/000050/card3315.html",
+        "https://kotobank.jp/word/家具-43520",
+        "https://kotobank.jp/word/胡床-423614",
+        "https://kotobank.jp/word/胡坐-265917",
+        "https://kotobank.jp/word/河原-48339",
+        "https://kotobank.jp/word/川原-2839655",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "074",
+      "prompt": "こはく",
+      "answerEvidence": "琥珀＝こはく・くはく（公開辞書・JMdict 1569410、青空文庫 同表記同仮名の全語125／分割・送り仮名0、JMnedictの他の固有名読み こ）",
+      "wrongAnswerEvidence": "告白＝こくはく（公開辞書・JMdict 1286060、青空文庫 同表記同仮名の全語9／分割・送り仮名0） ／ 紅白＝こうはく（公開辞書・JMdict 1280790、青空文庫 同表記同仮名の全語16／分割・送り仮名0、JMnedictの他の固有名読み いりまじり）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。",
+      "sources": [
+        "https://kotobank.jp/word/琥珀-65771",
+        "https://www.aozora.gr.jp/cards/000009/card43028.html",
+        "https://kotobank.jp/word/告白-64168",
+        "https://kotobank.jp/word/紅白-497128",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "075",
+      "prompt": "さんご",
+      "answerEvidence": "珊瑚＝さんご（公開辞書・JMdict 1303710、青空文庫 同表記同仮名の全語196／分割・送り仮名0）",
+      "wrongAnswerEvidence": "最後＝さいご（公開辞書・JMdict 1293810、青空文庫 同表記同仮名の全語198／分割・送り仮名0） ／ 三度＝さんど・みたび・さんたく（公開辞書・JMdict 1657970・2852105、青空文庫 同表記同仮名の全語24／分割・送り仮名0） ／ 錯誤＝さくご（公開辞書・JMdict 1298420、青空文庫 同表記同仮名の全語22／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。三度の「さんど・みたび」と、字通の漢籍語釈「さんたく」を確認。",
+      "sources": [
+        "https://kotobank.jp/word/珊瑚-513328",
+        "https://www.aozora.gr.jp/cards/000023/card1699.html",
+        "https://kotobank.jp/word/最後-507492",
+        "https://kotobank.jp/word/三度-514353",
+        "https://kotobank.jp/word/錯誤-68690",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "076",
+      "prompt": "どきょう",
+      "answerEvidence": "読経＝どきょう・どっきょう（公開辞書・JMdict 1456390、青空文庫 同表記同仮名の全語97／分割・送り仮名0）",
+      "wrongAnswerEvidence": "同郷＝どうきょう（公開辞書・JMdict 1452150、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 土俵＝どひょう（公開辞書・JMdict 1445550、青空文庫 同表記同仮名の全語5／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。同郷「どうきょう」の長音と、読経「どきょう」を区別。読経には「どっきょう」、青空文庫には「どきやう・どくきやう」の実例もある。",
+      "sources": [
+        "https://kotobank.jp/word/読経-582346",
+        "https://www.aozora.gr.jp/cards/000042/card42258.html",
+        "https://kotobank.jp/word/同郷-579907",
+        "https://kotobank.jp/word/土俵-176975",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "077",
+      "prompt": "ろうそく",
+      "answerEvidence": "蝋燭＝ろうそく（公開辞書・JMdict 1561240、青空文庫 同表記同仮名の全語684／分割・送り仮名0）",
+      "wrongAnswerEvidence": "労作＝ろうさく・ろうさ（公開辞書・JMdict 1560310、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 朗読＝ろうどく（公開辞書・JMdict 1560730、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 拘束＝こうそく（公開辞書・JMdict 1279000、青空文庫 同表記同仮名の全語23／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。『神鑿』に正答表記の「蝋燭《らふさく》」が一例。仮名遣いを換算すると労作「ろうさく」と近づくが、蝋燭の辞書にこの読みに対応する見出しは見当たらず、底本での字体等は未確認。提示読み「ろうそく」に対し労作の用例・辞書読は一致しない。",
+      "sources": [
+        "https://kotobank.jp/word/蝋燭-662729",
+        "https://www.aozora.gr.jp/cards/000005/card53194.html",
+        "https://kotobank.jp/word/労作-662600",
+        "https://kotobank.jp/word/朗読-662823",
+        "https://kotobank.jp/word/拘束-496305",
+        "https://www.aozora.gr.jp/cards/000050/card43467.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "078",
+      "prompt": "かなづち",
+      "answerEvidence": "金槌＝かなづち（公開辞書・JMdict 1779760、青空文庫 同表記同仮名の全語80／分割・送り仮名0）",
+      "wrongAnswerEvidence": "金具＝かなぐ（公開辞書・JMdict 1242790、青空文庫 同表記同仮名の全語32／分割・送り仮名0） ／ 相槌＝あいづち・あいずち・あいのつち（公開辞書・JMdict 1401220、青空文庫 同表記同仮名の全語142／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。相槌には「あいずち」「あいのつち」がある。青空文庫の「あひづち」は旧仮名遣い。",
+      "sources": [
+        "https://kotobank.jp/word/金槌-465118",
+        "https://www.aozora.gr.jp/cards/000035/card2282.html",
+        "https://kotobank.jp/word/金具-465052",
+        "https://kotobank.jp/word/相槌-421558",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "079",
+      "prompt": "ぞうきん",
+      "answerEvidence": "雑巾＝ぞうきん（公開辞書・JMdict 1299370、青空文庫 同表記同仮名の全語132／分割・送り仮名0）",
+      "wrongAnswerEvidence": "雑菌＝ざっきん（公開辞書・JMdict 1299380、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 送金＝そうきん（公開辞書・JMdict 1402750、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 増員＝ぞういん（公開辞書・JMdict 1403140、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。候補3件の提示された実読は辞書二系統で確認。青空文庫では対象表記が本文にある一方、対応する振り仮名は今回の抽出で見当たらなかった。",
+      "sources": [
+        "https://kotobank.jp/word/雑巾-552074",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html",
+        "https://kotobank.jp/word/雑菌-510996",
+        "https://kotobank.jp/word/送金-552071",
+        "https://kotobank.jp/word/増員-551807",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "080",
+      "prompt": "じょうご",
+      "answerEvidence": "漏斗＝じょうご・ろうと（公開辞書・JMdict 1560910、青空文庫 同表記同仮名の全語36／分割・送り仮名0）",
+      "wrongAnswerEvidence": "正午＝しょうご（公開辞書・JMdict 1377080、青空文庫 同表記同仮名の全語8／分割・送り仮名0、JMnedictの他の固有名読み まひる） ／ 十五＝じゅうご・とご（公開辞書・JMdict 1334590・2855820、青空文庫 同表記同仮名の全語0／分割・送り仮名0、JMnedictの他の固有名読み そうご・とうご）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。正午「しょうご」は清音。漏斗「じょうご」は濁音で別読に「ろうと」。十五の別読「とご」と旧仮名「じふご」も確認。",
+      "sources": [
+        "https://kotobank.jp/word/漏斗-152429",
+        "https://www.aozora.gr.jp/cards/000027/card2429.html",
+        "https://kotobank.jp/word/正午-79141",
+        "https://kotobank.jp/word/十五-2048536",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "081",
+      "prompt": "とっくり",
+      "answerEvidence": "徳利＝とっくり・とくり（公開辞書・JMdict 1454660、青空文庫 同表記同仮名の全語29／分割・送り仮名0、JMnedictの他の固有名読み のりとし）",
+      "wrongAnswerEvidence": "特訓＝とっくん（公開辞書・JMdict 1454850、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 吃驚＝びっくり・きっきょう（公開辞書・JMdict 1226360・2622110、青空文庫 同表記同仮名の全語930／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。徳利には「とくり」、吃驚には「きっきょう」もある。「びつくり」は促音の表記差。",
+      "sources": [
+        "https://kotobank.jp/word/徳利-105356",
+        "https://www.aozora.gr.jp/cards/000050/card3586.html",
+        "https://kotobank.jp/word/特訓-583939",
+        "https://kotobank.jp/word/吃驚-610765",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "082",
+      "prompt": "きゅうす",
+      "answerEvidence": "急須＝きゅうす（公開辞書・JMdict 1228800、青空文庫 同表記同仮名の全語40／分割・送り仮名0）",
+      "wrongAnswerEvidence": "急務＝きゅうむ（公開辞書・JMdict 1228980、青空文庫 同表記同仮名の全語2／分割・送り仮名0） ／ 休止＝きゅうし（公開辞書・JMdict 1227800、青空文庫 同表記同仮名の全語1／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。",
+      "sources": [
+        "https://kotobank.jp/word/急須-52096",
+        "https://www.aozora.gr.jp/cards/000042/card2434.html",
+        "https://kotobank.jp/word/急務-477382",
+        "https://kotobank.jp/word/休止-476866",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "083",
+      "prompt": "そろばん",
+      "answerEvidence": "算盤＝そろばん（公開辞書・JMdict 1596700、青空文庫 同表記同仮名の全語300／分割・送り仮名0）",
+      "wrongAnswerEvidence": "碁盤＝ごばん（公開辞書・JMdict 1270890、青空文庫 同表記同仮名の全語35／分割・送り仮名0） ／ 早晩＝そうばん（公開辞書・JMdict 1400340、青空文庫 同表記同仮名の全語18／分割・送り仮名0） ／ 路盤＝ろばん（公開辞書・JMdict 1810410、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。早晩の「早晩《いつか》」は「いずれ」の意味を示す義訓。碁盤・早晩・路盤の読みの共有は確認されなかった。",
+      "sources": [
+        "https://kotobank.jp/word/算盤-514622",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html",
+        "https://kotobank.jp/word/碁盤-503799",
+        "https://kotobank.jp/word/早晩-553068",
+        "https://kotobank.jp/word/路盤-663869",
+        "https://www.aozora.gr.jp/cards/000019/card4376.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "084",
+      "prompt": "めまい",
+      "answerEvidence": "眩暈＝めまい・げんうん（公開辞書・JMdict 1569810・2863071、青空文庫 同表記同仮名の全語266／分割・送り仮名0）",
+      "wrongAnswerEvidence": "見舞＝みまい（公開辞書・JMdict 1604690、青空文庫 同表記同仮名の全語21／分割・送り仮名0） ／ 姉妹＝しまい・きょうだい（公開辞書・JMdict 1579490、青空文庫 同表記同仮名の全語19／分割・送り仮名0） ／ 二枚＝にまい（公開辞書・JMdict 1954200、青空文庫 同表記同仮名の全語10／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。眩暈の「げんうん」、姉妹の「きょうだい・あねおとと」、見舞の「みまひ」を照合。",
+      "sources": [
+        "https://kotobank.jp/word/目眩-644283",
+        "https://kotobank.jp/word/眩暈-491418",
+        "https://www.aozora.gr.jp/cards/000009/card43471.html",
+        "https://kotobank.jp/word/見舞-639566",
+        "https://kotobank.jp/word/姉妹-523592",
+        "https://kotobank.jp/word/二枚-592899",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "085",
+      "prompt": "だし",
+      "answerEvidence": "山車＝だし・さんしゃ・だんじり・だんぢり・やまぐるま（公開辞書・JMdict 1302910・2096660・2440510、青空文庫 同表記同仮名の全語92／分割・送り仮名0）",
+      "wrongAnswerEvidence": "大師＝だいし・たいし（公開辞書・JMdict 1786380・2671730、青空文庫 同表記同仮名の全語12／分割・送り仮名0、JMnedictの他の固有名読み おおし） ／ 打診＝だしん（公開辞書・JMdict 1408910、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 裸足＝はだし・らそく（公開辞書・JMdict 1547660、青空文庫 同表記同仮名の全語112／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。大師「たいし」は『死者の書』で藤原惠美中卿の官職を指す。裸足は「はだし・らそく」。「打診器《だしんき》」は打診の読みの末尾まで含む。",
+      "sources": [
+        "https://kotobank.jp/word/山車-93227",
+        "https://www.aozora.gr.jp/cards/000013/card11.html",
+        "https://kotobank.jp/word/大師-91211",
+        "https://kotobank.jp/word/打診-93320",
+        "https://kotobank.jp/word/跣-549261",
+        "https://kotobank.jp/word/裸足-1712102",
+        "https://www.aozora.gr.jp/cards/000933/card24379.html",
+        "https://www.aozora.gr.jp/cards/000989/card50082.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "086",
+      "prompt": "ひさめ",
+      "answerEvidence": "氷雨＝ひさめ・ひあめ・ひざめ・ひょうう（公開辞書・JMdict 1488860、青空文庫 同表記同仮名の全語55／分割・送り仮名0）",
+      "wrongAnswerEvidence": "小雨＝こさめ・しょうう・こあめ（公開辞書・JMdict 1347810、青空文庫 同表記同仮名の全語85／分割・送り仮名0、JMnedictの他の固有名読み こざめ） ／ 悲惨＝ひさん（公開辞書・JMdict 1483290、青空文庫 同表記同仮名の全語33／分割・送り仮名0） ／ 被災＝ひさい（公開辞書・JMdict 1484440、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 一目＝ひとめ・いちもく・ひとつめ（公開辞書・JMdict 1166950・2810460、青空文庫 同表記同仮名の全語136／分割・送り仮名0） ／ 平目＝ひらめ（公開辞書・JMdict 1602310、青空文庫 同表記同仮名の全語10／分割・送り仮名0） ／ 秘策＝ひさく（公開辞書・JMdict 1731390、青空文庫 同表記同仮名の全語5／分割・送り仮名0）",
+      "wrongChoicePairs": 15,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補6件の衝突0件。候補同士15組で確認範囲の読みの共有0組。小雨は「こさめ・しょうう・こあめ」、北原白秋に「こざめ」もある。氷雨は小雨の大辞泉類語欄に載る。氷雨の精選版日国本文に「ひざめ」もある。",
+      "sources": [
+        "https://kotobank.jp/word/氷雨-609754",
+        "https://www.aozora.gr.jp/cards/000106/card4850.html",
+        "https://kotobank.jp/word/小雨-493514",
+        "https://kotobank.jp/word/悲惨-609765",
+        "https://kotobank.jp/word/被災-609659",
+        "https://kotobank.jp/word/一目-433732",
+        "https://kotobank.jp/word/平目-613975",
+        "https://kotobank.jp/word/秘策-609690",
+        "https://www.aozora.gr.jp/cards/000106/card52391.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "087",
+      "prompt": "びゃくや",
+      "answerEvidence": "白夜＝びゃくや・はくや（公開辞書・JMdict 1475420、青空文庫 同表記同仮名の全語1／分割・送り仮名0）",
+      "wrongAnswerEvidence": "白衣＝びゃくえ・はくい・びゃくい・はくえ・しろきぬ・しろぎぬ（公開辞書・JMdict 1474990、青空文庫 同表記同仮名の全語109／分割・送り仮名0） ／ 借家＝しゃくや・しゃっか・かりや・かりいえ（公開辞書・JMdict 1579690・2857034、青空文庫 同表記同仮名の全語18／分割・送り仮名0） ／ 昨夜＝さくや・ゆうべ・ゆんべ・よべ・よんべ・ようべ（公開辞書・JMdict 1542640・2863052、青空文庫 同表記同仮名の全語110／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。白夜の「びゃくや・はくや」双方を照合。白衣の「びゃくえ・びゃくい・はくえ・はくい」等はいずれも「や」で終わらない。",
+      "sources": [
+        "https://kotobank.jp/word/白夜-20384",
+        "https://www.aozora.gr.jp/cards/001562/card56146.html",
+        "https://kotobank.jp/word/白衣-536229",
+        "https://kotobank.jp/word/借家-467765",
+        "https://kotobank.jp/word/昨夜-509767",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "088",
+      "prompt": "びょうぶ",
+      "answerEvidence": "屏風＝びょうぶ（公開辞書・JMdict 1566400、青空文庫 同表記同仮名の全語411／分割・送り仮名0）",
+      "wrongAnswerEvidence": "丈夫＝じょうぶ・じょうふ・ますらお（公開辞書・JMdict 1580480・1580485、青空文庫 同表記同仮名の全語45／分割・送り仮名0、JMnedictの他の固有名読み たけお・たけふ・ともお） ／ 病理＝びょうり（公開辞書・JMdict 1710910、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 勝負＝しょうぶ・かちまけ（公開辞書・JMdict 1346230、青空文庫 同表記同仮名の全語28／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。丈夫「じょうぶ・じょうふ・ますらお」と勝負「しょうぶ・かちまけ」を照合。屏風「びょうぶ」には旧仮名「びやうぶ」も多い。",
+      "sources": [
+        "https://kotobank.jp/word/屏風-121394",
+        "https://www.aozora.gr.jp/cards/000023/card1701.html",
+        "https://kotobank.jp/word/丈夫-533120",
+        "https://kotobank.jp/word/病理-613609",
+        "https://kotobank.jp/word/勝負-533116",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "089",
+      "prompt": "なんど",
+      "answerEvidence": "納戸＝なんど・のうこ（公開辞書・JMdict 1642650、青空文庫 同表記同仮名の全語226／分割・送り仮名0、JMnedictの他の固有名読み のうと・のと）",
+      "wrongAnswerEvidence": "南部＝なんぶ（公開辞書・JMdict 1460530、青空文庫 同表記同仮名の全語34／分割・送り仮名0、JMnedictの他の固有名読み なかぶ・なべ・なんべ・みなべ・みなみべ） ／ 三度＝さんど・みたび・さんたく（公開辞書・JMdict 1657970・2852105、青空文庫 同表記同仮名の全語24／分割・送り仮名0） ／ 今度＝こんど（公開辞書・JMdict 1289370、青空文庫 同表記同仮名の全語368／分割・送り仮名0、JMnedictの他の固有名読み いまど）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。南部の地名「みなべ」や姓の別読、三度「みたび」、今度の口語「こんだ」を照合。南部「なんぶ」と納戸「なんど」は別読。",
+      "sources": [
+        "https://kotobank.jp/word/納戸-590642",
+        "https://www.aozora.gr.jp/cards/000023/card1699.html",
+        "https://kotobank.jp/word/南部-108942",
+        "https://kotobank.jp/word/三度-514353",
+        "https://kotobank.jp/word/今度-506427",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "090",
+      "prompt": "ゆうぜん",
+      "answerEvidence": "友禅＝ゆうぜん（公開辞書・JMdict 2560840、青空文庫 同表記同仮名の全語62／分割・送り仮名0）",
+      "wrongAnswerEvidence": "友人＝ゆうじん・ともつひと・ともびと（公開辞書・JMdict 1540150、青空文庫 同表記同仮名の全語14／分割・送り仮名0、JMnedictの他の固有名読み ともひと・ゆうと） ／ 優先＝ゆうせん（公開辞書・JMdict 1539390、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 夕飯＝ゆうはん・ゆうめし（公開辞書・JMdict 1584910、青空文庫 同表記同仮名の全語51／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。夕飯は「ゆうはん・ゆうめし」。友禅の「いうぜん」は旧仮名遣い。優先の「ゆうせん」は清音。",
+      "sources": [
+        "https://kotobank.jp/word/友禅-144782",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html",
+        "https://kotobank.jp/word/友人-650808",
+        "https://kotobank.jp/word/優先-650895",
+        "https://kotobank.jp/word/夕飯-651104",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "091",
+      "prompt": "きっすい",
+      "answerEvidence": "生粋＝きっすい（公開辞書・JMdict 1379170、青空文庫 同表記同仮名の全語62／分割・送り仮名0）",
+      "wrongAnswerEvidence": "抜粋＝ばっすい（公開辞書・JMdict 1601310、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 渇水＝かっすい（公開辞書・JMdict 1208530、青空文庫 同表記同仮名の全語1／分割・送り仮名0） ／ 脱水＝だっすい（公開辞書・JMdict 1416540、青空文庫 同表記同仮名の全語0／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。生粋「きっすい」と本文の「きつすゐ」は促音表記と旧仮名の違い。渇水「かっすい」の語頭を区別。",
+      "sources": [
+        "https://kotobank.jp/word/生粋-474750",
+        "https://www.aozora.gr.jp/cards/000025/card201.html",
+        "https://kotobank.jp/word/抜粋-602681",
+        "https://kotobank.jp/word/渇水-464360",
+        "https://kotobank.jp/word/脱水-14236",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "092",
+      "prompt": "あいきょう",
+      "answerEvidence": "愛嬌＝あいきょう・あいぎょう（公開辞書・JMdict 1150620、青空文庫 同表記同仮名の全語469／分割・送り仮名0）",
+      "wrongAnswerEvidence": "愛情＝あいじょう（公開辞書・JMdict 1150860、青空文庫 同表記同仮名の全語27／分割・送り仮名0） ／ 愛称＝あいしょう（公開辞書・JMdict 1150840、青空文庫 同表記同仮名の全語2／分割・送り仮名0） ／ 影響＝えいきょう（公開辞書・JMdict 1173660、青空文庫 同表記同仮名の全語23／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。愛嬌は「あいぎょう」もJMdictにある。愛情「あいじょう」は語中の子音が異なる。影響の旧仮名「えいきやう」も照合。",
+      "sources": [
+        "https://kotobank.jp/word/愛嬌-421190",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html",
+        "https://kotobank.jp/word/愛情-421371",
+        "https://kotobank.jp/word/愛称-421367",
+        "https://kotobank.jp/word/影響-443036",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "093",
+      "prompt": "ひより",
+      "answerEvidence": "日和＝ひより・びより・にわには（公開辞書・JMdict 1464950・2701610、青空文庫 同表記同仮名の全語228／分割・送り仮名0、JMnedictの他の固有名読み こより・にちかず・にわ・はるか・ひかず・ひなた・ひのわ・ひよ・ひわ・ひわさき・ひわざき・びわ）",
+      "wrongAnswerEvidence": "日取＝ひどり（公開辞書・JMdict 1464140、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 一人＝ひとり・いちにん・いちじん・ひだり・いちひと・ひっとり（公開辞書・JMdict 1576150、青空文庫 同表記同仮名の全語2424／分割・送り仮名0、JMnedictの他の固有名読み いつひと・かずと・かずひと・かずんど・くにひと・まさと） ／ 最寄＝もより（公開辞書・JMdict 1293750、青空文庫 同表記同仮名の全語24／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。日和「ひなた」の文学用例は「日和《ひなた》ぼっこ」「陰になり日和《ひなた》になり」。この問の候補に「日向」は含まれず、日取の「ひどり」とは読みが異なる。",
+      "sources": [
+        "https://kotobank.jp/word/日和-613687",
+        "https://www.aozora.gr.jp/cards/000006/card1869.html",
+        "https://kotobank.jp/word/日取-2078003",
+        "https://kotobank.jp/word/一人-433437",
+        "https://kotobank.jp/word/最寄-2088439",
+        "https://www.aozora.gr.jp/cards/000214/card1668.html",
+        "https://www.aozora.gr.jp/cards/000246/card59950.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "094",
+      "prompt": "しきい",
+      "answerEvidence": "敷居＝しきい（公開辞書・JMdict 1497030、青空文庫 同表記同仮名の全語39／分割・送り仮名0）",
+      "wrongAnswerEvidence": "芝居＝しばい・しばや（公開辞書・JMdict 1321630、青空文庫 同表記同仮名の全語119／分割・送り仮名0） ／ 敷地＝しきち（公開辞書・JMdict 1497060、青空文庫 同表記同仮名の全語6／分割・送り仮名0、JMnedictの他の固有名読み しきじ・しきぢ）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。敷居「しきゐ」、芝居「しばゐ」は旧仮名遣い。敷地に「しきぢ」等の姓の読みに出会うが、提示「しきい」とは異なる。",
+      "sources": [
+        "https://kotobank.jp/word/敷居-517592",
+        "https://www.aozora.gr.jp/cards/000005/card53194.html",
+        "https://kotobank.jp/word/芝居-74675",
+        "https://kotobank.jp/word/敷地-72651",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "095",
+      "prompt": "ひがた",
+      "answerEvidence": "干潟＝ひがた（公開辞書・JMdict 1212030、青空文庫 同表記同仮名の全語51／分割・送り仮名0、JMnedictの他の固有名読み ひかた）",
+      "wrongAnswerEvidence": "日向＝ひなた・ひゅうが・ひむかい・ひむか（公開辞書・JMdict 1464050・2845072、青空文庫 同表記同仮名の全語390／分割・送り仮名0、JMnedictの他の固有名読み うつい・にっこう・ひうが・ひおも・ひがの・ひこう・ひたち・ひな・ひなだ・ひむき・ひゅが・ひゆうが・ひよも・ひるが） ／ 日傘＝ひがさ・ひがらかさ・ひからかさ（公開辞書・JMdict 1464080・2863745、青空文庫 同表記同仮名の全語32／分割・送り仮名0） ／ 小型＝こがた（公開辞書・JMdict 1620810、青空文庫 同表記同仮名の全語4／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。日向は一般語「ひなた」、地名「ひゅうが」、僧名「にこう」等がある。森鴎外に「小春｜日向《びより》」の一例がある。「びより」はこの問の提示「ひがた」と異なる。",
+      "sources": [
+        "https://kotobank.jp/word/干潟-119188",
+        "https://www.aozora.gr.jp/cards/000038/card335.html",
+        "https://kotobank.jp/word/日向-109238",
+        "https://kotobank.jp/word/日傘-608644",
+        "https://kotobank.jp/word/小形-498678",
+        "https://www.aozora.gr.jp/cards/000129/card2084.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "096",
+      "prompt": "てはず",
+      "answerEvidence": "手筈＝てはず（公開辞書・JMdict 1328290、青空文庫 同表記同仮名の全語118／分割・送り仮名0）",
+      "wrongAnswerEvidence": "手数＝てかず・てすう・でず（公開辞書・JMdict 1327970、青空文庫 同表記同仮名の全語64／分割・送り仮名0） ／ 手配＝てはい・てくばり（公開辞書・JMdict 1328260、青空文庫 同表記同仮名の全語18／分割・送り仮名0）",
+      "wrongChoicePairs": 1,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補2件の衝突0件。候補同士1組で確認範囲の読みの共有0組。手配の大辞泉で「手筈てはず」は類語欄。精選版日国では手配の実読「てくばり」と、語釈中の「手はずを整える」を別々に確認。",
+      "sources": [
+        "https://kotobank.jp/word/手筈-576623",
+        "https://www.aozora.gr.jp/cards/000009/card43028.html",
+        "https://kotobank.jp/word/手数-176926",
+        "https://kotobank.jp/word/手配-576605",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "097",
+      "prompt": "かっとう",
+      "answerEvidence": "葛藤＝かっとう・つづらふじ（公開辞書・JMdict 1208780・2464550、青空文庫 同表記同仮名の全語123／分割・送り仮名0、JMnedictの他の固有名読み くずふじ）",
+      "wrongAnswerEvidence": "下等＝かとう・げら（公開辞書・JMdict 1186030・2567250、青空文庫 同表記同仮名の全語10／分割・送り仮名0） ／ 回答＝かいとう（公開辞書・JMdict 1199680、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 格好＝かっこう・かっこ（公開辞書・JMdict 1590480、青空文庫 同表記同仮名の全語41／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。下等「かとう」と葛藤「かっとう」は促音が異なる。下等の別義「げら」は古い一人称。回答の「回答《いらへ》」は古い語の表記として出現。",
+      "sources": [
+        "https://kotobank.jp/word/葛藤-45327",
+        "https://www.aozora.gr.jp/cards/000023/card1698.html",
+        "https://kotobank.jp/word/下等-464816",
+        "https://kotobank.jp/word/回答-458121",
+        "https://kotobank.jp/word/格好-464224",
+        "https://www.aozora.gr.jp/cards/001529/card50685.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "098",
+      "prompt": "えしゃく",
+      "answerEvidence": "会釈＝えしゃく・あしらい・えさく（公開辞書・JMdict 1198600、青空文庫 同表記同仮名の全語354／分割・送り仮名0）",
+      "wrongAnswerEvidence": "解釈＝かいしゃく・げしゃく（公開辞書・JMdict 1199010、青空文庫 同表記同仮名の全語9／分割・送り仮名0） ／ 磁石＝じしゃく・じせき（公開辞書・JMdict 1317080、青空文庫 同表記同仮名の全語51／分割・送り仮名0） ／ 保釈＝ほしゃく（公開辞書・JMdict 1513720、青空文庫 同表記同仮名の全語1／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。内村鑑三の「真理を会釈《くわいしやく》せざる」に現代仮名遣いで「かいしゃく」に相当する単発のルビ。解釈には「かいしゃく・げしゃく」の辞書見出しがあるが、提示「えしゃく」に一致する辞書見出し・本文のルビはない。",
+      "sources": [
+        "https://kotobank.jp/word/会釈-178718",
+        "https://www.aozora.gr.jp/cards/000005/card53194.html",
+        "https://kotobank.jp/word/解釈-42466",
+        "https://kotobank.jp/word/磁石-73268",
+        "https://kotobank.jp/word/保釈-133029",
+        "https://www.aozora.gr.jp/cards/000034/card1212.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "099",
+      "prompt": "さいせん",
+      "answerEvidence": "賽銭＝さいせん（公開辞書・JMdict 1573140、青空文庫 同表記同仮名の全語86／分割・送り仮名0）",
+      "wrongAnswerEvidence": "最善＝さいぜん（公開辞書・JMdict 1294160、青空文庫 同表記同仮名の全語3／分割・送り仮名0） ／ 債券＝さいけん（公開辞書・JMdict 1292070、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 作戦＝さくせん（公開辞書・JMdict 1297800、青空文庫 同表記同仮名の全語2／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。最善「さいぜん」と提示「さいせん」は清濁が異なる。新渡戸稲造の「最善《ベスト》」は外来語の義訓。",
+      "sources": [
+        "https://kotobank.jp/word/賽銭-68019",
+        "https://www.aozora.gr.jp/cards/000023/card199.html",
+        "https://kotobank.jp/word/最善-507946",
+        "https://kotobank.jp/word/債券-67829",
+        "https://kotobank.jp/word/作戦-68713",
+        "https://www.aozora.gr.jp/cards/000718/card43675.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "100",
+      "prompt": "はんれい",
+      "answerEvidence": "凡例＝はんれい（公開辞書・JMdict 1523690、青空文庫 同表記同仮名の全語2／分割・送り仮名0）",
+      "wrongAnswerEvidence": "慣例＝かんれい（公開辞書・JMdict 1212750、青空文庫 同表記同仮名の全語4／分割・送り仮名0） ／ 前例＝ぜんれい（公開辞書・JMdict 1394190、青空文庫 同表記同仮名の全語0／分割・送り仮名0） ／ 半径＝はんけい（公開辞書・JMdict 1479230、青空文庫 同表記同仮名の全語3／分割・送り仮名0）",
+      "wrongChoicePairs": 3,
+      "judgment": "正誤上の指摘なし",
+      "rationale": "提示読みと候補3件の衝突0件。候補同士3組で確認範囲の読みの共有0組。凡例「はんれい」は用語や記号の例示。慣例「かんれい」と半径「はんけい」の辞書・ルビ実例を照合。",
+      "sources": [
+        "https://kotobank.jp/word/凡例-118735",
+        "https://www.aozora.gr.jp/cards/000305/card2534.html",
+        "https://kotobank.jp/word/慣例-170103",
+        "https://kotobank.jp/word/前例-551534",
+        "https://kotobank.jp/word/半径-606289",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    }
+  ],
+  "receivedAt": "2026-12-14T07:08:46.918782+00:00"
+}

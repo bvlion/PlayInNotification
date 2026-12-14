@@ -1,0 +1,273 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "eecb0ed3354abd9d0101e6896a02126fa96d0c6dc2627f7b90554e0cd91b4627",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 130,
+    "wrongChoicePairs": 111
+  },
+  "inputVerification": "固定3ファイル全文と各SHA・snapshot再計算を照合。",
+  "summary": "JMdictで178語・コトバンク掲載の日国・大辞泉等で全180語を照合し、提示読みで成立する誤答や別表記0。浅場・小鳩は日本語辞書で確認。",
+  "reviewNotes": "監査担当の件数注記を確認。誤答候補件数130と誤答2件組の総数111はそれぞれ別の集計。実ファイルで組数の記載が一致。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+    "https://kotobank.jp/word/浅場-424173",
+    "https://kotobank.jp/word/小鳩-2039863"
+  ],
+  "findings": [],
+  "results": [
+    {
+      "questionId": "101",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "102",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "103",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "104",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "105",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "106",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "107",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "108",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "109",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "110",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "111",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "112",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "113",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "114",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "115",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "116",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "117",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "118",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "119",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "120",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "121",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "122",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "123",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "124",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "125",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "126",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "127",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "128",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "129",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "130",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "131",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "132",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "133",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "134",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "135",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "136",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "137",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "138",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "139",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "140",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "141",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "142",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "143",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "144",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "145",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "146",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "147",
+      "status": "pass",
+      "candidatesReviewed": 2
+    },
+    {
+      "questionId": "148",
+      "status": "pass",
+      "candidatesReviewed": 4
+    },
+    {
+      "questionId": "149",
+      "status": "pass",
+      "candidatesReviewed": 3
+    },
+    {
+      "questionId": "150",
+      "status": "pass",
+      "candidatesReviewed": 3
+    }
+  ],
+  "receivedAt": "2026-12-10T19:51:57.143916+00:00"
+}

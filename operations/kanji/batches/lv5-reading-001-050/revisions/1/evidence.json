@@ -1,0 +1,1276 @@
+{
+  "revision": 1,
+  "batchId": "lv5-reading-001-050",
+  "direction": "reading_to_written_form",
+  "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+  "sourceVerification": "Lv5読み→表記の独自選定案50問。辞書で各語の読み・表記・古訓と候補を照合。外部の難易度分類を生成元にせず、固定素材は重複と難易度の参考。独立監査未実施。",
+  "questions": [
+    {
+      "id": "001",
+      "correct": {
+        "writtenForm": "鷦鷯",
+        "reading": "みそさざい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B7%A6%E9%B7%AF-510130"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鶺鴒",
+          "reading": "せきれい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%BA%E9%B4%92-547530"
+        },
+        {
+          "writtenForm": "鷓鴣",
+          "reading": "しゃこ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B7%93%E9%B4%A3-525056"
+        },
+        {
+          "writtenForm": "鴛鴦",
+          "reading": "おしどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B4%9B%E9%B4%A6-447323"
+        }
+      ],
+      "difficultyFit": "ミソサザイの呼称と二字で一体の表記を結び付ける知識が要る。鳥の字が二つ並ぶという外形は三つの誤答候補とも共通する。",
+      "directionAndCandidateRationale": "鷦鷯＝鳥名。さざき・しょうりょう・みそさんざいの読みもある。／鶺鴒＝両字の右側に鳥があり、二字の字面がともに複雑な和名表記。まなばしら・にわくなぶり・つつは提示と異なる。／鷓鴣＝こちらも両字に鳥を含み、音訓を断定しにくい鳥の名。見出しはしゃこ。／鴛鴦＝鳥を含む二字をまとめて和名に当てる点が直接競合する。おし・えんおうも別の読み。"
+    },
+    {
+      "id": "002",
+      "correct": {
+        "writtenForm": "鶺鴒",
+        "reading": "せきれい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B6%BA%E9%B4%92-547530"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鷓鴣",
+          "reading": "しゃこ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B7%93%E9%B4%A3-525056"
+        },
+        {
+          "writtenForm": "鵁鶄",
+          "reading": "こうせい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%81%E9%B6%84-2036281"
+        },
+        {
+          "writtenForm": "鴛鴦",
+          "reading": "おしどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B4%9B%E9%B4%A6-447323"
+        }
+      ],
+      "difficultyFit": "二字とも鳥を含む漢語系の鳥名で、一般的な熟語から二音節ずつを類推しにくい。漢語で鳥を指すように見える候補を並べた。",
+      "directionAndCandidateRationale": "鶺鴒＝鳥名のせきれい。まなばしら・にわくなぶり・つつも載る。／鷓鴣＝同じ二字の鳥名で、しゃこの拗音を含む漢語系の対応も珍しい。／鵁鶄＝両字が鳥偏の漢語系鳥名で、こうせいも四拍。「せい」と「れい」、サ行を含む音の近さもある。／鴛鴦＝実際にえんおうという四拍の漢語系読みがあり、字形と語種の両方で紛れる。おし・おしどりも見出しにある。"
+    },
+    {
+      "id": "003",
+      "correct": {
+        "writtenForm": "鶚",
+        "reading": "みさご",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B6%9A-637602"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鵤",
+          "reading": "いかる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%A4-30071"
+        },
+        {
+          "writtenForm": "鵯",
+          "reading": "ひよどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%AF-608442"
+        },
+        {
+          "writtenForm": "鵲",
+          "reading": "かささぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%B2-461652"
+        }
+      ],
+      "difficultyFit": "ミサゴは右側が鳥の一字表記で、咢から和名を復元する手掛かりがない。同じ位置に鳥を含む和名を相互に比較する。",
+      "directionAndCandidateRationale": "鶚＝魚を捕る猛禽の和名。雎鳩とも書く。／鵤＝右に鳥を持つ一字で、同じく和名を一字で表す。いかるがの別名もある。／鵯＝右に鳥を持ち、卑の字から和名を素直に出せない。ひえどり・ひよともいう。／鵲＝右に鳥を持つ一字の鳥名で、みさごと同じく和名に濁音を含む。"
+    },
+    {
+      "id": "004",
+      "correct": {
+        "writtenForm": "鵯",
+        "reading": "ひよどり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B5%AF-608442"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鶲",
+          "reading": "ひたき",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%B2-610448"
+        },
+        {
+          "writtenForm": "鶸",
+          "reading": "ひわ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%B8-614449"
+        },
+        {
+          "writtenForm": "鵙",
+          "reading": "もず",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%99-1757196"
+        }
+      ],
+      "difficultyFit": "ヒヨドリ自体は身近でも、卑と鳥を組み合わせた一字から全体の和名を確かめる必要がある。「ひ」で始まる鳥名の異なる表記を知っていて初めて候補を選別できる。",
+      "directionAndCandidateRationale": "鵯＝ひよどり。ひえどり・ひよの別称もある。／鶲＝同じく鳥偏一字で、別の和名が「ひ」から始まる。／鶸＝鳥偏一字で「ひ」から始まる。歴史的仮名はひは。／鵙＝小型の野鳥を表す同構造の一字。左は貝で、卑と同様に縦長の形が鳥の隣に来る。百舌とも書く。"
+    },
+    {
+      "id": "005",
+      "correct": {
+        "writtenForm": "鵲",
+        "reading": "かささぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B5%B2-461652"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鶚",
+          "reading": "みさご",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B6%9A-637602"
+        },
+        {
+          "writtenForm": "鵤",
+          "reading": "いかる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B5%A4-30071"
+        },
+        {
+          "writtenForm": "鴫",
+          "reading": "しぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B4%AB-517558"
+        }
+      ],
+      "difficultyFit": "カササギの表記として一字の鳥名を知る必要がある。いずれも右側の鳥を手掛かりにしても和名までは決まらない。",
+      "directionAndCandidateRationale": "鵲＝かささぎ。／鶚＝和名に「さ」と濁音があり、左部が上下に重なる鳥偏一字も共通する。／鵤＝同じく左で対象を直接表さない一字の鳥名で、和名が「か」を含む。いかるがの別名もある。／鴫＝しぎの一字表記。さぎとしぎが一拍違いで、異なる鳥の表記を区別する必要がある。"
+    },
+    {
+      "id": "006",
+      "correct": {
+        "writtenForm": "鯎",
+        "reading": "うぐい",
+        "sourceUrl": "https://kotobank.jp/word/%E9%AF%8E-439262"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鯒",
+          "reading": "こち",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AF%92-502203"
+        },
+        {
+          "writtenForm": "鱮",
+          "reading": "たなご",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B1%AE-561857"
+        },
+        {
+          "writtenForm": "鮴",
+          "reading": "ごり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AE%B4-505164"
+        }
+      ],
+      "difficultyFit": "ウグイの魚名と魚に成を添えた字の対応が、日常の字音や訓からは引き出しにくい。魚偏に別の部品を付けた一字と、河川や河口の魚の和名で競合させた。",
+      "directionAndCandidateRationale": "鯎＝うぐい。いぐいも辞書に載る。／鯒＝河口付近の水底にもすむ魚の和名で、魚偏に別の部品を一つ添えて一字で表す。／鱮＝タナゴも淡水魚の和名。與の部分から読みを推定しにくい魚偏一字という点が同じ。／鮴＝ゴリも小型淡水魚の呼称。成・休の形が違っても、どちらの部品も対象の魚名を示さない。"
+    },
+    {
+      "id": "007",
+      "correct": {
+        "writtenForm": "鱵",
+        "reading": "さより",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B1%B5-1764432"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "魳",
+          "reading": "かます",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AD%B3-466219"
+        },
+        {
+          "writtenForm": "鱮",
+          "reading": "たなご",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B1%AE-561857"
+        }
+      ],
+      "difficultyFit": "サヨリの読みを字の竹や咸から再構成できず、魚偏一字の字形と和名を対応させる必要がある。和名の音に手掛かりのある魚偏字を候補にした。",
+      "directionAndCandidateRationale": "鱵＝さより。魚名資料で一字表記を確認できる。／魳＝かます。同じ三拍の魚偏一字の和名で、細長い海魚という点でも競合する。／鱮＝たなご。さよりと同じ三拍で先頭がア段、いずれも右部の複雑な魚偏一字の和名。"
+    },
+    {
+      "id": "008",
+      "correct": {
+        "writtenForm": "鰍",
+        "reading": "かじか",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B0%8D-461979"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鯎",
+          "reading": "うぐい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AF%8E-439262"
+        },
+        {
+          "writtenForm": "鱮",
+          "reading": "たなご",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B1%AE-561857"
+        }
+      ],
+      "difficultyFit": "「秋」が付く一字から、カジカという和名は組み立てられない。淡水魚を表し得る魚偏一字の形にそろえた。",
+      "directionAndCandidateRationale": "鰍＝かじか。いなだ・どじょうの当て方は別の読み。／鯎＝うぐい・いぐい。カジカと同様に河川で見られる魚で、魚の右側に和名と対応しない別の漢字が来る。／鱮＝たなご。別の小型淡水魚であり、魚偏一字と三拍の和名が対応する点が競合する。"
+    },
+    {
+      "id": "009",
+      "correct": {
+        "writtenForm": "鯒",
+        "reading": "こち",
+        "sourceUrl": "https://kotobank.jp/word/%E9%AF%92-502203"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鯊",
+          "reading": "はぜ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AF%8A-1759793"
+        },
+        {
+          "writtenForm": "鮴",
+          "reading": "ごり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AE%B4-505164"
+        }
+      ],
+      "difficultyFit": "コチを魚偏に甬を添えた字に当てられるよう、魚名表記を知る必要がある。水底にすむ別の魚も二拍の和名と一字の対応で紛れる。",
+      "directionAndCandidateRationale": "鯒＝こち。鮲・牛尾魚とも書く。／鯊＝はぜ。沿岸や河口などの水底で見られる魚で、魚を含む一字に二拍を当てる。沙魚・蝦虎魚も別表記。／鮴＝ごり。海のコチとは別だが水底にすむ小型魚の呼称で、魚偏一字を二拍の和名で読む。"
+    },
+    {
+      "id": "010",
+      "correct": {
+        "writtenForm": "玉筋魚",
+        "reading": "いかなご",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8E%89%E7%AD%8B%E9%AD%9A-430967"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鮎魚女",
+          "reading": "あいなめ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AE%8E%E9%AD%9A%E5%A5%B3-421695"
+        },
+        {
+          "writtenForm": "石首魚",
+          "reading": "いしもち",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%B3%E9%A6%96%E9%AD%9A-1765446"
+        },
+        {
+          "writtenForm": "竹麦魚",
+          "reading": "ほうぼう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%AB%B9%E9%BA%A6%E9%AD%9A-1768819"
+        }
+      ],
+      "difficultyFit": "イカナゴを「玉」「筋」「魚」と対応させる読み方は一般の字音・字訓から取り出しにくい。魚を含む三字の別魚名にも和名を当てる。",
+      "directionAndCandidateRationale": "玉筋魚＝いかなご。鮊子とも書く。／鮎魚女＝あいなめ。い・なを含む四拍の沿岸魚の和名で、魚を含む三字の表記に当てる。鮎並の別表記もある。／石首魚＝いしもち。いで始まる四拍の和名で、末尾に魚があっても魚をそのまま読まない。せきしゅぎょの音読みも提示と異なる。／竹麦魚＝ほうぼう。末尾に魚を置く三字を一体で沿岸魚の和名に当てる。魴鮄も同じ語のため候補外。"
+    },
+    {
+      "id": "011",
+      "correct": {
+        "writtenForm": "蘿蔔",
+        "reading": "すずしろ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%94%94-541808"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蘿藦",
+          "reading": "ががいも",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%97%A6-459198"
+        },
+        {
+          "writtenForm": "萵苣",
+          "reading": "ちしゃ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%90%B5%E8%8B%A3-565744"
+        },
+        {
+          "writtenForm": "繁縷",
+          "reading": "はこべ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B9%81%E7%B8%B7-600804"
+        }
+      ],
+      "difficultyFit": "七草の呼称スズシロから二字の当て方を直ちに出しにくい。二字の草本名で外見と使われ方が異なる手掛かりをそろえた。",
+      "directionAndCandidateRationale": "蘿蔔＝すずしろ。らふく・らふとも読む。／蘿藦＝先頭の蘿が共通する草の和名で、かがみ・らま等もある。／萵苣＝食用になる草の二字名で、両字に草冠があり、和名にシャ行音が現れる。ちさも別の読み。／繁縷＝同じ春の七草に数えられる二字名。はこべら・はくべらも提示とは異なる。"
+    },
+    {
+      "id": "012",
+      "correct": {
+        "writtenForm": "蘿藦",
+        "reading": "ががいも",
+        "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%97%A6-459198"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蘿蔔",
+          "reading": "すずしろ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%94%94-541808"
+        },
+        {
+          "writtenForm": "羊蹄",
+          "reading": "ぎしぎし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%8A%E8%B9%84-473494"
+        },
+        {
+          "writtenForm": "野老",
+          "reading": "ところ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%8E%E8%80%81-583227"
+        }
+      ],
+      "difficultyFit": "ガガイモの和名と蘿藦の二字を結び付ける必要がある。次の候補にも植物の和名が一般の字訓と異なる表記を置いた。",
+      "directionAndCandidateRationale": "蘿藦＝ががいも。かがみ・らま・かがみいも等もある。／蘿蔔＝蘿で始まる二字の植物名で、蔔と藦の字形が似た草冠を持つ。すずしろ・らふく・らふと読む。／羊蹄＝ギシギシはガガイモと同じく濁音の反復から始まる和名で、二字にまとめて当てる。ようてい・しのね等も別の読み。／野老＝ヤマノイモの仲間で、イモの呼称としても競合するが、ところ・やろうが見出し。"
+    },
+    {
+      "id": "013",
+      "correct": {
+        "writtenForm": "繁縷",
+        "reading": "はこべ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B9%81%E7%B8%B7-600804"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "萵苣",
+          "reading": "ちしゃ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%90%B5%E8%8B%A3-565744"
+        },
+        {
+          "writtenForm": "蘿蔔",
+          "reading": "すずしろ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%94%94-541808"
+        }
+      ],
+      "difficultyFit": "ハコベの和名と繁縷の対応には植物の表記を見知っている必要がある。食用に関わる草の和名に合わせるので、ハコベの字面を知らない段階では意味と外形の両方で迷いうる。",
+      "directionAndCandidateRationale": "繁縷＝はこべ。はこべら・はくべらも載る。／萵苣＝ちしゃ・ちさ。食用の草で、部分の読みから和名が引けない二字の表記。／蘿蔔＝すずしろ。ハコベと同じ春の七草に入る植物名で、らふく・らふ等の読みは提示と異なる。"
+    },
+    {
+      "id": "014",
+      "correct": {
+        "writtenForm": "萵苣",
+        "reading": "ちしゃ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%90%B5%E8%8B%A3-565744"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蘿蔔",
+          "reading": "すずしろ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%94%94-541808"
+        },
+        {
+          "writtenForm": "蘿藦",
+          "reading": "ががいも",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%97%A6-459198"
+        },
+        {
+          "writtenForm": "蒴藋",
+          "reading": "そくず",
+          "sourceUrl": "https://kotobank.jp/word/%E8%92%B4%E8%97%8B-553907"
+        }
+      ],
+      "difficultyFit": "チシャの和名を字音や部品から取りにくい。どの候補にも草冠が二つあり、語全体の読みを照合する必要がある。",
+      "directionAndCandidateRationale": "萵苣＝ちしゃ・ちさ。／蘿蔔＝食用植物の二字の和名で、萵と蔔が囲いを含む字形でも重なる。すずしろ・らふく・らふが別の読み。／蘿藦＝かがみ・ががいも・らま等を持つ草本名で、稀な草冠の字が末尾に来る。／蒴藋＝そくず・そくとう等の別植物名。草冠を二つ持つ難しい字面で、そくずはちしゃと同じ三拍。"
+    },
+    {
+      "id": "015",
+      "correct": {
+        "writtenForm": "羊蹄",
+        "reading": "ぎしぎし",
+        "sourceUrl": "https://kotobank.jp/word/%E7%BE%8A%E8%B9%84-473494"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "野老",
+          "reading": "ところ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%8E%E8%80%81-583227"
+        },
+        {
+          "writtenForm": "虎杖",
+          "reading": "いたどり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%99%8E%E6%9D%96-433033"
+        },
+        {
+          "writtenForm": "巻耳",
+          "reading": "おなもみ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B7%BB%E8%80%B3-1754140"
+        }
+      ],
+      "difficultyFit": "ギシギシは音の反復で覚えやすくても、それを動物の体に関わる字を添えた二字の草の名へ結び付けるのは高度。和名の字面が意味を素直に表さない草をそろえた。",
+      "directionAndCandidateRationale": "羊蹄＝ぎしぎし。ようてい・しのね・しもある。／野老＝ところ。人の姿で説明できる二字が別の野草の和名にも使われる。やろうは人についての読み。／虎杖＝同様に動物の字を先頭に置く野草名で、いたどり・たじひ・たちひ等。／巻耳＝おなもみ。末尾に身体部位を表す字を置く別の野草名で、けんじの読みもある。"
+    },
+    {
+      "id": "016",
+      "correct": {
+        "writtenForm": "野老",
+        "reading": "ところ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%87%8E%E8%80%81-583227"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "虎杖",
+          "reading": "いたどり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%99%8E%E6%9D%96-433033"
+        },
+        {
+          "writtenForm": "羊蹄",
+          "reading": "ぎしぎし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%BE%8A%E8%B9%84-473494"
+        }
+      ],
+      "difficultyFit": "トコロは日常の同音語から植物名の字面を推定できず、野老の二字を野生のつる草に当てる知識が必要。二字の外形を比較すると、いずれも植物名と即断しづらい。",
+      "directionAndCandidateRationale": "野老＝ヤマノイモ科のところ。やろうは田舎の老人の意。／虎杖＝いたどり・たじひ・たちひ。語頭の字の意味から植物の和名に直結しない二字で、いたどりにはトコロと似たタ行とラ行がある。／羊蹄＝ぎしぎし・しのね・ようてい等。野老と同様に字面を別の意味に取り得る草本名。"
+    },
+    {
+      "id": "017",
+      "correct": {
+        "writtenForm": "鳶尾",
+        "reading": "いちはつ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%B3%B6%E5%B0%BE-448126"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "射干",
+          "reading": "ひおうぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%84%E5%B9%B2-524514"
+        },
+        {
+          "writtenForm": "巻耳",
+          "reading": "おなもみ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B7%BB%E8%80%B3-1754140"
+        }
+      ],
+      "difficultyFit": "アヤメ科のイチハツと、鳶の尾を表すような二字を結び付ける必要がある。候補にも字面が植物の一般名に見えない二字名を使った。",
+      "directionAndCandidateRationale": "鳶尾＝イチハツの当て方を植物名資料で確認。えんびの読みも別にある。／射干＝ヒオウギにも使う二字でアヤメ科まで共通する。しゃが・やかんも載るがイチハツとは別。／巻耳＝おなもみ。鳶尾と同様に体の部位を末尾にもつ植物の二字表記で、けんじも提示とは異なる。"
+    },
+    {
+      "id": "018",
+      "correct": {
+        "writtenForm": "射干",
+        "reading": "ひおうぎ",
+        "sourceUrl": "https://kotobank.jp/word/%E5%B0%84%E5%B9%B2-524514"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鳶尾",
+          "reading": "いちはつ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%B3%B6%E5%B0%BE-448126"
+        },
+        {
+          "writtenForm": "木賊",
+          "reading": "とくさ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%A8%E8%B3%8A-582528"
+        },
+        {
+          "writtenForm": "白及",
+          "reading": "しらん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%99%BD%E5%8F%8A-1400649"
+        }
+      ],
+      "difficultyFit": "ヒオウギ自体は身近な語でなく、「射」「干」に通常の字音訓を当てても和名に至らない。二字の和名を知って候補を区別する。",
+      "directionAndCandidateRationale": "射干＝ヒオウギの表記として植物名資料に載る。しゃが・やかんとしての用法もある。／鳶尾＝いちはつ・えんび。同じアヤメ科で、二字の表記に花の和名を当てる。／木賊＝とくさ・もくぞく。ヒオウギと同じく伝統的に名のある草本を二字で当てる。／白及＝しらん・びゃくぎふ。同じく音読みと植物の和名が一致せず、字形も比較的簡素な二字になる。"
+    },
+    {
+      "id": "019",
+      "correct": {
+        "writtenForm": "酢漿草",
+        "reading": "かたばみ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%85%A2%E6%BC%BF%E8%8D%89-463630"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "車前草",
+          "reading": "おおばこ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%BB%8A%E5%89%8D%E8%8D%89-456132"
+        },
+        {
+          "writtenForm": "狗尾草",
+          "reading": "えのころぐさ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%97%E5%B0%BE%E8%8D%89-445955"
+        },
+        {
+          "writtenForm": "鈴懸草",
+          "reading": "すずかけそう",
+          "sourceUrl": "https://kotobank.jp/word/%E9%88%B4%E6%87%B8%E8%8D%89-541720"
+        }
+      ],
+      "difficultyFit": "カタバミを酢漿草に当てる際、共有される草の字から和名の末尾は導けない。身近に生える草を含めた三字表記で比較する。",
+      "directionAndCandidateRationale": "酢漿草＝かたばみ。かたばみぐさ・そじょうそうも記載がある。／車前草＝同じく末尾の草を読みに出さない四拍の和名で、草の姿を表さない上二字で迷いうる。おんばこ・しゃぜんそう等も載る。／狗尾草＝別の身近な野草。前二字を和名でまとめるため、末尾の草だけでは提示との不一致を断定できない。／鈴懸草＝上二字が物の名を表し得る別の三字植物名。すずかけそうの読みは提示と異なる。"
+    },
+    {
+      "id": "020",
+      "correct": {
+        "writtenForm": "車前草",
+        "reading": "おおばこ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%BB%8A%E5%89%8D%E8%8D%89-456132"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "酢漿草",
+          "reading": "かたばみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%85%A2%E6%BC%BF%E8%8D%89-463630"
+        },
+        {
+          "writtenForm": "狗尾草",
+          "reading": "えのころぐさ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%97%E5%B0%BE%E8%8D%89-445955"
+        }
+      ],
+      "difficultyFit": "オオバコの和名に車前草を当てるには、車前の通常の字音・字訓と異なる植物名の知識が必要。末尾が草の野草を同じ三字構造でそろえた。",
+      "directionAndCandidateRationale": "車前草＝おおばこ。おんばこ・おばこ・しゃぜんそうも辞書資料にある。／酢漿草＝かたばみ。草を単独で読まず、四拍の野草名に当てる。かたばみぐさ・そじょうそう等は別の読み。／狗尾草＝えのころぐさ。農地や道端などにも生える別の野草で、草の前を特殊な読みで表す同構造の表記。"
+    },
+    {
+      "id": "021",
+      "correct": {
+        "writtenForm": "凌霄花",
+        "reading": "のうぜんかずら",
+        "sourceUrl": "https://kotobank.jp/word/%E5%87%8C%E9%9C%84%E8%8A%B1-596369"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "燕子花",
+          "reading": "かきつばた",
+          "sourceUrl": "https://kotobank.jp/word/%E7%87%95%E5%AD%90%E8%8A%B1-1751537"
+        },
+        {
+          "writtenForm": "黄蜀葵",
+          "reading": "とろろあおい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BB%84%E8%9C%80%E8%91%B5-449077"
+        },
+        {
+          "writtenForm": "紫雲英",
+          "reading": "げんげ",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B4%AB%E9%9B%B2%E8%8B%B1-491715"
+        }
+      ],
+      "difficultyFit": "ノウゼンカズラと「凌」「霄」「花」の結び付きは一般の音訓からたどれない。ほかにも三字全部で和名を受け持つ植物を並べた。",
+      "directionAndCandidateRationale": "凌霄花＝のうぜんかずら。のうぜん・りょうしょうかの別の読みもある。／燕子花＝同じく末尾が花で、花の字を個別に読まない植物名。かいつばた・えんしか・かきつ等もある。／黄蜀葵＝とろろあおい。三字の字面を音で読んだおうしょっき等と、長い和名を当てる読みの両方がある。／紫雲英＝げんげ。花に関わる意味を持つ漢字で終わり、三字をまとめて和名に当てる。しうんえい等は別の読み。"
+    },
+    {
+      "id": "022",
+      "correct": {
+        "writtenForm": "紫雲英",
+        "reading": "げんげ",
+        "sourceUrl": "https://kotobank.jp/word/%E7%B4%AB%E9%9B%B2%E8%8B%B1-491715"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蒲公英",
+          "reading": "たんぽぽ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%92%B2%E5%85%AC%E8%8B%B1-564750"
+        },
+        {
+          "writtenForm": "黄蜀葵",
+          "reading": "とろろあおい",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BB%84%E8%9C%80%E8%91%B5-449077"
+        },
+        {
+          "writtenForm": "燕子花",
+          "reading": "かきつばた",
+          "sourceUrl": "https://kotobank.jp/word/%E7%87%95%E5%AD%90%E8%8A%B1-1751537"
+        }
+      ],
+      "difficultyFit": "ゲンゲの和名から紫雲英の三字を導くには個別の表記知識が要る。三字に和名が当たる花の候補で、末尾を英でそろえる候補も置いた。",
+      "directionAndCandidateRationale": "紫雲英＝げんげ。しうんえい・れんげそうもある。／蒲公英＝たんぽぽ。末尾が英の三字で和名を表す花の名。ほこうえいの読みも載る。／黄蜀葵＝とろろあおい。紫雲英と同じく色名の漢字で始まる三字の花の名。とろろ・おうしょっきもある。／燕子花＝かきつばた。花を表す字が最後に来る和名で、かいつばた・かきつ・えんしか等も提示とは異なる。"
+    },
+    {
+      "id": "023",
+      "correct": {
+        "writtenForm": "莨菪",
+        "reading": "はしりどころ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%8E%A8%E8%8F%AA-1777900"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "野老",
+          "reading": "ところ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%87%8E%E8%80%81-583227"
+        },
+        {
+          "writtenForm": "蘿藦",
+          "reading": "ががいも",
+          "sourceUrl": "https://kotobank.jp/word/%E8%98%BF%E8%97%A6-459198"
+        },
+        {
+          "writtenForm": "蒴藋",
+          "reading": "そくず",
+          "sourceUrl": "https://kotobank.jp/word/%E8%92%B4%E8%97%8B-553907"
+        }
+      ],
+      "difficultyFit": "ハシリドコロを古い植物名の二字で表す知識が要る。野草の和名の共通部分や草冠を手掛かりにしても候補が残る。",
+      "directionAndCandidateRationale": "莨菪＝はしりどころ。植物名資料の見出しで確認できる。／野老＝ところ。別の野草名で、ハシリドコロの後半音と連濁する前の形が一致する。音読みのやろうもある。／蘿藦＝ががいも。草冠の二字で別の野草の和名を表す。かがみ・らま・かがみいも等の読みもある。／蒴藋＝そくず。和名を当てる草冠二字が同型の草本で、そくとう・そくとく等の音系も異なる。"
+    },
+    {
+      "id": "024",
+      "correct": {
+        "writtenForm": "蚰蜒",
+        "reading": "げじげじ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9A%B0%E8%9C%92-489907"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蜈蚣",
+          "reading": "むかで",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%88%E8%9A%A3-1758080"
+        },
+        {
+          "writtenForm": "螻蛄",
+          "reading": "けら",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9E%BB%E8%9B%84-451966"
+        },
+        {
+          "writtenForm": "蝲蛄",
+          "reading": "ざりがに",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9D%B2%E8%9B%84-512393"
+        }
+      ],
+      "difficultyFit": "「げじ」の反復音が二つの異なる漢字に当たる。虫偏二つで細長い・節のある生き物を指し得るため、字形だけでは特定できない。",
+      "directionAndCandidateRationale": "蚰蜒＝げじげじ。げじ・ゆえんの用法もある。／蜈蚣＝むかで。ゲジと近縁の多足類で、両字が虫偏の和名表記も共通する。ごこうは音読み。／螻蛄＝けら・おけら・ろうこ。細長い触角をもち、地面近くで見る小動物の二字表記。／蝲蛄＝ざりがに。同じく節の目立つ小動物に当てる虫偏二字で、片仮名で書くことが多い和名という点も共通する。"
+    },
+    {
+      "id": "025",
+      "correct": {
+        "writtenForm": "螻蛄",
+        "reading": "けら",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9E%BB%E8%9B%84-451966"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蝲蛄",
+          "reading": "ざりがに",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9D%B2%E8%9B%84-512393"
+        },
+        {
+          "writtenForm": "蚰蜒",
+          "reading": "げじげじ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9A%B0%E8%9C%92-489907"
+        },
+        {
+          "writtenForm": "蜚蠊",
+          "reading": "ごきぶり",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%9A%E8%A0%8A-498911"
+        }
+      ],
+      "difficultyFit": "ケラを二つの虫の字に当てる知識が必要。末尾に同じ字が現れる別語もあり、字の位置を機械的に音に対応させても決まらない。",
+      "directionAndCandidateRationale": "螻蛄＝けら・おけら・ろうこ。／蝲蛄＝ざりがに。蛄を末尾に持つ小動物の別表記で、同じ字でも当てる和名が異なる。／蚰蜒＝げじげじ・げじ・ゆえん。暗い場所で見かける節足動物を二字の虫偏で表す。／蜚蠊＝ごきぶり。地面近くを走る昆虫で、虫を左右または上下に含む二字の和名表記でも紛れる。"
+    },
+    {
+      "id": "026",
+      "correct": {
+        "writtenForm": "蠑螈",
+        "reading": "いもり",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A0%91%E8%9E%88-1751188"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蟾蜍",
+          "reading": "ひきがえる",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9F%BE%E8%9C%8D-550179"
+        },
+        {
+          "writtenForm": "蜥蜴",
+          "reading": "とかげ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%A5%E8%9C%B4-582089"
+        }
+      ],
+      "difficultyFit": "イモリは認知されていても、日常でほとんど見ない二字の字面に和名全体を当てる知識が必要。爬虫類・両生類を表しうる虫偏二字にそろえた。",
+      "directionAndCandidateRationale": "蠑螈＝イモリの和名表記。／蟾蜍＝ひきがえる。別の両生類を指す虫偏二字表記で、せんじょの読みもある。／蜥蜴＝とかげ。近い姿をした爬虫類を指す虫偏二字で、日常の片仮名の和名と難しい表記の対応が競合する。"
+    },
+    {
+      "id": "027",
+      "correct": {
+        "writtenForm": "蜚蠊",
+        "reading": "ごきぶり",
+        "sourceUrl": "https://kotobank.jp/word/%E8%9C%9A%E8%A0%8A-498911"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "蜈蚣",
+          "reading": "むかで",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9C%88%E8%9A%A3-1758080"
+        },
+        {
+          "writtenForm": "蚰蜒",
+          "reading": "げじげじ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%9A%B0%E8%9C%92-489907"
+        }
+      ],
+      "difficultyFit": "ゴキブリの和名を「蜚」「蠊」で書く対応は音訓から復元しにくい。家屋の内外で見かける別の節足動物を虫を含む二字表記にそろえた。",
+      "directionAndCandidateRationale": "蜚蠊＝ごきぶり。／蜈蚣＝むかで。家屋に入ることもある節足動物で、両字に虫が出る。ごこうは漢語系の読み。／蚰蜒＝げじげじ・げじ・ゆえん。家屋でも見かける小動物の当て方で、ごきぶりと同じくガ行から始まる和名も持つ。"
+    },
+    {
+      "id": "028",
+      "correct": {
+        "writtenForm": "眇める",
+        "reading": "すがめる",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9C%87%E3%82%81%E3%82%8B-540857"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "睨める",
+          "reading": "ねめる",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9D%A8%E3%82%81%E3%82%8B-593491"
+        },
+        {
+          "writtenForm": "顰める",
+          "reading": "ひそめる",
+          "sourceUrl": "https://kotobank.jp/word/%E9%A1%B0%E3%82%81%E3%82%8B-517401"
+        }
+      ],
+      "difficultyFit": "目を細める動作の古風な語を、表記を見て選ぶ。顔の動作を示す漢字一字と、すがめるにも共通する「める」を表示する。",
+      "directionAndCandidateRationale": "眇める＝すがめる。目を細めたり横目で見たりする。／睨める＝ねめる・にらめる。同じ目偏で、目で威圧する動作を表す語に共通の「める」が付く。／顰める＝ひそめる・しかめる。眉や顔をしかめる動作で、提示された読みと同じ位置の「める」まで一致する。"
+    },
+    {
+      "id": "029",
+      "correct": {
+        "writtenForm": "傅く",
+        "reading": "かしずく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%82%85%E3%81%8F-462064"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "跪く",
+          "reading": "ひざまずく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B7%AA%E3%81%8F-609747"
+        },
+        {
+          "writtenForm": "俯く",
+          "reading": "うつむく",
+          "sourceUrl": "https://kotobank.jp/word/%E4%BF%AF%E3%81%8F-440878"
+        }
+      ],
+      "difficultyFit": "かしずくは丁寧に世話をする・敬って仕える意の古風な動詞で、傅一字への当て方が難しい。敬意と関わる動きの候補にも同じ送り仮名が現れる。",
+      "directionAndCandidateRationale": "傅く＝かしずく。歴史的仮名遣いはかしづく。／跪く＝ひざまずく。人前で身を低くして敬意を示す動作で、末尾の「ずく」の音と表示上の「く」が共通する。ひざまづくは歴史的仮名遣い。／俯く＝うつむく・うつぶく。人の姿勢を表す人偏の動詞で、漢字一字に「く」を添える。"
+    },
+    {
+      "id": "030",
+      "correct": {
+        "writtenForm": "嘶く",
+        "reading": "いななく",
+        "sourceUrl": "https://kotobank.jp/word/%E5%98%B6%E3%81%8F-435116"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "嘯く",
+          "reading": "うそぶく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%98%AF%E3%81%8F-440060"
+        },
+        {
+          "writtenForm": "囁く",
+          "reading": "ささやく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%9B%81%E3%81%8F-510237"
+        }
+      ],
+      "difficultyFit": "イナナクを漢字一字に当てる際、口偏は音を出す動作の手掛かりにとどまる。口偏一字と同じ送り仮名で同じ四拍の和語が競合する。",
+      "directionAndCandidateRationale": "嘶く＝いななく。いなく・ころろくも載る。／嘯く＝うそぶく・うそむく。声・口笛など音を発する、同じく口偏に「く」の動詞。／囁く＝ささやく。口で小さく声を出し、嘶くと同様に語幹に同じ音の反復が現れる。つつやく等の古い読みもある。"
+    },
+    {
+      "id": "031",
+      "correct": {
+        "writtenForm": "慳貪",
+        "reading": "けんどん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%85%B3%E8%B2%AA-492850"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "慳吝",
+          "reading": "けんりん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%85%B3%E5%90%9D-2035278"
+        },
+        {
+          "writtenForm": "貪婪",
+          "reading": "どんらん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%B2%AA%E5%A9%AA-564803"
+        },
+        {
+          "writtenForm": "吝嗇",
+          "reading": "りんしょく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%90%9D%E5%97%87-490236"
+        }
+      ],
+      "difficultyFit": "けちで欲深いことを表す稀な漢語。慳のけんと貪のどんを選ぶ組合せを、同じ字や近い意味の熟語の中で判断する。",
+      "directionAndCandidateRationale": "慳貪＝けんどん。倹飩は異表記として除外。／慳吝＝けんりん・かんりん。同じ慳で始まり、けちの語義も重なる。／貪婪＝どんらん・たんらん。慳貪の後ろの字にどんを認める同義に近い候補で、読み分けが必要。／吝嗇＝りんしょく・けち。倹約を越えた物惜しみの意で、見慣れない二字の漢語という点が共通する。"
+    },
+    {
+      "id": "032",
+      "correct": {
+        "writtenForm": "諂諛",
+        "reading": "てんゆ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%AB%82%E8%AB%9B-579046"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "諂佞",
+          "reading": "てんねい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%AB%82%E4%BD%9E-2850943"
+        },
+        {
+          "writtenForm": "阿諛",
+          "reading": "あゆ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%98%BF%E8%AB%9B-427692"
+        }
+      ],
+      "difficultyFit": "へつらう意の稀な漢語で、てん・ゆにそれぞれ対応する字を知る必要がある。二字のうち一字とその音が現に一致する候補二つと競合する。",
+      "directionAndCandidateRationale": "諂諛＝てんゆ。へつらうこと。／諂佞＝てんねい。諂および音の「てん」が同じ位置で、意味も人にこびる点が近い。／阿諛＝あゆ。後ろの諛と「ゆ」が一致する、へつらう意の別語。"
+    },
+    {
+      "id": "033",
+      "correct": {
+        "writtenForm": "謦咳",
+        "reading": "けいがい",
+        "sourceUrl": "https://kotobank.jp/word/%E8%AC%A6%E5%92%B3-488217"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "咳嗽",
+          "reading": "がいそう",
+          "sourceUrl": "https://kotobank.jp/word/%E5%92%B3%E5%97%BD-42620"
+        },
+        {
+          "writtenForm": "嗽咳",
+          "reading": "そうがい",
+          "sourceUrl": "https://kotobank.jp/word/%E5%97%BD%E5%92%B3-551893"
+        },
+        {
+          "writtenForm": "咳唾",
+          "reading": "がいだ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%92%B3%E5%94%BE-457886"
+        }
+      ],
+      "difficultyFit": "古風なせきばらいの語で、特に「謦」の字音を覚えて表記と結び付ける必要がある。同系の熟語が咳の位置や漢語の音で競合する。",
+      "directionAndCandidateRationale": "謦咳＝けいがい。別表記の謦欬は除外。／咳嗽＝がいそう。同じ咳と同じ「がい」が先頭に移る医学語。／嗽咳＝そうがい。後ろの咳と音の「がい」が同じ位置で、意味もせきをすること。／咳唾＝がいだ。せきや唾吐き、転じて談話を表すこともある漢語で、咳を「がい」とするが別の読み。"
+    },
+    {
+      "id": "034",
+      "correct": {
+        "writtenForm": "狷介",
+        "reading": "けんかい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%8B%B7%E4%BB%8B-491496"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "狷狭",
+          "reading": "けんきょう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%B7%E7%8B%AD-2034683"
+        },
+        {
+          "writtenForm": "耿介",
+          "reading": "こうかい",
+          "sourceUrl": "https://kotobank.jp/word/%E8%80%BF%E4%BB%8B-2035668"
+        },
+        {
+          "writtenForm": "狷急",
+          "reading": "けんきゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E7%8B%B7%E6%80%A5-2812601"
+        }
+      ],
+      "difficultyFit": "意志や気質を表す古風な漢語で、前後の一字と一音を共有する別の熟語を見分ける。二字のうち一字を思い出しても正答が決まらない。",
+      "directionAndCandidateRationale": "狷介＝けんかい。自分の志を曲げず人と折り合いにくい性質。／狷狭＝けんきょう。狷と「けん」を同じ位置に置く気性の語。／耿介＝こうかい。介と「かい」が同じ位置で、節を守って人に合わせない意味も近い。／狷急＝けんきゅう。狷と「けん」を共有し、人の性急さを表す。"
+    },
+    {
+      "id": "035",
+      "correct": {
+        "writtenForm": "渺茫",
+        "reading": "びょうぼう",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B8%BA%E8%8C%AB-613560"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "渺漠",
+          "reading": "びょうばく",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B8%BA%E6%BC%A0-613505"
+        },
+        {
+          "writtenForm": "茫漠",
+          "reading": "ぼうばく",
+          "sourceUrl": "https://kotobank.jp/word/%E8%8C%AB%E6%BC%A0-628414"
+        },
+        {
+          "writtenForm": "渺漫",
+          "reading": "びょうまん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B8%BA%E6%BC%AB-613575"
+        }
+      ],
+      "difficultyFit": "広くはるかで見通しがたい意の文語。前後一字を共有する字面と系列的に似た音を比較し、語全体の対応を精密に思い出す必要がある。",
+      "directionAndCandidateRationale": "渺茫＝びょうぼう。歴史的仮名遣いはべうばう。／渺漠＝びょうばく。渺と音の「びょう」を共有し、広がりがはるかな意も同系。渺邈はその異表記。／茫漠＝ぼうばく。後字の茫と音の「ぼう」が先頭に回る、ぼんやりとして広いことを指す別語。／渺漫＝びょうまん。同じ渺に水偏の後字が付き、意味も広くはてしない。"
+    },
+    {
+      "id": "036",
+      "correct": {
+        "writtenForm": "浩瀚",
+        "reading": "こうかん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%B5%A9%E7%80%9A-494473"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "浩蕩",
+          "reading": "こうとう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%A9%E8%95%A9-496824"
+        },
+        {
+          "writtenForm": "瀚海",
+          "reading": "かんかい",
+          "sourceUrl": "https://kotobank.jp/word/%E7%80%9A%E6%B5%B7-2801454"
+        },
+        {
+          "writtenForm": "浩瀁",
+          "reading": "こうよう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%B5%A9%E7%80%81-2817174"
+        }
+      ],
+      "difficultyFit": "書物の分量が多いことを指す古風な漢語。こう・かんの一部から想起し得る熟語がいずれも水を含む二字で競合する。",
+      "directionAndCandidateRationale": "浩瀚＝こうかん。辞書に同読の浩汗もあるため候補外。／浩蕩＝こうとう。浩と「こう」を同じ位置に置く、水の広がりなどについての語。／瀚海＝かんかい。稀な瀚と「かん」が先頭に現れ、両字に水偏がある。／浩瀁＝こうよう。浩と音の「こう」が同じ位置に出る姿の近い別の漢語。"
+    },
+    {
+      "id": "037",
+      "correct": {
+        "writtenForm": "杳然",
+        "reading": "ようぜん",
+        "sourceUrl": "https://kotobank.jp/word/%E6%9D%B3%E7%84%B6-653165"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "杳冥",
+          "reading": "ようめい",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9D%B3%E5%86%A5-2091053"
+        },
+        {
+          "writtenForm": "悄然",
+          "reading": "しょうぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%82%84%E7%84%B6-532326"
+        },
+        {
+          "writtenForm": "杳茫",
+          "reading": "ようぼう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9D%B3%E8%8C%AB-405078"
+        }
+      ],
+      "difficultyFit": "杳を用いて暗くかすかなさまを表す文語。杳だけ、または然だけ覚えていても似た字形の語を消せず、語全体の表記が必要。",
+      "directionAndCandidateRationale": "杳然＝ようぜん。歴史的仮名遣いはえうぜん。／杳冥＝ようめい。杳と音の「よう」が同じ位置で、暗くはるかな意味も近い。／悄然＝しょうぜん。音は最初の一拍だけが異なり、後字の然を共有する。／杳茫＝ようぼう。杳と「よう」が同じ位置で、字も意味も近い別語。"
+    },
+    {
+      "id": "038",
+      "correct": {
+        "writtenForm": "咫尺",
+        "reading": "しせき",
+        "sourceUrl": "https://kotobank.jp/word/%E5%92%AB%E5%B0%BA-519886"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "尺寸",
+          "reading": "せきすん",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%BA%E5%AF%B8-524863"
+        },
+        {
+          "writtenForm": "寸尺",
+          "reading": "すんしゃく",
+          "sourceUrl": "https://kotobank.jp/word/%E5%AF%B8%E5%B0%BA-544268"
+        },
+        {
+          "writtenForm": "尺璧",
+          "reading": "せきへき",
+          "sourceUrl": "https://kotobank.jp/word/%E5%B0%BA%E7%92%A7-2054916"
+        }
+      ],
+      "difficultyFit": "普通は「しゃく」と音を当てやすい尺を「せき」とする珍しい距離の語。字面・測り方・部分の音が重なる二字語から選ぶ。",
+      "directionAndCandidateRationale": "咫尺＝しせき。距離の短さを表す。／尺寸＝せきすん・しゃくすん。短い距離やわずかなものを表し、尺を「せき」とすることもある。／寸尺＝すんしゃく。尺度を表す同分野の語で、咫尺と同じく尺が末尾の単位名。／尺璧＝せきへき。周囲一尺の玉を指す漢語で、尺を「せき」と読む点で紛れる。"
+    },
+    {
+      "id": "039",
+      "correct": {
+        "writtenForm": "忿懣",
+        "reading": "ふんまん",
+        "sourceUrl": "https://kotobank.jp/word/%E5%BF%BF%E6%87%A3-2861728"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "忿怒",
+          "reading": "ふんぬ",
+          "sourceUrl": "https://kotobank.jp/word/%E5%BF%BF%E6%80%92-2861722"
+        },
+        {
+          "writtenForm": "懣悶",
+          "reading": "もんもん",
+          "sourceUrl": "https://kotobank.jp/word/%E6%87%A3%E6%82%B6-2868163"
+        },
+        {
+          "writtenForm": "鬱憤",
+          "reading": "うっぷん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AC%B1%E6%86%A4-440888"
+        }
+      ],
+      "difficultyFit": "心に憤りを抱く意を、忿・懣という二字で表す。怒りに関わる同系列の語に一字と字音が分かれて現れるため、両方を明確に覚えている必要がある。",
+      "directionAndCandidateRationale": "忿懣＝ふんまん。憤懣は同じ語の表記として除外。／忿怒＝ふんぬ・ふんど。忿と音「ふん」が同じ位置で、感情も怒り。／懣悶＝もんもん。懣を共有し、心に不快な気持ちを抱く語。／鬱憤＝うっぷん。怒りを内に抱える意味が近く、憤の字音も「ふん」に近い。"
+    },
+    {
+      "id": "040",
+      "correct": {
+        "writtenForm": "矍鑠",
+        "reading": "かくしゃく",
+        "sourceUrl": "https://kotobank.jp/word/%E7%9F%8D%E9%91%A0-460309"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "矍然",
+          "reading": "かくぜん",
+          "sourceUrl": "https://kotobank.jp/word/%E7%9F%8D%E7%84%B6-2799191"
+        },
+        {
+          "writtenForm": "攫取",
+          "reading": "かくしゅ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%94%AB%E5%8F%96-460316"
+        }
+      ],
+      "difficultyFit": "高齢でも元気なさまを表す語で、一般的な熟語から矍と鑠の並びを推定しにくい。初字を共有する候補と、その音を持つ字形の近い候補を置いた。",
+      "directionAndCandidateRationale": "矍鑠＝かくしゃく。年老いても元気であるさま。／矍然＝かくぜん。矍と「かく」が同じ位置で、矍の字を見知っているだけでは消せない。／攫取＝かくしゅ。矍を字の一部に持つ攫で始まり、提示と同じ「かくしゅ」が同じ「かく」で始まり、後ろにシャ行の拗音が現れる。"
+    },
+    {
+      "id": "041",
+      "correct": {
+        "writtenForm": "袿",
+        "reading": "うちき",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A2%BF-34756"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "袍",
+          "reading": "ほう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A2%8D-131736"
+        },
+        {
+          "writtenForm": "袷",
+          "reading": "あわせ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A2%B7-28972"
+        },
+        {
+          "writtenForm": "裘",
+          "reading": "かわごろも",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A3%98-476569"
+        }
+      ],
+      "difficultyFit": "うちきは古い装束の名で、衣偏一字から音訓を当てるには装束名の知識が要る。歴史的な衣を指す一字が競合する。",
+      "directionAndCandidateRationale": "袿＝うちき。うちぎも解説にある。／袍＝ほう。束帯などで用いる別の装束で、右側に別の部品が付く一字の衣偏も共通する。／袷＝あわせ。裏付きの着物の和名で、右部からうちきとの区別をつけるには字訓や語義の知識が要る。／裘＝かわごろも。動物の毛皮の衣を一字の和名で表す。きゅうの読みも別にある。"
+    },
+    {
+      "id": "042",
+      "correct": {
+        "writtenForm": "衵",
+        "reading": "あこめ",
+        "sourceUrl": "https://kotobank.jp/word/%E8%A1%B5-24937"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "袍",
+          "reading": "ほう",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A2%8D-131736"
+        },
+        {
+          "writtenForm": "襖",
+          "reading": "あお",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A5%96-24073"
+        },
+        {
+          "writtenForm": "裳",
+          "reading": "も",
+          "sourceUrl": "https://kotobank.jp/word/%E8%A3%B3-142026"
+        }
+      ],
+      "difficultyFit": "あこめは古い衣の名で、現代の日常の音訓から衵を特定しづらい。平安期の装束に含まれる別の一字表記を知って区別する。",
+      "directionAndCandidateRationale": "衵＝あこめ。袙は同語、袿は資料で衵と重なる名があるため候補外。／袍＝ほう。衵と同じく束帯にも関わる一字の衣の名称。／襖＝あお。古い上衣の意を持つ別の衣偏一字で、ア行で始まる読みも競合する。ふすまは別義での読み。／裳＝も。平安期の女房装束などに用いる下半身の衣で、衣を含む和名一字も共通する。別にしょう等。"
+    },
+    {
+      "id": "043",
+      "correct": {
+        "writtenForm": "髻",
+        "reading": "もとどり",
+        "sourceUrl": "https://kotobank.jp/word/%E9%AB%BB-142562"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "髷",
+          "reading": "まげ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AB%B7-135980"
+        },
+        {
+          "writtenForm": "鬢",
+          "reading": "びん",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AC%A2-614508"
+        }
+      ],
+      "difficultyFit": "髪を束ねた部分の和名と、吉を下部に持つ一字を結び付ける必要がある。髟の下に別部分が来る髪の形や部位の一字名にそろえた。",
+      "directionAndCandidateRationale": "髻＝もとどり・たきふさ・たぶさ等。鬟は古辞書にモトトリがあり除外。／髷＝まげ・わげ。髪をまとめた形という意味で最も近く、髟の一字も同じ。／鬢＝びん。こめかみ辺りの髪を指すため、髪の部分を一字で表す点でも紛れる。"
+    },
+    {
+      "id": "044",
+      "correct": {
+        "writtenForm": "笄",
+        "reading": "こうがい",
+        "sourceUrl": "https://kotobank.jp/word/%E7%AC%84-61512"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "簪",
+          "reading": "かんざし",
+          "sourceUrl": "https://kotobank.jp/word/%E7%B0%AA-48780"
+        },
+        {
+          "writtenForm": "髻",
+          "reading": "もとどり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%AB%BB-142562"
+        }
+      ],
+      "difficultyFit": "髪を整える道具コウガイを竹冠の一字に当てるのは、古い装身具に関する個別知識を要する。同じ場面に登場する道具や結髪の表記を比較する。",
+      "directionAndCandidateRationale": "笄＝こうがい。字の音はけい。／簪＝かんざし。髪に差す道具を表す竹冠一字で、笄に隣接する用途まで重なる。／髻＝もとどり・たきふさ・たぶさ。笄を使ってまとめる髪の部位を表す一字で、昔の結髪に関する別語。"
+    },
+    {
+      "id": "045",
+      "correct": {
+        "writtenForm": "錣",
+        "reading": "しころ",
+        "sourceUrl": "https://kotobank.jp/word/%E9%8C%A3-839700"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鐺",
+          "reading": "こじり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%90%BA-501563"
+        },
+        {
+          "writtenForm": "鐙",
+          "reading": "あぶみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%90%99-26804"
+        },
+        {
+          "writtenForm": "鎬",
+          "reading": "しのぎ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8E%AC-522591"
+        }
+      ],
+      "difficultyFit": "しころと兜の部分の一字表記を結び付ける必要がある。武具・馬具の一部を指す金部の一字と、意味・音・見た目で競合する。",
+      "directionAndCandidateRationale": "錣＝しころ。錏も同じ読みで候補外。／鐺＝こじり。刀の鞘の部分を示す金偏一字で、三拍と「こ」「り」の音を含む点が近い。／鐙＝あぶみ・あぶずり。武具とともに使われる馬具の一部を示す金偏一字で、昔の和名の字面が似る。／鎬＝しのぎ。刀身の部分名を表す金偏一字で、三拍かつ「し」で始まる。"
+    },
+    {
+      "id": "046",
+      "correct": {
+        "writtenForm": "鏨",
+        "reading": "たがね",
+        "sourceUrl": "https://kotobank.jp/word/%E9%8F%A8-92672"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鑿",
+          "reading": "のみ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%91%BF-112468"
+        },
+        {
+          "writtenForm": "鑢",
+          "reading": "やすり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%91%A2-648400"
+        },
+        {
+          "writtenForm": "錐",
+          "reading": "きり",
+          "sourceUrl": "https://kotobank.jp/word/%E9%8C%90-53565"
+        }
+      ],
+      "difficultyFit": "たがねは金属や石を加工する道具名で、普段見慣れない鏨の一字を同系の道具の一字と区別する。金の置き方から特定しにくいよう金が下の鑿も候補にした。",
+      "directionAndCandidateRationale": "鏨＝たがね。鑽も同じ語に当てるため除外。／鑿＝のみ・さく。刃物で彫り込む用途と、金が下にある複雑な一字の形が直接競合する。／鑢＝やすり。表面を削って加工する道具を金部の一字で表す。／錐＝きり・すい。材に穴をあける道具を金部の一字に当て、工具という意味が近い。"
+    },
+    {
+      "id": "047",
+      "correct": {
+        "writtenForm": "甑",
+        "reading": "こしき",
+        "sourceUrl": "https://kotobank.jp/word/%E7%94%91-64666"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "鼎",
+          "reading": "かなえ",
+          "sourceUrl": "https://kotobank.jp/word/%E9%BC%8E-45704"
+        },
+        {
+          "writtenForm": "甕",
+          "reading": "みか",
+          "sourceUrl": "https://kotobank.jp/word/%E7%94%95-560502"
+        },
+        {
+          "writtenForm": "櫃",
+          "reading": "ひつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AB%83-610661"
+        }
+      ],
+      "difficultyFit": "こしきは米などを蒸す古い器具名で、甑を一字の器の表記と結び付ける知識が要る。和名を一字で示す別容器と比較する。",
+      "directionAndCandidateRationale": "甑＝こしき。そうの読みもある。／鼎＝かなえ。煮炊きの古い器具で、三拍の和名を一字で表す点が近い。ていも別の読み。／甕＝みか。食物や水を扱う容器で、甑と「瓦」を含む一字が競合する。かめ・たしらか・みかわなども別の読み。／櫃＝ひつ。米や飯を入れる用途を持つ古い容器で、和名を表す複雑な一字という共通点がある。"
+    },
+    {
+      "id": "048",
+      "correct": {
+        "writtenForm": "艫",
+        "reading": "とも",
+        "sourceUrl": "https://kotobank.jp/word/%E8%89%AB-584975"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "舵",
+          "reading": "かじ",
+          "sourceUrl": "https://kotobank.jp/word/%E8%88%B5-44234"
+        },
+        {
+          "writtenForm": "舷",
+          "reading": "げん",
+          "sourceUrl": "https://kotobank.jp/word/%E8%88%B7-491336"
+        }
+      ],
+      "difficultyFit": "ともを和船の船尾の語と理解し、その部位を一字で表す知識が要る。船体の別の部位でも左に舟を置き、同じように一字に収まる。",
+      "directionAndCandidateRationale": "艫＝とも。ろの読みもある。舳はともという古訓があるため、弓具名の鞆とともに候補外。／舵＝かじ。艫と同じ舟偏一字で表し、船の後端にも設ける操船装置の和名。／舷＝げん。船の側面を表し、艫と同じく舟偏一字の船体の名称。"
+    },
+    {
+      "id": "049",
+      "correct": {
+        "writtenForm": "欸乃",
+        "reading": "あいだい",
+        "sourceUrl": "https://kotobank.jp/word/%E6%AC%B8%E4%B9%83-2791607"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "欷歔",
+          "reading": "ききょ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AC%B7%E6%AD%94-472792"
+        },
+        {
+          "writtenForm": "欷泣",
+          "reading": "ききゅう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%AC%B7%E6%B3%A3-472787"
+        }
+      ],
+      "difficultyFit": "舟をこぐ時の掛け声や舟歌を表す古風な漢語。意味が声でも字から音を直ちに出しにくいため、同じ欠の部品から声に関係する二字語を比較する。",
+      "directionAndCandidateRationale": "欸乃＝あいだい・あいあい・あいない。あいだいの同読異表記である靄迺は除外。／欷歔＝ききょ。欠の部品を持つ二字からなり、声を出す動作を表す漢語。／欷泣＝ききゅう。同じく初字に欠があり、すすり泣く声に関わる二字語。"
+    },
+    {
+      "id": "050",
+      "correct": {
+        "writtenForm": "晦朔",
+        "reading": "かいさく",
+        "sourceUrl": "https://kotobank.jp/word/%E6%99%A6%E6%9C%94-457384"
+      },
+      "wrongAnswers": [
+        {
+          "writtenForm": "朔望",
+          "reading": "さくぼう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%94%E6%9C%9B-509736"
+        },
+        {
+          "writtenForm": "既望",
+          "reading": "きぼう",
+          "sourceUrl": "https://kotobank.jp/word/%E6%97%A2%E6%9C%9B-475602"
+        },
+        {
+          "writtenForm": "望日",
+          "reading": "ぼうじつ",
+          "sourceUrl": "https://kotobank.jp/word/%E6%9C%9B%E6%97%A5-627662"
+        }
+      ],
+      "difficultyFit": "旧暦の月末と月初を合わせた語で、晦・朔の順やそれぞれの字音を問う。月の満ち欠けを扱う短い漢語を並べ、暦日の語の知識を使って区別する。",
+      "directionAndCandidateRationale": "晦朔＝かいさく。歴史的仮名遣いはくわいさく。／朔望＝さくぼう。同じ朔と「さく」が先頭へ移り、新月など月相に関わる。／既望＝きぼう。満月の翌日を表す旧暦の語で、月の日を漢字二字で呼ぶ点が共通する。／望日＝ぼうじつ。満月の日を表し、同じ旧暦の暦日の名称。"
+    }
+  ],
+  "candidateCountDistribution": {
+    "3": 32,
+    "2": 18
+  },
+  "wrongChoicePairs": 114,
+  "independentAuditStatus": "pending",
+  "userApprovalStatus": "pending"
+}

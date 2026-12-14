@@ -1,0 +1,328 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "c080b92569cc24c741497e5f4415bb1557559e51fdaa1a827c16da2d429499a9",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "inputVerification": "TSV全行と根拠、全個別SHAとスナップショットの再計算が一致。",
+  "summary": "コトバンク全50記事、独立JMdictとJMnedictを照合。別読み・旧仮名遣い・収録固有名の読みと誤答の一致0。照合範囲内の保留0。",
+  "sources": [
+    "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459"
+  ],
+  "notes": {
+    "015": "せんぺいの逆引きにも煎餅なし。",
+    "019": "ぐうしは本文中の中宮職の一部で、宮司そのものの読みではない。",
+    "025": "かさに対応する本文はサンスクリット原語の音写の一部。",
+    "027": "3誤答とも照合資料の見出しに一致しない。",
+    "032": "はくやは実在する別読みで候補外。",
+    "048": "けんりつは実在する別読みで候補外。"
+  },
+  "findings": [],
+  "results": [
+    {
+      "questionId": "001",
+      "writtenForm": "菖蒲",
+      "reading": "しょうぶ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "002",
+      "writtenForm": "湖畔",
+      "reading": "こはん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "003",
+      "writtenForm": "若人",
+      "reading": "わこうど",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "004",
+      "writtenForm": "忖度",
+      "reading": "そんたく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "005",
+      "writtenForm": "膠着",
+      "reading": "こうちゃく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "006",
+      "writtenForm": "太刀魚",
+      "reading": "たちうお",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "007",
+      "writtenForm": "山茶花",
+      "reading": "さざんか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "008",
+      "writtenForm": "沈丁花",
+      "reading": "じんちょうげ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "009",
+      "writtenForm": "金木犀",
+      "reading": "きんもくせい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "010",
+      "writtenForm": "雑炊",
+      "reading": "ぞうすい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "011",
+      "writtenForm": "牛蒡",
+      "reading": "ごぼう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "012",
+      "writtenForm": "廉価",
+      "reading": "れんか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "013",
+      "writtenForm": "炬燵",
+      "reading": "こたつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "014",
+      "writtenForm": "手際",
+      "reading": "てぎわ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "015",
+      "writtenForm": "煎餅",
+      "reading": "せんべい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "016",
+      "writtenForm": "御萩",
+      "reading": "おはぎ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "017",
+      "writtenForm": "若布",
+      "reading": "わかめ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "018",
+      "writtenForm": "氏子",
+      "reading": "うじこ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "019",
+      "writtenForm": "宮司",
+      "reading": "ぐうじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "020",
+      "writtenForm": "行脚",
+      "reading": "あんぎゃ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "021",
+      "writtenForm": "托鉢",
+      "reading": "たくはつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "022",
+      "writtenForm": "数珠",
+      "reading": "じゅず",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "023",
+      "writtenForm": "茗荷",
+      "reading": "みょうが",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "024",
+      "writtenForm": "琥珀",
+      "reading": "こはく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "025",
+      "writtenForm": "袈裟",
+      "reading": "けさ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "026",
+      "writtenForm": "金槌",
+      "reading": "かなづち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "027",
+      "writtenForm": "脚立",
+      "reading": "きゃたつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "028",
+      "writtenForm": "供物",
+      "reading": "くもつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "029",
+      "writtenForm": "雑巾",
+      "reading": "ぞうきん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "030",
+      "writtenForm": "急須",
+      "reading": "きゅうす",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "031",
+      "writtenForm": "庫裏",
+      "reading": "くり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "032",
+      "writtenForm": "白夜",
+      "reading": "びゃくや",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "033",
+      "writtenForm": "納戸",
+      "reading": "なんど",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "034",
+      "writtenForm": "唐紙",
+      "reading": "からかみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "035",
+      "writtenForm": "友禅",
+      "reading": "ゆうぜん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "036",
+      "writtenForm": "八朔",
+      "reading": "はっさく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "037",
+      "writtenForm": "洒脱",
+      "reading": "しゃだつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "038",
+      "writtenForm": "師走",
+      "reading": "しわす",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "039",
+      "writtenForm": "潮騒",
+      "reading": "しおさい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "040",
+      "writtenForm": "漸次",
+      "reading": "ぜんじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "041",
+      "writtenForm": "形相",
+      "reading": "ぎょうそう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "042",
+      "writtenForm": "気障",
+      "reading": "きざ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "043",
+      "writtenForm": "更迭",
+      "reading": "こうてつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "044",
+      "writtenForm": "干潟",
+      "reading": "ひがた",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "045",
+      "writtenForm": "緻密",
+      "reading": "ちみつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "046",
+      "writtenForm": "確執",
+      "reading": "かくしつ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "047",
+      "writtenForm": "凡例",
+      "reading": "はんれい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "048",
+      "writtenForm": "建立",
+      "reading": "こんりゅう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "049",
+      "writtenForm": "遵守",
+      "reading": "じゅんしゅ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "050",
+      "writtenForm": "稚拙",
+      "reading": "ちせつ",
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-12T03:36:40.637747+00:00"
+}

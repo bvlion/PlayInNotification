@@ -1,0 +1,148 @@
+{
+  "revision": 4,
+  "snapshotSha256": "7e6bba3e4f2306cd6c002223aa0a39005d3eb5eb72961f9b22cff928cb78d302",
+  "status": "ai_audits_completed",
+  "findings": [],
+  "previousFindings": [
+    {
+      "id": "JQ3-002",
+      "questionId": "002",
+      "choice": "こへん",
+      "reason": "Lv2風景描写。こばんは畔と半を共有する伴の音で自然。こへんは同義の別語である湖辺に置き換えたもの。畔と辺は字形を共有せず、表示の畔をヘンと読む字音・部品の類例も証拠にないため、二候補のうち片方が書字から選びにくい。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%B9%96%E7%95%94-503788"
+      ]
+    },
+    {
+      "id": "JQ3-012",
+      "questionId": "012",
+      "choice": "れんね",
+      "reason": "Lv2価格語。けんかは廉の中の兼による自然な誤読。れんねは提示されていない値のネへの意味上の置換に依存し、表示された価を語末でネと判断する読みの類例が証拠にない。二択分の競争が実質一候補に寄る。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BB%89%E4%BE%A1-662014"
+      ]
+    },
+    {
+      "id": "JQ3-038",
+      "questionId": "038",
+      "choice": "しばしり",
+      "reason": "Lv2の月名。しそうは師弟・疾走で自然。しばしりは師が走るという理解が助けになるが、根拠の「先走り」には候補末尾のリが実際に書かれ、表示の走から単独でバシリを選ばせる同型例がない。二候補の成立度に差がある。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%B8%AB%E8%B5%B0-522848"
+      ]
+    },
+    {
+      "id": "JQ3-039",
+      "questionId": "039",
+      "choice": "しおさわぎ",
+      "reason": "Lv2海辺の描写語。ちょうそうは潮流・騒音から自然。しおさわぎは根拠の大騒ぎのほか胸騒ぎなどでもギが表記され、表示された末字の騒だけをサワギとする裏付けが薄い。意味の言い換えに頼る分、二候補の成立度に差がある。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%BD%AE%E9%A8%92-516854"
+      ]
+    },
+    {
+      "id": "COR3-040",
+      "questionId": "040",
+      "choice": "ざんじ",
+      "reason": "「ざんじ」は坪井正五郎『コロボックル風俗考』の石器成形に1件、牧野富太郎『植物知識』のヤマユリ輸出とミカンの内壁の毛に計2件。いずれも「次第に」の意味で全文字に付くルビ。大辞泉・日国・字通では「ぜんじ」、別語「暫時」は「ざんじ」。異なる著者の実例があるため候補の交換を要する。「ぜんし」は見当たらない。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E6%BC%B8%E6%AC%A1-550019",
+        "https://www.aozora.gr.jp/cards/001242/card46443.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001242/files/46443_ruby_33559/46443_ruby_33559.txt",
+        "https://www.aozora.gr.jp/cards/001266/card46821.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001266/files/46821_ruby_29302/46821_ruby_29302.txt",
+        "https://kotobank.jp/word/暫時-513530"
+      ]
+    },
+    {
+      "id": "COR3-048",
+      "questionId": "048",
+      "choice": "こんりつ",
+      "reason": "「こんりつ」は三遊亭圓朝『怪談牡丹灯籠』で濡れ仏を建てる場面、小川未明『稚子ヶ淵』で村人が小祠を建てる場面に各1件。いずれも正答と同義で全文字に付くルビ。辞書の異読「けんりつ」とは別に、異なる作品の実例があるため候補の交換を要する。「けんりゅう」は見当たらない。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-001-050/audits/3/kanji_correctness_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BB%BA%E7%AB%8B-493278",
+        "https://www.aozora.gr.jp/cards/000989/card2577.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000989/files/2577_ruby_37419/2577_ruby_37419.txt",
+        "https://www.aozora.gr.jp/cards/001475/card53154.html",
+        "https://github.com/aozorahack/aozorabunko_text/blob/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001475/files/53154_ruby_59512/53154_ruby_59512.txt"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "011",
+      "judgment": "未解決",
+      "reason": "「ごんぼう」「ごんぼ」「うまふふき」は辞書にある。「ごほう」は佐藤垢石『想い出』の釣りの「牛蒡《ごほう》抜き」に1例。大辞泉の同熟語は「ごぼうぬき」。候補を一般的な別読みとも誤植とも確定できない。「ぎゅうぼう」に裏付けは確認できない。候補一致の青空文庫ルビは上記の1件。語全体・分割ルビを照合。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E7%89%9B%E8%92%A1-504180",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/001248/files/46771_ruby_26747/46771_ruby_26747.txt",
+        "https://kotobank.jp/word/%E7%89%9B%E8%92%A1%E6%8A%9C%E3%81%8D-504200",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text/tree/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65"
+      ]
+    },
+    {
+      "questionId": "028",
+      "judgment": "未解決",
+      "reason": "辞書本文の「ぐもつ」と別見出し「そなえもの」は候補外。石川啄木『葬列』の「供物《くぶつ》」は神仏への供え物の意で1例。江見水蔭の「ぐぶつ」は別の音形で、「くぶつ」の独立した同音例には数えない。「きょうもつ」に裏付けは確認できない。候補一致の青空文庫ルビは上記の1件。語全体・分割ルビを照合。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000153/files/45465_ruby_32323/45465_ruby_32323.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000448/files/46185_ruby_46106/46185_ruby_46106.txt",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text/tree/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65"
+      ]
+    },
+    {
+      "questionId": "031",
+      "reason": "庫裏。こりは金庫・裏面の音、くらうらは庫と裏を倉の裏手と解する訓で二候補は競う。寺の居所という語自体への接触機会が限られ、庫をクと読む語の手掛かりも少ないため、中学生程度の上限に収める採用判断を本人に委ねたい。"
+    },
+    {
+      "questionId": "031",
+      "judgment": "未解決",
+      "reason": "岩波書店版を底本とする夏目漱石『門』に同語異表記「庫裡《こり》」が1箇所、同版の別箇所に「庫裡《くり》」が2箇所。ちくま文庫版の同じ箇所は「庫裡」にルビがなく、別箇所は「くり」。大辞泉・日国および「庫裡」の百科事典・字通見出しは「くり」。「こり」は版に依存する1例で起因と独立用例は未確認。「くらうら」に裏付けなし。候補一致の青空文庫ルビは上記の1件。語全体・分割ルビを照合。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/%E5%BA%AB%E8%A3%8F-56699",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000148/files/56923_ruby_66668/56923_ruby_66668.txt",
+        "https://raw.githubusercontent.com/aozorahack/aozorabunko_text/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65/cards/000148/files/785_ruby_1656/785_ruby_1656.txt",
+        "https://kotobank.jp/word/%E5%BA%AB%E8%A3%A1-1527912",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text/tree/0984f7dc18a2270bdfd2ff99bf14fd1b3ebb4f65"
+      ]
+    },
+    {
+      "questionId": "037",
+      "judgment": "難易度の判断が分かれた",
+      "reason": "版3では「洒脱」は文学・批評に偏り一般の中学生の接点が薄いとしました。版4では人物描写の文章語でLv2の上限寄り、字形から二候補が競うとして適合としています。"
+    }
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 104,
+    "wrongChoicePairs": 58
+  },
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv2-written-001-050/audits/4/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv2-written-001-050/audits/4/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv2-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
+  },
+  "resolutionNotes": "028は中断した正誤担当の暫定報告では要修正候補でした。完成した独立監査は、同じ表記・同じ意味でも「ぐぶつ」は「くぶつ」と別の音形であり、完全一致例は啄木の1件と確認して本人判断に残しています。"
+}

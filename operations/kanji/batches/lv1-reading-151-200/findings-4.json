@@ -1,0 +1,108 @@
+{
+  "revision": 4,
+  "snapshotSha256": "9e14a6d0bdab37845d96170f6a9b5ec9b0ccb69f15f117ebee2013abd9d7bc50",
+  "status": "revision_required",
+  "findings": [
+    {
+      "id": "JQ4-158",
+      "questionId": "158",
+      "choice": "偽り",
+      "reason": "Lv1は答え合わせの誤りとして理解しやすい。訛りは言偏とまりが競合する。偽りは語尾りと拍数しか音形の接点がなく、虚偽と間違いの意味の接点を根拠にするだけでは競合が弱い。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/誤り-427659#w-427659",
+        "https://kotobank.jp/word/偽り-434710#w-434710",
+        "https://kotobank.jp/word/訛り-589717#w-589717"
+      ]
+    },
+    {
+      "id": "JQ4-167",
+      "questionId": "167",
+      "choice": "表向きの出題根拠",
+      "reason": "Lv1はカードの使い方なら具体的。提示辞書は「うわべ・表ざた」等を載せ、札を表にする意味の根拠を示さない。外向き・内向きは物理的な向きを表し向き／むきを共有するため、正答にも同じ意味での用例を補う必要がある。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/表向き-454888#w-454888",
+        "https://kotobank.jp/word/外向き-554893#w-554893",
+        "https://kotobank.jp/word/内向き-440603#w-440603"
+      ]
+    },
+    {
+      "id": "JQ4-168",
+      "questionId": "168",
+      "choice": "手掛ける",
+      "reason": "Lv1は慣れた作業を想起できる。見慣れるは慣れる／なれるが共通して競合するが、手掛けるは語頭てと作業の意味が近くても、表示末尾けるを見れば漢字を読まずに消せる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/手慣れる-576523#w-576523",
+        "https://kotobank.jp/word/手掛ける-575141#w-575141",
+        "https://kotobank.jp/word/見慣れる-639246#w-639246"
+      ]
+    },
+    {
+      "id": "JQ4-189",
+      "questionId": "189",
+      "choice": "夕焼け",
+      "reason": "Lv1は帰宅時などの夕暮れを想起しやすい。日暮れは自然な類義で暮れ／ぐれを共有する。夕焼けは夕／ゆうを共有するが、末尾けが提示のれと合わず漢字を読まずに消せる。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/4/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/夕暮れ-650550#w-650550",
+        "https://kotobank.jp/word/日暮れ-609400#w-609400",
+        "https://kotobank.jp/word/夕焼け-144900#w-651241"
+      ]
+    }
+  ],
+  "previousFindings": [
+    {
+      "id": "JQ3-152",
+      "questionId": "152",
+      "choice": "初霜・初氷の定義",
+      "reason": "Lv1・方向適合。初霜・初氷は初＝はつと季節初めの現象が共通。「冬の朝」にまとめると秋に観測する初霜を含められず、初氷にも時間帯を要件として読ませる。候補ごとに定義を分けたい。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-184",
+      "questionId": "184",
+      "choice": "りみちの拍数",
+      "reason": "Lv1・方向適合。帰り道・回り道は移動経路の自然な語で形も同じ。「五拍のりみち」は「りみち」を五拍と読める。全語が五拍で、共通の「りみち」は三拍。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-196",
+      "questionId": "196",
+      "choice": "冬至の定義",
+      "reason": "Lv1・方向適合。夏至は至＝し／じと暦の対、冬季は冬＝とうと三拍が共通。「昼が短くなる日」は冬至の区別が曖昧で、日本で昼の時間が一年で最も短い日とするのが正確。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    },
+    {
+      "id": "JQ3-198",
+      "questionId": "198",
+      "choice": "暗雲の定義",
+      "reason": "Lv1・方向適合。暗雲・積雲は雲＝うんと二字四拍を共有する。暗雲を「雷雨前の暗い空」と説明すると、暗い雲という語義を外れ、雷雨の前に範囲を狭める。",
+      "status": "resolved_in_revision_4",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-151-200/audits/3/kanji_japanese_quality_auditor.json"
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "159",
+      "reason": "Lv1は「ひときわ目立つ」で口語を想起できるが、一際の表記への接触は限定的。一段・一層はいずれも程度を表す自然な語で一を共有するが、提示のひときわとの音の競合は弱い。"
+    }
+  ],
+  "auditResolution": "正誤と形式で一意性の指摘0。日本語品質は確実に外しやすい一候補と競合が弱い候補の自然さ、および出典不整合を指摘した。"
+}

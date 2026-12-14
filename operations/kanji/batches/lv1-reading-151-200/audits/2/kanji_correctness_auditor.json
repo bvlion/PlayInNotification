@@ -1,0 +1,323 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 2,
+  "snapshotSha256": "81c7203552d2b85f36c56d001162b654805827731d8da20f128dfec4fc018262",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 102,
+    "wrongChoicePairs": 54
+  },
+  "inputVerification": "固定3ファイル全文と各SHA、指定snapshotの一致を確認。",
+  "summary": "辞書152見出しとJMdictの読み索引で全50正答・102誤答を確認。提示読みと誤答の衝突0。165の送り仮名りは許容。175粉雪、176木の実と木の芽の別読みも確認。",
+  "sources": [
+    "https://registry.npmjs.org/@johnmorrisdotca/jisho/-/jisho-2.12.0.tgz",
+    "https://kotobank.jp/word/粉雪-503411#w-505032",
+    "https://kotobank.jp/word/木の実-475289#w-503628",
+    "https://kotobank.jp/word/木の芽-475294#w-503634"
+  ],
+  "results": [
+    {
+      "questionId": "151",
+      "reading": "あさがお",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "152",
+      "reading": "はつゆき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "153",
+      "reading": "やまざと",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "154",
+      "reading": "はまべ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "155",
+      "reading": "ゆきどけ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "156",
+      "reading": "あらすじ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "157",
+      "reading": "あまやどり",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "158",
+      "reading": "あやまり",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "159",
+      "reading": "ひときわ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "160",
+      "reading": "いきぬき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "161",
+      "reading": "こころがまえ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "162",
+      "reading": "いま",
+      "wrongChoicesChecked": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "163",
+      "reading": "そとがわ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "164",
+      "reading": "おおあわて",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "165",
+      "reading": "おおもり",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "166",
+      "reading": "おおぜい",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "167",
+      "reading": "おもてむき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "168",
+      "reading": "てなれる",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "169",
+      "reading": "うみぞい",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "170",
+      "reading": "そらもよう",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "171",
+      "reading": "こさめ",
+      "wrongChoicesChecked": 3,
+      "status": "pass"
+    },
+    {
+      "questionId": "172",
+      "reading": "こみち",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "173",
+      "reading": "できごと",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "174",
+      "reading": "かざむき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "175",
+      "reading": "こなゆき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "176",
+      "reading": "このは",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "177",
+      "reading": "さくら",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "178",
+      "reading": "さわぐ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "179",
+      "reading": "しおかぜ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "180",
+      "reading": "しらが",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "181",
+      "reading": "すなば",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "182",
+      "reading": "せんぷうき",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "183",
+      "reading": "ちぢむ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "184",
+      "reading": "とおりみち",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "185",
+      "reading": "としあけ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "186",
+      "reading": "せつぶん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "187",
+      "reading": "ほしぞら",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "188",
+      "reading": "こめん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "189",
+      "reading": "ゆうぐれ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "190",
+      "reading": "とうふ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "191",
+      "reading": "うんちん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "192",
+      "reading": "しゃりょう",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "193",
+      "reading": "どんてん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "194",
+      "reading": "ひかげ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "195",
+      "reading": "つけもの",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "196",
+      "reading": "とうじ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "197",
+      "reading": "そうげん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "198",
+      "reading": "らいうん",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "199",
+      "reading": "はるかぜ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    },
+    {
+      "questionId": "200",
+      "reading": "よあけ",
+      "wrongChoicesChecked": 2,
+      "status": "pass"
+    }
+  ],
+  "findings": [],
+  "receivedAt": "2026-12-11T01:11:37.740344+00:00"
+}

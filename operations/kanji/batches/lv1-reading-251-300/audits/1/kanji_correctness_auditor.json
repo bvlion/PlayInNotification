@@ -1,0 +1,374 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 1,
+  "snapshotSha256": "b49af00cf5f05afd891e84cf1a7a02436bc660cd46abe848cc0f440f7787ac81",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 142,
+    "wrongChoicePairs": 134
+  },
+  "inputVerification": "TSVと根拠JSONの50行、2ファイルの個別SHAとスナップショットの再計算が一致。",
+  "summary": "正答と各誤答の読みを辞書照合。275で提示読みと一致する古訓、264・289で誤答同士の読み・別表記の重複を確認。",
+  "notes": {
+    "288": "胡椒には唐辛子の異名としての語義があるが、とうがらしの読みの根拠は未確認。",
+    "251・261": "紫陽花は251の誤答と261の正答に出現する。"
+  },
+  "findings": [
+    {
+      "id": "COR1-264",
+      "questionId": "264",
+      "choice": "雹・霰",
+      "pair": [
+        "雹",
+        "霰"
+      ],
+      "reason": "字通で雹の字訓あられを確認。霰と誤答同士の別読みが重なる。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雹-613048",
+        "https://kotobank.jp/word/霰-428112"
+      ],
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "COR1-275",
+      "questionId": "275",
+      "choice": "浜・岸",
+      "pair": [
+        "浜",
+        "岸"
+      ],
+      "reason": "字通で岸と旧字濱の古訓ナギサを確認。提示なぎさと重なり、誤答同士にはきしも共通。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/浜-116171",
+        "https://kotobank.jp/word/岸-469124",
+        "https://kotobank.jp/word/渚-530230"
+      ],
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+    },
+    {
+      "id": "COR1-289",
+      "questionId": "289",
+      "choice": "傍・脇",
+      "pair": [
+        "傍",
+        "脇"
+      ],
+      "reason": "大辞泉のわきの語義と日国のかたわらの見出しで同じ語の別表記。",
+      "status": "open",
+      "sourceUrls": [
+        "https://kotobank.jp/word/脇-153939",
+        "https://kotobank.jp/word/傍ら-463844"
+      ],
+      "sourceRole": "kanji_correctness_auditor",
+      "sourceResult": "operations/kanji/batches/lv1-reading-251-300/audits/1/kanji_correctness_auditor.json"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "251",
+      "writtenForm": "向日葵",
+      "reading": "ひまわり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "252",
+      "writtenForm": "峠",
+      "reading": "とうげ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "253",
+      "writtenForm": "意地悪",
+      "reading": "いじわる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "254",
+      "writtenForm": "山登り",
+      "reading": "やまのぼり",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "255",
+      "writtenForm": "相撲",
+      "reading": "すもう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "256",
+      "writtenForm": "夕映え",
+      "reading": "ゆうばえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "257",
+      "writtenForm": "粗筋",
+      "reading": "あらすじ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "258",
+      "writtenForm": "笑み",
+      "reading": "えみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "259",
+      "writtenForm": "入江",
+      "reading": "いりえ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "260",
+      "writtenForm": "大丈夫",
+      "reading": "だいじょうぶ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "261",
+      "writtenForm": "紫陽花",
+      "reading": "あじさい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "262",
+      "writtenForm": "薄暗い",
+      "reading": "うすぐらい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "263",
+      "writtenForm": "一日",
+      "reading": "いちにち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "264",
+      "writtenForm": "雷",
+      "reading": "かみなり",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "265",
+      "writtenForm": "居場所",
+      "reading": "いばしょ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "266",
+      "writtenForm": "片付け",
+      "reading": "かたづけ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "267",
+      "writtenForm": "大雪",
+      "reading": "おおゆき",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "268",
+      "writtenForm": "大人しい",
+      "reading": "おとなしい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "269",
+      "writtenForm": "縁側",
+      "reading": "えんがわ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "270",
+      "writtenForm": "鰹節",
+      "reading": "かつおぶし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "271",
+      "writtenForm": "案山子",
+      "reading": "かかし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "272",
+      "writtenForm": "更に",
+      "reading": "さらに",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "273",
+      "writtenForm": "女心",
+      "reading": "おんなごころ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "274",
+      "writtenForm": "小包",
+      "reading": "こづつみ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "275",
+      "writtenForm": "渚",
+      "reading": "なぎさ",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "276",
+      "writtenForm": "気持ち",
+      "reading": "きもち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "277",
+      "writtenForm": "森林",
+      "reading": "しんりん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "278",
+      "writtenForm": "手回し",
+      "reading": "てまわし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "279",
+      "writtenForm": "言葉",
+      "reading": "ことば",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "280",
+      "writtenForm": "錆びる",
+      "reading": "さびる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "281",
+      "writtenForm": "大晦日",
+      "reading": "おおみそか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "282",
+      "writtenForm": "雫",
+      "reading": "しずく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "283",
+      "writtenForm": "力持ち",
+      "reading": "ちからもち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "284",
+      "writtenForm": "曇天",
+      "reading": "どんてん",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "285",
+      "writtenForm": "押入れ",
+      "reading": "おしいれ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "286",
+      "writtenForm": "折角",
+      "reading": "せっかく",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "287",
+      "writtenForm": "秋風",
+      "reading": "あきかぜ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "288",
+      "writtenForm": "唐辛子",
+      "reading": "とうがらし",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "289",
+      "writtenForm": "隣",
+      "reading": "となり",
+      "judgment": "要修正"
+    },
+    {
+      "questionId": "290",
+      "writtenForm": "年明け",
+      "reading": "としあけ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "291",
+      "writtenForm": "手拭い",
+      "reading": "てぬぐい",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "292",
+      "writtenForm": "砂丘",
+      "reading": "さきゅう",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "293",
+      "writtenForm": "味噌汁",
+      "reading": "みそしる",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "294",
+      "writtenForm": "真夜中",
+      "reading": "まよなか",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "295",
+      "writtenForm": "木立",
+      "reading": "こだち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "296",
+      "writtenForm": "友達",
+      "reading": "ともだち",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "297",
+      "writtenForm": "天麩羅",
+      "reading": "てんぷら",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "298",
+      "writtenForm": "落葉",
+      "reading": "おちば",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "299",
+      "writtenForm": "雨合羽",
+      "reading": "あまがっぱ",
+      "judgment": "適合"
+    },
+    {
+      "questionId": "300",
+      "writtenForm": "細かい",
+      "reading": "こまかい",
+      "judgment": "適合"
+    }
+  ],
+  "receivedAt": "2026-12-11T22:38:55.685528+00:00"
+}

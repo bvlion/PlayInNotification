@@ -1,0 +1,644 @@
+{
+  "role": "kanji_japanese_quality_auditor",
+  "revision": 1,
+  "snapshotSha256": "d1db5080b839c0d251a029444b232102c60559b5b0f0283fe8e77c81f6b0df4b",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 103,
+    "wrongChoicePairs": 56
+  },
+  "inputVerification": "固定3ファイル全文読取、個別SHAとsnapshot再計算一致。",
+  "findings": [
+    {
+      "id": "JQ1-151-QUALITY",
+      "questionId": "151",
+      "choice": "蒲公英・金木犀",
+      "reason": "花名は身近でも三字熟字訓は負荷が高く、候補との共通点が三字の植物にとどまる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/向日葵-612435#w-612435",
+        "https://kotobank.jp/word/蒲公英-564750#w-564750",
+        "https://kotobank.jp/word/金木犀-481842#w-481842"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-152-QUALITY",
+      "questionId": "152",
+      "choice": "福寿草",
+      "reason": "読み全体と三字が対応しづらい。彼岸花とは花が共通するが福寿草は同類の花にとどまる。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/紫陽花-424488#w-424488",
+        "https://kotobank.jp/word/福寿草-617313#w-617313"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-153-QUALITY",
+      "questionId": "153",
+      "choice": "谷・麓",
+      "reason": "峠の字の意味は推測でき、峰とは山偏。谷と麓は地形の分類だけが近い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/谷-93905#w-561917",
+        "https://kotobank.jp/word/麓-125786#w-620418"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-154-QUALITY",
+      "questionId": "154",
+      "choice": "磯",
+      "reason": "渚と訓の結び付きが弱い。浜は三水を共有し、磯は海辺という接点だけ。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/渚-530230#w-588307",
+        "https://kotobank.jp/word/磯-432684#w-432684"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-155-QUALITY",
+      "questionId": "155",
+      "choice": "湾口・河口",
+      "reason": "入り江ならいりが見え、両候補にはいり・えに対応する部分がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/入江-436375#w-1881929",
+        "https://kotobank.jp/word/湾口-666013#w-666013",
+        "https://kotobank.jp/word/河口-461383#w-461383"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-156-QUALITY",
+      "questionId": "156",
+      "choice": "柔道・空手",
+      "reason": "武道の二字語というだけで、提示すもうから両候補を選ぶ手掛かりに乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/柔道-77257#w-527349",
+        "https://kotobank.jp/word/空手-47195#w-467539"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-158-QUALITY",
+      "questionId": "158",
+      "choice": "違い",
+      "reason": "偽りとは言偏・四拍・末尾が共通。違いは送り仮名と読みの長さが違う。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/違い-559087#w-565219"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-161-QUALITY",
+      "questionId": "161",
+      "choice": "不親切・無愛想",
+      "reason": "どちらの候補にもいじ・わるを割り当てる字がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/不親切-618431#w-618431",
+        "https://kotobank.jp/word/無愛想-615023#w-615023"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-162-QUALITY",
+      "questionId": "162",
+      "choice": "茶室",
+      "reason": "広間・客間は間・まが競合。茶室は部屋の分類だけが共通。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/茶室-96699#w-566774"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-163-QUALITY",
+      "questionId": "163",
+      "choice": "窓辺・軒下",
+      "reason": "正答の縁の読みは定着に差。候補にえん・がわの字やまとまった音がない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/窓辺-635278#w-635278",
+        "https://kotobank.jp/word/軒下-596715#w-596715"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-165-QUALITY",
+      "questionId": "165",
+      "choice": "無造作",
+      "reason": "大袈裟とは大が共通するが表記に負荷。無造作に音の手掛かりが乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/無造作-641846#w-641846"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-166-QUALITY",
+      "questionId": "166",
+      "choice": "群衆",
+      "reason": "多数は多い・おおいの語が手掛かり。群衆は人が集まる意味だけが近い。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/群衆-58355#w-487724"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-170-QUALITY",
+      "questionId": "170",
+      "choice": "天気図",
+      "reason": "雨模様とはもようが一致する。天気図は天気の主題だけが共通。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/天気図-102180#w-577705"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-173-QUALITY",
+      "questionId": "173",
+      "choice": "台詞・文句",
+      "reason": "関連語だがことばの音や文字に対応する具体的な手掛かりが乏しい。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/台詞-87790#w-549023",
+        "https://kotobank.jp/word/文句-647145#w-647145"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-174-QUALITY",
+      "questionId": "174",
+      "choice": "雑木",
+      "reason": "立木は二字が逆順で近音。雑木の木は正答の語頭にしか対応しない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雑木-511212#w-551993"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-189-QUALITY",
+      "questionId": "189",
+      "choice": "朝焼け",
+      "reason": "夕焼けは夕とゆうを共有。朝焼けは同字・まとまった共通音なし。正答の接点も少ない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/朝焼け-25121#w-424267"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-191-QUALITY",
+      "questionId": "191",
+      "choice": "料金・旅費",
+      "reason": "運賃は交通表示で聞くが両候補にうん・ちんの具体的な手掛かりがない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/料金-659173#w-659173",
+        "https://kotobank.jp/word/旅費-659772#w-659772"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-196-QUALITY",
+      "questionId": "196",
+      "choice": "大寒",
+      "reason": "夏至は至とし・じが近い。大寒は季節の分類のみ。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/大寒-90926#w-556627"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-198-QUALITY",
+      "questionId": "198",
+      "choice": "汗",
+      "reason": "雫の字を想起しにくく、汗とは水分の意味しか共通しない。露は雨冠を共有。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/雫-1744884#w-1988867",
+        "https://kotobank.jp/word/汗-25641#w-424972"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-199-QUALITY",
+      "questionId": "199",
+      "choice": "落葉",
+      "reason": "落葉はらくようでも成立する。入口では落ち葉の送り仮名が手掛かり。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/落葉-147049#w-1901911"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "JQ1-200-QUALITY",
+      "questionId": "200",
+      "choice": "日の出",
+      "reason": "朝焼けはけと朝の情景が共通。日の出に当てられる字や音のまとまりがない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/日の出-120581#w-612067"
+      ],
+      "status": "open"
+    }
+  ],
+  "observations": [
+    {
+      "questionId": "177",
+      "note": "春の花木という意味と木偏という具体的な字形が競合する許容境界。"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "151",
+      "levelFit": "×",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "蒲公英",
+        "金木犀"
+      ],
+      "rationale": "花名は身近でも三字熟字訓は負荷が高く、候補との共通点が三字の植物にとどまる。"
+    },
+    {
+      "questionId": "152",
+      "levelFit": "×",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "福寿草"
+      ],
+      "rationale": "読み全体と三字が対応しづらい。彼岸花とは花が共通するが福寿草は同類の花にとどまる。"
+    },
+    {
+      "questionId": "153",
+      "levelFit": "△",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "谷",
+        "麓"
+      ],
+      "rationale": "峠の字の意味は推測でき、峰とは山偏。谷と麓は地形の分類だけが近い。"
+    },
+    {
+      "questionId": "154",
+      "levelFit": "×",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "磯"
+      ],
+      "rationale": "渚と訓の結び付きが弱い。浜は三水を共有し、磯は海辺という接点だけ。"
+    },
+    {
+      "questionId": "155",
+      "levelFit": "×",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "湾口",
+        "河口"
+      ],
+      "rationale": "入り江ならいりが見え、両候補にはいり・えに対応する部分がない。"
+    },
+    {
+      "questionId": "156",
+      "levelFit": "○",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "柔道",
+        "空手"
+      ],
+      "rationale": "武道の二字語というだけで、提示すもうから両候補を選ぶ手掛かりに乏しい。"
+    },
+    {
+      "questionId": "157",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "雨漏りはあまとり、雨降りは雨とりが共通。中央を読む課題。"
+    },
+    {
+      "questionId": "158",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "違い"
+      ],
+      "rationale": "偽りとは言偏・四拍・末尾が共通。違いは送り仮名と読みの長さが違う。"
+    },
+    {
+      "questionId": "159",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "一人と同じひとに一を当てられる。際ときわの対応は入口で負荷。"
+    },
+    {
+      "questionId": "160",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "三択がいきで始まり、後半を比べる。"
+    },
+    {
+      "questionId": "161",
+      "levelFit": "○",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "不親切",
+        "無愛想"
+      ],
+      "rationale": "どちらの候補にもいじ・わるを割り当てる字がない。"
+    },
+    {
+      "questionId": "162",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "茶室"
+      ],
+      "rationale": "広間・客間は間・まが競合。茶室は部屋の分類だけが共通。"
+    },
+    {
+      "questionId": "163",
+      "levelFit": "△",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "窓辺",
+        "軒下"
+      ],
+      "rationale": "正答の縁の読みは定着に差。候補にえん・がわの字やまとまった音がない。"
+    },
+    {
+      "questionId": "164",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "大とおおが一致。漢字二字と送り仮名、五拍の語を読む。"
+    },
+    {
+      "questionId": "165",
+      "levelFit": "△",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "無造作"
+      ],
+      "rationale": "大袈裟とは大が共通するが表記に負荷。無造作に音の手掛かりが乏しい。"
+    },
+    {
+      "questionId": "166",
+      "levelFit": "○",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "群衆"
+      ],
+      "rationale": "多数は多い・おおいの語が手掛かり。群衆は人が集まる意味だけが近い。"
+    },
+    {
+      "questionId": "167",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "向き・むきが共通し、おもて・そと・うちを識別。"
+    },
+    {
+      "questionId": "168",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "手掛けるは語頭て、見慣れるは語尾なれるが共通。"
+    },
+    {
+      "questionId": "169",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "沿い・ぞいと四拍が共通し語頭を比べる。"
+    },
+    {
+      "questionId": "170",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "天気図"
+      ],
+      "rationale": "雨模様とはもようが一致する。天気図は天気の主題だけが共通。"
+    },
+    {
+      "questionId": "171",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "霧雨はさめが一致。豪雨と長雨も雨の読みが競合する補助候補。"
+    },
+    {
+      "questionId": "172",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "みちが共通。横道の読みはこみちを含む。"
+    },
+    {
+      "questionId": "173",
+      "levelFit": "○",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "台詞",
+        "文句"
+      ],
+      "rationale": "関連語だがことばの音や文字に対応する具体的な手掛かりが乏しい。"
+    },
+    {
+      "questionId": "174",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "雑木"
+      ],
+      "rationale": "立木は二字が逆順で近音。雑木の木は正答の語頭にしか対応しない。"
+    },
+    {
+      "questionId": "175",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "ゆきが共通。小雪はさらにこが同じ。細雪は難しめの補助。"
+    },
+    {
+      "questionId": "176",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "同じ木のを共有し、こ・きの読みと末字を比べる。別読みの存在も踏まえる。"
+    },
+    {
+      "questionId": "177",
+      "levelFit": "○",
+      "directionFit": "△",
+      "optionsToRevise": [],
+      "rationale": "春の花木として身近で、三択に共通する木偏も手掛かり。"
+    },
+    {
+      "questionId": "178",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "叫ぶは語頭、喚くは末尾の清濁と発声の意味が近い。"
+    },
+    {
+      "questionId": "179",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "風・かぜと海辺の場面が共通し語頭を識別。"
+    },
+    {
+      "questionId": "180",
+      "levelFit": "○",
+      "directionFit": "△",
+      "optionsToRevise": [],
+      "rationale": "しらは白に結び付く。候補も髪の字を共有し読みを比較。"
+    },
+    {
+      "questionId": "181",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "砂・すなが一致し最後の一字を比べる。"
+    },
+    {
+      "questionId": "182",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "送風機は風機、換気扇は扇の字と音を共有。"
+    },
+    {
+      "questionId": "183",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "三拍でむが一致。形や張りの変化を表す動詞。"
+    },
+    {
+      "questionId": "184",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "五拍のりみちが共通。同形式で語頭を比べる。"
+    },
+    {
+      "questionId": "185",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "年ととしが共通。年の瀬はやや難しい補助候補。"
+    },
+    {
+      "questionId": "186",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "身近な行事名。分・ぶんが揃う暦の語。"
+    },
+    {
+      "questionId": "187",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "空・ぞらが一致、空の情景から連想できる。"
+    },
+    {
+      "questionId": "188",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "湖の水面より接触は少ないが面・めんと水域が共通。"
+    },
+    {
+      "questionId": "189",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "朝焼け"
+      ],
+      "rationale": "夕焼けは夕とゆうを共有。朝焼けは同字・まとまった共通音なし。正答の接点も少ない。"
+    },
+    {
+      "questionId": "190",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "豆乳は豆・とう。湯葉は湯の音に手掛かりがあるが補助。"
+    },
+    {
+      "questionId": "191",
+      "levelFit": "△",
+      "directionFit": "×",
+      "optionsToRevise": [
+        "料金",
+        "旅費"
+      ],
+      "rationale": "運賃は交通表示で聞くが両候補にうん・ちんの具体的な手掛かりがない。"
+    },
+    {
+      "questionId": "192",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "車・しゃを共有し車輪はしゃりまで近い。"
+    },
+    {
+      "questionId": "193",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "使用場面が限られるが天とてんを共有し天候の一字で比較。"
+    },
+    {
+      "questionId": "194",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "木陰は陰、日向はひで競合。"
+    },
+    {
+      "questionId": "195",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "日常の食品で物・ものを共有し作り方で読み分ける。"
+    },
+    {
+      "questionId": "196",
+      "levelFit": "△",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "大寒"
+      ],
+      "rationale": "夏至は至とし・じが近い。大寒は季節の分類のみ。"
+    },
+    {
+      "questionId": "197",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [],
+      "rationale": "野原の原、草地の草は別の身近な語でもげん・そうに対応し得る。"
+    },
+    {
+      "questionId": "198",
+      "levelFit": "×",
+      "directionFit": "△",
+      "optionsToRevise": [
+        "汗"
+      ],
+      "rationale": "雫の字を想起しにくく、汗とは水分の意味しか共通しない。露は雨冠を共有。"
+    },
+    {
+      "questionId": "199",
+      "levelFit": "×",
+      "directionFit": "△",
+      "optionsToRevise": [],
+      "rationale": "落葉はらくようでも成立する。入口では落ち葉の送り仮名が手掛かり。"
+    },
+    {
+      "questionId": "200",
+      "levelFit": "○",
+      "directionFit": "○",
+      "optionsToRevise": [
+        "日の出"
+      ],
+      "rationale": "朝焼けはけと朝の情景が共通。日の出に当てられる字や音のまとまりがない。"
+    }
+  ],
+  "receivedAt": "2026-12-11T00:55:41.799448+00:00"
+}

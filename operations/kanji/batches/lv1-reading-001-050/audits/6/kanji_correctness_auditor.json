@@ -1,0 +1,279 @@
+{
+  "role": "kanji_correctness_auditor",
+  "revision": 6,
+  "snapshotSha256": "6e14ef7f8f040b7bd58b8add8b2ddb3303cf443acf58ccc1c1cc0fd9cb152ee1",
+  "status": "completed",
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 126,
+    "wrongChoicePairs": 102
+  },
+  "inputVerification": "指定3ファイル全文読取、固定ハッシュとスナップショット照合。",
+  "summary": "コトバンク収録辞書の170表記とJMdictを独立照合。全正答が成立し、提示の読みで成立する誤答・別表記0件。旧語義・読みの005、020、021、042、045を根拠と照合。",
+  "findings": [
+    {
+      "id": "C6-005-EVIDENCE",
+      "questionId": "005",
+      "choice": "幹",
+      "reason": "幹の選定理由末尾に候補から除外した先の読み説明が残る。現行の港・幹との比較に揃える。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/幹-467141",
+        "https://kotobank.jp/word/港-139101"
+      ],
+      "status": "open"
+    }
+  ],
+  "results": [
+    {
+      "questionId": "001",
+      "reading": "あしあと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "002",
+      "reading": "あいじょう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "003",
+      "reading": "まど",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "004",
+      "reading": "そうじ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "005",
+      "reading": "みさき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "006",
+      "reading": "とけい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "007",
+      "reading": "りょうり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "008",
+      "reading": "かいしゃ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "009",
+      "reading": "うえる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "010",
+      "reading": "かわら",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "011",
+      "reading": "あいず",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "012",
+      "reading": "あいづち",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "013",
+      "reading": "さとう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "014",
+      "reading": "あいさつ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "015",
+      "reading": "よてい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "016",
+      "reading": "あしおと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "017",
+      "reading": "けしき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "018",
+      "reading": "いのり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "019",
+      "reading": "けいと",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "020",
+      "reading": "すすむ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "021",
+      "reading": "きんじょ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "022",
+      "reading": "はなれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "023",
+      "reading": "ねがい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "024",
+      "reading": "あてる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "025",
+      "reading": "さかり",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "026",
+      "reading": "てんじょう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "027",
+      "reading": "やさい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "028",
+      "reading": "あばれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "029",
+      "reading": "しょうが",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "030",
+      "reading": "さむい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "031",
+      "reading": "あめ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "032",
+      "reading": "なやむ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "033",
+      "reading": "りょこう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "034",
+      "reading": "あんない",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "035",
+      "reading": "あわれ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "036",
+      "reading": "こうえん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "037",
+      "reading": "いけがき",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "038",
+      "reading": "ゆれる",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "039",
+      "reading": "はなび",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "040",
+      "reading": "にもつ",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "041",
+      "reading": "しんぱい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "042",
+      "reading": "いちだん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "043",
+      "reading": "いちばん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "044",
+      "reading": "いちめん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "045",
+      "reading": "なかま",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "046",
+      "reading": "いっしん",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "047",
+      "reading": "いっそう",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "048",
+      "reading": "いったい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "049",
+      "reading": "いっぱい",
+      "uniqueInChoices": true
+    },
+    {
+      "questionId": "050",
+      "reading": "いちぶ",
+      "uniqueInChoices": true
+    }
+  ],
+  "receivedAt": "2026-12-10T19:46:16.079922+00:00"
+}
