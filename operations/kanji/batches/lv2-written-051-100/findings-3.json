@@ -1,0 +1,106 @@
+{
+  "revision": 3,
+  "snapshotSha256": "164cb7381db482989ede3540fc310f3ab7841b57ac8c0f16c9abacae714398e7",
+  "status": "revising",
+  "previousFindings": [
+    {
+      "id": "JQ2-059",
+      "questionId": "059",
+      "choice": "とどみ",
+      "reason": "淀むの活用と末尾「み」を問う設問はLv2相当。ていみには淀の旁「定」の音がある。とどみも「み」を保つが、根拠が「とどまる」の意味連想に偏り、淀から「とど」を選ぶ字形や字音の手掛かりが乏しい。組として競う根拠が片方に偏る。",
+      "status": "retained_for_repair",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/淀み-654661"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "JQ3-059",
+      "questionId": "059",
+      "choice": "くぼみ",
+      "reason": "Lvは水流・話しぶりの描写として中学生域。ていみ／くぼみはいずれも可視の「み」を保ち、前者は淀の旁「定」のテイで導ける。後者は「窪む」の別語で、淀の左の氵・右の定と、窪の上の穴・下の洼は配置が異なる。提示字を窪と見違える説明は弱く、意味と語尾が近いだけの選択に寄る。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/淀み-654661"
+      ]
+    },
+    {
+      "id": "JQ3-066",
+      "questionId": "066",
+      "choice": "李・季の部位説明",
+      "reason": "Lvは古い収納具の語彙として上寄り。ぎょうり／こうきは「行列」のギョウと、李を形の近い季として読むキで異なる字に起点があり、候補は成立する。根拠の「木偏に見える李」「上を禾偏」は部位名が誤りで、李の上部は木、季の上部は禾。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/行李-63341"
+      ]
+    },
+    {
+      "id": "JQ3-099",
+      "questionId": "099",
+      "choice": "人相の読み",
+      "reason": "Lvは説明文で差し引きを表す中学生域の上寄り。しょうさい／そうせつは相の別音ショウと「殺生」の殺のセツという別々の経路があり、候補は成立する。根拠の「人相のショウ」は人相（にんそう）の実際の読みと不一致。意味による別読「そうさつ」は候補外。",
+      "status": "open",
+      "sourceRole": "kanji_japanese_quality_auditor",
+      "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
+      "sourceUrls": [
+        "https://kotobank.jp/word/相殺-89348"
+      ]
+    }
+  ],
+  "ownerReviewNotes": [
+    {
+      "questionId": "064",
+      "judgment": "未解決",
+      "reason": "大辞泉・日国本文の語源に「はふひ（法被）」、橋本進吉『国語音韻の変遷』に「法被《ハフヒ》」と音形 fappi がある。大辞泉の「法」は「ホウ（ハフ）」で、語源形を現代仮名に直すと候補「ほうひ」と重なる。現代語の独立見出し・用例として「ほうひ」を採るかは未確認。「ほっぴ」は確認できない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/法被-115236",
+        "https://kotobank.jp/word/法-131733",
+        "https://www.aozora.gr.jp/cards/000061/card377.html",
+        "https://www.aozora.gr.jp/cards/000023/card1701.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "071",
+      "reason": "Lvは動物名自体は親しみやすいが、「獺」の字形の露出度は中学生域の上限に近い。せんだつ／かわだつは「獺祭」を手掛かりにできる一方、同じダツを両候補に置いて川の音訓だけを変えるため、川獺を読めなくても候補中で唯一「うそ」の正答を選びやすい。"
+    },
+    {
+      "questionId": "074",
+      "judgment": "未解決",
+      "reason": "火野葦平『花と龍』の青空本文に「恐しい団栗眼《どんくりめ》」があり、末尾の「眼＝め」を除くと候補「どんくり」となる。辞書の複合語見出しは「どんぐりまなこ」。単独「団栗《どんくり》」は未確認で、複合語中の清音例を踏まえると誤りと断定できない。「だんぐり」「だんりつ」は確認できない。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/団栗-586655",
+        "https://kotobank.jp/word/団栗眼-586657",
+        "https://www.aozora.gr.jp/cards/001488/card56224.html",
+        "https://www.aozora.gr.jp/cards/000037/card1418.html",
+        "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261208010459",
+        "https://github.com/aozorahack/aozorabunko_text"
+      ]
+    },
+    {
+      "questionId": "087",
+      "reason": "Lv2相当の暦語。しそうは師匠・走行の字音から出る。しばしり・しはしりは共に表記に出ない「り」を含む「走り」を補い、同組の差が連濁に集中する。全3組を比較すると、この清濁の組に比べ、しそうとの2組には読み方の実質的な差がある。"
+    },
+    {
+      "questionId": "089",
+      "reason": "「朔」の表記と暦語の知識を問うLv2上寄り。さくび・さくひは誕生日と単独の日にそれぞれ手掛かりがあるが、両方がサク＋同じ和語「ひ」の清濁差で、唯一の誤答組が一つの読み方に集中する。一般語の別読「さくじつ」は候補に含まれない。"
+    },
+    {
+      "questionId": "092",
+      "reason": "表記→読みは成立する。「滝」の文章語としても瀑布と瀑に触れる機会が少なく、Lv2上限で本人判断を要する。ぼうふは「暴」、ばくぶは布の濁音化、ばくほは布袋のホに根拠があり3組とも成立するが、ばくぶ＋ばくほでは布のフを外す同方向に寄る。"
+    }
+  ],
+  "auditPaths": {
+    "kanji_correctness_auditor": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_correctness_auditor.json",
+    "kanji_format_auditor": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_format_auditor.json",
+    "kanji_japanese_quality_auditor": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json"
+  }
+}

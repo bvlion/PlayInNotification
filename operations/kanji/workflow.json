@@ -3224,12 +3224,12 @@
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": null,
+          "path": "/root/manager_check/correct_lv3_reading_001_r6",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 6,
-          "status": "pending",
+          "status": "started",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null
@@ -4801,7 +4801,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -4833,10 +4833,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 3,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -4865,19 +4866,43 @@
           "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
-      "nextAction": "版3の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
-      "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-2.json",
+      "nextAction": "3問を版4へ修正し、50問全体を独立3担当で再監査する。",
+      "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-3.json",
       "unresolvedFindings": [
         {
-          "id": "JQ2-059",
+          "id": "JQ3-059",
           "questionId": "059",
-          "choice": "とどみ",
-          "reason": "淀むの活用と末尾「み」を問う設問はLv2相当。ていみには淀の旁「定」の音がある。とどみも「み」を保つが、根拠が「とどまる」の意味連想に偏り、淀から「とど」を選ぶ字形や字音の手掛かりが乏しい。組として競う根拠が片方に偏る。",
-          "status": "revised_pending_reaudit",
+          "choice": "くぼみ",
+          "reason": "Lvは水流・話しぶりの描写として中学生域。ていみ／くぼみはいずれも可視の「み」を保ち、前者は淀の旁「定」のテイで導ける。後者は「窪む」の別語で、淀の左の氵・右の定と、窪の上の穴・下の洼は配置が異なる。提示字を窪と見違える説明は弱く、意味と語尾が近いだけの選択に寄る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
             "https://kotobank.jp/word/淀み-654661"
+          ]
+        },
+        {
+          "id": "JQ3-066",
+          "questionId": "066",
+          "choice": "李・季の部位説明",
+          "reason": "Lvは古い収納具の語彙として上寄り。ぎょうり／こうきは「行列」のギョウと、李を形の近い季として読むキで異なる字に起点があり、候補は成立する。根拠の「木偏に見える李」「上を禾偏」は部位名が誤りで、李の上部は木、季の上部は禾。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/行李-63341"
+          ]
+        },
+        {
+          "id": "JQ3-099",
+          "questionId": "099",
+          "choice": "人相の読み",
+          "reason": "Lvは説明文で差し引きを表す中学生域の上寄り。しょうさい／そうせつは相の別音ショウと「殺生」の殺のセツという別々の経路があり、候補は成立する。根拠の「人相のショウ」は人相（にんそう）の実際の読みと不一致。意味による別読「そうさつ」は候補外。",
+          "status": "open",
+          "sourceRole": "kanji_japanese_quality_auditor",
+          "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
+          "sourceUrls": [
+            "https://kotobank.jp/word/相殺-89348"
           ]
         }
       ],
@@ -4886,13 +4911,12 @@
         "path": "/root/creator_lv2_reading_051_r2",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 3,
+        "taskRevision": 4,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-3.json"
+        "measuredEffort": null
       },
       "auditAssignmentHistory": [
         {
@@ -4988,6 +5012,19 @@
           "measuredModel": null,
           "measuredEffort": null,
           "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-2.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv2_reading_051_r2",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 3,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-3.json"
         }
       ]
     },
