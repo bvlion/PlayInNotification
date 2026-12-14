@@ -1,0 +1,29 @@
+{
+  "role": "kanji_creator",
+  "revision": 4,
+  "snapshotSha256": "7b0cc01cc274a0e4f3233670f78e271cd2b13a7bf10c26b036fc5ca86f643c38",
+  "status": "completed",
+  "changedQuestionIds": [
+    "059",
+    "066",
+    "099"
+  ],
+  "scope": {
+    "questions": 50,
+    "wrongChoices": 110,
+    "wrongChoicePairs": 70
+  },
+  "receivedAt": "2026-12-14T17:28:15.199887+00:00",
+  "sourceUrls": {
+    "059": [
+      "https://kotobank.jp/word/花梗-461380",
+      "https://www.aozora.gr.jp/cards/000023/card1700.html"
+    ],
+    "066": [
+      "https://www.aozora.gr.jp/cards/000023/card1698.html"
+    ],
+    "099": [
+      "https://www.aozora.gr.jp/cards/000042/card339.html"
+    ]
+  }
+}

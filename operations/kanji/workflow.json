@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "lv5-reading-051-100の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
+  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -4801,7 +4801,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -4817,56 +4817,53 @@
           "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-1.json"
         }
       ],
-      "revision": 3,
-      "snapshotPath": "operations/kanji/batches/lv2-written-051-100/revisions/3",
-      "snapshotSha256": "164cb7381db482989ede3540fc310f3ab7841b57ac8c0f16c9abacae714398e7",
+      "revision": 4,
+      "snapshotPath": "operations/kanji/batches/lv2-written-051-100/revisions/4",
+      "snapshotSha256": "7b0cc01cc274a0e4f3233670f78e271cd2b13a7bf10c26b036fc5ca86f643c38",
       "userApproval": {
         "status": "pending",
-        "revision": 3,
+        "revision": 4,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/manager_check/correct_lv2_written_051_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/manager_check/format_lv2_written_051_r3",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/manager_check/quality_lv2_written_051_r3",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 3,
-          "status": "completed",
+          "taskRevision": 4,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "3問を版4へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-3.json",
       "unresolvedFindings": [
         {
@@ -4874,7 +4871,7 @@
           "questionId": "059",
           "choice": "くぼみ",
           "reason": "Lvは水流・話しぶりの描写として中学生域。ていみ／くぼみはいずれも可視の「み」を保ち、前者は淀の旁「定」のテイで導ける。後者は「窪む」の別語で、淀の左の氵・右の定と、窪の上の穴・下の洼は配置が異なる。提示字を窪と見違える説明は弱く、意味と語尾が近いだけの選択に寄る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -4886,7 +4883,7 @@
           "questionId": "066",
           "choice": "李・季の部位説明",
           "reason": "Lvは古い収納具の語彙として上寄り。ぎょうり／こうきは「行列」のギョウと、李を形の近い季として読むキで異なる字に起点があり、候補は成立する。根拠の「木偏に見える李」「上を禾偏」は部位名が誤りで、李の上部は木、季の上部は禾。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -4898,7 +4895,7 @@
           "questionId": "099",
           "choice": "人相の読み",
           "reason": "Lvは説明文で差し引きを表す中学生域の上寄り。しょうさい／そうせつは相の別音ショウと「殺生」の殺のセツという別々の経路があり、候補は成立する。根拠の「人相のショウ」は人相（にんそう）の実際の読みと不一致。意味による別読「そうさつ」は候補外。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -4913,10 +4910,11 @@
         "requestedEffort": "high",
         "taskRevision": 4,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv2-written-051-100/creator-result-4.json"
       },
       "auditAssignmentHistory": [
         {
@@ -4997,6 +4995,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/manager_check/correct_lv2_written_051_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/manager_check/format_lv2_written_051_r3",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/manager_check/quality_lv2_written_051_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 3,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/3/kanji_japanese_quality_auditor.json"
         }
       ],
       "revisionAssignmentHistory": [
@@ -5353,6 +5390,32 @@
         }
       ],
       "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
+    },
+    {
+      "batchId": "lv5-written-051-100",
+      "difficulty": 5,
+      "direction": "written_form_to_reading",
+      "range": [
+        51,
+        100
+      ],
+      "sourceBranch": "feature/issue-130-difficult-kanji",
+      "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
+      "workBranch": "codex/issue-140-lv1-reading-001-050",
+      "status": "creating",
+      "assignments": [
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv5_written_001",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "status": "started",
+          "forkTurns": "none",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ]
     }
   ]
 }
