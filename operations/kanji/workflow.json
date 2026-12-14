@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "lv4-reading-051-100の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
+  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -3178,7 +3178,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3193,56 +3193,53 @@
           "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-1.json"
         }
       ],
-      "revision": 4,
-      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/4",
-      "snapshotSha256": "a4bfc7b4e72590bd8bcc3d6cdd01b7e3d3c1bfd3d84c37f4cf291efb47a02a36",
+      "revision": 5,
+      "snapshotPath": "operations/kanji/batches/lv3-reading-001-050/revisions/5",
+      "snapshotSha256": "e1e3e49e6478d9f78d39f3636716470a997ac65e8c876c0d62e0432b3a247c8b",
       "userApproval": {
         "status": "pending",
-        "revision": 4,
+        "revision": 5,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/manager_check/correct_lv3_reading_001_r4",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/manager_check/format_lv3_reading_001_r4",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/manager_check/quality_lv3_reading_001_r4",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 4,
-          "status": "completed",
+          "taskRevision": 5,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
-      "nextAction": "1問を版5へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "referenceMaterialVerification": {
         "path": "app/src/main/assets/difficult_kanji_questions.tsv",
         "commit": "51c8797801c0045e26d84039ba4326f659e72e66",
@@ -3392,6 +3389,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/3/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/manager_check/correct_lv3_reading_001_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/manager_check/format_lv3_reading_001_r4",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/manager_check/quality_lv3_reading_001_r4",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 4,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv3-reading-001-050/findings-4.json",
@@ -3401,7 +3437,7 @@
           "questionId": "025",
           "choice": "繕う・償う",
           "reason": "提示との衝突0。誤答間の共有読み1組。誤答の繕う・償うは「つぐのう」を共有。泉鏡花『貝の穴に河童の居る事』103行に「漁師が網を繕《つぐの》うでしゅ」。網の修繕を指す発話で、繕うの「つぐのう」は文学用例を確認し、一般辞書への掲載は未確認。償う「つぐのう」は大辞泉・日国見出しと岡本綺堂『籠釣瓶』409行で確認。提示「ぬぐう」との衝突は未検出。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_correctness_auditor",
           "sourceResult": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json",
           "sourceUrls": [
@@ -3424,10 +3460,11 @@
         "requestedEffort": "high",
         "taskRevision": 5,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv3-reading-001-050/creator-result-5.json"
       },
       "revisionAssignmentHistory": [
         {
