@@ -795,7 +795,7 @@
       ]
     }
   ],
-  "nextAction": "固定済み範囲の未完了監査、指摘の修正、新規範囲の作成を並行する。",
+  "nextAction": "lv4-reading-051-100の固定版を保存。同じ版の全範囲を独立3監査し、他の未完了範囲も並行継続する。",
   "remainingScope": [
     {
       "difficulty": 1,
@@ -3209,10 +3209,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 4,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv3-reading-001-050/audits/4/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -3499,7 +3500,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "revising",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3514,7 +3515,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "2問を版6へ修正し、50問全体を独立3担当で再監査する。",
+      "nextAction": "固定版の50問全体を独立3担当で再監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3541,53 +3542,50 @@
           "interruptionReason": "指定モデルの利用上限。完成版なし。"
         }
       ],
-      "revision": 5,
-      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/5",
-      "snapshotSha256": "bf22f1d44f8a1b85b2752583b7d12f73246f08fe7de84a9fab5940a7972587cf",
+      "revision": 6,
+      "snapshotPath": "operations/kanji/batches/lv4-written-001-050/revisions/6",
+      "snapshotSha256": "b077797b0d149d30d32fb7b6418983ddb1ca7ae0ab563fc15b04ae5bad91c3c6",
       "userApproval": {
         "status": "pending",
-        "revision": 5,
+        "revision": 6,
         "record": null
       },
       "currentAuditAssignments": [
         {
           "role": "kanji_correctness_auditor",
-          "path": "/root/manager_check/correct_lv4_written_001_r5",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_correctness_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_format_auditor",
-          "path": "/root/manager_check/format_lv4_written_001_r5",
+          "path": null,
           "requestedModel": "gpt-6-luna",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_format_auditor.json"
+          "measuredEffort": null
         },
         {
           "role": "kanji_japanese_quality_auditor",
-          "path": "/root/manager_check/quality_lv4_written_001_r5",
+          "path": null,
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
           "forkTurns": "none",
-          "taskRevision": 5,
-          "status": "completed",
+          "taskRevision": 6,
+          "status": "pending",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null,
-          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json"
+          "measuredEffort": null
         }
       ],
       "referenceMaterialVerification": {
@@ -3791,6 +3789,45 @@
           "measuredModel": null,
           "measuredEffort": null,
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
+        },
+        {
+          "role": "kanji_correctness_auditor",
+          "path": "/root/manager_check/correct_lv4_written_001_r5",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_correctness_auditor.json"
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": "/root/manager_check/format_lv4_written_001_r5",
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_format_auditor.json"
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": "/root/manager_check/quality_lv4_written_001_r5",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 5,
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json"
         }
       ],
       "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-5.json",
@@ -3800,7 +3837,7 @@
           "questionId": "012",
           "choice": "なっとういろ",
           "reason": "Lv4・表記→読み適合。伝統色名で納戸の熟語読みが焦点。のうどいろは「納入・収納」の納に引かれるため強い。なっとういろは納豆の豆に当たる戸の形・音の接点が乏しく、食べ物由来の色名という一般論では補えないため、この組ではのうどいろに競合が偏る。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3812,7 +3849,7 @@
           "questionId": "044",
           "choice": "すさましい",
           "reason": "Lv4・表記→読み適合。悍の固有訓を問う。両候補とも可視の「ましい」を満たす。たくましいには悍の旱と逞の呈の部品配置という細い足場があるが、すさましいは悍／凄の形も音も接点に乏しく、共通の語尾と意味の近さだけでは表記→読みの組として競いにくい。",
-          "status": "open",
+          "status": "revised_pending_reaudit",
           "sourceRole": "kanji_japanese_quality_auditor",
           "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
@@ -3827,10 +3864,11 @@
         "requestedEffort": "high",
         "taskRevision": 6,
         "forkTurns": "none",
-        "status": "started",
+        "status": "completed",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null
+        "measuredEffort": null,
+        "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-6.json"
       },
       "revisionAssignmentHistory": [
         {
@@ -5054,21 +5092,69 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "creating",
+      "status": "auditing",
       "assignments": [
         {
           "role": "kanji_creator",
           "path": "/root/creator_lv4_reading_001_resume",
           "requestedModel": "gpt-6.2-sol",
           "requestedEffort": "high",
-          "status": "started",
+          "status": "completed",
           "forkTurns": "none",
           "threadId": null,
           "measuredModel": null,
           "measuredEffort": null,
-          "note": "同じ指定モデル・推論の問題作成担当に次の範囲を依頼。"
+          "note": "同じ指定モデル・推論の問題作成担当に次の範囲を依頼。",
+          "resultPath": "operations/kanji/batches/lv4-reading-051-100/creator-result-1.json"
         }
-      ]
+      ],
+      "revision": 1,
+      "snapshotPath": "operations/kanji/batches/lv4-reading-051-100/revisions/1",
+      "snapshotSha256": "527ff9414edd9f577bed97c32e39e8133ec7c1665a75654881f926e4816c6e2a",
+      "userApproval": {
+        "status": "pending",
+        "revision": 1,
+        "record": null
+      },
+      "currentAuditAssignments": [
+        {
+          "role": "kanji_correctness_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_format_auditor",
+          "path": null,
+          "requestedModel": "gpt-6-luna",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        },
+        {
+          "role": "kanji_japanese_quality_auditor",
+          "path": null,
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "forkTurns": "none",
+          "taskRevision": 1,
+          "status": "pending",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null
+        }
+      ],
+      "nextAction": "固定版を正誤・形式・日本語品質の独立3担当で監査する。"
     }
   ]
 }
