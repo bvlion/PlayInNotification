@@ -3499,7 +3499,7 @@
       "sourceBranch": "feature/issue-130-difficult-kanji",
       "sourceCommit": "51c8797801c0045e26d84039ba4326f659e72e66",
       "workBranch": "codex/issue-140-lv1-reading-001-050",
-      "status": "auditing",
+      "status": "revising",
       "assignments": [
         {
           "role": "kanji_creator",
@@ -3514,7 +3514,7 @@
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-1.json"
         }
       ],
-      "nextAction": "版5の形式・日本語品質を保存。正誤受領後に独立3監査を統合する。",
+      "nextAction": "2問を版6へ修正し、50問全体を独立3担当で再監査する。",
       "assignmentHistory": [
         {
           "role": "kanji_creator",
@@ -3557,10 +3557,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 5,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -3792,42 +3793,30 @@
           "auditPath": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json"
         }
       ],
-      "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-4.json",
+      "findingsPath": "operations/kanji/batches/lv4-written-001-050/findings-5.json",
       "unresolvedFindings": [
         {
-          "id": "JQ4-005",
-          "questionId": "005",
-          "choice": "つつしむ",
-          "reason": "Lv4適合。表記→読みの成立は可。かむは噛むとの口偏・送りの一致から選び得る。つつしむは可視のむを保つが、噤の禁から自制の意味を経て慎むへ語を取り替える発想に依存し、口の文脈が出ない同組では字形に根拠のあるかむより弱い。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ5-012",
+          "questionId": "012",
+          "choice": "なっとういろ",
+          "reason": "Lv4・表記→読み適合。伝統色名で納戸の熟語読みが焦点。のうどいろは「納入・収納」の納に引かれるため強い。なっとういろは納豆の豆に当たる戸の形・音の接点が乏しく、食べ物由来の色名という一般論では補えないため、この組ではのうどいろに競合が偏る。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E5%99%A4%E3%82%80-571392"
+            "https://kotobank.jp/word/%E7%B4%8D%E6%88%B8%E8%89%B2-192899"
           ]
         },
         {
-          "id": "JQ4-028",
-          "questionId": "028",
-          "choice": "こんぺき",
-          "reason": "Lv4適合。表記→読みの成立は可。こんせいは青色・青銅と同じ可視字の音で競う。こんぺきは紺を保持するが、青から碧のぺきを選ばせる字形・音の手掛かりが薄く、同組では似た色名への語の置換に偏る。",
-          "status": "revised_pending_reaudit",
+          "id": "JQ5-044",
+          "questionId": "044",
+          "choice": "すさましい",
+          "reason": "Lv4・表記→読み適合。悍の固有訓を問う。両候補とも可視の「ましい」を満たす。たくましいには悍の旱と逞の呈の部品配置という細い足場があるが、すさましいは悍／凄の形も音も接点に乏しく、共通の語尾と意味の近さだけでは表記→読みの組として競いにくい。",
+          "status": "open",
           "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
+          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/5/kanji_japanese_quality_auditor.json",
           "sourceUrls": [
-            "https://kotobank.jp/word/%E7%B4%BA%E9%9D%92-192776"
-          ]
-        },
-        {
-          "id": "JQ4-050",
-          "questionId": "050",
-          "choice": "おはこ",
-          "reason": "Lv4適合。表記→読みの成立は可。おびつは小櫃の読みと可視の櫃で競う。おはこは御を保つが、櫃と箱の全体構成は明瞭に違い、同組では収納具という意味で別語に置き換える経路に偏る。",
-          "status": "revised_pending_reaudit",
-          "sourceRole": "kanji_japanese_quality_auditor",
-          "sourceResult": "operations/kanji/batches/lv4-written-001-050/audits/4/kanji_japanese_quality_auditor.json",
-          "sourceUrls": [
-            "https://kotobank.jp/word/%E5%BE%A1%E6%AB%83-454033"
+            "https://kotobank.jp/word/%E6%82%8D%E3%81%BE%E3%81%97%E3%81%84-452731"
           ]
         }
       ],
@@ -3836,14 +3825,12 @@
         "path": "/root/creator_lv4_written_001_r3",
         "requestedModel": "gpt-6.2-sol",
         "requestedEffort": "high",
-        "taskRevision": 5,
+        "taskRevision": 6,
         "forkTurns": "none",
-        "status": "completed",
+        "status": "started",
         "threadId": null,
         "measuredModel": null,
-        "measuredEffort": null,
-        "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-5.json",
-        "recoveryNote": "利用上限の発生後、必須3問の全行を専用パスから回収し、固定版と照合して版5に保存。"
+        "measuredEffort": null
       },
       "revisionAssignmentHistory": [
         {
@@ -3887,6 +3874,20 @@
           "measuredEffort": null,
           "note": "指定モデル・推論の作成担当へ続きの修正を割り当てた。",
           "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-4.json"
+        },
+        {
+          "role": "kanji_creator",
+          "path": "/root/creator_lv4_written_001_r3",
+          "requestedModel": "gpt-6.2-sol",
+          "requestedEffort": "high",
+          "taskRevision": 5,
+          "forkTurns": "none",
+          "status": "completed",
+          "threadId": null,
+          "measuredModel": null,
+          "measuredEffort": null,
+          "resultPath": "operations/kanji/batches/lv4-written-001-050/creator-result-5.json",
+          "recoveryNote": "利用上限の発生後、必須3問の全行を専用パスから回収し、固定版と照合して版5に保存。"
         }
       ]
     },
