@@ -4736,10 +4736,11 @@
           "requestedEffort": "high",
           "forkTurns": "none",
           "taskRevision": 2,
-          "status": "started",
+          "status": "completed",
           "threadId": null,
           "measuredModel": null,
-          "measuredEffort": null
+          "measuredEffort": null,
+          "auditPath": "operations/kanji/batches/lv2-written-051-100/audits/2/kanji_correctness_auditor.json"
         },
         {
           "role": "kanji_format_auditor",
@@ -4767,7 +4768,7 @@
           "measuredEffort": null
         }
       ],
-      "nextAction": "版2の形式監査を保存。指定モデルで残りの正誤・日本語品質を監査する。",
+      "nextAction": "形式・正誤再監査を保存。日本語品質再監査を受領した後に所見を統合する。",
       "findingsPath": "operations/kanji/batches/lv2-written-051-100/findings-1.json",
       "unresolvedFindings": [
         {
